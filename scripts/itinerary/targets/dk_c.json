@@ -1,58 +1,198 @@
 {
- "aarhus-h1": [
-  "ARoS Aarhus Kunstmuseum",
-  "ARoS Aarhus Art Museum"
- ],
- "odense-h1": [
-  "H.C. Andersens Hus, Odense",
-  "Hans Christian Andersen Museum"
- ],
- "odense-h4": [
-  "Sankt Knuds Kirke, Odense",
-  "St. Canute's Cathedral"
- ],
- "odense-h5": [
-  "Den Fynske Landsby",
-  "The Funen Village"
- ],
- "odense-h6": [
-  "Egeskov Slot",
-  "Egeskov Castle"
- ],
- "aalborg-h2": [
-  "Utzon Center, Aalborg",
-  "Utzon Center"
- ],
- "aalborg-h3": [
-  "Jomfru Ane Gade, Aalborg",
-  "Aalborg"
- ],
- "aalborg-h5": [
-  "Budolfi Kirke",
-  "Budolfi Church"
- ],
- "aalborg-h6": [
-  "Kunsten, Aalborg",
-  "KUNSTEN Museum of Modern Art Aalborg"
- ],
- "aalborg-h7": [
-  "Lindholm Høje",
-  "Lindholm Høje"
- ],
- "roskilde-h4": [
-  "Stændertorvet, Roskilde",
-  "Roskilde"
- ],
- "roskilde-h3": [
-  "Roskilde Fjord, Vikingeskibsmuseet",
-  "Roskilde"
- ],
- "roskilde-h5": [
-  "Sagnlandet Lejre",
-  "Sagnlandet Lejre"
- ],
- "aarhus-h6": [
-  "Moesgaard Museum",
-  "Moesgaard Museum"
- ]
+"copenhagen-h18": [
+"Vor Frelsers Kirke",
+"Church of Our Saviour, Copenhagen"
+],
+"copenhagen-h19": [
+"Botanisk Have København",
+"Copenhagen Botanical Garden"
+],
+"bornholm-h5": [
+"Dueodde Fyr",
+"Dueodde Lighthouse"
+],
+"aarhus-h7": [
+"Marselisborg Slot",
+"Marselisborg Palace"
+],
+"helsingor-h1": [
+"Kronborg",
+"Kronborg"
+],
+"helsingor-h2": [
+"M/S Museet for Søfart",
+"M/S Maritime Museum of Denmark"
+],
+"helsingor-h3": [
+"Sankt Mariæ Kirke Helsingør",
+"da:Sankt Mariæ Kirke (Helsingør)"
+],
+"koge-h1": [
+"Køge Torv",
+"da:Køge Torv"
+],
+"koge-h2": [
+"Køge Museum",
+"da:Køge Museum"
+],
+"koge-h3": [
+"Vallø Slot",
+"Vallø Castle"
+],
+"koge-h4": [
+"Højerup Gamle Kirke",
+"Højerup Old Church"
+],
+"soro-h1": [
+"Sorø Klosterkirke",
+"Sorø Abbey"
+],
+"soro-h2": [
+"Sorø Akademi",
+"Sorø Academy"
+],
+"soro-h3": [
+"Trelleborg Slagelse",
+"Trelleborg (Slagelse)"
+],
+"mon-h1": [
+"Møns Klint",
+"Møns Klint"
+],
+"mon-h2": [
+"GeoCenter Møns Klint",
+"da:GeoCenter Møns Klint"
+],
+"mon-h3": [
+"Elmelunde Kirke",
+"Elmelunde Church"
+],
+"mon-h4": [
+"Mølleporten Stege",
+"da:Mølleporten"
+],
+"kolding-h1": [
+"Koldinghus",
+"Koldinghus"
+],
+"kolding-h2": [
+"Trapholt",
+"Trapholt"
+],
+"kolding-h3": [
+"Geografisk Have",
+"da:Geografisk Have"
+],
+"esbjerg-h1": [
+"Mennesket ved Havet",
+"Man Meets the Sea"
+],
+"esbjerg-h2": [
+"Fiskeri- og Søfartsmuseet",
+"da:Fiskeri- og Søfartsmuseet"
+],
+"sonderborg-h1": [
+"Sønderborg Slot",
+"Sønderborg Castle"
+],
+"sonderborg-h2": [
+"Dybbøl Mølle",
+"Dybbøl Mill"
+],
+"sonderborg-h3": [
+"Augustenborg Slot",
+"Augustenborg Palace"
+],
+"sonderborg-h4": [
+"Gråsten Slot",
+"Gråsten Palace"
+],
+"svendborg-h2": [
+"Valdemars Slot",
+"Valdemars Slot"
+],
+"aeroskobing-h2": [
+"Flaske-Peters Samling",
+"da:Flaske-Peters Samling"
+],
+"aeroskobing-h4": [
+"Marstal Søfartsmuseum",
+"Marstal Maritime Museum"
+],
+"randers-h1": [
+"Randers Regnskov",
+"Randers Regnskov"
+],
+"randers-h2": [
+"Sankt Mortens Kirke Randers",
+"da:Sankt Mortens Kirke (Randers)"
+],
+"randers-h3": [
+"Memphis Mansion",
+"da:Memphis Mansion"
+],
+"silkeborg-h1": [
+"Museum Silkeborg",
+"da:Museum Silkeborg"
+],
+"silkeborg-h2": [
+"Museum Jorn",
+"Museum Jorn"
+],
+"silkeborg-h3": [
+"Himmelbjerget",
+"Himmelbjerget"
+],
+"viborg-h1": [
+"Viborg Domkirke",
+"Viborg Cathedral"
+],
+"viborg-h2": [
+"Skovgaard Museet",
+"da:Skovgaard Museet"
+],
+"ebeltoft-h1": [
+"Fregatten Jylland",
+"Frigate Jylland"
+],
+"ebeltoft-h2": [
+"Glasmuseet Ebeltoft",
+"da:Glasmuseet Ebeltoft"
+],
+"ebeltoft-h3": [
+"Det Gamle Rådhus Ebeltoft",
+"da:Ebeltoft Rådhus"
+],
+"frederikshavn-h1": [
+"Bangsbo Fort",
+"da:Bangsbo Fort"
+],
+"frederikshavn-h2": [
+"Bangsbo Museum",
+"da:Bangsbo Museum"
+],
+"hirtshals-h1": [
+"Nordsøen Oceanarium",
+"North Sea Oceanarium"
+],
+"hirtshals-h2": [
+"Hirtshals Fyr",
+"da:Hirtshals Fyr"
+],
+"hirtshals-h3": [
+"Rubjerg Knude Fyr",
+"Rubjerg Knude Lighthouse"
+],
+"thisted-h3": [
+"MuseumsCenter Hanstholm",
+"da:Museumscenter Hanstholm"
+],
+"thisted-h2": [
+"Klitmøller",
+"Klitmøller"
+],
+"thisted-h4": [
+"Nørre Vorupør",
+"Nørre Vorupør"
+]
 }

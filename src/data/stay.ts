@@ -562,6 +562,61 @@ export const STAY: Record<string, StayArea[]> = {
     a('베이올루·지한기르', 'Beyoğlu / Cihangir', 'Cihangir, Istanbul', '카페와 밤 문화|Cafés and nightlife', '카페와 상점, 바가 많은 신시가지입니다.|The newer side of town, busy with cafés, shops and bars.'),
     a('카드쾨이', 'Kadıköy (Asian side)', 'Kadıköy, Istanbul', '현지 분위기|Local feel', '아시아 쪽 동네로 페리를 타고 구시가로 건너갑니다.|On the Asian side, with ferries across to the old city.'),
   ],
+  helsingor: [
+    a('역·구시가', 'Station & old town', 'Helsingør', '처음 가는 여행에 추천|Best for a first visit', '역과 페리항, 성이 걸어서 닿습니다.|The station, ferry and castle on foot.'),
+    a('코펜하겐에서 당일치기', 'Day trip from Copenhagen', 'Copenhagen', '당일치기|As a day trip', '해안 철도로 45분 남짓이라 다녀오기 좋습니다.|About 45 min on the coast line.'),
+  ],
+  koge: [
+    a('역·광장', 'Station & square', 'Køge', '처음 가는 여행에 추천|Best for a first visit', '역과 광장, 항구가 걸어서 닿습니다.|The station, square and harbour on foot.'),
+    a('코펜하겐에서 당일치기', 'Day trip from Copenhagen', 'Copenhagen', '당일치기|As a day trip', '기차로 40분 남짓입니다.|About 40 min by train.'),
+  ],
+  soro: [
+    a('쇠뢰 시내', 'Sorø town', 'Sorø', '처음 가는 여행에 추천|Best for a first visit', '교회와 호수가 걸어서 닿습니다. 역은 시내에서 버스로 몇 분입니다.|The church and lake on foot; the station is a few minutes by bus.'),
+  ],
+  mon: [
+    a('스테게', 'Stege', 'Stege', '처음 가는 여행에 추천|Best for a first visit', '섬 중심 마을로 버스와 상점이 모여 있습니다.|The island’s hub, with buses and shops.'),
+    a('클린트 근처', 'Near the cliffs', 'Møns Klint', '자연 속에서|In nature', '절벽 근처 숙소와 캠핑장이 있습니다.|Lodges and campsites near the cliffs.'),
+  ],
+  kolding: [
+    a('역·시내 중심', 'Station & centre', 'Kolding', '처음 가는 여행에 추천|Best for a first visit', '역에서 콜딩후스까지 걸어서 10분 남짓입니다.|About 10 min on foot from the station to Koldinghus.'),
+  ],
+  esbjerg: [
+    a('에스비에르 시내', 'Esbjerg centre', 'Esbjerg', '처음 가는 여행에 추천|Best for a first visit', '역과 페리항이 가깝습니다.|Close to the station and ferry.'),
+    a('파뇌 노르비', 'Nordby, Fanø', 'Nordby', '섬에서|On the island', '페리 선착장 마을로 해변까지 버스나 자전거로 갑니다.|The ferry village, with buses and bikes to the beach.'),
+  ],
+  sonderborg: [
+    a('항구·시내 중심', 'Harbour & centre', 'Sønderborg', '처음 가는 여행에 추천|Best for a first visit', '성과 항구 산책로가 가깝습니다.|Near the castle and harbour promenade.'),
+  ],
+  svendborg: [
+    a('항구·역', 'Harbour & station', 'Svendborg', '처음 가는 여행에 추천|Best for a first visit', '역과 페리항이 붙어 있어 섬 여행 거점으로 좋습니다.|The station and ferry are side by side, a good base for the islands.'),
+  ],
+  aeroskobing: [
+    a('애뢰스쾨빙 마을', 'Ærøskøbing town', 'Ærøskøbing', '처음 가는 여행에 추천|Best for a first visit', '페리항과 구시가가 걸어서 닿습니다.|The ferry and old town on foot.'),
+  ],
+  randers: [
+    a('역·시내 중심', 'Station & centre', 'Randers', '처음 가는 여행에 추천|Best for a first visit', '레인스코우와 구시가가 걸어서 닿습니다.|The rainforest and old town on foot.'),
+    a('오르후스에서 당일치기', 'Day trip from Aarhus', 'Aarhus', '당일치기|As a day trip', '기차로 30분 남짓입니다.|About 30 min by train.'),
+  ],
+  silkeborg: [
+    a('시내 중심', 'Town centre', 'Silkeborg', '처음 가는 여행에 추천|Best for a first visit', '박물관과 선착장이 걸어서 닿습니다.|The museums and boat pier on foot.'),
+    a('오르후스에서 당일치기', 'Day trip from Aarhus', 'Aarhus', '당일치기|As a day trip', '기차로 50분 남짓입니다.|About 50 min by train.'),
+  ],
+  viborg: [
+    a('대성당 주변', 'Around the cathedral', 'Viborg', '처음 가는 여행에 추천|Best for a first visit', '구시가와 미술관이 걸어서 닿습니다.|The old town and museum on foot.'),
+  ],
+  ebeltoft: [
+    a('구시가·항구', 'Old town & harbour', 'Ebeltoft', '처음 가는 여행에 추천|Best for a first visit', '군함과 미술관, 구시가가 걸어서 닿습니다.|The frigate, museum and old town on foot.'),
+  ],
+  frederikshavn: [
+    a('역·항구', 'Station & harbour', 'Frederikshavn', '처음 가는 여행에 추천|Best for a first visit', '역과 페리항이 붙어 있습니다.|The station and ferry terminal sit side by side.'),
+  ],
+  hirtshals: [
+    a('항구 주변', 'Harbour area', 'Hirtshals', '처음 가는 여행에 추천|Best for a first visit', '역과 페리항, 수족관이 가깝습니다.|Near the station, ferry and aquarium.'),
+  ],
+  thisted: [
+    a('티스테드 시내', 'Thisted town', 'Thisted', '처음 가는 여행에 추천|Best for a first visit', '역과 상점이 모인 지역 중심지입니다.|The area’s hub, with the station and shops.'),
+    a('클리트묄레르', 'Klitmøller', 'Klitmøller', '바닷가에서|By the sea', '서핑과 해변이 바로 앞입니다.|Surf and beach on the doorstep.'),
+  ],
   copenhagen: [
     a('인네르 뷔 (구시가)', 'Indre By', 'Indre By, Copenhagen', '처음 가는 여행에 추천|Best for a first visit', '주요 관광지와 교통이 가장 편하고 숙소가 가장 많습니다.|Closest to the sights and transport, with the widest choice of hotels.'),
     a('베스테르브로', 'Vesterbro', 'Vesterbro, Copenhagen', '먹거리와 밤 문화|Food and nightlife', '중앙역과 티볼리 옆이고 쾨드뷔엔 일대에 식당과 바가 많습니다.|Next to Central Station and Tivoli, with Kødbyen’s restaurants and bars.'),

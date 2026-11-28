@@ -7795,6 +7795,182 @@ export const cityTransitById: Record<string, CityTransit> = {
     ],
   },
   // —— dk ——
+  helsingor: {
+    modes: ['walk', 'bus', 'bike', 'taxi'],
+    howTo: {
+      ko: '시내와 성은 걸어서 다닙니다.',
+      en: 'Walk the town and castle.',
+    },
+    apps: [
+      ta('rejsebillet', { ko: '전국 버스·기차 표', en: 'Bus and train tickets nationwide' }),
+      ta('dsb'),
+    ],
+  },
+  koge: {
+    modes: ['walk', 'bus', 'bike', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 스테운스 클린트는 버스나 차로 갑니다.',
+      en: 'Walk the town; reach Stevns Klint by bus or car.',
+    },
+    apps: [
+      ta('rejsebillet', { ko: '전국 버스·기차 표', en: 'Bus and train tickets nationwide' }),
+      ta('dsb'),
+    ],
+  },
+  soro: {
+    modes: ['walk', 'bus', 'bike', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 트렐레보르는 버스나 차로 갑니다.',
+      en: 'Walk the town; reach Trelleborg by bus or car.',
+    },
+    apps: [
+      ta('rejsebillet', { ko: '전국 버스·기차 표', en: 'Bus and train tickets nationwide' }),
+      ta('dsb'),
+    ],
+  },
+  mon: {
+    modes: ['bus', 'bike', 'taxi', 'walk'],
+    howTo: {
+      ko: '섬 안은 버스가 드물어 차나 자전거가 편합니다.',
+      en: 'Buses are sparse on the island; a car or bike is easier.',
+    },
+    apps: [
+      ta('rejsebillet', { ko: '전국 버스·기차 표', en: 'Bus and train tickets nationwide' }),
+      ta('dsb'),
+    ],
+  },
+  kolding: {
+    modes: ['walk', 'bus', 'bike', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 트라폴트는 버스로 갑니다.',
+      en: 'Walk the centre; take the bus to Trapholt.',
+    },
+    apps: [
+      ta('rejsebillet', { ko: '전국 버스·기차 표', en: 'Bus and train tickets nationwide' }),
+      ta('dsb'),
+    ],
+  },
+  esbjerg: {
+    modes: ['walk', 'bus', 'bike', 'taxi', 'ferry'],
+    howTo: {
+      ko: '시내는 버스로, 파뇌는 배와 자전거로 다닙니다.',
+      en: 'Buses in town; ferry and bike on Fanø.',
+    },
+    apps: [
+      ta('rejsebillet', { ko: '전국 버스·기차 표', en: 'Bus and train tickets nationwide' }),
+      ta('dsb'),
+    ],
+  },
+  sonderborg: {
+    modes: ['walk', 'bus', 'bike', 'taxi'],
+    howTo: {
+      ko: '시내와 뒤뵐은 걸어서나 버스로 갑니다.',
+      en: 'Walk or bus around town and to Dybbøl.',
+    },
+    apps: [
+      ta('rejsebillet', { ko: '전국 버스·기차 표', en: 'Bus and train tickets nationwide' }),
+      ta('dsb'),
+    ],
+  },
+  svendborg: {
+    modes: ['walk', 'bus', 'bike', 'taxi', 'ferry'],
+    howTo: {
+      ko: '시내는 걸어서, 타싱에섬은 버스나 자전거로 다리를 건넙니다.',
+      en: 'Walk the town; cross to Tåsinge by bus or bike.',
+    },
+    apps: [
+      ta('rejsebillet', { ko: '전국 버스·기차 표', en: 'Bus and train tickets nationwide' }),
+      ta('dsb'),
+    ],
+  },
+  aeroskobing: {
+    modes: ['walk', 'bus', 'bike', 'ferry'],
+    howTo: {
+      ko: '마을은 걸어서, 섬 안은 무료 버스나 자전거로 다닙니다.',
+      en: 'Walk the town; use the free island buses or a bike.',
+    },
+    apps: [
+      ta('rejsebillet', { ko: '전국 버스·기차 표', en: 'Bus and train tickets nationwide' }),
+      ta('dsb'),
+    ],
+  },
+  randers: {
+    modes: ['walk', 'bus', 'bike', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다.',
+      en: 'Walk the town.',
+    },
+    apps: [
+      ta('rejsebillet', { ko: '전국 버스·기차 표', en: 'Bus and train tickets nationwide' }),
+      ta('dsb'),
+    ],
+  },
+  silkeborg: {
+    modes: ['walk', 'bus', 'bike', 'taxi', 'ferry'],
+    howTo: {
+      ko: '시내는 걸어서, 힘멜비에르게트는 여름 배나 버스로 갑니다.',
+      en: 'Walk the town; reach Himmelbjerget by summer boat or bus.',
+    },
+    apps: [
+      ta('rejsebillet', { ko: '전국 버스·기차 표', en: 'Bus and train tickets nationwide' }),
+      ta('dsb'),
+    ],
+  },
+  viborg: {
+    modes: ['walk', 'bus', 'bike', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다.',
+      en: 'Walk the town.',
+    },
+    apps: [
+      ta('rejsebillet', { ko: '전국 버스·기차 표', en: 'Bus and train tickets nationwide' }),
+      ta('dsb'),
+    ],
+  },
+  ebeltoft: {
+    modes: ['walk', 'bus', 'bike', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서, 국립공원은 차나 자전거로 갑니다.',
+      en: 'Walk the town; reach the national park by car or bike.',
+    },
+    apps: [
+      ta('rejsebillet', { ko: '전국 버스·기차 표', en: 'Bus and train tickets nationwide' }),
+      ta('dsb'),
+    ],
+  },
+  frederikshavn: {
+    modes: ['walk', 'bus', 'bike', 'taxi', 'ferry'],
+    howTo: {
+      ko: '시내는 걸어서, 방스보는 버스나 자전거로 갑니다.',
+      en: 'Walk the town; reach Bangsbo by bus or bike.',
+    },
+    apps: [
+      ta('rejsebillet', { ko: '전국 버스·기차 표', en: 'Bus and train tickets nationwide' }),
+      ta('dsb'),
+    ],
+  },
+  hirtshals: {
+    modes: ['walk', 'bus', 'bike', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 루비에르 크누데는 차나 버스로 갑니다.',
+      en: 'Walk the town; reach Rubjerg Knude by car or bus.',
+    },
+    apps: [
+      ta('rejsebillet', { ko: '전국 버스·기차 표', en: 'Bus and train tickets nationwide' }),
+      ta('dsb'),
+    ],
+  },
+  thisted: {
+    modes: ['bus', 'bike', 'taxi', 'walk'],
+    howTo: {
+      ko: '해안 마을은 버스가 드물어 차나 자전거가 편합니다.',
+      en: 'Buses to the coast are sparse; a car or bike is easier.',
+    },
+    apps: [
+      ta('rejsebillet', { ko: '전국 버스·기차 표', en: 'Bus and train tickets nationwide' }),
+      ta('dsb'),
+    ],
+  },
   copenhagen: {
     modes: ['metro', 'bus', 'train', 'bike', 'rideshare', 'taxi', 'walk'],
     airportToCity: {

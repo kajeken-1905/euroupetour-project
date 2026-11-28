@@ -19970,5 +19970,195 @@
     63.78749,
     -18.05965,
     "OSM Nominatim: Systrafoss, Kirkjubæjarklaustur, Skaftárhreppur, Suðurland,  (Wikipedia 172m)"
+  ],
+  "copenhagen-h18": [
+    55.67291,
+    12.59425,
+    "OSM Nominatim: Vor Frelsers Kirke, Dronningensgade, Gammelholm, Christiansh (Wikipedia 27m)"
+  ],
+  "copenhagen-h19": [
+    55.68691,
+    12.57398,
+    "OSM Nominatim: Botanisk Have, Indre By, København, Københavns Kommune, Regi (Wikipedia 7m)"
+  ],
+  "bornholm-h5": [
+    54.9918,
+    15.07429,
+    "OSM Nominatim: Dueodde Fyr, Fyrvejen, Bornholms Regionskommune, Region Hove (Wikipedia 6m)"
+  ],
+  "aarhus-h7": [
+    56.12779,
+    10.2028,
+    "OSM Nominatim: Marselisborg Slot, Kongevejen, Teghøj, Saralyst, Aarhus, Aar (Wikipedia 4m)"
+  ],
+  "helsingor-h1": [
+    56.03905,
+    12.62121,
+    "OSM Nominatim: Kronborg, Helsingør, Helsingør Kommune, Region Hovedstaden,  (Wikipedia 66m)"
+  ],
+  "helsingor-h2": [
+    56.03894,
+    12.61627,
+    "OSM Nominatim: M/S Museet for Søfart, Ny Kronborgvej, Helsingør, Helsingør  (Wikipedia 51m)"
+  ],
+  "koge-h1": [
+    55.45631,
+    12.18196,
+    "OSM Nominatim: Torvet, Gammel Køge By, Køge, Køge Kommune, Region Sjælland, (Wikipedia 53m)"
+  ],
+  "koge-h2": [
+    55.45686,
+    12.18355,
+    "OSM Nominatim: Køge Museum, Nørregade, Gammel Køge By, Køge, Køge Kommune,  (Wikipedia 31m)"
+  ],
+  "koge-h3": [
+    55.40244,
+    12.21161,
+    "OSM Nominatim: Vallø Slot, Slotsgade, Valløby, Stevns Kommune, Region Sjæll (Wikipedia 36m)"
+  ],
+  "soro-h1": [
+    55.4301,
+    11.55664,
+    "OSM Nominatim: Sorø Klosterkirke, Kloster Alle, Sorø, Sorø Kommune, Region  (Wikipedia 2m)"
+  ],
+  "soro-h2": [
+    55.43042,
+    11.55487,
+    "OSM Nominatim: Sorø Akademi, Østre Alle, Sorø, Sorø Kommune, Region Sjællan (Wikipedia 137m)"
+  ],
+  "soro-h3": [
+    55.39409,
+    11.26527,
+    "OSM Nominatim: Trelleborg, Trelleborg Alle, Trælleborg Gårde, Slagelse Komm (Wikipedia 9m)"
+  ],
+  "mon-h1": [
+    54.967,
+    12.54845,
+    "OSM Nominatim: Møns Klint, Maglevandstrappen, Vordingborg Kommune, Region S (Wikipedia 397m)"
+  ],
+  "mon-h2": [
+    54.96606,
+    12.54834,
+    "OSM Nominatim: GeoCenter Møns Klint, Maglevandstrappen, Vordingborg Kommune (Wikipedia 6m)"
+  ],
+  "mon-h3": [
+    54.99507,
+    12.40077,
+    "OSM Nominatim: Elmelunde Kirke, Kirkebakken, Elmelunde, Vordingborg Kommune (Wikipedia 9m)"
+  ],
+  "mon-h4": [
+    54.9872,
+    12.2893,
+    "OSM Nominatim: Mølleporten, Storegade, Nymark, Stege, Vordingborg Kommune,  (Wikipedia 5m)"
+  ],
+  "kolding-h1": [
+    55.49144,
+    9.47474,
+    "OSM Nominatim: Koldinghus, Søndervang, Kolding, Kolding Kommune, Region Syd (Wikipedia 44m)"
+  ],
+  "kolding-h3": [
+    55.47262,
+    9.49289,
+    "OSM Nominatim: Geografisk Have, Dalby, Kolding, Kolding Kommune, Region Syd (Wikipedia 35m)"
+  ],
+  "esbjerg-h1": [
+    55.48779,
+    8.41115,
+    "OSM Nominatim: De fire hvide mænd, Sædding Strandvej, Fovrfeld, Esbjerg, Es (Wikipedia 2m)"
+  ],
+  "esbjerg-h2": [
+    55.49012,
+    8.41073,
+    "OSM Nominatim: Fiskeri- og Søfartsmuseet, Tarphagevej, Fovrfeld, Esbjerg, E (Wikipedia 75m)"
+  ],
+  "sonderborg-h1": [
+    54.90694,
+    9.78353,
+    "OSM Nominatim: Sønderborg Slot, Sønderbro, Sønderborg, Sønderborg Kommune,  (Wikipedia 5m)"
+  ],
+  "sonderborg-h3": [
+    54.94463,
+    9.86616,
+    "OSM Nominatim: Augustenborg Slot, Augustenborg, Sønderborg Kommune, Region  (Wikipedia 25m)"
+  ],
+  "sonderborg-h4": [
+    54.92568,
+    9.59475,
+    "OSM Nominatim: Gråsten Slot, Graasten Slot, Gråsten, Sønderborg Kommune, Re (Wikipedia 36m)"
+  ],
+  "svendborg-h2": [
+    55.02226,
+    10.65315,
+    "OSM Nominatim: Valdemars Slot, Slotsalleen, Pederskov Huse, Troense, Svendb (Wikipedia 18m)"
+  ],
+  "randers-h2": [
+    56.45989,
+    10.03496,
+    "OSM Nominatim: Sankt Mortens Kirke, Kirketorvet, Strømmen, Randers, Randers (Wikipedia 12m)"
+  ],
+  "randers-h3": [
+    56.43335,
+    10.05435,
+    "OSM Nominatim: Memphis Mansion, Hammelvej, Kristrup, Randers, Randers Kommu (Wikipedia 50m)"
+  ],
+  "silkeborg-h1": [
+    56.16867,
+    9.553,
+    "OSM Nominatim: Museum Silkeborg, Hovedgårdsvej, Århusbakken, Silkeborg, Sil (Wikipedia 40m)"
+  ],
+  "silkeborg-h2": [
+    56.16115,
+    9.55871,
+    "OSM Nominatim: Museum Jorn, Gudenåvej, Århusbakken, Silkeborg, Silkeborg Ko (Wikipedia 70m)"
+  ],
+  "silkeborg-h3": [
+    56.10521,
+    9.68508,
+    "OSM Nominatim: Himmelbjerget, Skanderborg Kommune, Region Midtjylland, 8680 (Wikipedia 4m)"
+  ],
+  "viborg-h1": [
+    56.45052,
+    9.41253,
+    "OSM Nominatim: Viborg Domkirke, Domkirkestræde, Asmild, Viborg, Viborg Komm (Wikipedia 13m)"
+  ],
+  "viborg-h2": [
+    56.45042,
+    9.41162,
+    "OSM Nominatim: Skovgaard Museet, Domkirkestræde, Asmild, Viborg, Viborg Kom (Wikipedia 1m)"
+  ],
+  "ebeltoft-h2": [
+    56.19724,
+    10.67366,
+    "OSM Nominatim: glas, Strandvejen, Ebeltoft, Syddjurs Kommune, Region Midtjy (Wikipedia 24m)"
+  ],
+  "frederikshavn-h1": [
+    57.40878,
+    10.51555,
+    "OSM Nominatim: Bangsbo Fort, Bangsbostrand, Frederikshavn, Frederikshavn Ko (Wikipedia 30m)"
+  ],
+  "frederikshavn-h2": [
+    57.42022,
+    10.50434,
+    "OSM Nominatim: Bangsbo Museum, Dronning Margrethes Vej, Donbæk, Frederiksha (Wikipedia 16m)"
+  ],
+  "hirtshals-h2": [
+    57.58473,
+    9.9419,
+    "OSM Nominatim: Hirtshals Fyr, Fyret, Fyrbakken, Hirtshals, Hjørring Kommune (Wikipedia 1m)"
+  ],
+  "hirtshals-h3": [
+    57.44905,
+    9.77549,
+    "OSM Nominatim: Rubjerg Knude Fyr, Fyrvejen, Vester Vidstrup, Hjørring Kommu (Wikipedia 71m)"
+  ],
+  "thisted-h2": [
+    57.04015,
+    8.49851,
+    "OSM Nominatim: Klitmøller, Thisted Kommune, Region Nordjylland, Danmark (Wikipedia 764m)"
+  ],
+  "thisted-h4": [
+    56.95335,
+    8.37543,
+    "OSM Nominatim: Nørre Vorupør, Thisted Kommune, Region Nordjylland, Danmark (Wikipedia 649m)"
   ]
 }

@@ -1341,6 +1341,76 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     air: [['Bornholm (RNN)', '보른홀름 공항 (RNN)', '뢴네 남동쪽 5km|5 km south-east of Rønne']],
     port: [['Rønne', '뢴네 항구', '이스타(스웨덴)·쾨게행 배|ferries to Ystad (Sweden) and Køge']],
   },
+  helsingor: {
+    air: [CPH('기차로 약 1시간|About 1 hr by train')],
+    rail: [['Helsingør', '헬싱외르역']],
+    port: [['Helsingør', '헬싱외르 페리항', '헬싱보리(스웨덴)행 배 20분|20-min ferry to Helsingborg, Sweden']],
+  },
+  koge: {
+    air: [CPH('기차로 약 40분|About 40 min by train')],
+    rail: [['Køge', '쾨게역']],
+    port: [['Køge', '쾨게 항구', '보른홀름행 배|ferry to Bornholm']],
+  },
+  soro: {
+    air: [CPH('기차로 약 1시간|About 1 hr by train')],
+    rail: [['Sorø', '쇠뢰역']],
+  },
+  mon: {
+    air: [CPH('기차·버스로 약 2시간|About 2 hr by train and bus')],
+    rail: [['Vordingborg', '보르딩보르역', '스테게행 버스|buses to Stege']],
+    bus: [['Stege Busterminal', '스테게 버스터미널']],
+  },
+  kolding: {
+    air: [['Billund (BLL)', '빌룬 공항 (BLL)', '버스로 약 1시간|About 1 hr by bus']],
+    rail: [['Kolding', '콜딩역']],
+  },
+  esbjerg: {
+    air: [['Billund (BLL)', '빌룬 공항 (BLL)', '버스로 약 1시간|About 1 hr by bus']],
+    rail: [['Esbjerg', '에스비에르역']],
+    port: [['Esbjerg', '에스비에르 페리항', '파뇌행 배 12분|12-min ferry to Fanø']],
+  },
+  sonderborg: {
+    air: [CPH('기차로 약 3시간 20분|About 3 hr 20 min by train')],
+    rail: [['Sønderborg', '쇤데르보르역']],
+  },
+  svendborg: {
+    air: [['Billund (BLL)', '빌룬 공항 (BLL)', '기차·버스로 약 2시간 30분|About 2 hr 30 min by train and bus']],
+    rail: [['Svendborg', '스벤보르역', '오덴세행|to Odense']],
+    port: [['Svendborg', '스벤보르 페리항', '애뢰스쾨빙행 배|ferry to Ærøskøbing']],
+  },
+  aeroskobing: {
+    port: [['Ærøskøbing', '애뢰스쾨빙 페리항', '스벤보르행 배 약 1시간 15분|about 1 hr 15 min ferry to Svendborg']],
+  },
+  randers: {
+    air: [['Aarhus (AAR)', '오르후스 공항 (AAR)', '버스로 약 35분|About 35 min by bus']],
+    rail: [['Randers', '라네르스역']],
+  },
+  silkeborg: {
+    air: [['Aarhus (AAR)', '오르후스 공항 (AAR)', '버스로 약 1시간|About 1 hr by bus'], ['Billund (BLL)', '빌룬 공항 (BLL)', '버스로 약 1시간|About 1 hr by bus']],
+    rail: [['Silkeborg', '실케보르역']],
+  },
+  viborg: {
+    air: [['Aarhus (AAR)', '오르후스 공항 (AAR)', '기차·버스로 약 1시간 30분|About 1 hr 30 min by train and bus'], ['Billund (BLL)', '빌룬 공항 (BLL)', '버스로 약 1시간 30분|About 1 hr 30 min by bus']],
+    rail: [['Viborg', '비보르역']],
+  },
+  ebeltoft: {
+    air: [['Aarhus (AAR)', '오르후스 공항 (AAR)', '차로 약 30분|About 30 min by car']],
+    bus: [['Ebeltoft Busstation', '에벨토프트 버스 정류장', '오르후스행|to Aarhus']],
+  },
+  frederikshavn: {
+    air: [['Aalborg (AAL)', '올보르 공항 (AAL)', '기차로 약 1시간|About 1 hr by train']],
+    rail: [['Frederikshavn', '프레데릭스하운역', '스카겐행 환승|change for Skagen']],
+    port: [['Frederikshavn', '프레데릭스하운 페리항', '예테보리·오슬로·레쇠행 배|ferries to Gothenburg, Oslo and Læsø']],
+  },
+  hirtshals: {
+    air: [['Aalborg (AAL)', '올보르 공항 (AAL)', '기차로 약 1시간 15분|About 1 hr 15 min by train']],
+    rail: [['Hirtshals', '히르트스할스역', '예링 환승|change at Hjørring']],
+    port: [['Hirtshals', '히르트스할스 페리항', '노르웨이행 배|ferries to Norway']],
+  },
+  thisted: {
+    air: [['Aalborg (AAL)', '올보르 공항 (AAL)', '버스로 약 2시간|About 2 hr by bus']],
+    rail: [['Thisted', '티스테드역', '스트루에르행|to Struer']],
+  },
   // —— se ——
   stockholm: {
     air: [

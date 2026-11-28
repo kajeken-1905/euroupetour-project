@@ -6840,3 +6840,79 @@ highlights/dalvik-3.jpg | https://commons.wikimedia.org/wiki/File:Haven_van_%C3%
 highlights/djupivogur-2.jpg | https://commons.wikimedia.org/wiki/File:Djupivogur-20-Langabud-2018-gje.jpg | CC BY-SA 4.0 | Gerd Eichmann
 highlights/borgarfjordur-1.jpg | https://commons.wikimedia.org/wiki/File:Fratercula_arctica,_Borgarfj%C3%B6r%C3%B0ur_eystri,_Iceland,_20240717_0918_1258.jpg | CC BY 4.0 | Jakub Hałun
 highlights/hveragerdi-1.jpg | https://commons.wikimedia.org/wiki/File:Hveragerdi_Leirgerdur_panoramic.jpg | CC BY-SA 3.0 | Borvan53
+highlights/copenhagen-18.jpg | https://commons.wikimedia.org/wiki/File:Vor_Frelsers_Kirke_Copenhagen.jpg | Public domain | Ib Rasmussen
+highlights/copenhagen-19.jpg | https://commons.wikimedia.org/wiki/File:University_of_Copenhagen_Botanical_Garden_7.jpg | Public domain | Thue
+highlights/bornholm-5.jpg | https://commons.wikimedia.org/wiki/File:Dueodde_fyr_03.jpg | CC BY 4.0 | Unukorno
+highlights/aarhus-7.jpg | https://commons.wikimedia.org/wiki/File:Marselisborg_Slot_Danish_Royal_Palace_Aarhus_06.jpg | CC BY-SA 4.0 | Ciara Ní Riain
+cities/helsingor.jpg | https://commons.wikimedia.org/wiki/File:Helsing%C3%B8r_April_2026_03.jpg | CC BY-SA 4.0 | ArildV
+highlights/helsingor-1.jpg | https://commons.wikimedia.org/wiki/File:Kronborg_Castle-20140723-RM-150820.jpg | CC BY-SA 4.0 | Ermell
+highlights/helsingor-3.jpg | https://commons.wikimedia.org/wiki/File:Sankt_Mari%C3%A6_Kirke_(Helsing%C3%B8r)_02.jpg | CC BY-SA 4.0 | Superchilum
+highlights/helsingor-4.jpg | https://commons.wikimedia.org/wiki/File:Stengade_Helsing%C3%B8r_2.jpg | CC BY-SA 4.0 | kallerna
+cities/koge.jpg | https://commons.wikimedia.org/wiki/File:K%C3%B8ge_-_statue_af_Frederik_7._-_Torvet.jpg | CC BY-SA 3.0 | Hubertus45
+highlights/koge-1.jpg | https://commons.wikimedia.org/wiki/File:Br%C3%B8nden_p%C3%A5_K%C3%B8ge_Torv.jpg | CC BY-SA 4.0 | Leif Jørgensen
+highlights/koge-2.jpg | https://commons.wikimedia.org/wiki/File:K%C3%B8ge_Museum.jpg | CC BY-SA 4.0 | Leif Jørgensen
+highlights/koge-3.jpg | https://commons.wikimedia.org/wiki/File:Vall%C3%B8_Castle_(Stevns_Municipality).jpg | CC BY-SA 2.0 | Flemming
+highlights/koge-4.jpg | https://commons.wikimedia.org/wiki/File:Stevns_Klint_chalk_cliffs_6.jpg | CC BY-SA 4.0 | kallerna
+cities/soro.jpg | https://www.flickr.com/photos/43200881@N08/4603412313 | BY 2.0 | Martin Nikolaj
+highlights/soro-1.jpg | https://commons.wikimedia.org/wiki/File:Sor%C3%B8_klosterkirke_(cropped).JPG | CC BY-SA 3.0 | Bococo
+highlights/soro-2.jpg | https://www.flickr.com/photos/7474079@N02/54170891108 | PDM 1.0 | lack of imagination
+highlights/soro-3.jpg | https://www.flickr.com/photos/76825766@N03/14620543286 | BY 2.0 | Nelson Lourenço
+cities/mon.jpg | https://commons.wikimedia.org/wiki/File:M%C3%B8n_krijtkliffen_4.jpg | CC BY-SA 4.0 | Smiley.toerist
+highlights/mon-2.jpg | https://commons.wikimedia.org/wiki/File:Geocenter_Mons_klint_20130729_135_(9696246777).jpg | CC BY 2.0 | News Oresund
+highlights/mon-3.jpg | https://commons.wikimedia.org/wiki/File:Elmelunde_Kirke_20090813-106.JPG | CC BY-SA 3.0 | Hans A. Rosbach
+highlights/mon-4.jpg | https://commons.wikimedia.org/wiki/File:Stegelakeside.jpg | Public domain | Sandpiper at English Wikipedia
+cities/kolding.jpg | https://www.flickr.com/photos/27426197@N05/8179477960 | BY 2.0 | Sølle
+highlights/kolding-1.jpg | https://commons.wikimedia.org/wiki/File:Koldinghus_fra_syd.jpg | CC BY-SA 4.0 | Hjart
+highlights/kolding-2.jpg | https://commons.wikimedia.org/wiki/File:Trapholt.jpg | CC BY 2.0 | Peter  Leth
+highlights/kolding-3.jpg | https://commons.wikimedia.org/wiki/File:Geografisk_Have_dk_-_panoramio.jpg | CC BY 3.0 | Telgaa
+cities/esbjerg.jpg | https://www.flickr.com/photos/32426344@N00/8563661696 | BY 2.0 | _gee_
+highlights/esbjerg-1.jpg | https://commons.wikimedia.org/wiki/File:Mennesket_ved_havet_stor.JPG | CC BY-SA 4.0 | Jazia
+highlights/esbjerg-2.jpg | https://commons.wikimedia.org/wiki/File:Fisheries_and_Maritime_Museum.jpg | CC0 | JakobHosp
+highlights/esbjerg-3.jpg | https://commons.wikimedia.org/wiki/File:Nordby_havn_Fan%C3%B8.jpg | CC BY-SA 3.0 | You may select the license of your choice.
+cities/sonderborg.jpg | https://commons.wikimedia.org/wiki/File:S%C3%B8nderborg-townscape.jpg | CC BY 3.0 | Dguendel
+highlights/sonderborg-1.jpg | https://commons.wikimedia.org/wiki/File:S%C3%B8nderborg_Slot_2024.jpg | CC BY-SA 4.0 | Mojnsen
+highlights/sonderborg-2.jpg | https://commons.wikimedia.org/wiki/File:Dybb%C3%B8l_M%C3%B8lle_2020a.jpg | CC BY-SA 4.0 | Hjart
+highlights/sonderborg-3.jpg | https://commons.wikimedia.org/wiki/File:Augustenborg_slots_haveside.jpg | CC BY-SA 4.0 | Hjart
+highlights/sonderborg-4.jpg | https://www.flickr.com/photos/69570948@N04/15641938611 | BY-SA 2.0 | Rüdiger Stehn
+cities/svendborg.jpg | https://commons.wikimedia.org/wiki/File:Svendborg_panorama.jpg | Public domain | Jens Buurgaard Nielsen
+highlights/svendborg-1.jpg | https://commons.wikimedia.org/wiki/File:Svendborg_3862.jpg | CC BY-SA 3.0 | Andree Stephan
+highlights/svendborg-2.jpg | https://commons.wikimedia.org/wiki/File:Valdemars_slot_2018-07-27-3.jpg | Public domain | Szilas
+highlights/svendborg-3.jpg | https://commons.wikimedia.org/wiki/File:Troense_Marina_pano.jpg | CC BY-SA 3.0 | Andree Stephan
+cities/aeroskobing.jpg | https://commons.wikimedia.org/wiki/File:Aeroskobing_110809_2.jpg | CC BY-SA 3.0 | Aconcagua (talk)
+highlights/aeroskobing-1.jpg | https://commons.wikimedia.org/wiki/File:N%C3%B8rregade,_%C3%86r%C3%B8sk%C3%B8bing_1.jpg | CC BY 3.0 | Helle Krog
+highlights/aeroskobing-2.jpg | https://commons.wikimedia.org/wiki/File:Flaske-Peters_samling.jpg | CC BY-SA 3.0 | Jens Bludau
+highlights/aeroskobing-3.jpg | https://commons.wikimedia.org/wiki/File:%C3%86r%C3%B8sk%C3%B8bing_beach_huts.jpg | CC BY-SA 3.0 | Andree Stephan
+highlights/aeroskobing-4.jpg | https://commons.wikimedia.org/wiki/File:Marstal_s%C3%B6fartsmuseum_01.JPG | CC BY-SA 3.0 | Bengt Oberger
+cities/randers.jpg | https://www.flickr.com/photos/184898381@N07/51816835669 | BY-SA 2.0 | Cederskjold Photo
+highlights/randers-1.jpg | https://commons.wikimedia.org/wiki/File:Randers_Regnskov_facade.jpg | CC BY-SA 4.0 | Hjart
+highlights/randers-2.jpg | https://commons.wikimedia.org/wiki/File:Randers_Old_Town_Hall.jpg | CC BY-SA 4.0 | Necz0r
+highlights/randers-3.jpg | https://commons.wikimedia.org/wiki/File:Memphis_Mansion_Randers.jpg | CC BY-SA 2.0 | Insights Unspoken
+cities/silkeborg.jpg | https://commons.wikimedia.org/wiki/File:Entrance_Silkeborg_Library_Denmark_03.jpg | CC BY-SA 4.0 | Ciara Ní Riain
+highlights/silkeborg-2.jpg | https://commons.wikimedia.org/wiki/File:Flisemur,_Museum_Jorn_2011.jpg | CC BY-SA 3.0 | Carsten Wiehe
+highlights/silkeborg-3.jpg | https://www.flickr.com/photos/13106815@N00/3579392194 | BY 2.0 | kstrobech
+cities/viborg.jpg | https://commons.wikimedia.org/wiki/File:Viborg_by_night_2014-11-04_exposure_fused.jpg | CC BY-SA 3.0 | Slaunger
+highlights/viborg-1.jpg | https://commons.wikimedia.org/wiki/File:Viborg_Cathedral_2017-04-14.jpg | CC BY-SA 4.0 | Colin
+highlights/viborg-2.jpg | https://www.flickr.com/photos/94742635@N06/35108621201 | BY-SA 2.0 | User:Colin
+highlights/viborg-3.jpg | https://commons.wikimedia.org/wiki/File:Viborg_N%C3%B8rres%C3%B8_East_2009-05-25.jpg | CC BY-SA 3.0 | Slaunger
+cities/ebeltoft.jpg | https://commons.wikimedia.org/wiki/File:Ebeltoft_Skudehavn_Sunset.jpg | CC BY 4.0 | Corradox
+highlights/ebeltoft-1.jpg | https://www.flickr.com/photos/26811780@N06/5922865126 | BY 2.0 | tmejer
+highlights/ebeltoft-2.jpg | https://commons.wikimedia.org/wiki/File:Glasmuseet_Ebeltoft_indgang.jpg | CC BY-SA 4.0 | John Cambrick
+highlights/ebeltoft-3.jpg | https://commons.wikimedia.org/wiki/File:Det_Gamle_R%C3%A5dhus_Ebeltoft.jpg | CC BY-SA 4.0 | A. Winterstein
+highlights/ebeltoft-4.jpg | https://commons.wikimedia.org/wiki/File:Mols_Bjerge,_f%C3%A5r.jpg | CC BY-SA 4.0 | Old Dane
+cities/frederikshavn.jpg | https://commons.wikimedia.org/wiki/File:Frederikshavn_V%C3%A6rft_og_Flydedok_maj_2007.jpg | CC BY-SA 3.0 | Harri Blomberg
+highlights/frederikshavn-1.jpg | https://commons.wikimedia.org/wiki/File:Bangsbo_Fort_Kanon.JPG | CC BY-SA 3.0 | BKP
+highlights/frederikshavn-2.jpg | https://www.flickr.com/photos/16358418@N00/50336325156 | CC0 1.0 | jkob
+highlights/frederikshavn-3.jpg | https://commons.wikimedia.org/wiki/File:Palmestranden_3.jpg | CC BY-SA 3.0 | heb@Wikimedia Commons (mail)
+highlights/frederikshavn-4.jpg | https://commons.wikimedia.org/wiki/File:L%C3%A6s%C3%B8_Aerial_02.jpg | CC BY-SA 4.0 | Madfly2
+cities/hirtshals.jpg | https://commons.wikimedia.org/wiki/File:Hirtshals_Fyr_lighthouse_coast_Denmark_(2026-08-20)_4.jpg | CC BY-SA 4.0 | Olgierd Rudak
+highlights/hirtshals-1.jpg | https://commons.wikimedia.org/wiki/File:Nords%C3%B8en_Oceanarium_-_panoramio.jpg | CC BY-SA 3.0 | Andy Mendyk
+highlights/hirtshals-2.jpg | https://www.flickr.com/photos/23101533@N04/4341188288 | BY 2.0 | senderweb
+highlights/hirtshals-3.jpg | https://commons.wikimedia.org/wiki/File:Rubjerg_Knude_Fyr,_Hj%C3%B8rring,_Denmark,_1807072231,_ako.jpg | CC BY-SA 4.0 | Ansgar Koreng
+cities/thisted.jpg | https://commons.wikimedia.org/wiki/File:Thisted_Kyst_2024.jpg | CC BY-SA 4.0 | Hjart
+highlights/thisted-1.jpg | https://commons.wikimedia.org/wiki/File:Nationalpark_Thy_Wikivoyage_Banner.jpg | CC BY-SA 4.0 | Kim Hansen
+highlights/thisted-2.jpg | https://commons.wikimedia.org/wiki/File:Klitm%C3%B8ller_kitesurfing_Cold_Hawaii_Denmark_(2026-08-17)_1.jpg | CC BY-SA 4.0 | Olgierd Rudak
+highlights/thisted-4.jpg | https://commons.wikimedia.org/wiki/File:Two_beached_fishing_vessels,_N%C3%B8rre_Vorup%C3%B8r,_Denmark,_2015-07-09-5588.jpg | CC BY-SA 4.0 | Slaunger
+highlights/helsingor-2.jpg | https://commons.wikimedia.org/wiki/File:Maritime_Museum_of_Denmark_April_2026_02.jpg | CC BY-SA 4.0 | ArildV
+highlights/mon-1.jpg | https://commons.wikimedia.org/wiki/File:M%C3%B8ns_Klint_5.jpg | CC BY-SA 3.0 | Bob Collowan
+highlights/silkeborg-1.jpg | https://commons.wikimedia.org/wiki/File:Silkeborg_Museum_i_julestemning_22-12-09_-_panoramio.jpg | CC BY-SA 3.0 | Carsten Wiehe
+highlights/thisted-3.jpg | https://commons.wikimedia.org/wiki/File:Festung_Hanstholm_Batterie_II_Denmark_(2026-08-17)_4.jpg | CC BY-SA 4.0 | Olgierd Rudak
