@@ -20160,5 +20160,165 @@
     56.95335,
     8.37543,
     "OSM Nominatim: Nørre Vorupør, Thisted Kommune, Region Nordjylland, Danmark (Wikipedia 649m)"
+  ],
+  "zurich-h12": [
+    47.37924,
+    8.5407,
+    "OSM Nominatim: Landesmuseum, 2, Museumstrasse, City, Altstadt, Zürich, Bezi (Wikipedia 74m)"
+  ],
+  "basel-h9": [
+    47.55826,
+    7.58852,
+    "OSM Nominatim: Rathaus Basel, Marktplatz, Altstadt Grossbasel, Grossbasel,  (Wikipedia 16m)"
+  ],
+  "geneva-h11": [
+    46.2274,
+    6.13679,
+    "OSM Nominatim: Musée International de la Croix-Rouge et du Croissant-Rouge, (Wikipedia 23m)"
+  ],
+  "thun-h1": [
+    46.75992,
+    7.62972,
+    "OSM Nominatim: Schloss Thun, Schlossberg, Thun, Verwaltungskreis Thun, Verw (Wikipedia 20m)"
+  ],
+  "thun-h3": [
+    46.74575,
+    7.63588,
+    "OSM Nominatim: Thun Panorama, Schadaupark, Thun, Verwaltungskreis Thun, Ver (Wikipedia 8m)"
+  ],
+  "thun-h4": [
+    46.72968,
+    7.66857,
+    "OSM Nominatim: Schloss Oberhofen, 7, Schloss, Längenschachen, Oberhofen am  (Wikipedia 3m)"
+  ],
+  "engelberg-h1": [
+    46.77203,
+    8.43781,
+    "OSM Nominatim: Titlis, Innertkirchen, Verwaltungskreis Interlaken-Oberhasli (Wikipedia 69m)"
+  ],
+  "engelberg-h2": [
+    46.82021,
+    8.41033,
+    "OSM Nominatim: Kloster Engelberg, Wydenstrasse, Nassboden, Engelberg, Obwal (Wikipedia 61m)"
+  ],
+  "solothurn-h3": [
+    47.21033,
+    7.53747,
+    "OSM Nominatim: Kunstmuseum Solothurn, 30, Werkhofstrasse, Werkhof, Solothur (Wikipedia 2m)"
+  ],
+  "solothurn-h4": [
+    47.25316,
+    7.50802,
+    "OSM Nominatim: Weissenstein, Oberdorf (SO), Bezirk Lebern, Amtei Solothurn- (Wikipedia 161m)"
+  ],
+  "schaffhausen-h1": [
+    47.67772,
+    8.61507,
+    "OSM Nominatim: Rheinfall, Uhwiesen, Laufen-Uhwiesen, Bezirk Andelfingen, Zü (Wikipedia 79m)"
+  ],
+  "schaffhausen-h2": [
+    47.69689,
+    8.63989,
+    "OSM Nominatim: Munot, Munotstieg, Emmersberg, Schaffhausen, Bezirk Schaffha (Wikipedia 14m)"
+  ],
+  "schaffhausen-h3": [
+    47.69621,
+    8.6349,
+    "OSM Nominatim: Haus zum Ritter, Münstergasse, Emmersberg, Schaffhausen, Bez (Wikipedia 1m)"
+  ],
+  "stein-am-rhein-h2": [
+    47.66684,
+    8.85807,
+    "OSM Nominatim: Burg Hohenklingen, 1, Hohenklingenstrasse, Stein am Rhein, B (Wikipedia 28m)"
+  ],
+  "appenzell-h3": [
+    47.2834,
+    9.41445,
+    "OSM Nominatim: Berggasthaus Aescher-Wildkirchli, Eremitenhöhle, Schwende, S (Wikipedia 7m)"
+  ],
+  "appenzell-h4": [
+    47.26827,
+    9.40077,
+    "OSM Nominatim: Seealpsee, Spitzigstein, Schwende-Rüte, Appenzell Innerrhode (Wikipedia 90m)"
+  ],
+  "davos-h1": [
+    46.80014,
+    9.82669,
+    "OSM Nominatim: Kirchner Museum, 82, Promenade, Davos Platz, Davos, Prättiga (Wikipedia 3m)"
+  ],
+  "davos-h2": [
+    46.80139,
+    9.81497,
+    "OSM Nominatim: Schatzalp, Davos, Prättigau/Davos, Graubünden/Grischun/Grigi (Wikipedia 19m)"
+  ],
+  "davos-h3": [
+    46.83283,
+    9.80496,
+    "OSM Nominatim: Weissfluhjoch, Arosa, Plessur, Graubünden/Grischun/Grigioni, (Wikipedia 122m)"
+  ],
+  "davos-h4": [
+    46.81977,
+    9.85425,
+    "OSM Nominatim: Davosersee, Davos Wolfgang, Davos, Prättigau/Davos, Graubünd (Wikipedia 8m)"
+  ],
+  "fribourg-h1": [
+    46.80617,
+    7.16318,
+    "OSM Nominatim: Cathédrale Saint-Nicolas / Kathedrale Sankt Niklaus, 7, Rue  (Wikipedia 12m)"
+  ],
+  "fribourg-h2": [
+    46.80429,
+    7.169,
+    "OSM Nominatim: Pont de Berne / Bernbrücke, Auge, Les Charmettes, Schönberg/ (Wikipedia 3m)"
+  ],
+  "fribourg-h3": [
+    46.80359,
+    7.15828,
+    "OSM Nominatim: Escaliers du Funiculaire, Neuveville, Les Charmettes, Péroll (Wikipedia 68m)"
+  ],
+  "murten-h3": [
+    46.93121,
+    7.08195,
+    "OSM Nominatim: Lac de Morat / Murtensee, Mont-Vully, Seebezirk / District d (Wikipedia 258m)"
+  ],
+  "neuchatel-h4": [
+    47.00731,
+    6.97118,
+    "OSM Nominatim: Laténium, 1, Esplanade de l'Holocène, Hauterive NE, Laténa,  (Wikipedia 12m)"
+  ],
+  "vevey-h2": [
+    46.45832,
+    6.84644,
+    "OSM Nominatim: Alimentarium, Quai Perdonnet, Vevey, District de la Riviera- (Wikipedia 6m)"
+  ],
+  "sion-h1": [
+    46.2338,
+    7.36469,
+    "OSM Nominatim: Basilique Notre-Dame de Valère, Place du Scex, Sion, Valais  (Wikipedia 25m)"
+  ],
+  "sion-h2": [
+    46.23646,
+    7.36689,
+    "OSM Nominatim: Château de Tourbillon, Chemin de la Poudrière, Sion, Valais  (Wikipedia 9m)"
+  ],
+  "saas-fee-h1": [
+    46.05755,
+    7.90488,
+    "OSM Nominatim: Mittelallalin, Saas-Fee, Visp, Oberwallis, Valais/Wallis, 39 (Wikipedia 16m)"
+  ],
+  "leukerbad-h3": [
+    46.39628,
+    7.61147,
+    "OSM Nominatim: Gemmipass, Leukerbad, Leuk, Oberwallis, Valais/Wallis, 3954, (Wikipedia 20m)"
+  ],
+  "andermatt-h2": [
+    46.60198,
+    8.61152,
+    "OSM Nominatim: Gemsstock, Andermatt, Korporation Ursern, Uri, 6490, Schweiz (Wikipedia 36m)"
+  ],
+  "andermatt-h3": [
+    46.65874,
+    8.67117,
+    "OSM Nominatim: Oberalppass, Andermatt, Korporation Ursern, Uri, 6490, Schwe (Wikipedia 32m)"
   ]
 }

@@ -2060,6 +2060,166 @@ export const cityTransitById: Record<string, CityTransit> = {
       ta('sbb'),
     ],
   },
+  thun: {
+    modes: ['walk', 'bus', 'train', 'taxi', 'ferry'],
+    howTo: {
+      ko: '구시가는 걸어서 다니고, 호숫가 성은 배나 버스로 갑니다.',
+      en: 'Walk the old town; take the boat or bus to the lakeside castles.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  brienz: {
+    modes: ['walk', 'bus', 'train', 'ferry'],
+    howTo: {
+      ko: '마을은 걸어서, 발렌베르크는 버스로, 기스바흐는 배로 갑니다.',
+      en: 'Walk the village; bus to Ballenberg, boat to Giessbach.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  engelberg: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 케이블카 역까지는 마을 버스가 다닙니다.',
+      en: 'Walk the village; village buses run to the lift stations.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  solothurn: {
+    modes: ['walk', 'bus', 'train', 'taxi'],
+    howTo: {
+      ko: '구시가는 걸어서 다니고, 바이센슈타인은 기차와 곤돌라로 갑니다.',
+      en: 'Walk the old town; train and gondola to the Weissenstein.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  schaffhausen: {
+    modes: ['walk', 'bus', 'train', 'taxi', 'ferry'],
+    howTo: {
+      ko: '구시가는 걸어서 다니고, 라인 폭포는 기차나 버스로 10분 남짓입니다.',
+      en: 'Walk the old town; the Rhine Falls are about 10 min by train or bus.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  'stein-am-rhein': {
+    modes: ['walk', 'train', 'ferry'],
+    howTo: {
+      ko: '마을은 걸어서 둘러봅니다.',
+      en: 'Walk the town.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  appenzell: {
+    modes: ['walk', 'train', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 바서라우엔(에벤알프 케이블카)까지 기차로 약 10분입니다.',
+      en: 'Walk the village; Wasserauen (Ebenalp cable car) is about 10 min by train.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  davos: {
+    modes: ['bus', 'train', 'walk'],
+    howTo: {
+      ko: '플라츠와 도르프 사이는 시내버스로 다닙니다.',
+      en: 'Town buses link Platz and Dorf.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  fribourg: {
+    modes: ['walk', 'bus', 'train', 'taxi'],
+    howTo: {
+      ko: '윗마을과 아랫마을은 걸어서, 또는 푸니쿨라로 오갑니다.',
+      en: 'Walk between the upper and lower towns, or take the funicular.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  murten: {
+    modes: ['walk', 'train', 'ferry'],
+    howTo: {
+      ko: '마을은 걸어서 둘러봅니다.',
+      en: 'Walk the town.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  neuchatel: {
+    modes: ['walk', 'bus', 'train', 'ferry'],
+    howTo: {
+      ko: '구시가와 호숫가는 걸어서 다니고, 역에서 호숫가 쪽으로 푸니쿨라 퓡앙뷜이 다닙니다.',
+      en: 'Walk the old town and lakefront; the Fun’ambule funicular runs from the station down towards the lake.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  vevey: {
+    modes: ['walk', 'bus', 'train', 'ferry'],
+    howTo: {
+      ko: '호숫가는 걸어서, 몽트뢰까지는 기차·버스·배로 갑니다.',
+      en: 'Walk the lakefront; train, bus or boat to Montreux.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  sion: {
+    modes: ['walk', 'bus', 'train', 'taxi'],
+    howTo: {
+      ko: '구시가와 두 언덕은 걸어서 다닙니다.',
+      en: 'Walk the old town and both hills.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  'saas-fee': {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을 안에 일반 차가 들어오지 못해 걸어서 다닙니다.',
+      en: 'Cars are not allowed in the village; walk everywhere.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  leukerbad: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the village.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  andermatt: {
+    modes: ['walk', 'train', 'bus'],
+    howTo: {
+      ko: '마을과 쇨레넨 협곡은 걸어서 갈 수 있습니다.',
+      en: 'The village and the Schöllenen gorge can be reached on foot.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
   vienna: {
     modes: ['metro', 'tram', 'bus', 'train', 'rideshare', 'taxi', 'bike', 'walk'],
     airportToCity: {

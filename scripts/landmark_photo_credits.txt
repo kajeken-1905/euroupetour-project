@@ -6916,3 +6916,87 @@ highlights/helsingor-2.jpg | https://commons.wikimedia.org/wiki/File:Maritime_Mu
 highlights/mon-1.jpg | https://commons.wikimedia.org/wiki/File:M%C3%B8ns_Klint_5.jpg | CC BY-SA 3.0 | Bob Collowan
 highlights/silkeborg-1.jpg | https://commons.wikimedia.org/wiki/File:Silkeborg_Museum_i_julestemning_22-12-09_-_panoramio.jpg | CC BY-SA 3.0 | Carsten Wiehe
 highlights/thisted-3.jpg | https://commons.wikimedia.org/wiki/File:Festung_Hanstholm_Batterie_II_Denmark_(2026-08-17)_4.jpg | CC BY-SA 4.0 | Olgierd Rudak
+highlights/zurich-12.jpg | https://www.flickr.com/photos/74949169@N00/3759258131 | BY 2.0 | Puggles
+highlights/basel-9.jpg | https://commons.wikimedia.org/wiki/File:Basler_Rathaus.jpg | CC BY-SA 3.0 | Wladyslaw Sojka
+highlights/geneva-11.jpg | https://commons.wikimedia.org/wiki/File:International_Red_Cross_and_Red_Crescent_Museum_2010-07-01.jpg | CC BY-SA 3.0 | Henry Mühlpfordt
+highlights/lucerne-11.jpg | https://commons.wikimedia.org/wiki/File:Luzern_-_Museggmauer_mit_Zeitturm_und_Wachturm.jpg | CC BY-SA 4.0 | JoachimKohler-HB
+cities/thun.jpg | https://www.flickr.com/photos/14605534@N03/8741105319 | BY-SA 2.0 | Henk Bekker
+highlights/thun-1.jpg | https://commons.wikimedia.org/wiki/File:Thun_Castle.jpg | CC BY 4.0 | Monika Towiańska
+highlights/thun-2.jpg | https://commons.wikimedia.org/wiki/File:Obere_Hauptgasse.jpg | CC BY-SA 4.0 | JoachimKohler-HB
+highlights/thun-3.jpg | https://www.flickr.com/photos/54741099@N00/2931791496 | BY-SA 2.0 | Bods
+highlights/thun-4.jpg | https://www.flickr.com/photos/23960020@N02/34308831365 | CC0 1.0 | einaz80
+cities/brienz.jpg | https://www.flickr.com/photos/20537280@N00/14443360864 | BY-SA 2.0 | ::C'est la vie::
+highlights/brienz-1.jpg | https://commons.wikimedia.org/wiki/File:Brienz_Rothorn_Bahn_Railway_-_panoramio.jpg | CC BY 3.0 | David Broad
+highlights/brienz-3.jpg | https://commons.wikimedia.org/wiki/File:Brienz_Brunngasse.jpg | CC BY-SA 4.0 | Mabit1
+highlights/brienz-4.jpg | https://commons.wikimedia.org/wiki/File:Giessbach_Falls_(9396247522).jpg | CC BY-SA 2.0 | marsupium photography
+cities/engelberg.jpg | https://commons.wikimedia.org/wiki/File:ZB_HGe_101_966_mit_dem_Luzern-Engelberg-Express_im_Bahnhof_Engelberg_(2014).jpg | CC BY-SA 4.0 | JoachimKohler-HB
+highlights/engelberg-1.jpg | https://commons.wikimedia.org/wiki/File:TitlisVonSchoneggGesehen.jpg | CC BY-SA 3.0 | Mussklprozz
+highlights/engelberg-2.jpg | https://commons.wikimedia.org/wiki/File:00_0595_Kloster_Engelberg_-_Kanton_Obwalden.jpg | CC BY-SA 4.0 | W. Bulach
+highlights/engelberg-3.jpg | https://commons.wikimedia.org/wiki/File:Engelberg-Tr%C3%BCbsee_06.jpg | CC BY-SA 4.0 | Anidaat
+highlights/engelberg-4.jpg | https://www.flickr.com/photos/20696814@N02/2625375778 | BY 2.0 | vasile23
+cities/solothurn.jpg | https://commons.wikimedia.org/wiki/File:Aare_in_Solothurn_(01).jpg | CC BY-SA 4.0 | Krzysztof Golik
+highlights/solothurn-1.jpg | https://commons.wikimedia.org/wiki/File:Solothurn_-_St._Ursen_von_Osten.jpg | CC BY-SA 3.0 | Wladyslaw
+highlights/solothurn-2.jpg | https://commons.wikimedia.org/wiki/File:Solothurn_Altstadt_2.JPG | CC BY-SA 3.0 | Zairon
+highlights/solothurn-3.jpg | https://commons.wikimedia.org/wiki/File:Kunstmuseum_Solothurn.jpg | CC BY-SA 3.0 | Wladyslaw Sojka at German Wikipedia
+highlights/solothurn-4.jpg | https://commons.wikimedia.org/wiki/File:Weissenstein_bei_Meikirch.jpg | CC BY 3.0 | Ginkgo2g
+cities/schaffhausen.jpg | https://commons.wikimedia.org/wiki/File:Schaffhausen_-_Schwabentor_-_Tower_clock.jpg | CC BY-SA 3.0 | H. Zell
+highlights/schaffhausen-1.jpg | https://www.flickr.com/photos/48973657@N00/38055410026 | BY 2.0 | See-ming Lee (SML)
+highlights/schaffhausen-2.jpg | https://commons.wikimedia.org/wiki/File:Schaffhausen_-_Munot_-_Feuerthalen_IMG_9843.JPG | CC BY-SA 3.0 | Roland zh
+highlights/schaffhausen-3.jpg | https://commons.wikimedia.org/wiki/File:Haus_zum_Ritter_in_Schaffhausen.jpg | CC BY-SA 3.0 | Hauserphoton
+highlights/schaffhausen-4.jpg | https://commons.wikimedia.org/wiki/File:Schaffhausen_Museum_zu_Allerheiligen_Beheading_of_Saint_John_the_Baptist_2.jpg | CC BY-SA 4.0 | Ymblanter
+cities/stein-am-rhein.jpg | https://commons.wikimedia.org/wiki/File:Erker_und_Fassadenmalereien_in_Stein_am_Rhein.jpg | CC BY-SA 4.0 | JoachimKohler-HB
+highlights/stein-am-rhein-1.jpg | https://commons.wikimedia.org/wiki/File:Rathausplatz_%26_Rathaus_in_Stein_am_Rhein_SH_(M%C3%A4rz_2020).jpg | CC BY-SA 4.0 | JoachimKohler-HB
+highlights/stein-am-rhein-2.jpg | https://commons.wikimedia.org/wiki/File:Stein_am_Rhein_Hohenklingen_Castle_from_below.jpg | CC BY-SA 4.0 | Ymblanter
+highlights/stein-am-rhein-3.jpg | https://commons.wikimedia.org/wiki/File:Sankt_Georgen_am_L%C3%A4ngsee_Stift_Pfarrkirche_hl._Georg_und_Innenhof_29082018_4447.jpg | CC BY-SA 4.0 | Johann Jaritz
+highlights/stein-am-rhein-4.jpg | https://www.flickr.com/photos/7737054@N07/15731768146 | BY-SA 2.0 | Nouhailler
+cities/appenzell.jpg | https://www.flickr.com/photos/11217496@N03/4018057572 | BY 2.0 | acidka
+highlights/appenzell-1.jpg | https://commons.wikimedia.org/wiki/File:Hauptgasse_in_Appenzell_(2017).jpg | CC BY-SA 4.0 | JoachimKohler-HB
+highlights/appenzell-2.jpg | https://commons.wikimedia.org/wiki/File:Landsgemeinde_Glarus,_2009.jpg | CC BY-SA 3.0 | Marc Schlumpf, www.icarus-design.ch
+highlights/appenzell-3.jpg | https://commons.wikimedia.org/wiki/File:Ebenalp_mit_Aescher_2025a.jpg | CC BY 4.0 | Whgler
+highlights/appenzell-4.jpg | https://www.flickr.com/photos/42477684@N08/44018188501 | BY-SA 2.0 | dconvertini
+cities/davos.jpg | https://commons.wikimedia.org/wiki/File:Davosersee_-_Davos,_Switzerland_-_August_12,_2025.jpg | CC BY-SA 4.0 | Giorgio Galeotti
+highlights/davos-1.jpg | https://commons.wikimedia.org/wiki/File:Kirchner_Museum_Davos_2.jpg | CC BY-SA 3.0 | Minnou
+highlights/davos-2.jpg | https://commons.wikimedia.org/wiki/File:Berghotel_Schatzalp.jpg | CC BY-SA 3.0 | Lantus (talk)
+highlights/davos-3.jpg | https://commons.wikimedia.org/wiki/File:Weissfluhjoch-2010.jpg | CC BY 3.0 | Matthias v.d. Elbe
+highlights/davos-4.jpg | https://commons.wikimedia.org/wiki/File:Davosersee_%26_Oberst_v._Sprecher-Haus_(Davos,_2014).jpg | CC BY-SA 4.0 | JoachimKohler-HB
+cities/fribourg.jpg | https://commons.wikimedia.org/wiki/File:Fribourg_Sarine_and_Gotteron.jpg | CC BY-SA 4.0 | Ealgiuas
+highlights/fribourg-1.jpg | https://commons.wikimedia.org/wiki/File:St._Nicholas_Cathedral_at_Dobrush_Belarus.JPG | CC BY-SA 3.0 | Ввласенко
+highlights/fribourg-2.jpg | https://commons.wikimedia.org/wiki/File:Fribourg_-_Pont_de_Berne_et_Auberge_de_L%27Ange.jpg | CC BY-SA 4.0 | JoachimKohler-HB
+highlights/fribourg-3.jpg | https://commons.wikimedia.org/wiki/File:Fribourg_funicular_2024-11-09.jpg | CC BY 4.0 | hrs51
+highlights/fribourg-4.jpg | https://www.flickr.com/photos/57286185@N04/48631290586 | BY 2.0 | art_inthecity
+cities/murten.jpg | https://commons.wikimedia.org/wiki/File:Murten-Morat.jpg | CC BY-SA 4.0 | Hauptausgang
+highlights/murten-1.jpg | https://commons.wikimedia.org/wiki/File:Stadtmauer_mit_Wehrgang_und_Deutsche_Kirche_Murten_(2019).jpg | CC BY-SA 4.0 | JoachimKohler-HB
+highlights/murten-2.jpg | https://commons.wikimedia.org/wiki/File:Hauptgasse_und_Berntor_in_Murten_(2008).jpg | CC BY-SA 4.0 | JoachimKohler-HB
+highlights/murten-3.jpg | https://commons.wikimedia.org/wiki/File:Aerial_image_of_Lake_Murten_(view_from_the_northeast).jpg | CC BY-SA 4.0 | Carsten Steger
+highlights/murten-4.jpg | https://www.flickr.com/photos/41523983@N08/50324131867 | BY-SA 2.0 | Following Hadrian
+cities/neuchatel.jpg | https://www.flickr.com/photos/7737054@N07/12114646674 | BY-SA 2.0 | Nouhailler
+highlights/neuchatel-1.jpg | https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Neuchatel_et_de_la_coll%C3%A9giale.jpg | CC BY 4.0 | BootRoot
+highlights/neuchatel-2.jpg | https://www.flickr.com/photos/83105686@N00/2143007213 | BY 2.0 | donenespez
+highlights/neuchatel-3.jpg | https://commons.wikimedia.org/wiki/File:Musee_d%27Art_et_d%27Histoire_Fribourg.jpg | CC BY-SA 4.0 | JoachimKohler-HB
+highlights/neuchatel-4.jpg | https://commons.wikimedia.org/wiki/File:Latenium_mg_2215.jpg | CC BY-SA 2.0 fr | Rama
+cities/vevey.jpg | https://www.flickr.com/photos/14771153@N04/1590667157 | BY 2.0 | slgckgc
+highlights/vevey-1.jpg | https://commons.wikimedia.org/wiki/File:Chaplin_Public_Library,_Chaplin_CT.jpg | CC BY 4.0 | John Phelan
+highlights/vevey-2.jpg | https://commons.wikimedia.org/wiki/File:Fork_of_Vevey.jpg | CC BY-SA 4.0 | D.Novosibirsk
+highlights/vevey-4.jpg | https://commons.wikimedia.org/wiki/File:Vevey%E2%80%93Chardonne%E2%80%93Mont_P%C3%A8lerin_funicular_railway_-_Upper_terminus_02.jpg | CC BY-SA 3.0 | Llez
+cities/sion.jpg | https://commons.wikimedia.org/wiki/File:Panorama_of_Sion,_Switzerland_from_the_north-west,_with_Tourbillon_Castle_and_Val%C3%A8re_Basilica_(2022)_edited.jpg | CC BY-SA 4.0 | Original:  Chensiyuan
+highlights/sion-1.jpg | https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Val%C3%A8re_et_Haut_de_Cry_-_juillet_2022.jpg | CC BY-SA 4.0 | Christian David
+highlights/sion-2.jpg | https://www.flickr.com/photos/22490717@N02/23060977020 | BY-SA 2.0 | archer10 (Dennis)
+highlights/sion-3.jpg | https://commons.wikimedia.org/wiki/File:Sion_en_moto.jpg | CC BY-SA 4.0 | Türke Andras
+highlights/sion-4.jpg | https://commons.wikimedia.org/wiki/File:Saint-L%C3%A9onard_(88)_place_2.jpg | CC BY 3.0 | Cham
+cities/saas-fee.jpg | https://commons.wikimedia.org/wiki/File:Saas-Fee_2024-07-26.jpg | CC BY 4.0 | Tiia Monto
+highlights/saas-fee-1.jpg | https://commons.wikimedia.org/wiki/File:Drehrestaurant_Mittelallalin.jpg | CC BY-SA 3.0 | Wandervogel
+highlights/saas-fee-2.jpg | https://www.flickr.com/photos/92068436@N00/4342289785 | BY-SA 2.0 | Jeffrey Tastes
+highlights/saas-fee-3.jpg | https://commons.wikimedia.org/wiki/File:Kapellenweg_(Hamburg-Wilstorf).jpg | CC BY-SA 4.0 | Bernhard Diener
+highlights/saas-fee-4.jpg | https://www.flickr.com/photos/7511213@N02/35983237906 | BY 2.0 | rockcatch
+cities/leukerbad.jpg | https://www.flickr.com/photos/42477684@N08/51574244460 | BY-SA 2.0 | dconvertini
+highlights/leukerbad-1.jpg | https://commons.wikimedia.org/wiki/File:Therme_Leukerbad_2024a.jpg | CC BY 4.0 | Whgler
+highlights/leukerbad-2.jpg | https://commons.wikimedia.org/wiki/File:Bad_hofgastein_alpentherme.jpg | CC BY-SA 3.0 de | Arne Müseler
+highlights/leukerbad-3.jpg | https://commons.wikimedia.org/wiki/File:Gemmi-daubenhorn-winter.JPG | CC BY-SA 3.0 | Luan Baruti
+highlights/leukerbad-4.jpg | https://commons.wikimedia.org/wiki/File:Torrent,_Leukerbad,_Switzerland_(51521179925).jpg | CC BY-SA 2.0 | Domenico Convertini from Zurich, Schweiz
+cities/andermatt.jpg | https://commons.wikimedia.org/wiki/File:00_0372_Andermatt_im_Urserental_-_Schweiz.jpg | CC BY-SA 4.0 | W. Bulach
+highlights/andermatt-1.jpg | https://commons.wikimedia.org/wiki/File:Teufelsbr%C3%BCcke_aus_der_Bahn.JPG | CC BY 4.0 | Albinfo
+highlights/andermatt-2.jpg | https://commons.wikimedia.org/wiki/File:00_0339_Ski-Gebiet_Gurschen_%E2%80%93_Gemsstock_-_Andermatt.jpg | CC BY-SA 4.0 | W. Bulach
+highlights/andermatt-3.jpg | https://www.flickr.com/photos/70981241@N00/10744549454 | BY 2.0 | Kecko
+highlights/andermatt-4.jpg | https://www.flickr.com/photos/70981241@N00/54266767322 | BY 2.0 | Welcome to Switzerland backstage!
+highlights/brienz-2.jpg | https://commons.wikimedia.org/wiki/File:Freilichtmuseum_Ballenberg_06.jpg | CC BY-SA 4.0 | Foto-Max 1234
+highlights/vevey-3.jpg | https://commons.wikimedia.org/wiki/File:20020806_vevey_marche_01.jpg | CC BY 3.0 | Jean Housen

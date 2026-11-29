@@ -1035,6 +1035,78 @@ export const hubsWest: Record<string, RawCityHubs> = {
     air: [['Zürich Flughafen (ZRH)', '취리히 공항 (ZRH)', '취리히|Zurich']],
     rail: [['Chur', '쿠어역']],
   },
+  thun: {
+    air: [['Bern (BRN)', '베른 공항 (BRN)', '운항편 적음|few flights'], ZRH('기차로 약 1시간 20분|About 1 hr 20 by train')],
+    rail: [['Thun', '툰역']],
+    port: [['Thun', '툰 선착장', '툰 호수 유람선|Lake Thun boats']],
+  },
+  brienz: {
+    air: [ZRH('기차로 약 2시간|About 2 hr by train')],
+    rail: [['Brienz', '브리엔츠역']],
+    port: [['Brienz', '브리엔츠 선착장', '브리엔츠 호수 유람선|Lake Brienz boats']],
+  },
+  engelberg: {
+    air: [ZRH('기차로 약 1시간 40분|About 1 hr 40 by train')],
+    rail: [['Engelberg', '엥겔베르크역']],
+  },
+  solothurn: {
+    air: [ZRH('기차로 약 1시간 10분|About 1 hr 10 by train'), ['EuroAirport Basel-Mulhouse-Freiburg (BSL)', '유로에어포트 바젤 (BSL)', '바젤|Basel']],
+    rail: [['Solothurn', '졸로투른역']],
+  },
+  schaffhausen: {
+    air: [ZRH('기차로 약 30분|About 30 min by train')],
+    rail: [['Schaffhausen', '샤프하우젠역']],
+    port: [['Schaffhausen', '샤프하우젠 선착장', '슈타인암라인행 라인강 배(여름)|Rhine boats to Stein am Rhein (summer)']],
+  },
+  'stein-am-rhein': {
+    air: [ZRH('기차로 약 1시간|About 1 hr by train')],
+    rail: [['Stein am Rhein', '슈타인암라인역']],
+    port: [['Stein am Rhein', '슈타인암라인 선착장', '샤프하우젠·보덴호행 배(여름)|boats to Schaffhausen and Lake Constance (summer)']],
+  },
+  appenzell: {
+    air: [ZRH('기차로 약 1시간 40분|About 1 hr 40 by train')],
+    rail: [['Appenzell', '아펜첼역']],
+  },
+  davos: {
+    air: [ZRH('기차로 약 2시간 30분|About 2 hr 30 by train')],
+    rail: [['Davos Platz', '다보스 플라츠역'], ['Davos Dorf', '다보스 도르프역']],
+  },
+  fribourg: {
+    air: [GVA('기차로 약 1시간 20분|About 1 hr 20 by train'), ['Bern (BRN)', '베른 공항 (BRN)', '운항편 적음|few flights']],
+    rail: [['Fribourg/Freiburg', '프리부르역']],
+  },
+  murten: {
+    air: [['Bern (BRN)', '베른 공항 (BRN)', '운항편 적음|few flights'], ZRH('기차로 약 1시간 40분|About 1 hr 40 by train')],
+    rail: [['Murten/Morat', '무르텐역']],
+    port: [['Murten/Morat', '무르텐 선착장', '호수 배(여름)|lake boats (summer)']],
+  },
+  neuchatel: {
+    air: [GVA('기차로 약 1시간 10분|About 1 hr 10 by train'), ['Bern (BRN)', '베른 공항 (BRN)', '운항편 적음|few flights']],
+    rail: [['Neuchâtel', '뇌샤텔역']],
+    port: [['Neuchâtel', '뇌샤텔 선착장', '호수 배|lake boats']],
+  },
+  vevey: {
+    air: [GVA('기차로 약 1시간 10분|About 1 hr 10 by train')],
+    rail: [['Vevey', '브베역']],
+    port: [['Vevey', '브베 선착장', '레만호 유람선|Lake Geneva boats']],
+  },
+  sion: {
+    air: [GVA('기차로 약 2시간|About 2 hr by train'), ['Sion (SIR)', '시옹 공항 (SIR)', '운항편 적음|few flights']],
+    rail: [['Sion', '시옹역']],
+    bus: [['Sion gare routière', '시옹 버스터미널', '발레 산골 마을행 포스트버스|PostBuses to the Valais valleys']],
+  },
+  'saas-fee': {
+    air: [GVA('기차·버스로 약 3시간 30분|About 3 hr 30 by train and bus'), ZRH('기차·버스로 약 3시간 30분|About 3 hr 30 by train and bus')],
+    bus: [['Saas-Fee, Busterminal', '사스페 버스터미널', '피스프·사스그룬트행 포스트버스|PostBus to Visp and Saas-Grund']],
+  },
+  leukerbad: {
+    air: [GVA('기차·버스로 약 2시간 40분|About 2 hr 40 by train and bus')],
+    bus: [['Leukerbad, Busterminal', '로이커바트 버스터미널', '로이크역행 버스|bus to Leuk station']],
+  },
+  andermatt: {
+    air: [ZRH('기차로 약 2시간|About 2 hr by train')],
+    rail: [['Andermatt', '안데르마트역', '빙하특급 정차|Glacier Express stop']],
+  },
   vaduz: {
     air: [ZRH('스위스 취리히|Zurich, Switzerland')],
     rail: [

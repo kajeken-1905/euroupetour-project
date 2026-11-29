@@ -1,106 +1,202 @@
 {
- "zurich-h11": [
-  "Rheinfall",
-  "Rhine Falls"
- ],
- "geneva-h2": [
-  "Cathédrale Saint-Pierre, Genève",
-  "St. Pierre Cathedral"
- ],
- "bern-h2": [
-  "Zytglogge, Bern",
-  "Zytglogge"
- ],
- "lucerne-h4": [
-  "Weinmarkt, Luzern",
-  "Lucerne"
- ],
- "lucerne-h9": [
-  "Pilatus Kulm",
-  "Pilatus (mountain)"
- ],
- "lucerne-h10": [
-  "Titlis",
-  "Titlis"
- ],
- "interlaken-h6": [
-  "Staubbachfall",
-  "Staubbach Falls"
- ],
- "basel-h1": [
-  "Basler Münster",
-  "Basel Minster"
- ],
- "basel-h3": [
-  "Oberer Rheinweg, Basel",
-  "Basel"
- ],
- "zermatt-h1": [
-  "Gornergrat",
-  "Gornergrat"
- ],
- "zermatt-h3": [
-  "Bahnhofstrasse, Zermatt",
-  "Zermatt"
- ],
- "lausanne-h6": [
-  "Cully, Lavaux",
-  "Lavaux"
- ],
- "lugano-h2": [
-  "Piazza della Riforma, Lugano",
-  "Piazza della Riforma"
- ],
- "lugano-h5": [
-  "Parco Ciani, Lugano",
-  "Parco Ciani"
- ],
- "montreux-h2": [
-  "Freddie Mercury Statue, Montreux",
-  "Montreux"
- ],
- "gruyeres-h1": [
-  "Château de Gruyères",
-  "Gruyères Castle"
- ],
- "gruyeres-h2": [
-  "Rue du Bourg, Gruyères",
-  "Gruyères"
- ],
- "gruyeres-h3": [
-  "La Maison du Gruyère, Pringy",
-  "La Maison du Gruyère"
- ],
- "gruyeres-h4": [
-  "HR Giger Museum, Gruyères",
-  "HR Giger Museum"
- ],
- "gruyeres-h5": [
-  "Maison Cailler, Broc",
-  "Maison Cailler"
- ],
- "grindelwald-h2": [
-  "Grindelwald-First",
-  "First (Grindelwald)"
- ],
- "grindelwald-h4": [
-  "Gletscherschlucht Grindelwald",
-  "Grindelwald"
- ],
- "grindelwald-h5": [
-  "Dorfstrasse, Grindelwald",
-  "Grindelwald"
- ],
- "st-moritz-h2": [
-  "St. Moritz Dorf",
-  "St. Moritz"
- ],
- "st-moritz-h5": [
-  "Via Serlas, St. Moritz",
-  "St. Moritz"
- ],
- "locarno-h5": [
-  "Lungolago Giuseppe Motta, Ascona",
-  "Ascona"
- ]
+"zurich-h12": [
+"Landesmuseum Zürich",
+"Swiss National Museum"
+],
+"basel-h9": [
+"Rathaus Basel",
+"Basel Town Hall"
+],
+"geneva-h11": [
+"Musée international de la Croix-Rouge et du Croissant-Rouge",
+"International Red Cross and Red Crescent Museum"
+],
+"lucerne-h11": [
+"Museggmauer Luzern",
+"de:Museggmauer"
+],
+"thun-h1": [
+"Schloss Thun",
+"Thun Castle"
+],
+"thun-h3": [
+"Thun-Panorama",
+"de:Thun-Panorama"
+],
+"thun-h4": [
+"Schloss Oberhofen",
+"Oberhofen Castle"
+],
+"brienz-h2": [
+"Freilichtmuseum Ballenberg",
+"Ballenberg"
+],
+"brienz-h4": [
+"Giessbachfälle",
+"Giessbach Falls"
+],
+"engelberg-h1": [
+"Titlis",
+"Titlis"
+],
+"engelberg-h2": [
+"Kloster Engelberg",
+"Engelberg Abbey"
+],
+"engelberg-h3": [
+"Trübsee",
+"de:Trübsee (Engelberg)"
+],
+"solothurn-h1": [
+"St. Ursen-Kathedrale Solothurn",
+"St. Ursus Cathedral"
+],
+"solothurn-h3": [
+"Kunstmuseum Solothurn",
+"de:Kunstmuseum Solothurn"
+],
+"solothurn-h4": [
+"Weissenstein Solothurn",
+"Weissenstein"
+],
+"schaffhausen-h1": [
+"Rheinfall",
+"Rhine Falls"
+],
+"schaffhausen-h2": [
+"Munot",
+"Munot"
+],
+"schaffhausen-h3": [
+"Haus zum Ritter Schaffhausen",
+"de:Haus zum Ritter (Schaffhausen)"
+],
+"schaffhausen-h4": [
+"Museum zu Allerheiligen",
+"All Saints Abbey, Schaffhausen"
+],
+"stein-am-rhein-h2": [
+"Burg Hohenklingen",
+"Hohenklingen Castle"
+],
+"stein-am-rhein-h3": [
+"Kloster Sankt Georgen Stein am Rhein",
+"St. George's Abbey, Stein am Rhein"
+],
+"appenzell-h2": [
+"Landsgemeindeplatz Appenzell",
+"de:Landsgemeindeplatz (Appenzell)"
+],
+"appenzell-h3": [
+"Berggasthaus Aescher",
+"de:Berggasthaus Aescher-Wildkirchli"
+],
+"appenzell-h4": [
+"Seealpsee",
+"Seealpsee"
+],
+"davos-h1": [
+"Kirchner Museum Davos",
+"Kirchner Museum Davos"
+],
+"davos-h2": [
+"Schatzalp Davos",
+"de:Schatzalp"
+],
+"davos-h3": [
+"Weissfluhjoch",
+"Weissfluhjoch"
+],
+"davos-h4": [
+"Davosersee",
+"Lake Davos"
+],
+"fribourg-h1": [
+"Cathédrale Saint-Nicolas Fribourg",
+"Fribourg Cathedral"
+],
+"fribourg-h2": [
+"Pont de Berne Fribourg",
+"fr:Pont de Berne"
+],
+"fribourg-h3": [
+"Funiculaire de Fribourg",
+"Fribourg funicular"
+],
+"fribourg-h4": [
+"Espace Jean Tinguely Niki de Saint Phalle",
+"fr:Espace Jean Tinguely – Niki de Saint Phalle"
+],
+"murten-h3": [
+"Murtensee",
+"Lake Morat"
+],
+"murten-h4": [
+"Amphithéâtre d’Avenches",
+"fr:Amphithéâtre d'Avenches"
+],
+"neuchatel-h1": [
+"Collégiale de Neuchâtel",
+"Collegiate Church of Neuchâtel"
+],
+"neuchatel-h2": [
+"Maison des Halles Neuchâtel",
+"fr:Maison des Halles (Neuchâtel)"
+],
+"neuchatel-h3": [
+"Musée d’art et d’histoire Neuchâtel",
+"fr:Musée d'art et d'histoire de Neuchâtel"
+],
+"neuchatel-h4": [
+"Laténium",
+"Laténium"
+],
+"vevey-h2": [
+"Alimentarium",
+"Alimentarium"
+],
+"vevey-h4": [
+"Funiculaire Vevey Chardonne Mont-Pèlerin",
+"fr:Funiculaire Vevey–Chardonne–Mont-Pèlerin"
+],
+"sion-h1": [
+"Basilique de Valère",
+"Valère Basilica"
+],
+"sion-h2": [
+"Château de Tourbillon",
+"Tourbillon Castle"
+],
+"sion-h4": [
+"Lac Souterrain de Saint-Léonard",
+"Lake Saint-Léonard"
+],
+"saas-fee-h1": [
+"Mittelallalin",
+"de:Mittelallalin"
+],
+"saas-fee-h4": [
+"Hannig Saas-Fee",
+"de:Hannig"
+],
+"leukerbad-h1": [
+"Leukerbad Therme",
+"de:Leukerbad Therme"
+],
+"leukerbad-h3": [
+"Gemmipass",
+"Gemmi Pass"
+],
+"andermatt-h1": [
+"Teufelsbrücke Andermatt",
+"Devil's Bridge (Switzerland)"
+],
+"andermatt-h2": [
+"Gemsstock",
+"Gemsstock"
+],
+"andermatt-h3": [
+"Oberalppass",
+"Oberalp Pass"
+]
 }

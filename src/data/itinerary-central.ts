@@ -86,10 +86,10 @@ export const itineraryCentral: Record<string, RawItinerary> = {
   eisenstadt: {"days": [["", 1, 2, 3]], "trips": [["루스트|Rust", 4], ["노이지들러 호수|Lake Neusiedl", 5]]},
   alpbach: {"days": [["", 1, 2]], "trips": [["비더스베르거호른|Wiedersberger Horn", 3], ["라텐베르크·크람자흐|Rattenberg & Kramsach", 4, 5]]},
   hallstatt: { days: [['', 2, 6, 4, 5, 3, 1]], trips: [['다흐슈타인 얼음 동굴과 5 핑거스|Dachstein Ice Cave & 5fingers', 7]] },
-  zurich: { days: [['', 9, 6, 3, 8, 7, 1, 2, 5, 4]], trips: [['린트 초콜릿 박물관|Lindt Home of Chocolate', 10], ['라인 폭포와 슈타인암라인|Rhine Falls & Stein am Rhein', 11]] },
-  geneva: { days: [['', 8, 3, 2, 7, 10, 1, 5, 6, 4]], trips: [['CERN 사이언스 게이트웨이|CERN Science Gateway', 9]] },
+  zurich: { days: [['', 9, 6, 3, 8, 7, 12, 1, 2, 5, 4]], trips: [['린트 초콜릿 박물관|Lindt Home of Chocolate', 10], ['라인 폭포와 슈타인암라인|Rhine Falls & Stein am Rhein', 11]] },
+  geneva: { days: [['', 8, 3, 2, 7, 10, 1, 5, 6, 11, 4]], trips: [['CERN 사이언스 게이트웨이|CERN Science Gateway', 9]] },
   bern: { days: [['', 4, 1, 7, 2, 6, 3, 8, 5]], trips: [['파울 클레 센터|Zentrum Paul Klee', 9]] },
-  lucerne: { days: [['', 6, 7, 1, 4, 3, 5]], trips: [['호수 유람과 리기산|Lake cruise & Rigi', 2, 8], ['필라투스|Pilatus', 9], ['티틀리스|Titlis', 10]] },
+  lucerne: { days: [['', 6, 7, 1, 4, 11, 3, 5]], trips: [['호수 유람과 리기산|Lake cruise & Rigi', 2, 8], ['필라투스|Pilatus', 9], ['티틀리스|Titlis', 10]] },
   interlaken: { days: [['', 4, 1, 3]], trips: [['융프라우요흐|Jungfraujoch', 5], ['라우터브루넨|Lauterbrunnen', 6], ['이젤트발트|Iseltwald', 7], ['쉬니게 플라테|Schynige Platte', 8]] },
   berlin: {
     days: [
@@ -124,7 +124,7 @@ export const itineraryCentral: Record<string, RawItinerary> = {
   trier: [1, 2, 3, 4, 5, 6, 7],
   rudesheim: { days: [['', 1, 3, 2, 4]], trips: [['에버바흐 수도원|Eberbach Abbey', 5], ['로렐라이와 바하라흐|Loreley & Bacharach', 6, 7]] },
   frankfurt: [6, 2, 9, 8, 1, 7, 10, 3, 5, 11],
-  basel: { days: [['', 5, 2, 1, 3, 8, 4]], trips: [['바이엘러 재단|Fondation Beyeler', 6], ['비트라 캠퍼스|Vitra Campus', 7]] },
+  basel: { days: [['', 5, 2, 1, 3, 8, 4, 9]], trips: [['바이엘러 재단|Fondation Beyeler', 6], ['비트라 캠퍼스|Vitra Campus', 7]] },
   zermatt: {
     days: [
       ['글래시어 파라다이스와 슈바르츠제|Glacier Paradise & Schwarzsee', 3, 6, 8, 5],
@@ -196,6 +196,22 @@ export const itineraryCentral: Record<string, RawItinerary> = {
   kandersteg: { days: [['', 1]], trips: [['블라우 호수|Blausee', 2], ['게미 고개|Gemmi Pass', 3], ['가스테른 계곡|Gasterntal', 4], ['알멘알프|Allmenalp', 5]] },
   bellinzona: { days: [['', 4, 1, 2, 3, 5]], trips: [['카라스크 출렁다리|Carasc Tibetan bridge', 6]] },
   chur: { days: [['', 1, 2, 4, 3]], trips: [['브람브뤼에슈|Brambrüesch', 5], ['라인 협곡|Rhine Gorge', 6]] },
+  thun: {"days": [["", 1, 2, 3]], "trips": [["오버호펜 성|Oberhofen Castle", 4]]},
+  brienz: {"days": [["", 3, 1]], "trips": [["발렌베르크|Ballenberg", 2], ["기스바흐 폭포|Giessbach Falls", 4]]},
+  engelberg: {"days": [["", 1, 3], ["", 2, 4]]},
+  solothurn: {"days": [["", 2, 1, 3]], "trips": [["바이센슈타인|Weissenstein", 4]]},
+  schaffhausen: {"days": [["", 3, 2, 4]], "trips": [["라인 폭포|Rhine Falls", 1]]},
+  'stein-am-rhein': {"days": [["", 1, 3, 2, 4]]},
+  appenzell: {"days": [["", 1, 2]], "trips": [["에벤알프와 애셔|Ebenalp & Aescher", 3], ["제알프 호수|Seealpsee", 4]]},
+  davos: {"days": [["", 1, 4, 2], ["", 3]]},
+  fribourg: {"days": [["", 1, 4, 3, 2]]},
+  murten: {"days": [["", 2, 1, 3]], "trips": [["아방슈|Avenches", 4]]},
+  neuchatel: {"days": [["", 1, 2, 3]], "trips": [["라테니움|Laténium", 4]]},
+  vevey: {"days": [["", 3, 1, 2]], "trips": [["몽펠르랭|Mont-Pèlerin", 4]]},
+  sion: {"days": [["", 3, 1, 2]], "trips": [["생레오나르 지하 호수|St-Léonard lake", 4]]},
+  'saas-fee': {"days": [["", 1, 2], ["", 4, 3]]},
+  leukerbad: {"days": [["", 1, 3], ["", 4, 2]]},
+  andermatt: {"days": [["", 4, 1, 2]], "trips": [["오버알프 고개|Oberalp Pass", 3]]},
   stuttgart: {
     days: [
       ['바트 칸슈타트|Bad Cannstatt', 1, 4],

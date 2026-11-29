@@ -2474,6 +2474,70 @@ export const STAY: Record<string, StayArea[]> = {
     a('구시가', 'Old town', 'Chur Altstadt', '구시가|Old town', '식당과 박물관이 모여 있고 역까지 걸어서 약 10분입니다.|Restaurants and museums close together, about 10 min on foot from the station.'),
     a('역 주변', 'Around the station', 'Chur Bahnhof', '역 앞|By the station', '빙하특급·베르니나 특급과 버스를 타기 편합니다.|Handy for the Glacier and Bernina Express and the buses.'),
   ],
+  thun: [
+    a('구시가', 'Old town', 'Thun Altstadt', '처음 가는 여행에 추천|Best for a first visit', '성과 거리, 역이 걸어서 가깝습니다.|Castle, streets and station on foot.'),
+    a('베른에서 당일치기', 'Day trip from Bern', 'Bern', '당일치기|As a day trip', '기차로 약 20분입니다.|About 20 min by train.'),
+  ],
+  brienz: [
+    a('브리엔츠 호숫가', 'Brienz lakefront', 'Brienz', '처음 가는 여행에 추천|Best for a first visit', '역·선착장·로트호른 철도가 한곳에 모여 있습니다.|Station, pier and rack railway together.'),
+    a('인터라켄에서 당일치기', 'Day trip from Interlaken', 'Interlaken', '당일치기|As a day trip', '기차로 약 20분입니다.|About 20 min by train.'),
+  ],
+  engelberg: [
+    a('역 주변', 'Around the station', 'Engelberg', '처음 가는 여행에 추천|Best for a first visit', '역과 티틀리스 케이블카 역이 걸어서 가깝습니다.|Close to the station and the Titlis lift.'),
+    a('루체른에서 당일치기', 'Day trip from Lucerne', 'Lucerne', '당일치기|As a day trip', '기차로 45분이라 다녀오기 좋습니다.|45 min by train.'),
+  ],
+  solothurn: [
+    a('구시가', 'Old town', 'Solothurn Altstadt', '처음 가는 여행에 추천|Best for a first visit', '대성당과 강가가 걸어서 가깝습니다.|Cathedral and river on foot.'),
+    a('베른에서 당일치기', 'Day trip from Bern', 'Bern', '당일치기|As a day trip', '기차로 약 35분입니다.|About 35 min by train.'),
+  ],
+  schaffhausen: [
+    a('구시가', 'Old town', 'Schaffhausen Altstadt', '처음 가는 여행에 추천|Best for a first visit', '역과 무노트가 걸어서 가깝습니다.|Station and Munot on foot.'),
+    a('취리히에서 당일치기', 'Day trip from Zurich', 'Zurich', '당일치기|As a day trip', '기차로 약 40분입니다.|About 40 min by train.'),
+  ],
+  'stein-am-rhein': [
+    a('구시가', 'Old town', 'Stein am Rhein', '처음 가는 여행에 추천|Best for a first visit', '작은 마을이라 어디서든 걸어서 다닙니다.|A small town to walk everywhere.'),
+    a('샤프하우젠에서 당일치기', 'Day trip from Schaffhausen', 'Schaffhausen', '당일치기|As a day trip', '기차로 약 25분입니다.|About 25 min by train.'),
+  ],
+  appenzell: [
+    a('마을 중심', 'Village centre', 'Appenzell', '처음 가는 여행에 추천|Best for a first visit', '역과 광장이 걸어서 가깝습니다.|Station and square on foot.'),
+    a('장크트갈렌에서 당일치기', 'Day trip from St. Gallen', 'St. Gallen', '당일치기|As a day trip', '기차로 약 35분입니다.|About 35 min by train.'),
+  ],
+  davos: [
+    a('다보스 플라츠', 'Davos Platz', 'Davos Platz', '처음 가는 여행에 추천|Best for a first visit', '미술관과 샤츠알프 푸니쿨라가 가깝습니다.|Near the museum and the Schatzalp funicular.'),
+    a('다보스 도르프', 'Davos Dorf', 'Davos Dorf', '산 가까이|Near the slopes', '파르젠 푸니쿨라와 호수가 가깝습니다.|Near the Parsenn funicular and the lake.'),
+  ],
+  fribourg: [
+    a('윗마을', 'Upper town', 'Fribourg', '처음 가는 여행에 추천|Best for a first visit', '역과 대성당이 걸어서 가깝습니다.|Station and cathedral on foot.'),
+    a('베른에서 당일치기', 'Day trip from Bern', 'Bern', '당일치기|As a day trip', '기차로 약 22분입니다.|About 22 min by train.'),
+  ],
+  murten: [
+    a('성벽 안 구시가', 'Inside the walls', 'Murten', '처음 가는 여행에 추천|Best for a first visit', '작은 마을이라 어디든 걸어서 갑니다.|A small town to walk everywhere.'),
+    a('베른에서 당일치기', 'Day trip from Bern', 'Bern', '당일치기|As a day trip', '기차로 약 35분입니다.|About 35 min by train.'),
+  ],
+  neuchatel: [
+    a('구시가·호숫가', 'Old town & lakefront', 'Neuchâtel', '처음 가는 여행에 추천|Best for a first visit', '성과 호숫가가 걸어서 가깝습니다.|Castle and lake on foot.'),
+    a('베른에서 당일치기', 'Day trip from Bern', 'Bern', '당일치기|As a day trip', '기차로 약 35분입니다.|About 35 min by train.'),
+  ],
+  vevey: [
+    a('호숫가 구시가', 'Lakeside old town', 'Vevey', '처음 가는 여행에 추천|Best for a first visit', '역과 광장, 호숫가가 걸어서 가깝습니다.|Station, square and lake on foot.'),
+    a('몽트뢰', 'Montreux', 'Montreux', '함께 묵기|Stay nearby', '기차로 6~8분 거리입니다.|6–8 min by train.'),
+  ],
+  sion: [
+    a('역·구시가', 'Station & old town', 'Sion', '처음 가는 여행에 추천|Best for a first visit', '역에서 구시가까지 걸어서 10분 남짓입니다.|About 10 min on foot from the station to the old town.'),
+    a('로잔에서 당일치기', 'Day trip from Lausanne', 'Lausanne', '당일치기|As a day trip', '기차로 약 1시간입니다.|About 1 hr by train.'),
+  ],
+  'saas-fee': [
+    a('마을 중심', 'Village centre', 'Saas-Fee', '처음 가는 여행에 추천|Best for a first visit', '차 없는 마을이라 버스터미널에서 걸어서 다닙니다.|Car-free; walk from the bus terminal.'),
+    a('사스그룬트', 'Saas-Grund', 'Saas-Grund', '조금 저렴하게|For lower prices', '버스로 10분 남짓 아래 마을입니다.|The village below, about 10 min by bus.'),
+  ],
+  leukerbad: [
+    a('마을 중심', 'Village centre', 'Leukerbad', '처음 가는 여행에 추천|Best for a first visit', '온천과 케이블카가 걸어서 가깝습니다.|Baths and lifts on foot.'),
+    a('시옹에서 당일치기', 'Day trip from Sion', 'Sion', '당일치기|As a day trip', '기차·버스로 약 55분입니다.|About 55 min by train and bus.'),
+  ],
+  andermatt: [
+    a('마을 중심', 'Village centre', 'Andermatt', '처음 가는 여행에 추천|Best for a first visit', '역과 케이블카가 걸어서 가깝습니다.|Station and lifts on foot.'),
+    a('루체른에서 당일치기', 'Day trip from Lucerne', 'Lucerne', '당일치기|As a day trip', '기차로 약 1시간 50분입니다.|About 1 hr 50 by train.'),
+  ],
   montserrat: [
     a('바르셀로나에서 다녀오기', 'Day trip from Barcelona', 'Plaça d’Espanya, Barcelona', '당일치기로 많이 감|The usual day trip', '편도 1시간쯤이라 반나절·하루 투어나 기차와 산악 열차로 다녀옵니다. 산 위 수도원 숙소는 방이 적고 소박합니다.|About an hour each way by tour or train and rack railway; the monastery’s own rooms on the mountain are few and basic.'),
   ],
