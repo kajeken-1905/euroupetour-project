@@ -87,9 +87,9 @@ export const GATEWAYS: Gateway[] = [
     id: 'gw-porto-sao-bento',
     cityId: 'porto',
     kind: 'rail',
-    highlightId: 'porto-h6',
+    image: '/gateways/gw-porto-sao-bento.jpg',
     name: '포르투 상 벤투역|Porto São Bento',
-    about: '도루 강변 열차와 근교선이 출발합니다. 리스본행 장거리 열차는 캄파냐역에서 탑니다.|Douro valley and suburban trains; long-distance trains to Lisbon leave from Campanhã.',
+    about: '역 홀이 약 2만 장의 아줄레주 벽화로 뒤덮인 기차역입니다. 도루 강변 열차와 근교선이 출발합니다. 리스본행 장거리 열차는 캄파냐역에서 탑니다.|A station whose hall is covered in about 20,000 azulejo tiles. Douro valley and suburban trains; long-distance trains to Lisbon leave from Campanhã.',
     options: [
       {
         mode: 'metro',

@@ -7081,3 +7081,87 @@ highlights/omis-3.jpg | https://commons.wikimedia.org/wiki/File:Cetina_u_Omi%C5%
 highlights/makarska-2.jpg | https://commons.wikimedia.org/wiki/File:K00_081_Makarska.jpg | CC BY-SA 4.0 | Falk2
 highlights/makarska-3.jpg | https://commons.wikimedia.org/wiki/File:Malakolo%C5%A1ki_muzej_Makarska.jpg | CC BY-SA 3.0 | Silverije
 highlights/mljet-3.jpg | https://commons.wikimedia.org/wiki/File:Pola%C4%8De_na_otoku_Mljetu_u_mjesecu_travnju_2016.JPG | CC BY-SA 4.0 | August Dominus
+highlights/lodz-6.jpg | https://commons.wikimedia.org/wiki/File:20260318_134407_Central_Museum_of_Textiles_in_%C5%81%C3%B3d%C5%BA.jpg | Public domain | WrS.tm.pl
+highlights/lublin-7.jpg | https://commons.wikimedia.org/wiki/File:Lublin,_Archikatedra_%C5%9Bw._Jana_Chrzciciela_i_%C5%9Bw._Jana_Ewangelisty,_Kr%C3%B3lewska_10_w_Lublinie.jpg | CC BY-SA 4.0 | BogTar200917
+highlights/gdansk-12.jpg | https://www.flickr.com/photos/133254215@N05/39820991440 | BY 2.0 | Twisted Realm
+highlights/wroclaw-11.jpg | https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw_MuzeumNarodowe.jpg | CC BY-SA 4.0 | Marek Śliwecki
+cities/sopot.jpg | https://commons.wikimedia.org/wiki/File:View_of_Sopot.jpg | CC BY-SA 3.0 | MrPanyGoff
+highlights/sopot-1.jpg | https://commons.wikimedia.org/wiki/File:Muelle_de_Sopot,_Polonia,_2013-05-22,_DD_18.jpg | CC BY-SA 3.0 | Diego Delso
+highlights/sopot-2.jpg | https://www.flickr.com/photos/96611469@N04/28523742332 | BY 2.0 | greger.ravik
+highlights/sopot-3.jpg | https://commons.wikimedia.org/wiki/File:Sopot,_Krzywy_Domek_-_panoramio.jpg | CC BY 3.0 | qbanez
+highlights/sopot-4.jpg | https://www.flickr.com/photos/59081381@N03/54438010118 | BY-SA 2.0 | w_lemay
+cities/gdynia.jpg | https://commons.wikimedia.org/wiki/File:Gdynia_z_lotu_ptaka_-_081.JPG | Public domain | Joymaster
+highlights/gdynia-1.jpg | https://commons.wikimedia.org/wiki/File:Dar_Pomorza_IMO_5086451_S_Kiel_03-09-1972_(1).jpg | CC BY 3.0 | Wolfgang Fricke
+highlights/gdynia-2.jpg | https://commons.wikimedia.org/wiki/File:ORP_B%C5%82yskawica_%C5%9Bwi%C4%99to_MW_2021.jpg | CC BY-SA 4.0 | Szymon Rutkowski
+highlights/gdynia-3.jpg | https://commons.wikimedia.org/w/index.php?curid=197293866 | BY 4.0 | Maureliusz
+highlights/gdynia-4.jpg | https://commons.wikimedia.org/wiki/File:Gdynia_akwarium_10.jpg | CC BY-SA 4.0 | Andrzej Otrębski
+cities/szczecin.jpg | https://commons.wikimedia.org/wiki/File:The_Tall_Ships%E2%80%99_Races_2017,_Old_Town,_Szczecin_01.jpg | CC BY-SA 4.0 | Szczecinolog
+highlights/szczecin-1.jpg | https://commons.wikimedia.org/wiki/File:Szczecin_Pomeranian_Dukes%27_Castle_front.jpg | CC BY-SA 3.0 | Jerzy Strzelecki
+highlights/szczecin-2.jpg | https://www.flickr.com/photos/53908455@N00/20224627911 | BY 2.0 | grego1402
+highlights/szczecin-3.jpg | https://commons.wikimedia.org/wiki/File:Szczecin_filharmonia_dron_(1).jpg | CC BY-SA 4.0 | Kapitel
+highlights/szczecin-4.jpg | https://commons.wikimedia.org/wiki/File:Cathedral_Church_of_St._James,_Toronto,_Ontario,_2025-08-25_02.jpg | CC BY-SA 4.0 | Chris Woodrich
+cities/olsztyn.jpg | https://www.flickr.com/photos/158710843@N02/37427377882 | BY 2.0 | TeaMeister
+highlights/olsztyn-2.jpg | https://www.flickr.com/photos/39415781@N06/4435848321 | BY 2.0 | ell brown
+highlights/olsztyn-3.jpg | https://commons.wikimedia.org/wiki/File:Olsztyn_St_James_Cathedral_November_2026.jpg | CC BY-SA 4.0 | Miłośnik Podróży
+highlights/olsztyn-4.jpg | https://commons.wikimedia.org/wiki/File:Olsztyn-planetarium.jpg | CC BY-SA 3.0 | No machine-readable author provided. Umix assumed (based on
+cities/katowice.jpg | https://commons.wikimedia.org/wiki/File:Immaculate_Conception_of_the_Blessed_Virgin_Mary_Katowice_(50104).jpg | CC BY-SA 4.0 | Rhododendrites
+highlights/katowice-1.jpg | https://commons.wikimedia.org/wiki/File:Silesian_Museum_in_Katowice_(Kattowitz)_-_shaft_%22Warszawa%22.jpg | CC BY-SA 4.0 | Pudelek
+highlights/katowice-2.jpg | https://commons.wikimedia.org/wiki/File:Nikiszowiec_Katowice_Danieluk.jpg | CC BY-SA 4.0 | Robert Danieluk
+highlights/katowice-3.jpg | https://commons.wikimedia.org/wiki/File:Katowice-Spodek_(4).jpg | CC BY-SA 4.0 | Marek Mróz
+highlights/katowice-4.jpg | https://commons.wikimedia.org/wiki/File:Katowice_NOSPR_fasada_2026.jpg | CC BY-SA 4.0 | Adrian Tync
+cities/tarnow.jpg | https://commons.wikimedia.org/wiki/File:2018_Tarn%C3%B3w,_Ratusz_08.jpg | CC BY-SA 4.0 | Marcin Konsek
+highlights/tarnow-2.jpg | https://commons.wikimedia.org/wiki/File:Tarn%C3%B3w_-_Bazylika_katedralna_01.jpg | CC BY-SA 3.0 | Lestath (Jan Mehlich)
+highlights/tarnow-3.jpg | https://commons.wikimedia.org/wiki/File:Tarn%C3%B3w_-_Bimah_of_Old_Synagogue.jpg | CC BY-SA 2.5 | Ilona Lorenz
+highlights/tarnow-4.jpg | https://commons.wikimedia.org/wiki/File:Ethnographic_Museum_(N%C3%A9prajzi_M%C3%BAzeum)_in_Budapest,_Hungary.jpg | CC BY-SA 4.0 | Jules Verne Times Two
+cities/rzeszow.jpg | https://commons.wikimedia.org/wiki/File:Poland_2025_986_Rzesz%C3%B3w_-_Sts_Stanislaus_et_Adalbert_Church.jpg | CC BY-SA 4.0 | Scotch Mist
+highlights/rzeszow-2.jpg | https://commons.wikimedia.org/wiki/File:Cellars_-_the_underground_tourist_route_in_Sandomierz_-_27.jpg | CC BY-SA 3.0 | Jolanta Dyr
+highlights/rzeszow-3.jpg | https://commons.wikimedia.org/wiki/File:Rzesz%C3%B3w_-_Zamek_Lubomirskich,_mury_obronne.jpg | CC BY 3.0 | SuperGlob
+highlights/rzeszow-4.jpg | https://commons.wikimedia.org/wiki/File:Zamek_-_Lancut.jpg | CC BY-SA 4.0 | This photo was taken by Janusz Pruchnik. Autorem zdjęcia jes
+cities/przemysl.jpg | https://commons.wikimedia.org/wiki/File:Przemy%C5%9Bl_-.jpg | CC BY-SA 4.0 | Elekes Andor
+highlights/przemysl-1.jpg | https://commons.wikimedia.org/wiki/File:Market_Square_in_Przemy%C5%9Bl_(022).jpg | CC BY-SA 4.0 | Michał Bulsa
+highlights/przemysl-2.jpg | https://commons.wikimedia.org/wiki/File:2015_Przemy%C5%9Bl,_Widok_na_miasto_z_baszty_p%C3%B3%C5%82nocnej_zamku_(06).jpg | CC BY-SA 4.0 | Marcin Konsek
+highlights/przemysl-3.jpg | https://commons.wikimedia.org/wiki/File:John_Casimir_of_the_Palatinate-Simmern_-_Courtyard_facade_of_Friedrichsbau_-_Heidelberg_Castle_-_Heidelberg_-_Germany_2017.jpg | CC BY-SA 4.0 | José Luiz
+highlights/przemysl-4.jpg | https://commons.wikimedia.org/wiki/File:Bells_pipes_and_guns.jpg | CC BY-SA 4.0 | User: Margott
+cities/walbrzych.jpg | https://commons.wikimedia.org/wiki/File:Wa%C5%82brzych_%C5%9Ar%C3%B3dmie%C5%9Bcie_z_lotu_ptaka.jpg | CC BY-SA 4.0 | Mateusz Małkowski
+highlights/walbrzych-1.jpg | https://commons.wikimedia.org/wiki/File:Ksiaz-_zamek.jpg | CC BY-SA 3.0 pl | Jar.ciurus
+highlights/walbrzych-2.jpg | https://commons.wikimedia.org/wiki/File:PL_-_Walbrzych_-_Palm_House_in_Lubiechow_-_Kroton_040.JPG | CC BY 3.0 | Kroton
+highlights/walbrzych-4.jpg | https://commons.wikimedia.org/wiki/File:Os%C3%B3wka_2019_(11).jpg | CC BY-SA 4.0 | Marie Čcheidzeová
+cities/jelenia-gora.jpg | https://commons.wikimedia.org/wiki/File:Jelenia_G%C3%B3ra,_leti%C5%A1t%C4%9B,_16.jpg | CC BY-SA 3.0 | Honza Groh (Jagro)
+highlights/jelenia-gora-1.jpg | https://www.flickr.com/photos/27519540@N04/4215684582 | BY 2.0 | Marit & Toomas Hinnosaar
+highlights/jelenia-gora-2.jpg | https://commons.wikimedia.org/wiki/File:Cieplice_teatr_657.JPG | CC BY-SA 3.0 pl | Beemwej
+highlights/jelenia-gora-3.jpg | https://commons.wikimedia.org/wiki/File:2018_Zamek_Chojnik_02.jpg | CC BY 3.0 | Jacek Halicki
+highlights/jelenia-gora-4.jpg | https://commons.wikimedia.org/wiki/File:%C5%81omnica_Palace,_woj._Dolny_%C5%9Al%C4%85sk,_Poland_-_panoramio.jpg | CC BY 3.0 | MARELBU
+cities/karpacz.jpg | https://commons.wikimedia.org/wiki/File:2024-04-16_Karpacz,_Poland.jpg | CC BY 4.0 | Maxim75
+highlights/karpacz-1.jpg | https://commons.wikimedia.org/wiki/File:Vang_Stabkirche-20130509-RM-154253.jpg | CC BY-SA 4.0 | Ermell
+highlights/karpacz-2.jpg | https://commons.wikimedia.org/wiki/File:Chapel_of_Saint_Lawrence,_%C5%9Anie%C5%BCka_(Schneekoppe,_Sn%C4%9B%C5%BEka).jpg | CC BY-SA 4.0 | Pudelek
+highlights/karpacz-3.jpg | https://commons.wikimedia.org/wiki/File:Kopa_,_wyci%C4%85g_krzese%C5%82kowy_-_panoramio.jpg | CC BY-SA 3.0 | Tomasz Józefczak
+highlights/karpacz-4.jpg | https://commons.wikimedia.org/wiki/File:Ma%C5%82y_Staw_(jezioro_w_Karkonoszach).jpg | CC BY-SA 3.0 | Michał Mierzejewski
+cities/gniezno.jpg | https://commons.wikimedia.org/wiki/File:Catedral_de_Gniezno,_Gniezno,_Polonia,_2014-09-20,_DD_40-42_HDR.jpg | CC BY-SA 4.0 | Diego Delso
+highlights/gniezno-1.jpg | https://commons.wikimedia.org/wiki/File:Catedral_de_Gniezno,_Polonia,_2012-04-06,_DD_05.JPG | CC BY-SA 3.0 | Diego Delso
+highlights/gniezno-3.jpg | https://commons.wikimedia.org/wiki/File:Empty_Old_Town_Market_Square_in_Krak%C3%B3w_during_the_COVID-19_pandemic_in_Poland,_April_2020.jpg | CC BY-SA 4.0 | Krzysztof Zgłobicki
+highlights/gniezno-4.jpg | https://commons.wikimedia.org/wiki/File:Biskupin_21.JPG | CC BY-SA 3.0 | Einsamer Schütze
+cities/zamosc.jpg | https://commons.wikimedia.org/wiki/File:Zamo%C5%9B%C4%87_-_fotopolska.eu_(224009).jpg | CC BY-SA 3.0 | mamik
+highlights/zamosc-1.jpg | https://commons.wikimedia.org/wiki/File:Great_Market_Square_Zamo%C5%9B%C4%87,_Poland_2019-04-21_Niki4wiki.jpg | CC BY-SA 4.0 | Niki4wiki
+highlights/zamosc-2.jpg | https://commons.wikimedia.org/wiki/File:St_Catherine_Armenian_church,_Saint_Petersburg2019.1.jpg | CC BY-SA 4.0 | Yerevantsi
+highlights/zamosc-3.jpg | https://commons.wikimedia.org/wiki/File:Katedra_Zamosc_2013.JPG | CC BY-SA 3.0 | MaKa~commonswiki
+highlights/zamosc-4.jpg | https://commons.wikimedia.org/wiki/File:Walls_of_Khotyn_Fortress_05.jpg | CC BY 4.0 | Dmytro Petishkin
+cities/kazimierz-dolny.jpg | https://commons.wikimedia.org/wiki/File:Kazimierz_Dolny_2021_%3F.jpg | CC0 | Bartek z Polski
+highlights/kazimierz-dolny-2.jpg | https://commons.wikimedia.org/wiki/File:Kyle_Castle_tower_ruins_from_the_west,_Dalblair,_East_Ayrshire.jpg | CC BY-SA 4.0 | Rosser1954
+highlights/kazimierz-dolny-3.jpg | https://commons.wikimedia.org/wiki/File:Three_Crosses_Hill_in_Kazimierz_Dolny.jpg | CC BY-SA 3.0 | Przemek Pietrak
+highlights/kazimierz-dolny-4.jpg | https://commons.wikimedia.org/wiki/File:Korzeniowy_Dol_Kazimierz_Dolny.JPG | CC BY 3.0 | Janmad
+cities/sandomierz.jpg | https://commons.wikimedia.org/wiki/File:20180816_Sandomierz_-_widok_z_Bramy_Opatowskiej_-_1731_9018_DxO.jpg | CC BY-SA 4.0 | Jakub Hałun
+highlights/sandomierz-2.jpg | https://commons.wikimedia.org/wiki/File:A.739_Brama_Opatowska_Sandomierz_2.jpg | CC BY-SA 3.0 pl | Fotonews
+highlights/sandomierz-3.jpg | https://commons.wikimedia.org/wiki/File:Cellars_-_the_underground_tourist_route_in_Sandomierz_-_27.jpg | CC BY-SA 3.0 | Jolanta Dyr
+highlights/sandomierz-4.jpg | https://commons.wikimedia.org/wiki/File:Sandomierz_Katedra1.jpg | Public domain | WM4034
+cities/bialowieza.jpg | https://commons.wikimedia.org/wiki/File:European_bison_(Bison_bonasus)_female_and_calves_Bia%C5%82owieza.jpg | CC BY-SA 4.0 | Charles J. Sharp
+highlights/bialowieza-1.jpg | https://commons.wikimedia.org/wiki/File:2024-08-31_Borjomi_Strict_Nature_Reserve_37.jpg | CC BY 4.0 | Alexkom000
+highlights/bialowieza-2.jpg | https://commons.wikimedia.org/wiki/File:Bialowieski_National_Park_European_bison_Show_Reserve_2016_P04_Alces_alces.jpg | CC BY-SA 4.0 | Fallaner
+highlights/bialowieza-3.jpg | https://www.flickr.com/photos/9298216@N08/14042514052 | BY 2.0 | Ben124.
+highlights/bialowieza-4.jpg | https://commons.wikimedia.org/wiki/File:Gunflint_Trail_Scenic_Byway_-_View_from_Chik-Wauk_Museum_and_Nature_Center_-_NARA_-_7719067.jpg | Public domain | Unknown authorUnknown author or not provided
+highlights/olsztyn-1.jpg | https://commons.wikimedia.org/wiki/File:Pienie%C5%BCno_Rynek_7_zamek_kapitu%C5%82y_warmi%C5%84skiej-002.JPG | CC BY-SA 3.0 pl | Jacek Bogdan
+highlights/tarnow-1.jpg | https://commons.wikimedia.org/wiki/File:Tarnow_ratusz_kolb31149.JPG | CC BY-SA 3.0 pl | Marcin Kuna
+highlights/rzeszow-1.jpg | https://commons.wikimedia.org/wiki/File:Market_Square_in_Rzesz%C3%B3w_2014b.jpg | CC BY-SA 3.0 | Lowdown
+highlights/walbrzych-3.jpg | https://commons.wikimedia.org/wiki/File:Wa%C5%82brzych_-_Stara_Kopalnia_-_Ku%C5%BAnia_oraz_warsztaty_mechaniczne_i_biura_-_2016-09-13_15-02-39.jpg | CC BY-SA 4.0 | Photographs by Radosław Drożdżewski (User:Zwiadowca21)
+highlights/gniezno-2.jpg | https://commons.wikimedia.org/wiki/File:2026-07_Gniezno_(5).jpg | CC BY 4.0 | Marek Mróz
+highlights/kazimierz-dolny-1.jpg | https://commons.wikimedia.org/wiki/File:Kazimierz_Dolny_22.jpg | CC BY-SA 4.0 | Scotch Mist
+highlights/sandomierz-1.jpg | https://commons.wikimedia.org/wiki/File:20180816_Ratusz_w_Sandomierzu_1652_8985_DxO.jpg | CC BY-SA 4.0 | Jakub Hałun

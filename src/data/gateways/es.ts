@@ -56,10 +56,10 @@ export const GATEWAYS: Gateway[] = [
     id: 'gw-madrid-atocha',
     cityId: 'madrid',
     kind: 'rail',
-    highlightId: 'madrid-h14',
+    image: '/gateways/gw-madrid-atocha.jpg',
     name: '아토차역|Madrid Puerta de Atocha – Almudena Grandes',
     about:
-      '스페인 최대의 기차역. 바르셀로나·세비야·말라가·발렌시아행 고속열차(AVE·iryo·OUIGO)와 근교선이 출발합니다.|Spain’s largest station, with high-speed trains (AVE, iryo, OUIGO) to Barcelona, Seville, Málaga and Valencia, plus Cercanías.',
+      '스페인 최대의 기차역. 바르셀로나·세비야·말라가·발렌시아행 고속열차(AVE·iryo·OUIGO)와 근교선이 출발합니다. 1892년 철골 지붕의 옛 역사 안에 열대 정원을 꾸몄으며, 옛 역사는 리모델링 공사 중입니다.|Spain’s largest station, with high-speed trains (AVE, iryo, OUIGO) to Barcelona, Seville, Málaga and Valencia, plus Cercanías. The 1892 iron-roofed old hall is planted as a tropical garden and is being renovated.',
     options: [
       {
         mode: 'metro',

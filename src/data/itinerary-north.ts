@@ -319,7 +319,7 @@ export const itineraryNorth: Record<string, RawItinerary> = {
       ['와지엔키와 빌라누프|Łazienki & Wilanów', 3, 6],
     ],
   },
-  lodz: [2, 3, 1, 5, 4],
+  lodz: [2, 3, 1, 5, 4, 6],
   krakow: {
     days: [
       ['구시가와 바벨|Old Town & Wawel', 10, 1, 3, 11, 5, 9, 2],
@@ -333,14 +333,14 @@ export const itineraryNorth: Record<string, RawItinerary> = {
   },
   czestochowa: { days: [['', 2, 1, 3]], trips: [['올슈틴 성|Olsztyn Castle', 4]] },
   gdansk: {
-    days: [['', 11, 1, 10, 2, 9, 6, 3, 7, 4]],
+    days: [['', 11, 1, 12, 10, 2, 9, 6, 3, 7, 4]],
     trips: [
       ['베스테르플라테|Westerplatte', 8],
       ['올리바와 해변|Oliwa & the beach', 5],
     ],
   },
   malbork: [1, 2],
-  wroclaw: [1, 4, 7, 5, 6, 2, 3, 8, 9, 10],
+  wroclaw: [1, 4, 7, 5, 6, 11, 2, 3, 8, 9, 10],
   poznan: [3, 8, 1, 6, 4, 2, 7, 5],
   zakopane: {
     days: [['', 2, 6, 8, 3, 1]],
@@ -349,8 +349,24 @@ export const itineraryNorth: Record<string, RawItinerary> = {
       ['코시치엘리스카 계곡|Kościeliska Valley', 7],
     ],
   },
+  sopot: {"days": [["", 2, 3, 1, 4]]},
+  gdynia: {"days": [["", 1, 2, 4, 3]]},
+  szczecin: {"days": [["", 1, 4, 2, 3]]},
+  olsztyn: {"days": [["", 2, 1, 3, 4]]},
+  katowice: {"days": [["", 1, 3, 4, 2]]},
+  tarnow: {"days": [["", 1, 2, 3, 4]]},
+  rzeszow: {"days": [["", 1, 2, 3]], "trips": [["\uc6d0\ucd94\ud2b8 \uc131|\u0141a\u0144cut Castle", 4]]},
+  przemysl: {"days": [["", 1, 4, 2, 3]]},
+  walbrzych: {"days": [["", 1, 2, 3]], "trips": [["\uc624\uc218\ud504\uce74 \uc9c0\ud558 \ub3c4\uc2dc|Os\u00f3wka", 4]]},
+  'jelenia-gora': {"days": [["", 1, 2, 3]], "trips": [["\uad81\uc804 \uacc4\uace1|Valley of Palaces", 4]]},
+  karpacz: {"days": [["", 1, 3, 2]], "trips": [["\ub9d0\ub9ac \uc2a4\ud0c0\ud504|Ma\u0142y Staw", 4]]},
+  gniezno: {"days": [["", 1, 3, 2]], "trips": [["\ube44\uc2a4\ucfe0\ud540|Biskupin", 4]]},
+  zamosc: {"days": [["", 1, 2, 3, 4]]},
+  'kazimierz-dolny': {"days": [["", 1, 2, 3, 4]]},
+  sandomierz: {"days": [["", 1, 3, 2, 4]]},
+  bialowieza: {"days": [["", 3, 4, 2], ["", 1]]},
   torun: [4, 7, 6, 1, 3, 2, 8, 5],
-  lublin: { days: [['', 2, 1, 4, 3, 5]], trips: [['카지미에시 돌니|Kazimierz Dolny', 6]] },
+  lublin: { days: [['', 2, 7, 1, 4, 3, 5]], trips: [['카지미에시 돌니|Kazimierz Dolny', 6]] },
   reykjavik: {
     days: [
       ['시내 중심|Downtown', 1, 8, 13, 3, 2, 4, 14],

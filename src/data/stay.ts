@@ -3084,6 +3084,69 @@ export const STAY: Record<string, StayArea[]> = {
   lublin: [
     a('구시가와 크라쿠프스키에 프셰드미에시치에', 'Old Town & Krakowskie Przedmieście', 'Stare Miasto, Lublin', '걸어서 다니기|Walkable', '구시가와 성, 중심 보행자 거리가 걸어서 닿습니다.|The Old Town, the castle and the main pedestrian street are all within walking distance.'),
   ],
+  sopot: [
+    a('바닷가 쪽 중심가', 'Centre near the pier', 'Sopot Molo', '처음 가는 여행에 추천|Best for a first visit', '잔교와 해변, 몬테카시노 거리가 걸어서 가깝습니다.|Pier, beach and Monte Cassino on foot.'),
+    a('그단스크에서 다녀오기', 'Base in Gdańsk', 'Gdańsk Główne Miasto', '거점에서 다녀오기|Day trip from a base', '기차로 약 15분입니다.|About 15 min by train.'),
+  ],
+  gdynia: [
+    a('시내 중심', 'Śródmieście', 'Śródmieście Gdynia', '처음 가는 여행에 추천|Best for a first visit', '역과 부두가 걸어서 가깝습니다.|Station and pier on foot.'),
+    a('그단스크에서 다녀오기', 'Base in Gdańsk', 'Gdańsk Główne Miasto', '거점에서 다녀오기|Day trip from a base', '기차로 약 20~25분입니다.|About 20–25 min by train.'),
+  ],
+  szczecin: [
+    a('시내 중심', 'City centre', 'Centrum Szczecin', '처음 가는 여행에 추천|Best for a first visit', '성과 테라스, 필하모니가 걸어서 가깝습니다.|Castle, terrace and philharmonic on foot.'),
+    a('중앙역 주변', 'Near the main station', 'Szczecin Główny', '기차 여행|For rail travel', '강변 구시가까지 걸어서 갑니다.|The riverside old town is walkable.'),
+  ],
+  olsztyn: [
+    a('구시가', 'Old Town', 'Stare Miasto Olsztyn', '처음 가는 여행에 추천|Best for a first visit', '성과 광장이 걸어서 가깝습니다.|Castle and square on foot.'),
+    a('중앙역 주변', 'Near the main station', 'Olsztyn Główny', '기차 여행|For rail travel', '구시가까지 트램이나 걸어서 갑니다.|Tram or walk to the old town.'),
+  ],
+  katowice: [
+    a('시내 중심', 'City centre', 'Śródmieście Katowice', '처음 가는 여행에 추천|Best for a first visit', '역과 문화 지구가 걸어서 가깝습니다.|Station and culture zone on foot.'),
+    a('크라쿠프에서 당일치기', 'Day trip from Kraków', 'Kraków', '당일치기|As a day trip', '기차로 약 1시간입니다.|About an hour by train.'),
+  ],
+  tarnow: [
+    a('구시가', 'Old Town', 'Stare Miasto Tarnów', '처음 가는 여행에 추천|Best for a first visit', '광장과 대성당이 걸어서 가깝습니다.|Square and cathedral on foot.'),
+    a('크라쿠프에서 당일치기', 'Day trip from Kraków', 'Kraków', '당일치기|As a day trip', '기차로 약 50분입니다.|About 50 min by train.'),
+  ],
+  rzeszow: [
+    a('구시가', 'Old Town', 'Rynek Rzeszów', '처음 가는 여행에 추천|Best for a first visit', '광장과 식당이 걸어서 가깝습니다.|Square and restaurants on foot.'),
+    a('중앙역 주변', 'Near the main station', 'Rzeszów Główny', '기차 여행|For rail travel', '광장까지 걸어서 갑니다.|The square is walkable.'),
+  ],
+  przemysl: [
+    a('구시가', 'Old Town', 'Rynek Przemyśl', '처음 가는 여행에 추천|Best for a first visit', '광장과 성, 박물관이 걸어서 가깝습니다.|Square, castle and museum on foot.'),
+    a('제슈프에서 당일치기', 'Day trip from Rzeszów', 'Rzeszów', '당일치기|As a day trip', '기차로 약 1시간입니다.|About an hour by train.'),
+  ],
+  walbrzych: [
+    a('브로츠와프에서 당일치기', 'Day trip from Wrocław', 'Wrocław', '당일치기|As a day trip', '기차로 약 1시간입니다.|About an hour by train.'),
+    a('크시옹성 근처', 'Near Książ', 'Zamek Książ', '성에서 묵기|Stay by the castle', '성 안과 주변에 숙소가 있습니다.|Hotels in and around the castle.'),
+  ],
+  'jelenia-gora': [
+    a('구시가', 'Old Town', 'Plac Ratuszowy Jelenia Góra', '처음 가는 여행에 추천|Best for a first visit', '광장과 식당이 걸어서 가깝습니다.|Square and restaurants on foot.'),
+    a('치에플리체', 'Cieplice', 'Cieplice Śląskie-Zdrój', '온천과 휴식|Spa and rest', '온천 공원 옆이고 산이 더 가깝습니다.|By the spa park and closer to the hills.'),
+  ],
+  karpacz: [
+    a('마을 중심', 'Village centre', 'Karpacz', '마을에서 묵기|Stay in the village', '등산로와 리프트가 가깝습니다.|Close to trails and the lift.'),
+    a('옐레니아구라에서 다녀오기', 'Base in Jelenia Góra', 'Jelenia Góra', '거점에서 다녀오기|Day trip from a base', '버스로 약 25분입니다.|About 25 min by bus.'),
+  ],
+  gniezno: [
+    a('포즈난에서 당일치기', 'Day trip from Poznań', 'Poznań', '당일치기|As a day trip', '기차로 약 30분입니다.|About 30 min by train.'),
+    a('구시가', 'Old Town', 'Rynek Gniezno', '조용한 저녁|Quiet evenings', '대성당과 광장이 걸어서 가깝습니다.|Cathedral and square on foot.'),
+  ],
+  zamosc: [
+    a('구시가', 'Old Town', 'Stare Miasto Zamość', '처음 가는 여행에 추천|Best for a first visit', '광장과 성벽이 걸어서 가깝습니다.|Square and walls on foot.'),
+    a('루블린에서 당일치기', 'Day trip from Lublin', 'Lublin', '당일치기|As a day trip', '기차나 버스로 약 2시간입니다.|About 2 hours by train or bus.'),
+  ],
+  'kazimierz-dolny': [
+    a('마을에서 묵기', 'In the town', 'Kazimierz Dolny', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('루블린에서 다녀오기', 'Base in Lublin', 'Lublin', '거점에서 다녀오기|Day trip from a base', '푸와비를 거쳐 1시간 30분쯤입니다.|About 1 hr 30 via Puławy.'),
+  ],
+  sandomierz: [
+    a('구시가', 'Old Town', 'Rynek Sandomierz', '처음 가는 여행에 추천|Best for a first visit', '광장과 대성당이 걸어서 가깝습니다.|Square and cathedral on foot.'),
+    a('크라쿠프에서 다녀오기', 'Base in Kraków', 'Kraków', '거점에서 다녀오기|Day trip from a base', '버스로 약 2시간 45분입니다.|About 2 hr 45 by bus.'),
+  ],
+  bialowieza: [
+    a('마을에서 묵기', 'In the village', 'Białowieża', '마을에서 묵기|Stay in the village', '아침 일찍 숲에 들어가기 좋습니다.|Good for an early start in the forest.'),
+  ],
   torun: [
     a('구시가 (스타레 미아스토)', 'Old town (Stare Miasto)', 'Stare Miasto, Toruń', '처음이라면|First visit', '구시청과 시장 광장, 튜턴 기사단 성터를 걸어서 다닙니다.|The Old Town Hall, Market Square and the Teutonic castle ruins on foot.'),
   ],

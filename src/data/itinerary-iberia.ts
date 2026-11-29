@@ -6,7 +6,7 @@ export const itineraryIberia: Record<string, RawItinerary> = {
     days: [
       ['구시가와 왕궁|Old town & Royal Palace', 5, 30, 26, 21, 4, 11, 24, 13, 3, 6, 10, 9],
       ['그란비아와 프라도, 레티로|Gran Vía, Prado & Retiro', 28, 20, 8, 25, 27, 7, 29, 2, 1, 32, 19, 33],
-      ['레이나 소피아와 소로야|Reina Sofía & Sorolla', 14, 18, 31, 23, 12],
+      ['레이나 소피아와 소로야|Reina Sofía & Sorolla', 18, 31, 23, 12],
     ],
     trips: [['엘에스코리알|El Escorial', 15], ['알칼라 데 에나레스|Alcalá de Henares', 16], ['아랑후에스|Aranjuez', 17]],
   },
@@ -174,7 +174,7 @@ export const itineraryIberia: Record<string, RawItinerary> = {
   },
   porto: {
     days: [
-      ['볼량에서 대성당·히베이라|Bolhão, the cathedral & Ribeira', 8, 18, 28, 26, 23, 19, 27, 17, 6, 11, 12, 13, 1, 25],
+      ['볼량에서 대성당·히베이라|Bolhão, the cathedral & Ribeira', 8, 18, 28, 26, 23, 19, 27, 17, 11, 12, 13, 1, 25],
       ['다리 건너 가이아와 클레리구스|Across the bridge to Gaia, then Clérigos', 2, 20, 5, 24, 3, 4, 7, 9, 15],
       ['보아비스타에서 바다까지|Boavista to the sea', 21, 14, 22],
     ],

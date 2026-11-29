@@ -2527,6 +2527,78 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     rail: [['Lublin Główny', '루블린 중앙역']],
     bus: [['Dworzec Lublin', '루블린 버스터미널']],
   },
+  sopot: {
+    air: [['Gdańsk Lech Wałęsa (GDN)', '그단스크 공항 (GDN)', '그단스크|Gdańsk']],
+    rail: [['Sopot', '소폿역']],
+  },
+  gdynia: {
+    air: [['Gdańsk Lech Wałęsa (GDN)', '그단스크 공항 (GDN)', '그단스크|Gdańsk']],
+    rail: [['Gdynia Główna', '그디니아 중앙역']],
+    port: [['Terminal Promowy Gdynia', '그디니아 페리터미널', '스웨덴 칼스크로나행 페리|ferry to Karlskrona, Sweden']],
+  },
+  szczecin: {
+    air: [['Szczecin-Goleniów (SZZ)', '슈체친 공항 (SZZ)']],
+    rail: [['Szczecin Główny', '슈체친 중앙역']],
+    bus: [['Dworzec Autobusowy Szczecin', '슈체친 버스터미널']],
+  },
+  olsztyn: {
+    air: [['Olsztyn-Mazury (SZY)', '올슈틴-마주리 공항 (SZY)', '운항편 적음|few flights'], ['Warszawa Chopin (WAW)', '바르샤바 쇼팽 공항 (WAW)', '바르샤바|Warsaw']],
+    rail: [['Olsztyn Główny', '올슈틴 중앙역']],
+    bus: [['Dworzec Autobusowy Olsztyn', '올슈틴 버스터미널']],
+  },
+  katowice: {
+    air: [['Katowice (KTW)', '카토비체 공항 (KTW)'], ['Kraków John Paul II (KRK)', '크라쿠프 공항 (KRK)', '크라쿠프|Kraków']],
+    rail: [['Katowice', '카토비체역']],
+    bus: [['Dworzec Autobusowy Katowice Sądowa', '카토비체 버스터미널']],
+  },
+  tarnow: {
+    air: [['Kraków John Paul II (KRK)', '크라쿠프 공항 (KRK)', '크라쿠프|Kraków']],
+    rail: [['Tarnów', '타르누프역']],
+    bus: [['Dworzec Autobusowy Tarnów', '타르누프 버스터미널']],
+  },
+  rzeszow: {
+    air: [['Rzeszów-Jasionka (RZE)', '제슈프 공항 (RZE)'], ['Kraków John Paul II (KRK)', '크라쿠프 공항 (KRK)', '크라쿠프|Kraków']],
+    rail: [['Rzeszów Główny', '제슈프 중앙역']],
+    bus: [['Dworzec Autobusowy Rzeszów', '제슈프 버스터미널']],
+  },
+  przemysl: {
+    air: [['Rzeszów-Jasionka (RZE)', '제슈프 공항 (RZE)', '제슈프|Rzeszów']],
+    rail: [['Przemyśl Główny', '프셰미실 중앙역', '우크라이나행 열차|trains to Ukraine']],
+  },
+  walbrzych: {
+    air: [['Wrocław Copernicus (WRO)', '브로츠와프 공항 (WRO)', '브로츠와프|Wrocław']],
+    rail: [['Wałbrzych Miasto', '바우브지흐 미아스토역'], ['Wałbrzych Szczawienko', '바우브지흐 슈차비엔코역', '크시옹성에 가까움|nearest Książ']],
+  },
+  'jelenia-gora': {
+    air: [['Wrocław Copernicus (WRO)', '브로츠와프 공항 (WRO)', '브로츠와프|Wrocław']],
+    rail: [['Jelenia Góra', '옐레니아구라역']],
+    bus: [['Dworzec Autobusowy Jelenia Góra', '옐레니아구라 버스터미널']],
+  },
+  karpacz: {
+    air: [['Wrocław Copernicus (WRO)', '브로츠와프 공항 (WRO)', '브로츠와프|Wrocław']],
+    bus: [['Karpacz', '카르파치 버스 정류장', '옐레니아구라행|buses to Jelenia Góra']],
+  },
+  gniezno: {
+    air: [['Poznań–Ławica (POZ)', '포즈난 공항 (POZ)', '포즈난|Poznań']],
+    rail: [['Gniezno', '그니에즈노역']],
+  },
+  zamosc: {
+    air: [['Lublin (LUZ)', '루블린 공항 (LUZ)', '루블린|Lublin']],
+    rail: [['Zamość', '자모시치역']],
+    bus: [['Dworzec Autobusowy Zamość', '자모시치 버스터미널']],
+  },
+  'kazimierz-dolny': {
+    air: [['Lublin (LUZ)', '루블린 공항 (LUZ)', '루블린|Lublin']],
+    bus: [['Kazimierz Dolny', '카지미에시돌니 버스 정류장', '푸와비·루블린행|buses to Puławy and Lublin']],
+  },
+  sandomierz: {
+    air: [['Kraków John Paul II (KRK)', '크라쿠프 공항 (KRK)', '크라쿠프|Kraków'], ['Rzeszów-Jasionka (RZE)', '제슈프 공항 (RZE)', '제슈프|Rzeszów']],
+    bus: [['Dworzec Autobusowy Sandomierz', '산도미에시 버스터미널']],
+  },
+  bialowieza: {
+    air: [['Warszawa Chopin (WAW)', '바르샤바 쇼팽 공항 (WAW)', '바르샤바|Warsaw']],
+    bus: [['Białowieża', '비아워비에자 버스 정류장', '하이누프카행|buses to Hajnówka']],
+  },
   torun: {
     air: [['Bydgoszcz (BZG)', '비드고슈치 공항 (BZG)', '비드고슈치|Bydgoszcz']],
     rail: [

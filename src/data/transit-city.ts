@@ -3425,6 +3425,175 @@ export const cityTransitById: Record<string, CityTransit> = {
       ta('uber'),
     ],
   },
+  sopot: {
+    modes: ['walk', 'train', 'bus', 'rideshare', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 그단스크·그디니아는 SKM 근교 열차로 오갑니다.',
+      en: 'Walk the town; take the SKM suburban train to Gdańsk and Gdynia.',
+    },
+    apps: [
+      ta('jakdojade', { ko: '시내 교통 표·길찾기', en: 'City transport tickets and routes' }),
+      ta('pkp'),
+      ta('bolt', { ko: '우버보다 빠른 편', en: 'Often faster than Uber' }),
+      ta('uber'),
+    ],
+  },
+  gdynia: {
+    modes: ['bus', 'train', 'walk', 'rideshare', 'taxi'],
+    howTo: {
+      ko: '시내는 버스와 트롤리버스, 걸어서 다니고, 그단스크·소폿은 SKM 근교 열차로 갑니다.',
+      en: 'Buses, trolleybuses and walking in town; the SKM suburban train to Gdańsk and Sopot.',
+    },
+    apps: [
+      ta('jakdojade', { ko: '시내 교통 표·길찾기', en: 'City transport tickets and routes' }),
+      ta('pkp'),
+      ta('bolt', { ko: '우버보다 빠른 편', en: 'Often faster than Uber' }),
+      ta('uber'),
+    ],
+  },
+  szczecin: {
+    modes: ['tram', 'bus', 'train', 'rideshare', 'taxi', 'walk'],
+    howTo: {
+      ko: '트램과 버스가 중심이고, 구시가는 걸어서 다닙니다.',
+      en: 'Trams and buses; the old town on foot.',
+    },
+    apps: [
+      ta('jakdojade', { ko: '시내 교통 표·길찾기', en: 'City transport tickets and routes' }),
+      ta('pkp'),
+      ta('bolt', { ko: '우버보다 빠른 편', en: 'Often faster than Uber' }),
+      ta('uber'),
+    ],
+  },
+  olsztyn: {
+    modes: ['tram', 'bus', 'walk', 'taxi'],
+    howTo: {
+      ko: '트램과 버스가 있고, 구시가는 걸어서 다닙니다.',
+      en: 'Trams and buses; the old town on foot.',
+    },
+    apps: [
+      ta('pkp'),
+    ],
+  },
+  katowice: {
+    modes: ['tram', 'bus', 'train', 'rideshare', 'taxi', 'walk'],
+    howTo: {
+      ko: '트램과 버스가 중심이고, 니키쇼비에츠는 시내에서 버스로 갑니다.',
+      en: 'Trams and buses; Nikiszowiec is a bus ride from the centre.',
+    },
+    apps: [
+      ta('jakdojade', { ko: '시내 교통 표·길찾기', en: 'City transport tickets and routes' }),
+      ta('pkp'),
+      ta('bolt', { ko: '우버보다 빠른 편', en: 'Often faster than Uber' }),
+      ta('uber'),
+    ],
+  },
+  tarnow: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '역에서 구시가까지 걸어서 다닙니다.',
+      en: 'Walk from the station to the old town.',
+    },
+    apps: [
+      ta('pkp'),
+    ],
+  },
+  rzeszow: {
+    modes: ['bus', 'walk', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 원추트는 기차나 버스로 갑니다.',
+      en: 'Walk the centre; Łańcut by train or bus.',
+    },
+    apps: [
+      ta('pkp'),
+    ],
+  },
+  przemysl: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다. 언덕길이 많습니다.',
+      en: 'Walk the old town; expect hills.',
+    },
+    apps: [
+      ta('pkp'),
+    ],
+  },
+  walbrzych: {
+    modes: ['bus', 'train', 'taxi', 'walk'],
+    howTo: {
+      ko: '크시옹성은 시내버스나 택시로 가고, 오수프카는 차가 편합니다.',
+      en: 'City bus or taxi to Książ; a car helps for Osówka.',
+    },
+    apps: [
+      ta('pkp'),
+    ],
+  },
+  'jelenia-gora': {
+    modes: ['bus', 'walk', 'taxi'],
+    howTo: {
+      ko: '시내버스로 치에플리체와 호이니크 아래까지 갑니다.',
+      en: 'City buses run to Cieplice and the foot of Chojnik.',
+    },
+    apps: [
+      ta('pkp'),
+    ],
+  },
+  karpacz: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '마을과 등산로는 걸어서 다닙니다.',
+      en: 'Walk the village and trails.',
+    },
+    apps: [
+    ],
+  },
+  gniezno: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '역에서 대성당까지 걸어서 다닙니다.',
+      en: 'Walk from the station to the cathedral.',
+    },
+    apps: [
+      ta('pkp'),
+    ],
+  },
+  zamosc: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다.',
+      en: 'Walk the old town.',
+    },
+    apps: [
+      ta('pkp'),
+    ],
+  },
+  'kazimierz-dolny': {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the village.',
+    },
+    apps: [
+    ],
+  },
+  sandomierz: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다.',
+      en: 'Walk the old town.',
+    },
+    apps: [
+      ta('pkp'),
+    ],
+  },
+  bialowieza: {
+    modes: ['walk', 'bike', 'bus'],
+    howTo: {
+      ko: '마을과 숲길은 걸어서나 자전거로 다닙니다.',
+      en: 'Walk or cycle the village and forest paths.',
+    },
+    apps: [
+    ],
+  },
   torun: {
     modes: ['bus', 'train', 'taxi', 'rideshare', 'walk'],
     howTo: {
