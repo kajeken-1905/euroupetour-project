@@ -458,6 +458,79 @@ export const hubsEast: Record<string, RawCityHubs> = {
       ['Trajektna luka Dominče', '도민체 페리항', '오레비치행 카페리|car ferry to Orebić'],
     ],
   },
+  samobor: {
+    air: [ZAG('버스로 약 1시간|About 1 hr by bus')],
+    bus: [['Autobusni kolodvor Samobor', '사모보르 버스터미널', '자그레브 츠르노메레츠행|buses to Zagreb Črnomerec']],
+  },
+  krapina: {
+    air: [ZAG('기차로 약 1시간 30분|About 1 hr 30 by train')],
+    rail: [['Krapina', '크라피나역', '열차 적음 · 자보크 환승|few trains · change at Zabok']],
+  },
+  karlovac: {
+    air: [ZAG('기차로 약 1시간 30분|About 1 hr 30 by train')],
+    rail: [['Karlovac', '카를로바츠역']],
+    bus: [['Autobusni kolodvor Karlovac', '카를로바츠 버스터미널', '플리트비체행|buses to Plitvice']],
+  },
+  varazdin: {
+    air: [ZAG('버스로 약 1시간 30분|About 1 hr 30 by bus')],
+    rail: [['Varaždin', '바라주딘역']],
+    bus: [['Autobusni kolodvor Varaždin', '바라주딘 버스터미널']],
+  },
+  rijeka: {
+    air: [['Rijeka (RJK)', '리예카 공항 (RJK)', '크르크섬|on Krk'], ZAG('버스로 약 2시간 30분|About 2 hr 30 by bus')],
+    rail: [['Rijeka', '리예카역', '열차 적음|few trains']],
+    bus: [['Autobusni kolodvor Rijeka', '리예카 버스터미널']],
+    port: [['Luka Rijeka', '리예카 항구', '라브·크레스 쾌속선|catamarans to Rab and Cres']],
+  },
+  opatija: {
+    air: [['Rijeka (RJK)', '리예카 공항 (RJK)', '크르크섬|on Krk'], ZAG('버스로 약 2시간 30분|About 2 hr 30 by bus')],
+    bus: [['Opatija, Autobusni kolodvor', '오파티야 버스 정류장', '리예카행 32번|line 32 to Rijeka']],
+  },
+  krk: {
+    air: [['Rijeka (RJK)', '리예카 공항 (RJK)', '섬 북쪽|north of the island']],
+    bus: [['Autobusni kolodvor Krk', '크르크 버스터미널', '리예카·자그레브행|buses to Rijeka and Zagreb']],
+  },
+  rab: {
+    air: [['Rijeka (RJK)', '리예카 공항 (RJK)', '크르크섬|on Krk']],
+    bus: [['Autobusni kolodvor Rab', '라브 버스터미널']],
+    port: [['Luka Rab', '라브 항구', '리예카행 쾌속선|catamaran to Rijeka']],
+  },
+  omis: {
+    air: [SPU('버스로 약 1시간|About 1 hr by bus')],
+    bus: [['Autobusni kolodvor Omiš', '오미시 버스 정류장', '스플리트·마카르스카행|buses to Split and Makarska']],
+  },
+  makarska: {
+    air: [SPU('버스로 약 1시간 30분|About 1 hr 30 by bus')],
+    bus: [['Autobusni kolodvor Makarska', '마카르스카 버스터미널']],
+    port: [['Luka Makarska', '마카르스카 항구', '브라치 수마르틴행 카페리|car ferry to Sumartin, Brač']],
+  },
+  bol: {
+    air: [['Brač (BWK)', '브라치 공항 (BWK)', '여름 운항편 위주|mostly summer flights'], SPU('쾌속선으로 약 1시간|About 1 hr by catamaran')],
+    port: [['Luka Bol', '볼 항구', '스플리트행 쾌속선|catamaran to Split']],
+  },
+  vis: {
+    air: [SPU('배로 약 1시간 10분~2시간 20분|About 1 hr 10–2 hr 20 by boat')],
+    port: [['Luka Vis', '비스 항구', '스플리트행 카페리·쾌속선|car ferry and catamaran to Split']],
+  },
+  osijek: {
+    air: [['Osijek (OSI)', '오시예크 공항 (OSI)', '운항편 적음|few flights'], ZAG('버스로 약 4시간|About 4 hrs by bus')],
+    rail: [['Osijek', '오시예크역']],
+    bus: [['Autobusni kolodvor Osijek', '오시예크 버스터미널']],
+  },
+  vukovar: {
+    air: [['Osijek (OSI)', '오시예크 공항 (OSI)', '오시예크|Osijek'], ZAG('버스로 약 4시간 30분|About 4 hr 30 by bus')],
+    rail: [['Vukovar', '부코바르역', '열차 적음|few trains']],
+    bus: [['Autobusni kolodvor Vukovar', '부코바르 버스터미널']],
+  },
+  cavtat: {
+    air: [DBV('차로 약 10분|About 10 min by car')],
+    bus: [['Cavtat, autobusni kolodvor', '차브타트 버스 정류장', '두브로브니크행 10번|line 10 to Dubrovnik']],
+    port: [['Luka Cavtat', '차브타트 항구', '두브로브니크 구시가행 여름 배|summer boats to Dubrovnik old town']],
+  },
+  mljet: {
+    air: [DBV('배로 약 1시간 30분|About 1 hr 30 by catamaran')],
+    port: [['Luka Pomena', '포메나 항구', '두브로브니크·코르출라행 쾌속선 · 계절 운항|catamarans to Dubrovnik and Korčula · seasonal']],
+  },
   plitvice: {
     air: [ZAG(), ['Zadar (ZAD)', '자다르 공항 (ZAD)', '자다르|Zadar']],
   },

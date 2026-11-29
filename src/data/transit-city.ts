@@ -9836,6 +9836,161 @@ export const cityTransitById: Record<string, CityTransit> = {
     ],
   },
   // —— si ——
+  samobor: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '구시가와 옛 성은 걸어서 다닙니다.',
+      en: 'Walk the old town and up to the castle.',
+    },
+    apps: [
+    ],
+  },
+  krapina: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 성과 쿰로베츠는 차로 가는 편이 쉽습니다.',
+      en: 'Walk the town; the castle and Kumrovec are easiest by car.',
+    },
+    apps: [
+    ],
+  },
+  karlovac: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '구시가와 강변은 걸어서, 성과 수족관도 걸어서 갈 수 있습니다.',
+      en: 'The old town, river, castle and aquarium are all walkable.',
+    },
+    apps: [
+      ta('flixbus'),
+    ],
+  },
+  varazdin: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '구시가는 걸어서 다니고, 트라코슈찬은 차나 버스로 갑니다.',
+      en: 'Walk the old town; Trakošćan by car or bus.',
+    },
+    apps: [
+      ta('flixbus'),
+    ],
+  },
+  rijeka: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 트르사트는 시내버스나 계단으로 오릅니다.',
+      en: 'Walk the centre; take the city bus or the steps up to Trsat.',
+    },
+    apps: [
+      ta('flixbus'),
+      ta('uber'),
+    ],
+  },
+  opatija: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '룽고마레를 따라 걸어 다닙니다.',
+      en: 'Walk along the Lungomare.',
+    },
+    apps: [
+      ta('flixbus'),
+    ],
+  },
+  krk: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서, 섬 안 마을들은 버스나 차로 다닙니다.',
+      en: 'Walk the town; buses or a car for the rest of the island.',
+    },
+    apps: [
+      ta('flixbus'),
+    ],
+  },
+  rab: {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '구시가는 걸어서, 로파르는 버스로 갑니다.',
+      en: 'Walk the old town; bus to Lopar.',
+    },
+    apps: [
+    ],
+  },
+  omis: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '마을과 요새는 걸어서 다닙니다.',
+      en: 'Walk the town and up to the fortresses.',
+    },
+    apps: [
+      ta('flixbus'),
+    ],
+  },
+  makarska: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '해변과 시내는 걸어서, 비오코보는 차나 투어로 갑니다.',
+      en: 'Walk the town and beaches; Biokovo by car or tour.',
+    },
+    apps: [
+      ta('flixbus'),
+    ],
+  },
+  bol: {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '마을과 해변은 걸어서 다닙니다.',
+      en: 'Walk the town and to the beach.',
+    },
+    apps: [
+    ],
+  },
+  vis: {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '항구 마을은 걸어서, 코미자는 버스로, 동굴은 배 투어로 갑니다.',
+      en: 'Walk the harbour; bus to Komiža; boat tours to the caves.',
+    },
+    apps: [
+    ],
+  },
+  osijek: {
+    modes: ['walk', 'tram', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내와 트브르자는 걸어서, 또는 트램으로 다닙니다.',
+      en: 'Walk or take the tram between the centre and Tvrđa.',
+    },
+    apps: [
+      ta('flixbus'),
+    ],
+  },
+  vukovar: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 부치에돌은 차나 택시로 갑니다.',
+      en: 'Walk the town; car or taxi to Vučedol.',
+    },
+    apps: [
+      ta('flixbus'),
+    ],
+  },
+  cavtat: {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the town.',
+    },
+    apps: [
+      ta('libertas-app'),
+    ],
+  },
+  mljet: {
+    modes: ['walk', 'bus', 'bike', 'ferry'],
+    howTo: {
+      ko: '공원은 걷거나 자전거를 빌려 다닙니다.',
+      en: 'Walk or rent a bike in the park.',
+    },
+    apps: [
+    ],
+  },
   ljubljana: {
     modes: ['bus', 'taxi', 'rideshare', 'walk'],
     howTo: {

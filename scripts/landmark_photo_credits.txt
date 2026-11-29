@@ -7000,3 +7000,84 @@ highlights/andermatt-3.jpg | https://www.flickr.com/photos/70981241@N00/10744549
 highlights/andermatt-4.jpg | https://www.flickr.com/photos/70981241@N00/54266767322 | BY 2.0 | Welcome to Switzerland backstage!
 highlights/brienz-2.jpg | https://commons.wikimedia.org/wiki/File:Freilichtmuseum_Ballenberg_06.jpg | CC BY-SA 4.0 | Foto-Max 1234
 highlights/vevey-3.jpg | https://commons.wikimedia.org/wiki/File:20020806_vevey_marche_01.jpg | CC BY 3.0 | Jean Housen
+highlights/zagreb-17.jpg | https://commons.wikimedia.org/wiki/File:Croatian_National_Theatre_in_Zagreb,_April_18,_2022.jpg | CC BY-SA 4.0 | Koreanovsky
+highlights/zadar-12.jpg | https://commons.wikimedia.org/wiki/File:Zadar_Archaeological_Museum_92.jpg | CC BY 2.0 | TimeTravelRome
+highlights/pula-8.jpg | https://commons.wikimedia.org/wiki/File:Pula_Zerostrasse.jpg | CC BY-SA 4.0 | Psittacuso
+cities/samobor.jpg | https://commons.wikimedia.org/wiki/File:Samobor_kremsnita.jpg | CC BY-SA 4.0 | Hibasi
+highlights/samobor-1.jpg | https://www.flickr.com/photos/64079936@N08/36732918171 | BY-SA 2.0 | Miroslav Vajdić
+highlights/samobor-2.jpg | https://commons.wikimedia.org/wiki/File:Samobor_castle_VP_02.jpg | CC BY-SA 4.0 | Vid Pogacnik
+highlights/samobor-3.jpg | https://www.flickr.com/photos/64079936@N08/16810802890 | BY-SA 2.0 | Miroslav Vajdić
+highlights/samobor-4.jpg | https://commons.wikimedia.org/wiki/File:St._Anastasia_Church_(Samobor)_01.jpg | CC0 | Janezdrilc
+cities/krapina.jpg | https://commons.wikimedia.org/wiki/File:Krapina_-_Hu%C5%A1njakovo_01.jpg | Public domain | Divna Jaksic
+highlights/krapina-1.jpg | https://commons.wikimedia.org/wiki/File:Krapina_Neanderthal_Museum_Photo_4.jpg | CC BY-SA 3.0 | Zeljko.filipin
+highlights/krapina-2.jpg | https://commons.wikimedia.org/wiki/File:Krapina,_%C3%A9glise_de_Tr%C5%A1ki_Vrh,_14_mai_2023.jpg | CC BY-SA 4.0 | Noel.guillet
+highlights/krapina-3.jpg | https://commons.wikimedia.org/wiki/File:Veliki_Tabor_2012_2.JPG | CC BY-SA 3.0 | Ex13
+highlights/krapina-4.jpg | https://commons.wikimedia.org/wiki/File:Kumrovec_-_Staro_selo_25.JPG | CC0 | Janezdrilc
+cities/karlovac.jpg | https://commons.wikimedia.org/wiki/File:Karlovac_(15).jpg | CC BY-SA 4.0 | Marko Jukić -Majkl
+highlights/karlovac-1.jpg | https://commons.wikimedia.org/wiki/File:Karlova%C4%8Dka_zvijezda-_Izvor-_Digitalni_Tisak.jpg | CC BY-SA 4.0 | Bukovacka
+highlights/karlovac-3.jpg | https://commons.wikimedia.org/wiki/File:Dubovac_Castle_in_Karlovac11,_Croatia.jpg | CC BY-SA 3.0 | Bearcro
+cities/varazdin.jpg | https://commons.wikimedia.org/wiki/File:Castle_of_Varazdin_(17).jpg | CC BY-SA 4.0 | Krzysztof Golik
+highlights/varazdin-1.jpg | https://commons.wikimedia.org/wiki/File:Castle_of_Varazdin_(17).jpg | CC BY-SA 4.0 | Krzysztof Golik
+highlights/varazdin-3.jpg | https://commons.wikimedia.org/wiki/File:Spomen-kosturnica_NOB,_Vara%C5%BEdin-04.jpg | CC0 | Plamen
+highlights/varazdin-4.jpg | https://commons.wikimedia.org/wiki/File:Trako%C5%A1%C4%87an_2007.JPG | CC BY-SA 3.0 | The original uploader was Maxman at Croatian Wikipedia.
+cities/rijeka.jpg | https://commons.wikimedia.org/wiki/File:Rijeka,_Croatia_September_2026_-_06.jpg | CC BY 4.0 | Sharon Hahn Darlin
+highlights/rijeka-1.jpg | https://commons.wikimedia.org/wiki/File:Trsatski_kastel.jpg | CC BY-SA 4.0 | nepoznat
+highlights/rijeka-3.jpg | https://commons.wikimedia.org/wiki/File:Rijeka_Korzo_in_July_2023.jpg | CC BY-SA 4.0 | Koreanovsky
+cities/opatija.jpg | https://commons.wikimedia.org/wiki/File:Croatia_Opatija_BW_2014-10-10_10-34-39.jpg | CC BY-SA 3.0 | Berthold Werner
+highlights/opatija-1.jpg | https://commons.wikimedia.org/wiki/File:Lungomare_Monumentale_alba_e_colori.jpg | CC BY-SA 4.0 | Vincenzo De Santis
+highlights/opatija-2.jpg | https://commons.wikimedia.org/wiki/File:Vila_Angiolina_s_perivojem_Z-6727.jpg | CC BY-SA 4.0 | Sopina Ana
+highlights/opatija-3.jpg | https://commons.wikimedia.org/wiki/File:Croatia_Opatija_Maiden_with_the_Seagull_BW_2014-10-10_10-35-13.jpg | CC BY-SA 3.0 | Berthold Werner
+highlights/opatija-4.jpg | https://commons.wikimedia.org/wiki/File:Volosko_-_Panorama.jpg | CC BY 2.0 | Bernd Thaller from Graz, Austria
+cities/krk.jpg | https://commons.wikimedia.org/wiki/File:Krk_krk.jpg | CC BY-SA 3.0 de | Arne Müseler
+highlights/krk-1.jpg | https://commons.wikimedia.org/wiki/File:Frankopan_ka%C5%A1tel,_Krk,_Croatia_(2025-09-26).jpg | CC BY-SA 4.0 | Olgierd Rudak
+highlights/krk-2.jpg | https://www.flickr.com/photos/94636189@N00/1333765590 | BY-SA 2.0 | zhaffsky
+highlights/krk-3.jpg | https://commons.wikimedia.org/wiki/File:Vrbnik_krk_croatia.jpg | CC BY-SA 3.0 de | Arne Müseler
+highlights/krk-4.jpg | https://commons.wikimedia.org/wiki/File:Ba%C5%A1ka-Tablettbeleuchtung.jpg | CC BY-SA 4.0 | Sibinia
+cities/rab.jpg | https://www.flickr.com/photos/90678392@N00/7466284264 | BY 2.0 | comicpie
+highlights/rab-1.jpg | https://commons.wikimedia.org/wiki/File:20140505_Rab_old_town_4_towers.jpg | CC BY-SA 3.0 | Isiwal
+highlights/rab-4.jpg | https://commons.wikimedia.org/wiki/File:Paradise_beach_Lopar_-_panorama_-_panoramio.jpg | CC BY-SA 3.0 | Zoran Kurelić Rabko
+cities/omis.jpg | https://commons.wikimedia.org/wiki/File:View_from_the_top_of_the_mountain_in_Omi%C5%A1,_Croatia,_May_2019.jpg | CC BY 2.0 | Sergei Gussev
+highlights/omis-1.jpg | https://commons.wikimedia.org/wiki/File:Fortress_Mirabella,_Omis_(HR)_-_panoramio.jpg | CC BY 3.0 | Michael Newman
+highlights/omis-2.jpg | https://commons.wikimedia.org/wiki/File:Omis_fortice_Starigrad.jpg | CC BY-SA 4.0 | Larisa Uhryn
+highlights/omis-4.jpg | https://commons.wikimedia.org/wiki/File:Omis_Old_town_-_panoramio.jpg | CC BY-SA 3.0 | Sztudva Gyöngyi
+cities/makarska.jpg | https://commons.wikimedia.org/wiki/File:Makarska,_Croatia_-_panoramio.jpg | CC BY 3.0 | d.graso
+highlights/makarska-1.jpg | https://commons.wikimedia.org/wiki/File:8._SKYWALK_(BIOKOVO).jpg | CC BY-SA 4.0 | Marko Jukić -Majkl
+highlights/makarska-4.jpg | https://commons.wikimedia.org/wiki/File:Brela_-_pla%C5%BEa_Punta_rata_(istok).jpg | CC BY-SA 4.0 | Silverije
+cities/bol.jpg | https://commons.wikimedia.org/wiki/File:Famous_beach_on_Brac_island_near_the_town_of_Bol_(20125195098).jpg | CC BY-SA 2.0 | Jeroen Komen from Utrecht, Netherlands
+highlights/bol-1.jpg | https://commons.wikimedia.org/wiki/File:Zlatni_rat_beach_seen_from_Vidova_gora_mountain.jpg | CC BY-SA 4.0 | Marin0110
+highlights/bol-2.jpg | https://commons.wikimedia.org/wiki/File:Dominican_monastery_in_Bol_02.jpg | CC BY-SA 4.0 | Marin0110
+highlights/bol-3.jpg | https://commons.wikimedia.org/wiki/File:Luftbild_vom_Strand_Zlatni_rat_mit_Blick_auf_den_Berg_Vidova_Gora_in_Bol,_Kroatien_(48608808291).jpg | CC BY 2.0 | dronepicr
+highlights/bol-4.jpg | https://commons.wikimedia.org/wiki/File:Blaca_hermitage_20220217_02.jpg | CC BY-SA 4.0 | Argo Navis
+cities/vis.jpg | https://commons.wikimedia.org/wiki/File:Vis_Island_-_Croatia.jpg | CC BY-SA 4.0 | MrPanyGoff
+highlights/vis-1.jpg | https://commons.wikimedia.org/wiki/File:Bi%C5%A1evo_-_Blue_Cave_-_2021-07-30_11-56-09_2642.jpg | CC BY 4.0 | Pierre-Selim Huard
+highlights/vis-2.jpg | https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Adriatic_Sea_at_Stiniva_Bay_on_Vis_island_in_Croatia_(48608804397).jpg | CC BY 2.0 | dronepicr
+highlights/vis-3.jpg | https://commons.wikimedia.org/wiki/File:J32_472_Komi%C5%BEa.jpg | CC BY-SA 4.0 | Falk2
+highlights/vis-4.jpg | https://commons.wikimedia.org/wiki/File:Vis_Harbour,_Croatia.JPG | CC BY-SA 4.0 | Minestrone
+cities/osijek.jpg | https://commons.wikimedia.org/wiki/File:Osijek-Tvrdja_DSC_0144_999.jpg | CC BY-SA 4.0 | Predrag Ivankovic Pjer
+highlights/osijek-1.jpg | https://commons.wikimedia.org/wiki/File:Tvr%C4%91a,_Osijek_02.jpg | CC BY-SA 4.0 | Pudelek
+highlights/osijek-2.jpg | http://www.flickr.com/photos/23165290@N00/48106356271 | BY-SA 2.0 | Tim Evanson
+highlights/osijek-3.jpg | https://commons.wikimedia.org/wiki/File:Villach_Innenstadt_Draupromenade_Kassinsteig_2_Hotel_Mosser_15072020_9376.jpg | CC BY-SA 4.0 | Johann Jaritz
+highlights/osijek-4.jpg | https://commons.wikimedia.org/wiki/File:Kopa%C4%8Dki_rit_wooden_trail.JPG | CC BY-SA 4.0 | Misalalic
+cities/vukovar.jpg | https://commons.wikimedia.org/wiki/File:Kri%C5%BE_na_u%C5%A1%C4%87u_Vuke_u_Dunav_u_Vukovaru.jpg | CC BY-SA 4.0 | Koreanovsky
+highlights/vukovar-1.jpg | https://commons.wikimedia.org/wiki/File:Vukovar_water_tower_by_Hrvoje_Blajic.jpg | CC BY-SA 3.0 | Hrvoje Blajić, gave permission to Ante Perkovic
+highlights/vukovar-2.jpg | https://commons.wikimedia.org/wiki/File:Vucedol_Culture_Museum.jpg | CC BY-SA 4.0 | Darkobilandzic
+highlights/vukovar-3.jpg | https://commons.wikimedia.org/wiki/File:Vukovar_Dvorac_Eltz_SK.jpg | CC BY-SA 4.0 | Stjepko Krehula
+cities/cavtat.jpg | https://commons.wikimedia.org/wiki/File:Cavtat,_Croacia,_2014-04-19,_DD_05.JPG | CC BY-SA 3.0 | Diego Delso
+highlights/cavtat-1.jpg | https://commons.wikimedia.org/wiki/File:Cavtat_Mausoleum-Ra%C4%8Di%C4%87-Family_20250606_104452.jpg | CC BY-SA 4.0 | Rigorius
+highlights/cavtat-2.jpg | https://commons.wikimedia.org/wiki/File:A_Secluded_Cove_Of_Rocky_limestone_coast_along_The_%C5%A0etali%C5%A1te_Rat_(Rat_Peninsula_Promenade),_in_Cavtat,_Croatia,_heavily_shaded_by_overhanging_Aleppo_pine_trees._(2016).jpg | CC0 | Vintage Fan 5678
+highlights/cavtat-3.jpg | https://commons.wikimedia.org/wiki/File:VLAHO_BUKOVAC_HOME_IN_CAVTAT,_CROATIA.jpg | CC BY-SA 3.0 | JERRYE AND ROY KLOTZ MD
+highlights/cavtat-4.jpg | https://commons.wikimedia.org/wiki/File:Sokola%C4%8Dka_kula.jpg | CC BY-SA 3.0 | Julian Nyča
+cities/mljet.jpg | https://www.flickr.com/photos/35756775@N00/4789317813 | BY 2.0 | Josemico
+highlights/mljet-1.jpg | https://commons.wikimedia.org/wiki/File:Salt_water_lakes_in_the_Mljet_National_Park_in_Croatia_(48608485833).jpg | CC BY 2.0 | dronepicr
+highlights/mljet-2.jpg | https://commons.wikimedia.org/wiki/File:Monastery_of_Saint_Mary_(Mljet)_(aerial_view).jpg | CC BY 2.0 | Sail Croatia
+highlights/mljet-4.jpg | https://commons.wikimedia.org/wiki/File:Odysseus_cave.jpg | CC BY-SA 3.0 | Enzyklofant
+highlights/karlovac-4.jpg | https://commons.wikimedia.org/wiki/File:Foginovo_kupali%C5%A1te.jpg | CC BY-SA 4.0 | Bukovacka
+highlights/varazdin-2.jpg | https://commons.wikimedia.org/wiki/File:Vara%C5%BEdin_Center_Croatia_2025.jpg | CC0 | Ptrnc7965
+highlights/rijeka-2.jpg | https://commons.wikimedia.org/wiki/File:Crkva_Gospe_Trsatske_s_drugim_zgradama.jpg | CC BY-SA 4.0 | Silverije
+highlights/rijeka-4.jpg | https://commons.wikimedia.org/wiki/File:Muzej_grada_Rijeke.jpg | CC BY-SA 3.0 | SpeedyGonsales
+highlights/rab-2.jpg | https://commons.wikimedia.org/wiki/File:Campanile_di_S._Maria_a_Rab.jpg | CC BY-SA 4.0 | Talos-99
+highlights/rab-3.jpg | https://commons.wikimedia.org/wiki/File:20140507_Rab_Setaliste_fra_Odorika_Badurine_1.jpg | CC BY-SA 3.0 | Isiwal
+highlights/omis-3.jpg | https://commons.wikimedia.org/wiki/File:Cetina_u_Omi%C5%A1e.JPG | CC BY-SA 3.0 | Wakowlk
+highlights/makarska-2.jpg | https://commons.wikimedia.org/wiki/File:K00_081_Makarska.jpg | CC BY-SA 4.0 | Falk2
+highlights/makarska-3.jpg | https://commons.wikimedia.org/wiki/File:Malakolo%C5%A1ki_muzej_Makarska.jpg | CC BY-SA 3.0 | Silverije
+highlights/mljet-3.jpg | https://commons.wikimedia.org/wiki/File:Pola%C4%8De_na_otoku_Mljetu_u_mjesecu_travnju_2016.JPG | CC BY-SA 4.0 | August Dominus

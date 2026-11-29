@@ -20320,5 +20320,40 @@
     46.65874,
     8.67117,
     "OSM Nominatim: Oberalppass, Andermatt, Korporation Ursern, Uri, 6490, Schwe (Wikipedia 32m)"
+  ],
+  "zagreb-h17": [
+    45.80946,
+    15.97003,
+    "OSM Nominatim: Hrvatsko narodno kazalište u Zagrebu, 15, Trg Republike Hrva (Wikipedia 3m)"
+  ],
+  "varazdin-h4": [
+    46.25795,
+    15.94521,
+    "OSM Nominatim: Trakošćan, Drugo dvorište, Trakošćan, Općina Bednja, Varaždi (Wikipedia 138m)"
+  ],
+  "krapina-h3": [
+    46.15464,
+    15.65151,
+    "OSM Nominatim: Veliki Tabor, 22005, Hum Košnički, Općina Desinić, Krapinsko (Wikipedia 81m)"
+  ],
+  "bol-h1": [
+    43.25709,
+    16.63465,
+    "OSM Nominatim: Zlatni rat, Bol, Općina Bol, Splitsko-dalmatinska županija,  (Wikipedia 156m)"
+  ],
+  "bol-h3": [
+    43.27966,
+    16.61978,
+    "OSM Nominatim: Vidova gora, Općina Bol, Splitsko-dalmatinska županija, 2142 (Wikipedia 4m)"
+  ],
+  "bol-h4": [
+    43.29309,
+    16.52958,
+    "OSM Nominatim: Pustinja Blaca, Obršje, Nerežišća, Općina Nerežišća, Splitsk (Wikipedia 12m)"
+  ],
+  "vukovar-h2": [
+    45.3362,
+    19.05887,
+    "OSM Nominatim: Muzej vučedolske kulture, 252, Vučedol, Mjesni odbor Mitnica (Wikipedia 15m)"
   ]
 }

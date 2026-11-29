@@ -74,7 +74,7 @@ export const itinerarySouth: Record<string, RawItinerary> = {
     ],
   },
   nafplio: { days: [['', 3, 4, 1, 5, 2]], trips: [['티린스와 미케네|Tiryns & Mycenae', 9, 6], ['에피다우로스|Epidaurus', 7], ['네메아|Nemea', 8]] },
-  zagreb: [4, 11, 3, 7, 10, 9, 6, 13, 1, 2, 15, 8, 14, 12, 5, 16],
+  zagreb: [17, 4, 11, 3, 7, 10, 9, 6, 13, 1, 2, 15, 8, 14, 12, 5, 16],
   dubrovnik: {
     days: [
       ['구시가|Old town', 10, 17, 9, 2, 7, 15, 16, 8, 6, 19, 12, 11],
@@ -92,7 +92,7 @@ export const itinerarySouth: Record<string, RawItinerary> = {
       ['클리스와 살로나|Klis & Salona', 13, 14],
     ],
   },
-  zadar: { days: [['', 7, 8, 5, 4, 3, 11, 6, 9, 1, 2]], trips: [['닌|Nin', 10]] },
+  zadar: { days: [['', 7, 8, 5, 4, 3, 12, 11, 6, 9, 1, 2]], trips: [['닌|Nin', 10]] },
   sibenik: {
     days: [['', 1, 2, 3, 4]],
     trips: [
@@ -110,7 +110,7 @@ export const itinerarySouth: Record<string, RawItinerary> = {
     ],
   },
   pula: {
-    days: [['', 1, 2, 3, 4, 5]],
+    days: [['', 1, 2, 3, 4, 5, 8]],
     trips: [
       ['브리유니 국립공원|Brijuni National Park', 6],
       ['카메냐크 곶|Cape Kamenjak', 7],
@@ -125,12 +125,28 @@ export const itinerarySouth: Record<string, RawItinerary> = {
     ],
   },
   korcula: {
-    days: [['', 1, 2, 3, 6]],
+    days: [['', 1, 2, 7, 3, 6]],
     trips: [
       ['룸바르다|Lumbarda', 4],
       ['바디야섬|Badija', 5],
     ],
   },
+  samobor: {"days": [["", 1, 4, 3, 2]]},
+  krapina: {"days": [["", 1, 2]], "trips": [["벨리키 타보르와 쿰로베츠|Veliki Tabor & Kumrovec", 3, 4]]},
+  karlovac: {"days": [["", 1, 4, 2, 3]]},
+  varazdin: {"days": [["", 2, 1, 3]], "trips": [["트라코슈찬 성|Trakošćan Castle", 4]]},
+  rijeka: {"days": [["", 3, 4, 2, 1]]},
+  opatija: {"days": [["", 2, 3, 1, 4]]},
+  krk: {"days": [["", 1, 2]], "trips": [["브르브니크|Vrbnik", 3], ["바슈카|Baška", 4]]},
+  rab: {"days": [["", 1, 2, 3]], "trips": [["로파르|Lopar", 4]]},
+  omis: {"days": [["", 4, 1, 3]], "trips": [["포르티차 요새|Fortica", 2]]},
+  makarska: {"days": [["", 2, 3]], "trips": [["비오코보 스카이워크|Biokovo Skywalk", 1], ["브렐라|Brela", 4]]},
+  bol: {"days": [["", 2, 1]], "trips": [["비도바 고라|Vidova Gora", 3], ["블라차 은수처|Blaca Hermitage", 4]]},
+  vis: {"days": [["", 4]], "trips": [["푸른 동굴과 스티니바|Blue Cave & Stiniva", 1, 2], ["코미자|Komiža", 3]]},
+  osijek: {"days": [["", 2, 3, 1]], "trips": [["코파치키 리트|Kopački Rit", 4]]},
+  vukovar: {"days": [["", 3, 4, 1], ["", 2]]},
+  cavtat: {"days": [["", 2, 1, 3]], "trips": [["소콜 성|Sokol Fortress", 4]]},
+  mljet: {"days": [["", 1, 2, 3]], "trips": [["오디세우스 동굴|Odysseus Cave", 4]]},
   trogir: [5, 4, 1, 7, 6, 3, 2],
   plitvice: { days: [['', 7, 1, 5, 6, 3, 2]], trips: [['라스토케|Rastoke', 4]] },
   istanbul: {

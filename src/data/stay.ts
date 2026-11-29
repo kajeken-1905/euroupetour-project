@@ -3099,6 +3099,70 @@ export const STAY: Record<string, StayArea[]> = {
     a('구시가에서 묵기', 'In the old town', 'Korčula', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
     a('두브로브니크에서 다녀오기', 'Base in Dubrovnik', 'Dubrovnik old town', '거점에서 다녀오기|Day trip from a base', '쾌속선으로 약 2시간이며 봄~가을에 다닙니다.|About 2 hours by catamaran, running spring to autumn.'),
   ],
+  samobor: [
+    a('자그레브에서 당일치기', 'Day trip from Zagreb', 'Zagreb', '당일치기|As a day trip', '버스로 약 30분입니다.|About 30 min by bus.'),
+    a('구시가', 'Old town', 'Samobor', '조용한 저녁|Quiet evenings', '광장과 성 오르는 길이 걸어서 가깝습니다.|Square and castle path on foot.'),
+  ],
+  krapina: [
+    a('자그레브에서 당일치기', 'Day trip from Zagreb', 'Zagreb', '당일치기|As a day trip', '기차로 약 1시간 15분이며 자보크에서 갈아탑니다.|About 1 hr 15 by train, changing at Zabok.'),
+    a('크라피나 시내', 'Krapina centre', 'Krapina', '조용한 저녁|Quiet evenings', '박물관까지 걸어서 갑니다.|The museum is walkable.'),
+  ],
+  karlovac: [
+    a('즈비예즈다 구시가', 'Zvijezda old town', 'Zvijezda Karlovac', '처음 가는 여행에 추천|Best for a first visit', '역과 강, 구시가가 걸어서 가깝습니다.|Station, rivers and old town on foot.'),
+    a('자그레브에서 당일치기', 'Day trip from Zagreb', 'Zagreb', '당일치기|As a day trip', '기차·버스로 약 1시간 15분입니다.|About 1 hr 15 by train or bus.'),
+  ],
+  varazdin: [
+    a('구시가', 'Old town', 'Varaždin', '처음 가는 여행에 추천|Best for a first visit', '성·광장·묘지가 걸어서 가깝습니다.|Castle, square and cemetery on foot.'),
+    a('자그레브에서 당일치기', 'Day trip from Zagreb', 'Zagreb', '당일치기|As a day trip', '버스로 약 1시간 30분입니다.|About 1 hr 30 by bus.'),
+  ],
+  rijeka: [
+    a('시내 중심(코르조)', 'City centre (Korzo)', 'Korzo Rijeka', '처음 가는 여행에 추천|Best for a first visit', '버스터미널·항구·박물관이 걸어서 가깝습니다.|Bus station, port and museums on foot.'),
+    a('오파티야에서 묵기', 'Stay in Opatija', 'Opatija', '바닷가 휴양|Seaside resort', '버스로 약 35분입니다.|About 35 min by bus.'),
+  ],
+  opatija: [
+    a('룽고마레 중심', 'Central Lungomare', 'Opatija', '처음 가는 여행에 추천|Best for a first visit', '공원·해변·버스 정류장이 걸어서 가깝습니다.|Park, beaches and bus stop on foot.'),
+    a('리예카에서 당일치기', 'Day trip from Rijeka', 'Rijeka', '당일치기|As a day trip', '버스로 약 35분입니다.|About 35 min by bus.'),
+  ],
+  krk: [
+    a('크르크 구시가', 'Krk old town', 'Krk', '처음 가는 여행에 추천|Best for a first visit', '버스터미널과 항구가 걸어서 가깝습니다.|Bus station and harbour on foot.'),
+    a('바슈카', 'Baška', 'Baška', '해변|Beaches', '섬 남쪽의 긴 자갈 해변 마을입니다.|A long pebble-beach village in the south of the island.'),
+  ],
+  rab: [
+    a('라브 구시가', 'Rab old town', 'Rab', '처음 가는 여행에 추천|Best for a first visit', '항구와 종탑이 걸어서 가깝습니다.|Harbour and bell towers on foot.'),
+    a('로파르', 'Lopar', 'Lopar', '모래 해변|Sandy beaches', '모래 해변 바로 옆입니다.|Right by the sandy beaches.'),
+  ],
+  omis: [
+    a('스플리트에서 당일치기', 'Day trip from Split', 'Split', '당일치기|As a day trip', '버스로 약 30분입니다.|About 30 min by bus.'),
+    a('구시가', 'Old town', 'Omiš', '조용한 저녁|Quiet evenings', '요새와 강이 걸어서 가깝습니다.|Fortresses and river on foot.'),
+  ],
+  makarska: [
+    a('리바 주변', 'Around the Riva', 'Makarska', '처음 가는 여행에 추천|Best for a first visit', '해변과 버스터미널이 걸어서 가깝습니다.|Beaches and bus station on foot.'),
+    a('브렐라', 'Brela', 'Brela', '조용한 해변|Quieter beaches', '마카르스카에서 버스로 20분쯤입니다.|About 20 min by bus from Makarska.'),
+  ],
+  bol: [
+    a('볼 항구 주변', 'Around Bol harbour', 'Bol', '처음 가는 여행에 추천|Best for a first visit', '선착장과 즐라트니 라트 산책로가 가깝습니다.|Near the pier and the promenade to Zlatni Rat.'),
+    a('스플리트에서 당일치기', 'Day trip from Split', 'Split', '당일치기|As a day trip', '쾌속선으로 약 1시간입니다.|About 1 hr by catamaran.'),
+  ],
+  vis: [
+    a('비스 항구', 'Vis harbour', 'Vis', '처음 가는 여행에 추천|Best for a first visit', '스플리트행 배가 출발합니다.|Ferries to Split leave from here.'),
+    a('코미자', 'Komiža', 'Komiža', '푸른 동굴 가까이|Close to the Blue Cave', '푸른 동굴행 배가 많이 출발합니다.|Many Blue Cave boats leave from here.'),
+  ],
+  osijek: [
+    a('시내 중심', 'City centre', 'Osijek', '처음 가는 여행에 추천|Best for a first visit', '성당과 강변이 가깝고 트브르자까지 걸어서 갑니다.|Near the cathedral and river; walk to Tvrđa.'),
+    a('트브르자', 'Tvrđa', 'Tvrđa Osijek', '옛 시가 분위기|Historic quarter', '요새 지구 안의 바·식당 사이입니다.|Among the bars and restaurants of the fortress quarter.'),
+  ],
+  vukovar: [
+    a('오시예크에서 당일치기', 'Day trip from Osijek', 'Osijek', '당일치기|As a day trip', '버스로 약 35분입니다.|About 35 min by bus.'),
+    a('부코바르 시내', 'Vukovar centre', 'Vukovar', '조용한 저녁|Quiet evenings', '도나우 강변과 박물관이 걸어서 가깝습니다.|Danube and museums on foot.'),
+  ],
+  cavtat: [
+    a('항구 주변', 'Around the harbour', 'Cavtat', '처음 가는 여행에 추천|Best for a first visit', '조용하고 공항이 가깝습니다.|Quiet and close to the airport.'),
+    a('두브로브니크에서 당일치기', 'Day trip from Dubrovnik', 'Dubrovnik', '당일치기|As a day trip', '10번 버스로 약 30분이며, 여름엔 배도 다닙니다.|About 30 min on bus 10; boats in summer.'),
+  ],
+  mljet: [
+    a('포메나·폴라체', 'Pomena / Polače', 'Pomena', '처음 가는 여행에 추천|Best for a first visit', '국립공원 입구 마을로 아침 일찍 호수에 닿기 좋습니다.|Park-gate villages, handy for an early start on the lakes.'),
+    a('두브로브니크에서 당일치기', 'Day trip from Dubrovnik', 'Dubrovnik', '당일치기|As a day trip', '쾌속선으로 약 1시간 30분이며 봄~가을에 다닙니다.|About 90 min by catamaran, spring to autumn.'),
+  ],
   trogir: [
     a('트로기르 구시가', 'Trogir old town', 'Trogir old town', '조용한 저녁·공항 가까움|Quiet evenings, near the airport', '스플리트 공항에서 가깝고 스플리트보다 대개 쌉니다. 차가 있으면 구시가 밖에 묵는 편이 낫고 주차비가 비쌉니다.|Close to Split Airport and usually cheaper than Split; with a car, stay just outside the old town as parking is expensive.'),
     a('스플리트에서 다녀오기', 'Base in Split', 'Split old town', '당일치기|Day trip', '버스로 30분쯤이라 당일치기가 많습니다. 스플리트는 식당·배편이 더 많습니다.|About 30 minutes by bus, so most visit as a day trip; Split has more restaurants and ferries.'),

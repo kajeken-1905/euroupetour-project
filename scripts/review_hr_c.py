@@ -1,73 +1,64 @@
 #!/usr/bin/env python3
-"""Batch C Croatia (2026-11-22): +7 sights, Zagreb list order, country city groups. Facts from Wikipedia:
-Croatian Museum of Naïve Art: 20th-c. naïve art, 1,900+ works, first floor of 18th-c. Raffay Palace, Sv. Ćirila i
-Metoda 3, Gornji Grad. Maksimir Park: 316 ha, oldest and largest park founded by Bishop Vrhovac, early 19th-c. English
-landscape style, five lakes, home to Zagreb Zoo. Primošten: between Šibenik and Trogir, once an islet walled in 1542,
-causeway and name 1564 (primostiti = to bridge), St George church 1485, famous vineyards (photo hung at UN, UNESCO
-tentative), Raduča beach. Kornati: 89 islands, densest archipelago in the Mediterranean, national park west of Šibenik.
-Baredine Cave (hr): first show cave in Croatian Istria, open since 1995, between Poreč, Višnjan and Tar, 5 km from the
-sea. Vrsar: 9 km south of Poreč, hilltop old centre with St Martin church and 40 m bell tower, marina. Moreška: Korčula
-sword dance, two groups fight over a veiled girl, performed on Korčula since the 15th c., now weekly for visitors.
-Run once."""
+"""Croatia 2nd pass (2026-11-29, user approved): +4 sights in existing cities. Facts (Wikipedia en/hr, istra.hr,
+visitkorcula.eu): Croatian National Theatre in Zagreb, Fellner & Helmer building on Republic of Croatia Square finished
+1 October 1895, the institution itself dating from 1860; Archaeological Museum Zadar, founded 30 November 1832, Croatia's
+second-oldest museum, beside St. Donatus; Zerostrasse, Pula's WWI air-raid shelter tunnels under the Kaštel hill, main
+entrance Carrarina 3 (Pula Historical and Maritime Museum); Korčula Town Museum in the Renaissance Gabrielis Palace on
+St. Mark's Square, stonemasonry and shipbuilding, the Greek Psephisma of Lumbarda. Run once."""
 from add_daytrip_places import rd, wr
 from sight_order import add_sights, reorder
 from review_sk import S
+from review_se_c import groups_of, ins
 
-FREE = '무료입니다.|Free.'
+VF = 'visit-balkan.ts'
 ADD = {
  'zagreb': [
-  (15, S('크로아티아 나이브 아트 미술관', 'Croatian Museum of Naïve Art', '20세기 나이브 아트(소박파) 작품 1,900여 점을 소장한 미술관으로, 윗마을의 18세기 라파이 궁전 2층에 있습니다. 실연 박물관과 같은 거리입니다.', 'A museum of 20th-century naïve art with more than 1,900 works, on the first floor of the 18th-century Raffay Palace in the Upper Town, on the same street as the Museum of Broken Relationships.', 'Croatian Museum of Naive Art Zagreb', 45, 60)),
-  (16, S('막시미르 공원', 'Maksimir Park', '시내 동쪽의 316ha 공원으로, 19세기 초 영국 풍경식 정원으로 꾸민 자그레브에서 가장 오래되고 큰 공원입니다. 호수 다섯 개와 숲이 있고 자그레브 동물원이 안에 있습니다.', 'A 316-hectare park east of the centre, Zagreb’s oldest and largest, laid out in the early 19th century as an English landscape garden with woods, five lakes and the Zagreb Zoo.', 'Maksimir Park Zagreb', 60, 120, b='no', n='공원은 무료이고 동물원은 유료입니다.|The park is free; the zoo is ticketed.')),
+  (17, S('크로아티아 국립 극장', 'Croatian National Theatre', '크로아티아 공화국 광장에 선 노란 신바로크 극장으로, 빈의 펠너와 헬머가 설계해 1895년에 완공했습니다. 1860년에 시작된 크로아티아에서 가장 오래된 극장 기관입니다.', 'The yellow neo-Baroque theatre on the Republic of Croatia Square, designed by Vienna’s Fellner & Helmer and finished in 1895; the company, founded in 1860, is Croatia’s oldest theatre institution.', 'Hrvatsko narodno kazalište Zagreb', 15, 30,
+         s='https://www.hnk.hr/', n='겉모습은 언제든 볼 수 있고, 안은 공연 관람으로만 들어갑니다.|The outside can be seen any time; inside only with a performance ticket.')),
  ],
- 'sibenik': [
-  (7, S('프리모슈텐', 'Primošten', '시베니크와 트로기르 사이의 바닷가 마을로, 옛 마을은 원래 섬이었다가 둑길로 이어졌습니다(이름도 ‘다리를 놓다’에서 왔습니다). 언덕 꼭대기 1485년 성 게오르기 성당에서 바다가 내려다보이고, 돌담 포도밭이 유명합니다.', 'A seaside town between Šibenik and Trogir whose old town was an islet until a causeway joined it to the mainland (its name comes from the word for “to bridge”). The hilltop St George’s Church (1485) looks over the sea, and its stone-walled vineyards are famous.', 'Primošten', 120, 180, b='no')),
-  (8, S('코르나티 국립공원', 'Kornati National Park', '섬 89개가 모인 지중해에서 가장 촘촘한 군도로, 대부분이 국립공원입니다. 시베니크 서쪽 바다에 있어 배 투어로 다녀옵니다.', 'An archipelago of 89 islands, the densest in the Mediterranean, most of it a national park; it lies in the sea west of Šibenik and is visited on boat tours.', 'Kornati National Park', 480, 600, n='배 투어로 다녀오는 하루 일정입니다.|A full-day boat trip.')),
+ 'zadar': [
+  (12, S('자다르 고고학 박물관', 'Archaeological Museum Zadar', '1832년에 세운 크로아티아에서 두 번째로 오래된 박물관으로, 성 도나투스 성당 옆에서 선사 시대부터 로마·중세까지의 유물을 보여 줍니다.', 'Founded in 1832, Croatia’s second-oldest museum, beside St. Donatus, with finds from prehistory through Roman and medieval times.', 'Arheološki muzej Zadar', 45, 75,
+         s='https://amzd.hr/', n='유료입니다.|Ticketed.')),
  ],
- 'porec': [
-  (6, S('바레디네 동굴', 'Baredine Cave', '1995년부터 공개한 크로아티아 이스트라의 첫 관광 동굴로, 포레치·비슈냔·타르 사이 바다에서 5km 떨어진 곳에 있습니다. 입구 주변엔 올리브와 포도밭이 펼쳐집니다.', 'The first show cave in Croatian Istria, open since 1995, between Poreč, Višnjan and Tar about 5 km from the sea, with olive groves and vineyards around the entrance.', 'Jama Baredine', 45, 60)),
-  (7, S('브르사르', 'Vrsar', '포레치에서 남쪽으로 9km 떨어진 바닷가 마을로, 언덕 위 옛 마을에 성 마르티노 성당과 40m 종탑이 서 있고 아래엔 마리나가 있습니다.', 'A seaside village 9 km south of Poreč, with St Martin’s Church and its 40 m bell tower on the hilltop old town and a marina below.', 'Vrsar', 60, 90, b='no')),
+ 'pula': [
+  (8, S('제로슈트라세', 'Zerostrasse', '카슈텔 언덕 아래에 제1차 세계 대전 때 공습 대피용으로 판 지하 터널로, 시내 여러 곳과 이어집니다.', 'Tunnels dug under the Kaštel hill in the First World War as air-raid shelters, linking several parts of town.', 'Zerostrasse Pula', 20, 40,
+        n='유료이며, 카슈텔 요새와 묶은 표도 있습니다.|Ticketed; combined tickets with the Kaštel are available.')),
  ],
  'korcula': [
-  (6, S('모레슈카 칼춤', 'Moreška sword dance', '15세기부터 코르출라에서 이어 온 칼춤으로, 두 무리가 베일 쓴 아가씨를 두고 칼싸움을 벌입니다. 지금은 관광객을 위해 정기적으로 공연합니다.', 'A sword dance performed on Korčula since the 15th century, in which two groups fight a mock battle over a veiled girl; today it is staged regularly for visitors.', 'Moreška Korčula', 60, 75, n='공연 일정은 현지에서 확인하세요.|Check the performance schedule locally.')),
+  (7, S('코르출라 시립 박물관', 'Korčula Town Museum', '성 마르코 광장의 르네상스 가브리엘리스 궁전에 있는 박물관으로, 섬의 석공·조선 역사와 고대 그리스어 비문 ‘룸바르다 프세피스마’를 보여 줍니다.', 'In the Renaissance Gabrielis Palace on St. Mark’s Square, on the island’s stonemasonry and shipbuilding, with the ancient Greek Psephisma of Lumbarda.', 'Gradski muzej Korčula', 30, 45,
+         n='유료입니다.|Ticketed.')),
  ],
 }
-IT = [("  zagreb: [4, 11, 3, 7, 10, 9, 6, 13, 1, 2, 8, 14, 12, 5],\n", "  zagreb: [4, 11, 3, 7, 10, 9, 6, 13, 1, 2, 15, 8, 14, 12, 5, 16],\n"),
-      ("      ['크르카 국립공원|Krka National Park', 6],\n    ],\n", "      ['크르카 국립공원|Krka National Park', 6],\n      ['프리모슈텐|Primošten', 7],\n      ['코르나티 국립공원|Kornati National Park', 8],\n    ],\n"),
-      ("  porec: { days: [['', 2, 1, 3, 4]], trips: [['모토분|Motovun', 5]] },\n", "  porec: { days: [['', 2, 1, 3, 4]], trips: [['모토분|Motovun', 5], ['바레디네 동굴과 브르사르|Baredine Cave & Vrsar', 6, 7]] },\n"),
-      ("  korcula: {\n    days: [['', 1, 2, 3]],\n", "  korcula: {\n    days: [['', 1, 2, 3, 6]],\n")]
-UP = ('윗마을(고르니 그라드)', 'Upper Town (Gornji grad)')
-OUT = ('시내 바깥', 'Outside the centre')
+
+
+def place(c, cid, steps):
+    new = {n for n, _ in ADD[cid]}
+    o = [x for x in groups_of(c, cid) if x[0] not in new]
+    for after, items in steps:
+        o = ins(o, after, items)
+    return reorder(c, cid, o)
 
 
 def main():
     c = rd('cities.ts')
     for cid, items in ADD.items():
-        c = add_sights(c, cid, items, 'visit-balkan.ts')
-    import re
-    def g(n):
-        m = re.search(rf'id: "zagreb-h{n}".*?group: \{{ ko: "([^"]*)", en: "([^"]*)" \}}', c, re.S)
-        return (m.group(1), m.group(2))
-    kap, low = g(7), g(4)
-    order = [(n, UP) for n in (1, 9, 6, 2, 15, 8, 12, 13, 14)] + [(n, kap) for n in (7, 3, 10)] + [(n, low) for n in (4, 11)] + [(5, OUT), (16, OUT)]
-    c = reorder(c, 'zagreb', order)
+        c = add_sights(c, cid, items, VF)
+    c = place(c, 'zagreb', [(11, [(17, 'same')])])
+    c = place(c, 'zadar', [(3, [(12, 'same')])])
+    c = place(c, 'pula', [(5, [(8, 'same')])])
+    c = place(c, 'korcula', [(2, [(7, 'same')])])
     wr('cities.ts', c)
     it = rd('itinerary-south.ts')
-    for a, b in IT:
+    R = [
+     ("  zagreb: [4, 11, 3, 7, 10, 9, 6, 13, 1, 2, 15, 8, 14, 12, 5, 16],", "  zagreb: [17, 4, 11, 3, 7, 10, 9, 6, 13, 1, 2, 15, 8, 14, 12, 5, 16],"),
+     ("zadar: { days: [['', 7, 8, 5, 4, 3, 11,", "zadar: { days: [['', 7, 8, 5, 4, 3, 12, 11,"),
+     ("    days: [['', 1, 2, 3, 4, 5]],\n    trips: [\n      ['브리유니", "    days: [['', 1, 2, 3, 4, 5, 8]],\n    trips: [\n      ['브리유니"),
+     ("    days: [['', 1, 2, 3, 6]],\n    trips: [\n      ['룸바르다", "    days: [['', 1, 2, 7, 3, 6]],\n    trips: [\n      ['룸바르다"),
+    ]
+    for a, b in R:
         assert it.count(a) == 1, a
         it = it.replace(a, b)
     wr('itinerary-south.ts', it)
-    co = rd('countries.ts')
-    old = "    cityIds: ['zagreb', 'dubrovnik', 'split', 'zadar', 'sibenik', 'rovinj', 'pula', 'porec', 'hvar', 'korcula', 'plitvice', 'trogir'],\n"
-    assert co.count(old) == 1
-    G = [('크로아티아 내륙', 'Inland Croatia', ['zagreb', 'plitvice']),
-         ('이스트라', 'Istria', ['pula', 'rovinj', 'porec']),
-         ('북부 달마티아', 'Northern Dalmatia', ['zadar', 'sibenik']),
-         ('중부 달마티아', 'Central Dalmatia', ['split', 'trogir', 'hvar']),
-         ('남부 달마티아', 'Southern Dalmatia', ['dubrovnik', 'korcula'])]
-    ids = ', '.join(repr(x) for _, _, l in G for x in l)
-    groups = ''.join(f"      {{ title: {{ ko: '{k}', en: '{e}' }}, cityIds: [{', '.join(repr(x) for x in l)}] }},\n" for k, e, l in G)
-    co = co.replace(old, f"    cityIds: [{ids}],\n    cityGroups: [\n{groups}    ],\n")
-    wr('countries.ts', co)
 
 
 if __name__ == '__main__':
