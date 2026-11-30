@@ -3594,6 +3594,162 @@ export const cityTransitById: Record<string, CityTransit> = {
     apps: [
     ],
   },
+  leba: {
+    modes: ['walk', 'bike', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 국립공원은 자전거나 셔틀로 갑니다.',
+      en: 'Walk the village; bike or shuttle to the national park.',
+    },
+    apps: [
+    ],
+  },
+  swinoujscie: {
+    modes: ['walk', 'bus', 'ferry', 'bike'],
+    howTo: {
+      ko: '해변 쪽은 걸어서 다니고, 강 건너 역·등대 쪽은 무료 도시 페리로 오갑니다.',
+      en: 'Walk the beach side; free city ferries cross to the station and lighthouse side.',
+    },
+    apps: [
+      ta('pkp'),
+    ],
+  },
+  kolobrzeg: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '역과 해변, 구시가는 걸어서 다닙니다.',
+      en: 'Walk between station, beach and old town.',
+    },
+    apps: [
+      ta('pkp'),
+    ],
+  },
+  frombork: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the town.',
+    },
+    apps: [
+    ],
+  },
+  mikolajki: {
+    modes: ['walk', 'bike', 'ferry', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 근교는 차나 자전거가 편합니다.',
+      en: 'Walk the village; a car or bike helps further out.',
+    },
+    apps: [
+    ],
+  },
+  elblag: {
+    modes: ['tram', 'bus', 'walk', 'taxi'],
+    howTo: {
+      ko: '트램과 버스가 있고, 구시가는 걸어서 다닙니다.',
+      en: 'Trams and buses; the old town on foot.',
+    },
+    apps: [
+      ta('pkp'),
+    ],
+  },
+  bialystok: {
+    modes: ['bus', 'walk', 'taxi'],
+    howTo: {
+      ko: '시내는 버스와 걸어서 다닙니다.',
+      en: 'Buses and walking in town.',
+    },
+    apps: [
+      ta('pkp'),
+    ],
+  },
+  tykocin: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the town.',
+    },
+    apps: [
+    ],
+  },
+  plock: {
+    modes: ['bus', 'walk', 'taxi'],
+    howTo: {
+      ko: '시내는 버스와 걸어서 다닙니다.',
+      en: 'Buses and walking in town.',
+    },
+    apps: [
+      ta('pkp'),
+    ],
+  },
+  lowicz: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 니에보루프·아르카디아는 버스나 차로 갑니다.',
+      en: 'Walk the town; bus or car to Nieborów and Arkadia.',
+    },
+    apps: [
+      ta('pkp'),
+    ],
+  },
+  kielce: {
+    modes: ['bus', 'walk', 'taxi'],
+    howTo: {
+      ko: '시내는 버스와 걸어서 다닙니다.',
+      en: 'Buses and walking in town.',
+    },
+    apps: [
+      ta('pkp'),
+    ],
+  },
+  pszczyna: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '역에서 성까지 걸어서 다닙니다.',
+      en: 'Walk from the station to the castle.',
+    },
+    apps: [
+      ta('pkp'),
+    ],
+  },
+  swidnica: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '역과 광장, 교회는 걸어서 다닙니다.',
+      en: 'Walk between station, square and church.',
+    },
+    apps: [
+      ta('pkp'),
+    ],
+  },
+  klodzko: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '구시가와 요새는 걸어서 다닙니다. 언덕길이 많습니다.',
+      en: 'Walk the old town and fortress; expect hills.',
+    },
+    apps: [
+      ta('pkp'),
+    ],
+  },
+  opole: {
+    modes: ['bus', 'walk', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 모슈나는 차로 갑니다.',
+      en: 'Walk the centre; drive to Moszna.',
+    },
+    apps: [
+      ta('pkp'),
+    ],
+  },
+  'zielona-gora': {
+    modes: ['bus', 'walk', 'taxi'],
+    howTo: {
+      ko: '시내는 버스와 걸어서 다닙니다.',
+      en: 'Buses and walking in town.',
+    },
+    apps: [
+      ta('pkp'),
+    ],
+  },
   torun: {
     modes: ['bus', 'train', 'taxi', 'rideshare', 'walk'],
     howTo: {

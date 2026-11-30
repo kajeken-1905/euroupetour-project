@@ -3147,6 +3147,55 @@ export const STAY: Record<string, StayArea[]> = {
   bialowieza: [
     a('마을에서 묵기', 'In the village', 'Białowieża', '마을에서 묵기|Stay in the village', '아침 일찍 숲에 들어가기 좋습니다.|Good for an early start in the forest.'),
   ],
+  leba: [
+    a('마을에서 묵기', 'In the village', 'Łeba', '마을에서 묵기|Stay in the village', '모래 언덕에 아침 일찍 가기 좋습니다.|Good for an early start at the dunes.'),
+  ],
+  swinoujscie: [
+    a('온천 지구', 'Spa quarter', 'Dzielnica Nadmorska Świnoujście', '처음 가는 여행에 추천|Best for a first visit', '해변과 산책로 바로 앞입니다.|Right by the beach and promenade.'),
+  ],
+  kolobrzeg: [
+    a('해변 쪽 온천 지구', 'Spa quarter by the beach', 'Dzielnica Uzdrowiskowa Kołobrzeg', '처음 가는 여행에 추천|Best for a first visit', '해변과 잔교가 걸어서 가깝습니다.|Beach and pier on foot.'),
+  ],
+  frombork: [
+    a('엘블롱크에서 다녀오기', 'Base in Elbląg', 'Elbląg', '거점에서 다녀오기|Day trip from a base', '버스로 갑니다.|By bus.'),
+    a('마을에서 묵기', 'In the town', 'Frombork', '마을에서 묵기|Stay in the village', '저녁 석호 풍경이 좋습니다.|Lovely lagoon evenings.'),
+  ],
+  mikolajki: [
+    a('호숫가', 'Waterfront', 'Mikołajki', '마을에서 묵기|Stay in the village', '항구와 식당이 걸어서 가깝습니다.|Harbour and restaurants on foot.'),
+  ],
+  elblag: [
+    a('구시가', 'Old Town', 'Stare Miasto Elbląg', '처음 가는 여행에 추천|Best for a first visit', '구시가와 식당이 걸어서 가깝습니다.|Old town and restaurants on foot.'),
+  ],
+  bialystok: [
+    a('시내 중심', 'City centre', 'Centrum Białystok', '처음 가는 여행에 추천|Best for a first visit', '궁전과 광장이 걸어서 가깝습니다.|Palace and square on foot.'),
+  ],
+  tykocin: [
+    a('비아위스토크에서 다녀오기', 'Base in Białystok', 'Białystok', '거점에서 다녀오기|Day trip from a base', '버스로 약 50분입니다.|About 50 min by bus.'),
+  ],
+  plock: [
+    a('구시가', 'Old Town', 'Stare Miasto Płock', '처음 가는 여행에 추천|Best for a first visit', '대성당과 강변이 걸어서 가깝습니다.|Cathedral and river on foot.'),
+  ],
+  lowicz: [
+    a('바르샤바에서 당일치기', 'Day trip from Warsaw', 'Warsaw', '당일치기|As a day trip', '기차로 약 45분입니다.|About 45 min by train.'),
+  ],
+  kielce: [
+    a('시내 중심', 'City centre', 'Centrum Kielce', '처음 가는 여행에 추천|Best for a first visit', '궁전과 시엔키에비차 거리가 걸어서 가깝습니다.|Palace and Sienkiewicza Street on foot.'),
+  ],
+  pszczyna: [
+    a('카토비체에서 당일치기', 'Day trip from Katowice', 'Katowice', '당일치기|As a day trip', '기차로 약 45분입니다.|About 45 min by train.'),
+  ],
+  swidnica: [
+    a('브로츠와프에서 당일치기', 'Day trip from Wrocław', 'Wrocław', '당일치기|As a day trip', '기차로 약 1시간입니다.|About an hour by train.'),
+  ],
+  klodzko: [
+    a('구시가', 'Old Town', 'Stare Miasto Kłodzko', '처음 가는 여행에 추천|Best for a first visit', '요새와 다리가 걸어서 가깝습니다.|Fortress and bridge on foot.'),
+  ],
+  opole: [
+    a('구시가', 'Old Town', 'Rynek Opole', '처음 가는 여행에 추천|Best for a first visit', '광장과 강변이 걸어서 가깝습니다.|Square and river on foot.'),
+  ],
+  'zielona-gora': [
+    a('구시가', 'Old Town', 'Stary Rynek Zielona Góra', '처음 가는 여행에 추천|Best for a first visit', '광장과 식당이 걸어서 가깝습니다.|Square and restaurants on foot.'),
+  ],
   torun: [
     a('구시가 (스타레 미아스토)', 'Old town (Stare Miasto)', 'Stare Miasto, Toruń', '처음이라면|First visit', '구시청과 시장 광장, 튜턴 기사단 성터를 걸어서 다닙니다.|The Old Town Hall, Market Square and the Teutonic castle ruins on foot.'),
   ],

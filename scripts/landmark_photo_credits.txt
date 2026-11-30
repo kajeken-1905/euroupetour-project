@@ -7165,3 +7165,83 @@ highlights/walbrzych-3.jpg | https://commons.wikimedia.org/wiki/File:Wa%C5%82brz
 highlights/gniezno-2.jpg | https://commons.wikimedia.org/wiki/File:2026-07_Gniezno_(5).jpg | CC BY 4.0 | Marek Mróz
 highlights/kazimierz-dolny-1.jpg | https://commons.wikimedia.org/wiki/File:Kazimierz_Dolny_22.jpg | CC BY-SA 4.0 | Scotch Mist
 highlights/sandomierz-1.jpg | https://commons.wikimedia.org/wiki/File:20180816_Ratusz_w_Sandomierzu_1652_8985_DxO.jpg | CC BY-SA 4.0 | Jakub Hałun
+cities/leba.jpg | https://commons.wikimedia.org/wiki/File:Hafen_Leba.jpg | CC BY-SA 4.0 | Jochen Sievert
+highlights/leba-1.jpg | https://commons.wikimedia.org/wiki/File:Wydma_%C5%81%C4%85cka_-_luty_2015_(10_of_13).jpg | CC BY-SA 3.0 pl | Azi 92
+highlights/leba-2.jpg | https://commons.wikimedia.org/wiki/File:%C5%81eba,_pla%C5%BCa_(HB3).jpg | CC BY-SA 4.0 | Henryk Bielamowicz
+highlights/leba-3.jpg | https://commons.wikimedia.org/wiki/File:%C5%81ebsko_~160627-130736.jpg | CC BY-SA 4.0 | Grzegorz W. Tężycki
+highlights/leba-4.jpg | https://commons.wikimedia.org/wiki/File:Port_of_%C5%81eba_01.jpg | CC BY-SA 3.0 | Yarl
+cities/swinoujscie.jpg | https://commons.wikimedia.org/wiki/File:Beacon_Stawa_M%C5%82yny,_%C5%9Awinouj%C5%9Bcie.jpg | CC BY-SA 4.0 | Radomianin
+highlights/swinoujscie-1.jpg | https://commons.wikimedia.org/wiki/File:%C5%9Awinouj%C5%9Bcie,_Latarnia_morska_%C5%9Awinouj%C5%9Bcie_-_fotopolska.eu_(338306).jpg | CC BY-SA 3.0 | Arro
+highlights/swinoujscie-2.jpg | https://commons.wikimedia.org/wiki/File:Promenada_Historyczna,_%C5%9Awinouj%C5%9Bcie,_Z%C3%A1padopomo%C5%99ansk%C3%A9_vojvodstv%C3%AD_02.jpg | CC BY-SA 4.0 | Fry72
+highlights/swinoujscie-4.jpg | https://commons.wikimedia.org/wiki/File:2017-07-28_%C5%9Awinouj%C5%9Bcie,_Stawa_M%C5%82yny_(01)_(freddy2001).jpg | CC BY-SA 3.0 | Freddy2001 – Wikimedia Commons
+cities/kolobrzeg.jpg | https://www.flickr.com/photos/50398299@N08/16575769865 | BY 2.0 | Fæ
+highlights/kolobrzeg-1.jpg | https://commons.wikimedia.org/wiki/File:Ko%C5%82obrzeg._Latarnia_morska_-_02.10.2015.jpg | CC BY-SA 4.0 | Aw58
+highlights/kolobrzeg-2.jpg | https://commons.wikimedia.org/wiki/File:Ko%C5%82obrzeg_~22pajaic.jpg | CC BY-SA 4.0 | Grzegorz W. Tężycki
+highlights/kolobrzeg-3.jpg | https://commons.wikimedia.org/wiki/File:Ko%C5%82obrzeg,_bazylika_konkatedralna_Wniebowzi%C4%99cia_Naj%C5%9Bwi%C4%99tszej_Maryi_Panny_DSCF8516.jpg | CC BY-SA 4.0 | Aw58
+highlights/kolobrzeg-4.jpg | https://commons.wikimedia.org/wiki/File:2025_Ko%C5%82obrzeg_pla%C5%BCa_01.jpg | CC BY-SA 4.0 | Zala
+cities/frombork.jpg | https://www.flickr.com/photos/118509905@N07/23769932778 | CC0 1.0 | Bartlomiej Mostek
+highlights/frombork-1.jpg | https://commons.wikimedia.org/wiki/File:Frombork_wzg%C3%B3rze_katedralne_2017-08-16_p.jpg | CC BY-SA 3.0 | Przykuta
+highlights/frombork-2.jpg | https://commons.wikimedia.org/wiki/File:Frombork_Miko%C5%82aj_Kopernik_1909.jpg | CC BY-SA 4.0 | Aleksander Durkiewicz
+highlights/frombork-3.jpg | https://commons.wikimedia.org/wiki/File:644385_Frombork_wie%C5%BCa_Radziejowskiego_02.JPG | CC BY-SA 3.0 pl | Dawid Galus
+highlights/frombork-4.jpg | https://commons.wikimedia.org/wiki/File:644418_Frombork_baszta_Wodna.JPG | CC BY-SA 3.0 pl | Dawid Galus
+cities/mikolajki.jpg | https://commons.wikimedia.org/wiki/File:Miko%C5%82ajki_miasto.jpg | CC BY-SA 4.0 | Monika Towiańska
+highlights/mikolajki-1.jpg | https://commons.wikimedia.org/wiki/File:Miko%C5%82ajki._Ab-008.JPG | CC0 | Antekbojar
+highlights/mikolajki-3.jpg | https://commons.wikimedia.org/wiki/File:Jezioro_%C5%81uknajno_2.jpg | CC BY 3.0 | Morgen56
+highlights/mikolajki-4.jpg | https://commons.wikimedia.org/wiki/File:%C5%9Awi%C4%99ta_Lipka,_Wikiekspedycja_2012_ekipa_p%C3%B3%C5%82nocna.jpg | CC BY-SA 3.0 pl | When reusing, please credit me as
+cities/elblag.jpg | https://commons.wikimedia.org/wiki/File:Elbl%C4%85g_Kr%C3%B3lewiecka_128_zesp%C3%B3%C5%82_szk%C3%B3%C5%82_gastr._nr_707528_fota_5.JPG | CC BY-SA 3.0 pl | Joanna Barton
+highlights/elblag-1.jpg | https://commons.wikimedia.org/wiki/File:Pochylnia_Buczyniec-_Kana%C5%82_Elbl%C4%85ski_-_panoramio_(2).jpg | CC BY-SA 3.0 | ARKADIUSZ MARKIEWICZ
+highlights/elblag-2.jpg | https://commons.wikimedia.org/wiki/File:Elbl%C4%85g_-_Panoramiczny_widok_z_wie%C5%BCy_katedralnej_na_Stare_Miasto_w_kierunku_wschodnim_-_foto_%C5%81ukasz_Koty%C5%84ski.jpg | CC BY-SA 4.0 | Lukaszkot
+highlights/elblag-3.jpg | https://commons.wikimedia.org/wiki/File:SM_Elbl%C4%85g_Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw_Miko%C5%82aja_(3)_ID_644686.jpg | CC BY-SA 3.0 pl | Sławomir Milejski
+highlights/elblag-4.jpg | https://commons.wikimedia.org/wiki/File:Elbl%C4%85g_-_Dawny_ko%C5%9Bci%C3%B3%C5%82_dominikan%C3%B3w,_obecnie_centrum_sztuki_Galeria_EL,_wn%C4%99trze_AL02.jpg | CC BY-SA 3.0 pl | Aneta Lazurek
+cities/bialystok.jpg | https://www.flickr.com/photos/13035092@N00/6106876615 | BY-SA 2.0 | philstephenrichards
+highlights/bialystok-1.jpg | https://commons.wikimedia.org/wiki/File:Bia%C5%82ystok_2023_085_Branicki_Palace_Garden.jpg | CC BY-SA 4.0 | Scotch Mist
+highlights/bialystok-2.jpg | https://commons.wikimedia.org/wiki/File:Rynek_Ko%C5%9Bciuszki,_Bia%C5%82ystok_(2).jpg | Public domain | Slowacki
+highlights/bialystok-3.jpg | https://commons.wikimedia.org/wiki/File:Sob%C3%B3r_%C5%9Bw._Miko%C5%82aja_w_Bia%C5%82ymstoku..jpg | CC BY-SA 4.0 | Sylwpak
+highlights/bialystok-4.jpg | https://commons.wikimedia.org/wiki/File:Muzeum_Pamieci_Sybiru_fasada_pd_wsch.jpg | CC BY-SA 4.0 | Jan Szewczyk
+cities/tykocin.jpg | https://commons.wikimedia.org/wiki/File:Pomnik_hetmana_Stefana_Czarnieckiego_w_Tykocinie.jpg | CC BY-SA 4.0 | Pawełdzienis
+highlights/tykocin-1.jpg | https://commons.wikimedia.org/wiki/File:Tykocin_-_wielka_synagoga.jpg | CC BY-SA 3.0 pl | Danutar
+highlights/tykocin-2.jpg | https://commons.wikimedia.org/wiki/File:Hetman_Stefan_Czarniecki_Monument,_Plac_Stefana_Czarnieckiego,_Warka,_Poland,_2019.jpg | CC BY-SA 4.0 | Kgbo
+highlights/tykocin-3.jpg | https://commons.wikimedia.org/wiki/File:Tykocin,_Ko%C5%9Bci%C3%B3%C5%82_%C5%9Awi%C4%99tej_Tr%C3%B3jcy_w_Tykocinie,_widok_nocny,_KsP.jpg | CC BY 4.0 | Krzysztof Popławski
+highlights/tykocin-4.jpg | https://commons.wikimedia.org/wiki/File:Podlaskie_-_Tykocin_-_Tykocin_-_dw671_-_Zamek_-_E_-_pano_-_20100724.JPG | CC BY-SA 3.0 | Krzysztof Kundzicz
+cities/plock.jpg | https://commons.wikimedia.org/wiki/File:P%C5%82ock_-_panoramio_(2).jpg | CC BY-SA 3.0 | Sławek Zawadzki
+highlights/plock-1.jpg | https://commons.wikimedia.org/wiki/File:2013_P%C5%82ock_Cathedral_-_02.jpg | CC BY-SA 3.0 | Jolanta Dyr
+highlights/plock-2.jpg | https://commons.wikimedia.org/wiki/File:P%C5%82ock,_Tumskie_Hill.jpg | CC BY-SA 3.0 | Rommullus
+highlights/plock-3.jpg | https://commons.wikimedia.org/wiki/File:P%C5%82ock,_Muzeum_Mazowieckie_(1).jpg | CC BY-SA 4.0 | 1bumer
+highlights/plock-4.jpg | https://commons.wikimedia.org/wiki/File:P%C5%82ock,_ulica_Tumska.jpg | CC BY-SA 4.0 | Maciek 86
+cities/lowicz.jpg | https://commons.wikimedia.org/wiki/File:%C5%81owicz_2023_09.jpg | CC BY-SA 4.0 | Scotch Mist
+highlights/lowicz-1.jpg | https://commons.wikimedia.org/wiki/File:%C5%81owicz_bazylika_3.JPG | CC BY-SA 3.0 pl | Danuta Ruminowicz
+highlights/lowicz-2.jpg | https://commons.wikimedia.org/wiki/File:Muzeum_w_%C5%81owiczu.JPG | CC BY-SA 3.0 | 
+highlights/lowicz-3.jpg | https://commons.wikimedia.org/wiki/File:7_Pa%C5%82ac_w_Nieborowie_(Niebor%C3%B3w_Palace)_niezrealizowana_koncepcja_przebudowy_2_(unrealised_remodelling_design)_c._1790.jpg | CC BY-SA 4.0 | Szymon Bogumił Zug [Simon Gottlieb Zug] (1733 - 1807)
+highlights/lowicz-4.jpg | https://commons.wikimedia.org/wiki/File:Park_w_Arkadii,_murek.jpg | CC BY-SA 3.0 pl | Rpodgorski
+cities/kielce.jpg | https://commons.wikimedia.org/wiki/File:Kielce_-_pompa_-_15.10.2026_14-46-19.jpg | CC BY-SA 4.0 | Photographs by Radosław Drożdżewski (User:Zwiadowca21)
+highlights/kielce-1.jpg | https://commons.wikimedia.org/wiki/File:Kielce,_Pa%C5%82ac_Biskup%C3%B3w_Krakowskich_w_Kielcach,_KsP_10.jpg | CC BY 4.0 | Krzysztof Popławski
+highlights/kielce-2.jpg | https://commons.wikimedia.org/wiki/File:Kielce_Cathedral_01194.JPG | CC BY-SA 3.0 | Lankhorst
+highlights/kielce-3.jpg | https://commons.wikimedia.org/wiki/File:Kielce,_Kadzielnia,_KsP_03.jpg | CC BY 4.0 | Krzysztof Popławski
+highlights/kielce-4.jpg | https://commons.wikimedia.org/wiki/File:Ch%C4%99ciny_Zamek_001.jpg | CC BY 2.0 | Robin from Poland
+cities/pszczyna.jpg | https://commons.wikimedia.org/wiki/File:Pszczyna,_ulica_Ko%C5%9Bciuszki_01.jpg | CC BY-SA 4.0 | Kamil Czaiński
+highlights/pszczyna-1.jpg | https://commons.wikimedia.org/wiki/File:Pszczyna,_Zamek_Muzeum_Zamkowe_-_fotopolska.eu_(303245).jpg | CC BY-SA 3.0 | Andrzej G
+highlights/pszczyna-2.jpg | https://commons.wikimedia.org/wiki/File:2012_Powiat_pszczy%C5%84ski,_Pszczyna,_Pokazowa_Zagroda_%C5%BBubr%C3%B3w_(37).jpg | CC BY-SA 4.0 | Marcin Konsek
+highlights/pszczyna-3.jpg | https://commons.wikimedia.org/wiki/File:20221110_Market_Square_in_Pszczyna_01.jpg | CC BY-SA 4.0 | Abraham
+highlights/pszczyna-4.jpg | https://commons.wikimedia.org/wiki/File:Zagroda_Wsi_Pszczy%C5%84skiej_30.JPG | CC BY-SA 3.0 pl | Ebielmaj
+cities/swidnica.jpg | https://commons.wikimedia.org/wiki/File:Peace_Church_in_%C5%9Awidnica_int09.jpg | CC BY-SA 4.0 | PaulT (Gunther Tschuch)
+highlights/swidnica-1.jpg | https://commons.wikimedia.org/wiki/File:Swidnica-_Kosciol_Pokoju_01.jpg | CC BY-SA 3.0 pl | Jar.ciurus
+highlights/swidnica-2.jpg | https://commons.wikimedia.org/wiki/File:Swidnica_05.jpg | CC BY-SA 4.0 | Scotch Mist
+highlights/swidnica-3.jpg | https://commons.wikimedia.org/wiki/File:%C5%9Awidnica,_Katedra_%C5%9Bw._Stanis%C5%82awa_i_%C5%9Bw._Wac%C5%82awa_-_fotopolska.eu_(219242).jpg | CC BY-SA 3.0 | Neo[EZN]
+highlights/swidnica-4.jpg | https://commons.wikimedia.org/wiki/File:PL_%C5%9Awidnica_-_Muzeum_Dawnego_Kupiectwa,_entrance.jpg | CC BY 3.0 | Michał Nadolski; stv
+cities/klodzko.jpg | https://commons.wikimedia.org/wiki/File:2014_K%C5%82odzko,_stare_miasto.JPG | CC BY-SA 3.0 pl | Jacek Halicki
+highlights/klodzko-1.jpg | https://commons.wikimedia.org/wiki/File:2013_K%C5%82odzko,_twierdza_52.jpg | CC BY-SA 3.0 pl | Halicki
+highlights/klodzko-2.jpg | https://commons.wikimedia.org/wiki/File:2014_K%C5%82odzko,_podziemna_trasa_turystyczna.jpg | CC BY-SA 3.0 pl | Jacek Halicki
+highlights/klodzko-3.jpg | https://commons.wikimedia.org/wiki/File:2014_K%C5%82odzko,_most_gotycki.jpg | CC BY-SA 3.0 pl | Jacek Halicki
+highlights/klodzko-4.jpg | https://commons.wikimedia.org/wiki/File:2016_Ko%C5%9Bci%C3%B3%C5%82_Wniebowzi%C4%99cia_NMP_w_Nowej_Wsi_04.jpg | CC BY-SA 4.0 | Jacek Halicki
+cities/opole.jpg | https://www.flickr.com/photos/150258205@N05/34384327290 | BY 2.0 | krecimag
+highlights/opole-1.jpg | https://commons.wikimedia.org/wiki/File:Opole_-_ratusz_i_zabytkowe_kamieniczki_w_Rynku.jpg | CC BY 3.0 | SuperGlob
+highlights/opole-2.jpg | https://commons.wikimedia.org/wiki/File:Opole_-_Wie%C5%BCa_Piastowska_2.jpg | CC BY-SA 4.0 | SuperGlob
+highlights/opole-3.jpg | https://commons.wikimedia.org/wiki/File:Katedra_Opolska.jpg | CC BY 4.0 | Bydgoszczanin z miłości
+highlights/opole-4.jpg | https://commons.wikimedia.org/wiki/File:Zamek_w_Mosznej_4.jpg | CC BY-SA 3.0 pl | Romrosz
+cities/zielona-gora.jpg | https://www.flickr.com/photos/32888653@N03/3649522513 | BY-SA 2.0 | Mateusz_W
+highlights/zielona-gora-1.jpg | https://commons.wikimedia.org/wiki/File:Stary_Rynek,_Zielona_G%C3%B3ra.jpg | Public domain | Staszek99
+highlights/zielona-gora-2.jpg | https://commons.wikimedia.org/wiki/File:Zielona_G%C3%B3ra_-_Minipomniki_Bachusiki_4.jpg | CC BY-SA 4.0 | Gorofil
+highlights/zielona-gora-3.jpg | https://commons.wikimedia.org/wiki/File:2023-08_Zielona_G%C3%B3ra_Palmiarnia_(7).jpg | CC BY-SA 4.0 | Marek Mróz
+highlights/zielona-gora-4.jpg | https://commons.wikimedia.org/wiki/File:Lubuskie_Centrum_Winiarstwa,_Zab%C3%B3r,_gmina_Zab%C3%B3r,_Nowe_Miasto,_Zielona_G%C3%B3ra,_Lubu%C5%A1sk%C3%A9_vojvodstv%C3%AD,_Polsko.jpg | CC BY-SA 4.0 | Fry72
+highlights/swinoujscie-3.jpg | https://commons.wikimedia.org/wiki/File:%C5%9Awinouj%C5%9Bcie,_Redita_Fortu_Gerharda.jpg | CC BY-SA 4.0 | Globtroter
+highlights/mikolajki-2.jpg | https://commons.wikimedia.org/wiki/File:Miko%C5%82ajki._Ab-012.JPG | CC0 | Antekbojar

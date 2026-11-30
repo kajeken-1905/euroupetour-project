@@ -2599,6 +2599,78 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     air: [['Warszawa Chopin (WAW)', '바르샤바 쇼팽 공항 (WAW)', '바르샤바|Warsaw']],
     bus: [['Białowieża', '비아워비에자 버스 정류장', '하이누프카행|buses to Hajnówka']],
   },
+  leba: {
+    air: [['Gdańsk Lech Wałęsa (GDN)', '그단스크 공항 (GDN)', '그단스크|Gdańsk']],
+    rail: [['Łeba', '웨바역', '여름에 직통 열차 많음|more direct trains in summer']],
+  },
+  swinoujscie: {
+    air: [['Szczecin-Goleniów (SZZ)', '슈체친 공항 (SZZ)', '슈체친|Szczecin']],
+    rail: [['Świnoujście Centrum', '시비노우이시치에 중앙역']],
+    port: [['Terminal Promowy Świnoujście', '시비노우이시치에 페리터미널', '스웨덴행 페리|ferries to Sweden']],
+  },
+  kolobrzeg: {
+    air: [['Szczecin-Goleniów (SZZ)', '슈체친 공항 (SZZ)', '슈체친|Szczecin']],
+    rail: [['Kołobrzeg', '코워브제크역']],
+    bus: [['Dworzec Autobusowy Kołobrzeg', '코워브제크 버스터미널']],
+  },
+  frombork: {
+    air: [['Gdańsk Lech Wałęsa (GDN)', '그단스크 공항 (GDN)', '그단스크|Gdańsk']],
+    bus: [['Frombork', '프롬보르크 버스 정류장', '엘블롱크행|buses to Elbląg']],
+  },
+  mikolajki: {
+    air: [['Olsztyn-Mazury (SZY)', '올슈틴-마주리 공항 (SZY)', '올슈틴|Olsztyn']],
+    bus: [['Mikołajki', '미코와이키 버스 정류장']],
+  },
+  elblag: {
+    air: [['Gdańsk Lech Wałęsa (GDN)', '그단스크 공항 (GDN)', '그단스크|Gdańsk']],
+    rail: [['Elbląg', '엘블롱크역']],
+    bus: [['Dworzec Autobusowy Elbląg', '엘블롱크 버스터미널']],
+  },
+  bialystok: {
+    air: [['Warszawa Chopin (WAW)', '바르샤바 쇼팽 공항 (WAW)', '바르샤바|Warsaw']],
+    rail: [['Białystok', '비아위스토크역']],
+    bus: [['Dworzec Autobusowy Białystok', '비아위스토크 버스터미널']],
+  },
+  tykocin: {
+    air: [['Warszawa Chopin (WAW)', '바르샤바 쇼팽 공항 (WAW)', '바르샤바|Warsaw']],
+    bus: [['Tykocin', '티코친 버스 정류장', '비아위스토크행|buses to Białystok']],
+  },
+  plock: {
+    air: [['Warszawa Chopin (WAW)', '바르샤바 쇼팽 공항 (WAW)', '바르샤바|Warsaw']],
+    rail: [['Płock', '플워츠역']],
+    bus: [['Dworzec Autobusowy Płock', '플워츠 버스터미널']],
+  },
+  lowicz: {
+    air: [['Warszawa Chopin (WAW)', '바르샤바 쇼팽 공항 (WAW)', '바르샤바|Warsaw'], ['Łódź Władysław Reymont (LCJ)', '우치 공항 (LCJ)', '노선 적음|few routes']],
+    rail: [['Łowicz Główny', '워비치 중앙역']],
+  },
+  kielce: {
+    air: [['Kraków John Paul II (KRK)', '크라쿠프 공항 (KRK)', '크라쿠프|Kraków']],
+    rail: [['Kielce', '키엘체역']],
+    bus: [['Dworzec Autobusowy Kielce', '키엘체 버스터미널']],
+  },
+  pszczyna: {
+    air: [['Katowice (KTW)', '카토비체 공항 (KTW)', '카토비체|Katowice']],
+    rail: [['Pszczyna', '프슈치나역']],
+  },
+  swidnica: {
+    air: [['Wrocław Copernicus (WRO)', '브로츠와프 공항 (WRO)', '브로츠와프|Wrocław']],
+    rail: [['Świdnica Miasto', '시비드니차 미아스토역']],
+  },
+  klodzko: {
+    air: [['Wrocław Copernicus (WRO)', '브로츠와프 공항 (WRO)', '브로츠와프|Wrocław']],
+    rail: [['Kłodzko Główne', '클로즈코 중앙역'], ['Kłodzko Miasto', '클로즈코 미아스토역', '구시가에 가까움|nearer the old town']],
+  },
+  opole: {
+    air: [['Wrocław Copernicus (WRO)', '브로츠와프 공항 (WRO)', '브로츠와프|Wrocław'], ['Katowice (KTW)', '카토비체 공항 (KTW)', '카토비체|Katowice']],
+    rail: [['Opole Główne', '오폴레 중앙역']],
+    bus: [['Dworzec Autobusowy Opole', '오폴레 버스터미널']],
+  },
+  'zielona-gora': {
+    air: [['Zielona Góra-Babimost (IEG)', '지엘로나구라 공항 (IEG)', '운항편 적음|few flights'], ['Poznań–Ławica (POZ)', '포즈난 공항 (POZ)', '포즈난|Poznań']],
+    rail: [['Zielona Góra Główna', '지엘로나구라 중앙역']],
+    bus: [['Dworzec Autobusowy Zielona Góra', '지엘로나구라 버스터미널']],
+  },
   torun: {
     air: [['Bydgoszcz (BZG)', '비드고슈치 공항 (BZG)', '비드고슈치|Bydgoszcz']],
     rail: [
