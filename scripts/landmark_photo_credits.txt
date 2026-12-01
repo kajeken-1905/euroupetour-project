@@ -7328,6 +7328,6 @@ highlights/roznava-4.jpg | https://commons.wikimedia.org/wiki/File:Jaskinia_Gomb
 highlights/kosice-10.jpg | https://commons.wikimedia.org/wiki/File:Kosice_(Slovakia)_-_The_Slovak_Technical_Museum.jpg | CC BY-SA 3.0 | Maros M r a z (Maros)
 highlights/bojnice-3.jpg | https://www.flickr.com/photos/48503330@N08/8016321978 | BY-SA 2.0 | Kurayba
 highlights/kremnica-3.jpg | https://commons.wikimedia.org/wiki/File:Leopold_I.,_Taler_von_1662,_Kremnitz,_Wiener_Museum.jpg | CC BY 3.0 at | Wiener Museum
-highlights/kezmarok-4.jpg | https://www.flickr.com/photos/53113704@N03/39845339723 | BY 2.0 | Govisity / Tip na Trip / kosice.guide
 highlights/martin-1.jpg | https://commons.wikimedia.org/wiki/File:M%C3%BAzeum_slovenskej_dediny_10.jpg | CC BY-SA 3.0 | Pudelek (Marcin Szala)
 cities/presov.jpg | https://www.flickr.com/photos/53113704@N03/20811165145 | BY 2.0 | Govisity / Tip na Trip / kosice.guide
+highlights/kezmarok-4.jpg | https://commons.wikimedia.org/wiki/File:Ke%C5%BEmarok_Basilica_Holy_Cross_interior_2015_1.jpg | CC BY-SA 3.0 | Karelj
