@@ -75,6 +75,7 @@ export const GATEWAYS: Gateway[] = [
     ],
     note: '유로스타는 출국 심사가 있어 출발 1시간 전쯤 도착하세요.|Eurostar has passport checks; arrive about an hour early.',
     maps: 'Bruxelles-Midi',
+    placeId: 'ChIJucWFf-jEw0cRqJFfGhYGsqM',
     checked: '2026-10',
   },
 ]

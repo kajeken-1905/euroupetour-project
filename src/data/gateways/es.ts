@@ -78,7 +78,7 @@ export const GATEWAYS: Gateway[] = [
       },
     ],
     note: '공항 급행버스(203)가 역 앞에서 출발합니다.|The airport express bus (203) leaves from outside the station.',
-    maps: 'Estación de Madrid Puerta de Atocha',
+    maps: '40.40581,-3.68969',
     checked: '2026-10',
   },
   {
@@ -106,7 +106,7 @@ export const GATEWAYS: Gateway[] = [
         route: '차마르틴 → 공항 T4, 약 11분|Chamartín → Airport T4, about 11 min',
       },
     ],
-    maps: 'Estación de Madrid Chamartín',
+    maps: '40.47258,-3.68253',
     checked: '2026-10',
   },
   {
@@ -177,7 +177,7 @@ export const GATEWAYS: Gateway[] = [
         route: '산츠 → 파세지 데 그라시아·카탈루냐 광장|Sants → Passeig de Gràcia, Plaça Catalunya',
       },
     ],
-    maps: 'Estació de Barcelona Sants',
+    maps: '41.37901,2.13996',
     checked: '2026-10',
   },
   {
@@ -202,6 +202,7 @@ export const GATEWAYS: Gateway[] = [
     ],
     note: '터미널이 여러 곳이라 승선권에 적힌 터미널 이름을 확인하세요.|There are several terminals; check the one named on your ticket.',
     maps: 'Port de Barcelona Estació Marítima',
+    placeId: 'ChIJ96haElGipBIRQ6uvtwFthWc',
     site: 'https://www.portdebarcelona.cat/en',
     checked: '2026-10',
   },
@@ -285,6 +286,7 @@ export const GATEWAYS: Gateway[] = [
       },
     ],
     maps: 'Estació Marítima Palma',
+    placeId: 'ChIJGXnmBw-SlxIR6mHT7kuxiYM',
     checked: '2026-10',
   },
   {
@@ -329,7 +331,7 @@ export const GATEWAYS: Gateway[] = [
         route: '대성당까지 약 30분|About 30 min to the cathedral',
       },
     ],
-    maps: 'Estación de Sevilla-Santa Justa',
+    maps: '37.39209,-5.97521',
     checked: '2026-10',
   },
   {
@@ -444,7 +446,7 @@ export const GATEWAYS: Gateway[] = [
         route: '알람브라까지는 택시나 버스가 편합니다.|A taxi or bus is easier for the Alhambra.',
       },
     ],
-    maps: 'Estación de Granada',
+    maps: '37.18373,-3.60858',
     checked: '2026-10',
   },
   {

@@ -47,6 +47,7 @@ export const GATEWAYS: Gateway[] = [
     ],
     note: '배편마다 터미널이 다르니 승선권을 확인하세요.|Each line uses its own terminal; check your ticket.',
     maps: 'Port of Helsinki West Terminal',
+    placeId: 'ChIJQaZMxqwLkkYR_Tzy6vzkZY0',
     site: 'https://www.portofhelsinki.fi/en/',
     checked: '2026-10',
   },

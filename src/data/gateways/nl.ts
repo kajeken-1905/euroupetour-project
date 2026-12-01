@@ -61,7 +61,7 @@ export const GATEWAYS: Gateway[] = [
         fare: '무료|Free',
       },
     ],
-    maps: 'Amsterdam Centraal',
+    maps: '52.37890,4.90058',
     checked: '2026-10',
   },
   {

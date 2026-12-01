@@ -43,7 +43,7 @@ export const GATEWAYS: Gateway[] = [
       },
     ],
     note: '룩소르·아스완 침대열차는 미리 예약하세요.|Book the Luxor and Aswan sleeper in advance.',
-    maps: 'Ramses Station Cairo',
+    maps: '30.06298,31.24605',
     checked: '2026-11',
   },
   {

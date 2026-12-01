@@ -3012,6 +3012,165 @@ export const cityTransitById: Record<string, CityTransit> = {
       ta('bolt'),
     ],
   },
+  trnava: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다.',
+      en: 'Walk the old town.',
+    },
+    apps: [
+      ta('trainline'),
+    ],
+  },
+  piestany: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내와 온천 섬은 걸어서 다닙니다.',
+      en: 'Walk the centre and Spa Island.',
+    },
+    apps: [
+      ta('trainline'),
+    ],
+  },
+  skalica: {
+    modes: ['walk', 'bus', 'taxi', 'bike'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다.',
+      en: 'Walk the old town.',
+    },
+    apps: [
+      ta('trainline'),
+    ],
+  },
+  bojnice: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서, 프리에비자역과는 시내버스로 다닙니다.',
+      en: 'Walk the town; town buses link Prievidza station.',
+    },
+    apps: [
+      ta('trainline'),
+    ],
+  },
+  komarno: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다.',
+      en: 'Walk the centre.',
+    },
+    apps: [
+      ta('trainline'),
+    ],
+  },
+  zilina: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '구시가는 걸어서, 부다틴 성은 버스로 갑니다.',
+      en: 'Walk the old town; take a bus to Budatín Castle.',
+    },
+    apps: [
+      ta('trainline'),
+    ],
+  },
+  'liptovsky-mikulas': {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 동굴과 호수는 버스나 택시로 갑니다.',
+      en: 'Walk the centre; bus or taxi to the caves and lake.',
+    },
+    apps: [
+      ta('trainline'),
+    ],
+  },
+  ruzomberok: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 블콜리네츠는 택시나 차로 갑니다.',
+      en: 'Walk the centre; taxi or car to Vlkolínec.',
+    },
+    apps: [
+      ta('trainline'),
+    ],
+  },
+  'oravsky-podzamok': {
+    modes: ['walk', 'train', 'bus'],
+    howTo: {
+      ko: '마을과 성은 걸어서, 목조 교회는 차로 다닙니다.',
+      en: 'Walk the village and castle; a car helps for the wooden churches.',
+    },
+    apps: [
+      ta('trainline'),
+    ],
+  },
+  martin: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 마을 박물관은 버스나 택시로 갑니다.',
+      en: 'Walk the centre; bus or taxi to the village museum.',
+    },
+    apps: [
+      ta('trainline'),
+    ],
+  },
+  zvolen: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다.',
+      en: 'Walk the centre.',
+    },
+    apps: [
+      ta('trainline'),
+    ],
+  },
+  kremnica: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다.',
+      en: 'Walk the old town.',
+    },
+    apps: [
+    ],
+  },
+  presov: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '구시가는 걸어서, 솔리바르는 시내버스로 갑니다.',
+      en: 'Walk the old town; city bus to Solivar.',
+    },
+    apps: [
+      ta('trainline'),
+    ],
+  },
+  kezmarok: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다.',
+      en: 'Walk the old town.',
+    },
+    apps: [
+      ta('trainline'),
+    ],
+  },
+  'stara-lubovna': {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '광장은 걸어서, 성은 버스나 택시로 갑니다.',
+      en: 'Walk the square; bus or taxi to the castle.',
+    },
+    apps: [
+      ta('trainline'),
+    ],
+  },
+  roznava: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '구시가는 걸어서, 근교는 버스나 차로 다닙니다.',
+      en: 'Walk the old town; bus or car for the surroundings.',
+    },
+    apps: [
+      ta('trainline'),
+    ],
+  },
   nitra: {
     modes: ['walk', 'bus'],
     howTo: {

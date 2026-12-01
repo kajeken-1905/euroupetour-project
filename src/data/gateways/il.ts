@@ -50,7 +50,7 @@ export const GATEWAYS: Gateway[] = [
         route: '길 건너편 → 사해·마사다행 버스|Across the road → buses to the Dead Sea and Masada',
       },
     ],
-    maps: 'Jerusalem Yitzhak Navon railway station',
+    maps: '31.78815,35.20280',
     site: 'https://www.rail.co.il/en',
     checked: '2026-11',
   },

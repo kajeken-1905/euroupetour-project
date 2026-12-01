@@ -66,6 +66,7 @@ export const GATEWAYS: Gateway[] = [
       },
     ],
     maps: 'Port of Split',
+    placeId: 'ChIJoVfdngBeNRMRBARf-cF3-rE',
     checked: '2026-10',
   },
   {

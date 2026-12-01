@@ -23,8 +23,9 @@ const MODE_ICON: Record<GatewayOption['mode'], string> = {
   boat: '⛴️',
 }
 
-function mapsUrl(query: string) {
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`
+function mapsUrl({ maps, placeId }: Gateway) {
+  const place = placeId ? `&query_place_id=${placeId}` : ''
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(maps)}${place}`
 }
 
 /** The ways between a gateway and the city, folded until asked for. */
@@ -81,7 +82,7 @@ function GatewayCard({ gateway }: { gateway: Gateway }) {
       {gateway.image ? (
         <a
           className="highlight-card-main"
-          href={mapsUrl(gateway.maps)}
+          href={mapsUrl(gateway)}
           target="_blank"
           rel="noreferrer"
           aria-label={`${pick(gateway.name, lang)} — ${t('openMaps', lang)}`}
@@ -95,7 +96,7 @@ function GatewayCard({ gateway }: { gateway: Gateway }) {
           <GatewayCardBody gateway={gateway} />
         </a>
       ) : (
-        <a className="gateway-card-head" href={mapsUrl(gateway.maps)} target="_blank" rel="noreferrer">
+        <a className="gateway-card-head" href={mapsUrl(gateway)} target="_blank" rel="noreferrer">
           <span className="gateway-card-icon" aria-hidden>
             {KIND_ICON[gateway.kind]}
           </span>

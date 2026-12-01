@@ -1,0 +1,22 @@
+{
+"gw-tallinn-port":["Vanasadam D-terminal, Tallinn","Old City Harbour"],
+"gw-virtsu":["Virtsu sadam","Port of Virtsu"],
+"gw-madrid-atocha":["Estación de Madrid-Puerta de Atocha, Madrid, Comunidad de Madrid","Madrid Atocha railway station"],
+"gw-helsinki-port":["Länsiterminaali 2, Helsinki","fi:Länsisatama"],
+"gw-paris-nord":["Gare du Nord, 18 Rue de Dunkerque, Paris","fr:Gare de Paris-Nord"],
+"gw-lyon-part-dieu":["Lyon Part-Dieu railway station","fr:Gare de la Part-Dieu"],
+"gw-split-port":["Trajektna luka Split","hr:Luka Split"],
+"gw-seydisfjordur-port":["Ferjuleira, Seyðisfjörður","Seyðisfjörður"],
+"gw-venezia-sl":["Venezia Santa Lucia railway station","Venezia Santa Lucia railway station"],
+"gw-napoli-beverello":["Molo Beverello, Napoli","it:Porto di Napoli"],
+"gw-firenze-smn":["Firenze Santa Maria Novella stazione","it:Stazione di Firenze Santa Maria Novella"],
+"gw-liepaja-port":["Liepāja ferry terminal","Port of Liepāja"],
+"gw-marrakech-station":["Marrakech railway station","Marrakesh railway station"],
+"gw-tangier-port":["Port de Tanger, Tanger","Port of Tangier"],
+"gw-mgarr":["Mġarr ferry terminal, Għajnsielem","Mġarr, Gozo"],
+"gw-aveiro-station":["Estação Ferroviária de Aveiro","pt:Estação Ferroviária de Aveiro"],
+"gw-lisboa-santa-apolonia":["Lisboa - Santa Apolónia","Santa Apolónia Station"],
+"gw-jeddah-haramain":["قطار الحرمين السريع - السليمانية - جدة","ar:محطة قطار الحرمين السريع (جدة)"],
+"gw-la-goulette":["Port de La Goulette","fr:Port de Tunis"],
+"gw-london-st-pancras":["St Pancras International station, Euston Road, London","St Pancras railway station"]
+}

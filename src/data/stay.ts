@@ -3555,6 +3555,64 @@ export const STAY: Record<string, StayArea[]> = {
   trencin: [
     a('구시가 (미에로베 광장)', 'Old town (Mierové námestie)', 'Mierové námestie, Trenčín', '성 아래 광장|The square below the castle', '보행자 광장에 카페와 상점이 있고 트렌친성 계단이 바로 이어집니다.|A pedestrian square with cafés and shops leading straight to the castle steps.'),
   ],
+  trnava: [
+    a('구시가', 'Old town', 'Trojičné námestie, Trnava', '처음 가는 여행에 추천|Best for a first visit', '성벽 안 명소가 모두 걸어서 닿습니다.|All the sights inside the walls are on foot.'),
+    a('브라티슬라바에서 다녀오기', 'Base in Bratislava', 'Bratislava', '거점에서 다녀오기|Day trip from a base', '기차로 약 30분입니다.|About 30 min by train.'),
+  ],
+  piestany: [
+    a('시내·온천 섬', 'Centre & Spa Island', 'Winterova, Piešťany', '처음 가는 여행에 추천|Best for a first visit', '보행자 거리와 다리, 온천이 가깝습니다.|The pedestrian street, bridge and baths are close.'),
+  ],
+  skalica: [
+    a('구시가', 'Old town', 'Námestie slobody, Skalica', '처음 가는 여행에 추천|Best for a first visit', '광장과 로툰다가 걸어서 가깝습니다.|Square and rotunda on foot.'),
+  ],
+  bojnice: [
+    a('성 아래 광장', 'Below the castle', 'Hurbanovo námestie, Bojnice', '처음 가는 여행에 추천|Best for a first visit', '성과 동물원, 식당이 걸어서 가깝습니다.|Castle, zoo and restaurants on foot.'),
+  ],
+  komarno: [
+    a('시내', 'Centre', 'Námestie generála Klapku, Komárno', '처음 가는 여행에 추천|Best for a first visit', '광장과 유럽 광장이 걸어서 가깝습니다.|The squares are within walking distance.'),
+  ],
+  zilina: [
+    a('구시가', 'Old town', 'Mariánske námestie, Žilina', '처음 가는 여행에 추천|Best for a first visit', '광장과 역이 걸어서 가깝습니다.|Square and station on foot.'),
+  ],
+  'liptovsky-mikulas': [
+    a('시내', 'Centre', 'Námestie osloboditeľov, Liptovský Mikuláš', '처음 가는 여행에 추천|Best for a first visit', '식당과 카페가 모여 있고 버스가 편합니다.|Restaurants and cafés, with easy buses.'),
+    a('데메노바 계곡', 'Demänová valley', 'Demänovská Dolina', '스키·산행|Skiing and hiking', '야스나 스키장과 동굴이 가깝습니다.|Close to the Jasná ski area and the caves.'),
+  ],
+  ruzomberok: [
+    a('시내', 'Centre', 'Námestie Andreja Hlinku, Ružomberok', '처음 가는 여행에 추천|Best for a first visit', '광장과 식당이 가깝습니다.|Close to the square and restaurants.'),
+  ],
+  'oravsky-podzamok': [
+    a('마을에서 묵기', 'In the village', 'Oravský Podzámok', '마을에서 묵기|Stay in the village', '성이 바로 위에 있습니다.|Right below the castle.'),
+    a('질리나에서 다녀오기', 'Base in Žilina', 'Žilina', '거점에서 다녀오기|Day trip from a base', '기차로 약 1시간 40분(환승)입니다.|About 1 hr 40 by train with a change.'),
+  ],
+  martin: [
+    a('시내', 'Centre', 'Námestie S. H. Vajanského, Martin', '처음 가는 여행에 추천|Best for a first visit', '박물관과 식당이 가깝습니다.|Close to museums and restaurants.'),
+    a('질리나에서 다녀오기', 'Base in Žilina', 'Žilina', '거점에서 다녀오기|Day trip from a base', '기차로 약 30분입니다.|About 30 min by train.'),
+  ],
+  zvolen: [
+    a('시내', 'Centre', 'Námestie SNP, Zvolen', '처음 가는 여행에 추천|Best for a first visit', '광장과 성이 걸어서 가깝습니다.|Square and castle on foot.'),
+    a('반스카비스트리차에서 다녀오기', 'Base in Banská Bystrica', 'Banská Bystrica', '거점에서 다녀오기|Day trip from a base', '버스로 약 35분입니다.|About 35 min by bus.'),
+  ],
+  kremnica: [
+    a('구시가', 'Old town', 'Štefánikovo námestie, Kremnica', '마을에서 묵기|Stay in the town', '광장과 성이 걸어서 가깝습니다.|Square and castle on foot.'),
+    a('반스카비스트리차에서 다녀오기', 'Base in Banská Bystrica', 'Banská Bystrica', '거점에서 다녀오기|Day trip from a base', '버스를 갈아타 약 1시간 50분입니다.|About 1 hr 50 by bus with a change.'),
+  ],
+  presov: [
+    a('구시가', 'Old town', 'Hlavná, Prešov', '처음 가는 여행에 추천|Best for a first visit', '중심 거리의 명소가 걸어서 가깝습니다.|The sights on the main street are on foot.'),
+    a('코시체에서 다녀오기', 'Base in Košice', 'Košice', '거점에서 다녀오기|Day trip from a base', '기차로 약 30분입니다.|About 30 min by train.'),
+  ],
+  kezmarok: [
+    a('구시가', 'Old town', 'Hlavné námestie, Kežmarok', '처음 가는 여행에 추천|Best for a first visit', '교회와 성이 걸어서 가깝습니다.|Churches and castle on foot.'),
+    a('포프라트에서 다녀오기', 'Base in Poprad', 'Poprad', '거점에서 다녀오기|Day trip from a base', '기차로 약 27분입니다.|About 27 min by train.'),
+  ],
+  'stara-lubovna': [
+    a('시내', 'Centre', 'Námestie svätého Mikuláša, Stará Ľubovňa', '마을에서 묵기|Stay in the town', '광장과 버스가 가깝습니다.|Close to the square and buses.'),
+    a('포프라트에서 다녀오기', 'Base in Poprad', 'Poprad', '거점에서 다녀오기|Day trip from a base', '기차로 약 1시간 15분입니다.|About 1 hr 15 by train.'),
+  ],
+  roznava: [
+    a('구시가', 'Old town', 'Námestie baníkov, Rožňava', '처음 가는 여행에 추천|Best for a first visit', '광장과 대성당이 걸어서 가깝습니다.|Square and cathedral on foot.'),
+    a('코시체에서 다녀오기', 'Base in Košice', 'Košice', '거점에서 다녀오기|Day trip from a base', '직행 버스로 약 1시간 15분이지만 편수가 적습니다.|About 1 hr 15 by direct bus, but few run.'),
+  ],
   nitra: [
     a('구시가', 'Old town', 'Svätoplukovo námestie, Nitra', '걸어서 다니기|Walkable', '광장과 보행자 거리, 성이 걸어서 닿습니다.|The square, the pedestrian streets and the castle are all within walking distance.'),
   ],

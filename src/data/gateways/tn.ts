@@ -45,6 +45,7 @@ export const GATEWAYS: Gateway[] = [
     ],
     note: 'TGM은 카르타고·시디 부 사이드로도 이어집니다.|The TGM also runs on to Carthage and Sidi Bou Said.',
     maps: 'Port de La Goulette',
+    placeId: 'ChIJ7ZVxBgBL_RIRWVbTdUO4HUs',
     checked: '2026-11',
   },
   {

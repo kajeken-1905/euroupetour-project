@@ -98,6 +98,7 @@ export const GATEWAYS: Gateway[] = [
     ],
     note: '터미널은 출항 날 저녁(월~목·토 17시, 금 19시, 일 15시)부터 엽니다.|The terminal opens on sailing evenings: from 5 pm Mon–Thu and Sat, 7 pm Fri, 3 pm Sun.',
     maps: 'Klaipeda Central Terminal Baltijos pr. 40',
+    placeId: 'ChIJm7gaonrc5EYRi10_jK-AV48',
     site: 'https://www.dfds.com/en/passenger-ferries/passenger-information/terminals/klaipeda',
     checked: '2026-11',
   },

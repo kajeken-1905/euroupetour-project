@@ -75,6 +75,7 @@ export const GATEWAYS: Gateway[] = [
     ],
     note: '메카 성역과 메카역은 무슬림만 들어갈 수 있습니다.|Mecca’s holy area and station are for Muslims only.',
     maps: 'Haramain High Speed Railway Jeddah Station',
+    placeId: 'ChIJZ5Rr1DPNwxURfs6xAOVtjJI',
     checked: '2026-11',
   },
   {

@@ -54,6 +54,7 @@ export const GATEWAYS: Gateway[] = [
       },
     ],
     maps: 'Praha hlavní nádraží',
+    placeId: 'ChIJ3yTW25OUC0cRdn29LaC5Qyc',
     checked: '2026-10',
   },
 ]

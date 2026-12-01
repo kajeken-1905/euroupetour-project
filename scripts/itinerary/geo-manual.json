@@ -20580,5 +20580,140 @@
     53.21312,
     22.77094,
     "OSM Nominatim: Zamek w Tykocinie, Włodzimierza Puchalskiego, Nowe Miasto, T (Wikipedia 16m)"
+  ],
+  "kosice-h10": [
+    48.72422,
+    21.25584,
+    "OSM Nominatim: Slovenské technické múzeum, 47/88, Hlavná, Košice-Staré Mest (Wikipedia 6m)"
+  ],
+  "trnava-h2": [
+    48.3805,
+    17.58836,
+    "OSM Nominatim: Katedrála svätého Jána Krstiteľa, 602/3, Univerzitné námesti (Wikipedia 23m)"
+  ],
+  "trnava-h3": [
+    48.37792,
+    17.58555,
+    "OSM Nominatim: Mestská veža, 91/1, Štefánikova, Na hlinách, Trnava, okres T (Wikipedia 26m)"
+  ],
+  "piestany-h1": [
+    48.58804,
+    17.84022,
+    "OSM Nominatim: Kolonádový most, Floreát, Piešťany, okres Piešťany, Trnavský (Wikipedia 16m)"
+  ],
+  "piestany-h3": [
+    48.59065,
+    17.83805,
+    "OSM Nominatim: Balneologické múzeum, 1810/5, Beethovenova, Staré Piešťany,  (Wikipedia 11m)"
+  ],
+  "piestany-h4": [
+    48.60789,
+    17.8291,
+    "OSM Nominatim: Vojenské historické múzeum, Jánošíkova, Bodona, Piešťany, ok (Wikipedia 19m)"
+  ],
+  "bojnice-h1": [
+    48.77992,
+    18.57778,
+    "OSM Nominatim: Bojnický zámok, 1/1, Zámok a okolie, Bojnice-kúpele, Bojnice (Wikipedia 9m)"
+  ],
+  "zilina-h1": [
+    49.22342,
+    18.73934,
+    "OSM Nominatim: Mariánske námestie, Stred, Staré mesto, Žilina, okres Žilina (Wikipedia 7m)"
+  ],
+  "zilina-h2": [
+    49.22424,
+    18.74088,
+    "OSM Nominatim: Katedrála Najsvätejšej Trojice, 215/1, Horný val, Stred, Sta (Wikipedia 9m)"
+  ],
+  "zilina-h4": [
+    49.23628,
+    18.73464,
+    "OSM Nominatim: Budatínsky zámok, 1/14, Topoľová, Sever II, Budatín, Žilina, (Wikipedia 56m)"
+  ],
+  "ruzomberok-h2": [
+    49.10595,
+    19.31381,
+    "OSM Nominatim: Likavský hrad, D1, Likavka, okres Ružomberok, Žilinský kraj, (Wikipedia 151m)"
+  ],
+  "ruzomberok-h3": [
+    49.08123,
+    19.29717,
+    "OSM Nominatim: Galéria Ľudovíta Fullu, Dušana Makovického, Nemecké domky, P (Wikipedia 8m)"
+  ],
+  "oravsky-podzamok-h1": [
+    49.26206,
+    19.35866,
+    "OSM Nominatim: Oravský hrad, Nádvorie predhradia I., Oravský Podzámok, okre (Wikipedia 62m)"
+  ],
+  "oravsky-podzamok-h2": [
+    49.18865,
+    19.34944,
+    "OSM Nominatim: Evanjelický a. v. kostol, 12, Leštiny, okres Dolný Kubín, Ži (Wikipedia 7m)"
+  ],
+  "oravsky-podzamok-h3": [
+    49.33657,
+    19.55902,
+    "OSM Nominatim: Kostol Všetkých svätých, Cintorínska, Tvrdošín, okres Tvrdoš (Wikipedia 4m)"
+  ],
+  "oravsky-podzamok-h4": [
+    49.26108,
+    19.66064,
+    "OSM Nominatim: Múzeum oravskej dediny, 2301, Zuberec, okres Tvrdošín, Žilin (Wikipedia 0m)"
+  ],
+  "martin-h3": [
+    49.06054,
+    18.92599,
+    "OSM Nominatim: Národný cintorín, Ľadoveň, Martin, okres Martin, Žilinský kr (Wikipedia 15m)"
+  ],
+  "zvolen-h1": [
+    48.5729,
+    19.12768,
+    "OSM Nominatim: Zvolenský zámok, 594/1, Námestie SNP, Podborová, Zvolen, okr (Wikipedia 38m)"
+  ],
+  "zvolen-h4": [
+    48.59777,
+    19.13994,
+    "OSM Nominatim: Arborétum Borová hora, Podborová, Zvolen, okres Zvolen, Bans (Wikipedia 128m)"
+  ],
+  "kezmarok-h1": [
+    49.1333,
+    20.42834,
+    "OSM Nominatim: Kostol Najsvätejšej Trojice, 328/16, Hviezdoslavova, Kežmaro (Wikipedia 4m)"
+  ],
+  "kezmarok-h2": [
+    49.13377,
+    20.42855,
+    "OSM Nominatim: Nový evanjelický kostol, 199/14, Hviezdoslavova, Kežmarok, o (Wikipedia 21m)"
+  ],
+  "kezmarok-h4": [
+    49.13751,
+    20.42993,
+    "OSM Nominatim: Bazilika Povýšenia Svätého kríža, 407/20, Kostolné námestie, (Wikipedia 5m)"
+  ],
+  "stara-lubovna-h1": [
+    49.31521,
+    20.69955,
+    "OSM Nominatim: Ľubovniansky hrad, Zámocká, Podsadek, Stará Ľubovňa, okres S (Wikipedia 10m)"
+  ],
+  "stara-lubovna-h2": [
+    49.31723,
+    20.69538,
+    "OSM Nominatim: Ľubovniansky skanzen, Zámocká, Podsadek, Stará Ľubovňa, okre (Wikipedia 8m)"
+  ],
+  "roznava-h2": [
+    48.66355,
+    20.53162,
+    "OSM Nominatim: Katedrála Nanebovzatia Panny Márie, Betliarska, Rožňava, okr (Wikipedia 12m)"
+  ],
+  "roznava-h3": [
+    48.70629,
+    20.51039,
+    "OSM Nominatim: Kaštieľ Betliar, 6/11, Lesná, Betliar, okres Rožňava, Košick (Wikipedia 21m)"
+  ],
+  "roznava-h4": [
+    48.56242,
+    20.46536,
+    "OSM Nominatim: Gombasecká jaskyňa, 3009, Gombasek, Slavec, okres Rožňava, K (Wikipedia 34m)"
   ]
 }

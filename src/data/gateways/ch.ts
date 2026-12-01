@@ -52,6 +52,7 @@ export const GATEWAYS: Gateway[] = [
       },
     ],
     maps: 'Zürich HB',
+    placeId: 'ChIJQW4OzAgKkEcRp1KMX7aYxvU',
     checked: '2026-10',
   },
   {

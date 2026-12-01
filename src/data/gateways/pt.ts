@@ -51,7 +51,7 @@ export const GATEWAYS: Gateway[] = [
         route: '→ 산타 아폴로니아(알파마 아래) 약 7분|→ Santa Apolónia (below Alfama), about 7 min',
       },
     ],
-    maps: 'Gare do Oriente Lisboa',
+    maps: '38.76782,-9.09922',
     checked: '2026-10',
   },
   {
@@ -102,7 +102,7 @@ export const GATEWAYS: Gateway[] = [
         route: '→ 캄파냐역 약 5분(리스본행 환승)|→ Campanhã about 5 min (change for Lisbon)',
       },
     ],
-    maps: 'Estação de São Bento Porto',
+    maps: '41.14548,-8.61052',
     checked: '2026-10',
   },
   {
@@ -146,7 +146,7 @@ export const GATEWAYS: Gateway[] = [
         route: '운하와 시내 중심까지 약 15분|About 15 min to the canals and centre',
       },
     ],
-    maps: 'Estação de Aveiro',
+    maps: '40.64338,-8.64051',
     checked: '2026-10',
   },
   {
@@ -169,6 +169,7 @@ export const GATEWAYS: Gateway[] = [
       },
     ],
     maps: 'Estação de Santa Apolónia',
+    placeId: 'ChIJO41ppAo0GQ0RCSkBTGuQ1Uc',
     checked: '2026-10',
   },
   {

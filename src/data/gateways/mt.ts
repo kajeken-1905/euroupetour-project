@@ -57,7 +57,7 @@ export const GATEWAYS: Gateway[] = [
       },
     ],
     note: '고조 채널 페리 표는 고조에서 돌아올 때 음자르에서 확인합니다. 몰타에서 출발할 땐 안내에 따라 탑니다.|Gozo Channel tickets are checked at Mġarr when you leave Gozo; from Malta, board as the staff direct you.',
-    maps: 'Cirkewwa Ferry Terminal',
+    maps: '35.98853,14.32885',
     site: 'https://www.gozochannel.com/ferry/fares/',
     checked: '2026-11',
   },

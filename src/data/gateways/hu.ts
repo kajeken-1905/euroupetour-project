@@ -46,7 +46,7 @@ export const GATEWAYS: Gateway[] = [
       },
     ],
     note: '열차에 따라 서역(뉴가티)이나 남역(델리)에서 출발하기도 하니 승차권의 역 이름을 확인하세요.|Some trains leave from Nyugati or Déli instead; check the station on your ticket.',
-    maps: 'Budapest-Keleti',
+    maps: '47.50048,19.08394',
     checked: '2026-10',
   },
   {

@@ -2331,6 +2331,85 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     rail: [['Trenčín', '트렌친역']],
     bus: [['Autobusová stanica Trenčín', '트렌친 버스터미널']],
   },
+  trnava: {
+    air: [BTS()],
+    rail: [['Trnava', '트르나바역']],
+    bus: [['Autobusová stanica Trnava', '트르나바 버스터미널']],
+  },
+  piestany: {
+    air: [BTS()],
+    rail: [['Piešťany', '피에슈탸니역']],
+    bus: [['Autobusová stanica Piešťany', '피에슈탸니 버스터미널']],
+  },
+  skalica: {
+    air: [BTS(), VIE()],
+    rail: [['Skalica na Slovensku', '스칼리차역']],
+    bus: [['Autobusová stanica Skalica', '스칼리차 버스터미널']],
+  },
+  bojnice: {
+    air: [BTS()],
+    rail: [['Prievidza', '프리에비자역', '보이니체까지 시내버스|town bus to Bojnice']],
+    bus: [['Autobusová stanica Prievidza', '프리에비자 버스터미널', '보이니체까지 시내버스|town bus to Bojnice']],
+  },
+  komarno: {
+    air: [BTS(), BUD()],
+    rail: [['Komárno', '코마르노역']],
+    bus: [['Autobusová stanica Komárno', '코마르노 버스터미널']],
+  },
+  zilina: {
+    air: [BTS(), KRK('폴란드 크라쿠프|Kraków, Poland')],
+    rail: [['Žilina', '질리나역']],
+    bus: [['Autobusová stanica Žilina', '질리나 버스터미널']],
+  },
+  'liptovsky-mikulas': {
+    air: [['Poprad-Tatry (TAT)', '포프라트 공항 (TAT)', '포프라트 · 노선 적음|Poprad · few routes'], KRK('폴란드 크라쿠프|Kraków, Poland')],
+    rail: [['Liptovský Mikuláš', '리프토우스키 미쿨라시역']],
+    bus: [['Autobusová stanica Liptovský Mikuláš', '리프토우스키 미쿨라시 버스터미널']],
+  },
+  ruzomberok: {
+    air: [['Poprad-Tatry (TAT)', '포프라트 공항 (TAT)', '포프라트 · 노선 적음|Poprad · few routes'], KRK('폴란드 크라쿠프|Kraków, Poland')],
+    rail: [['Ružomberok', '루좀베로크역']],
+    bus: [['Autobusová stanica Ružomberok', '루좀베로크 버스터미널']],
+  },
+  'oravsky-podzamok': {
+    air: [KRK('폴란드 크라쿠프|Kraków, Poland')],
+    rail: [['Oravský Podzámok', '오라우스키 포드자모크역']],
+  },
+  martin: {
+    air: [BTS(), KRK('폴란드 크라쿠프|Kraków, Poland')],
+    rail: [['Martin', '마르틴역']],
+    bus: [['Autobusová stanica Martin', '마르틴 버스터미널']],
+  },
+  zvolen: {
+    air: [BTS()],
+    rail: [['Zvolen osobná stanica', '즈볼렌 중앙역']],
+    bus: [['Autobusová stanica Zvolen', '즈볼렌 버스터미널']],
+  },
+  kremnica: {
+    air: [BTS()],
+    rail: [['Kremnica', '크렘니차역', '시내보다 높은 곳|above the town']],
+    bus: [['Kremnica, autobusová stanica', '크렘니차 버스 정류장']],
+  },
+  presov: {
+    air: [['Košice (KSC)', '코시체 공항 (KSC)', '코시체|Košice']],
+    rail: [['Prešov', '프레쇼우역']],
+    bus: [['Autobusová stanica Prešov', '프레쇼우 버스터미널']],
+  },
+  kezmarok: {
+    air: [['Poprad-Tatry (TAT)', '포프라트 공항 (TAT)', '포프라트 · 노선 적음|Poprad · few routes'], ['Košice (KSC)', '코시체 공항 (KSC)', '코시체|Košice']],
+    rail: [['Kežmarok', '케주마로크역']],
+    bus: [['Kežmarok, autobusová stanica', '케주마로크 버스 정류장']],
+  },
+  'stara-lubovna': {
+    air: [['Poprad-Tatry (TAT)', '포프라트 공항 (TAT)', '포프라트 · 노선 적음|Poprad · few routes'], ['Košice (KSC)', '코시체 공항 (KSC)', '코시체|Košice']],
+    rail: [['Stará Ľubovňa', '스타라 류보우냐역']],
+    bus: [['Stará Ľubovňa, autobusová stanica', '스타라 류보우냐 버스 정류장']],
+  },
+  roznava: {
+    air: [['Košice (KSC)', '코시체 공항 (KSC)', '코시체|Košice']],
+    rail: [['Rožňava', '로즈냐바역', '시내에서 조금 떨어짐|a little outside the centre']],
+    bus: [['Autobusová stanica Rožňava', '로즈냐바 버스터미널']],
+  },
   nitra: {
     air: [BTS('버스로 약 1시간 15분|About 1 hr 15 by bus')],
     rail: [['Nitra', '니트라역']],

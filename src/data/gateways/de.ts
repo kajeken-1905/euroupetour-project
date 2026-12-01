@@ -58,6 +58,7 @@ export const GATEWAYS: Gateway[] = [
     ],
     note: D_TICKET,
     maps: 'Frankfurt (Main) Hauptbahnhof',
+    placeId: 'ChIJ-bKRN_4LvUcRrK86lzLJZkM',
     checked: '2026-10',
   },
   {
@@ -124,6 +125,7 @@ export const GATEWAYS: Gateway[] = [
     ],
     note: '역은 대규모 재건축 공사 중이라 출구와 통로가 자주 바뀝니다.|The station is being rebuilt, so exits and passages change often.',
     maps: 'München Hauptbahnhof',
+    placeId: 'ChIJuVGxxf51nkcRwhxFwvIr7EM',
     checked: '2026-10',
   },
   {
@@ -191,6 +193,7 @@ export const GATEWAYS: Gateway[] = [
     ],
     note: D_TICKET,
     maps: 'Berlin Hauptbahnhof',
+    placeId: 'ChIJe-ffv71RqEcRqvy8lRR4PHo',
     checked: '2026-10',
   },
   {
@@ -337,7 +340,7 @@ export const GATEWAYS: Gateway[] = [
         route: '대성당까지 1분, 구시가지·라인강변까지 약 10분|1 min to the cathedral, about 10 min to the old town and the Rhine',
       },
     ],
-    maps: 'Köln Hauptbahnhof',
+    maps: '50.94278,6.95907',
     checked: '2026-10',
   },
 ]

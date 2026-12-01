@@ -100,6 +100,7 @@ export const GATEWAYS: Gateway[] = [
     ],
     note: '유로스타는 출국 심사가 있어 출발 1시간~1시간 30분 전에 도착하세요.|Eurostar has passport control; arrive 60–90 minutes before departure.',
     maps: 'Gare du Nord Paris',
+    placeId: 'ChIJf6NY_Gtu5kcRDHnd0mg3tk8',
     checked: '2026-10',
   },
   {
@@ -190,7 +191,7 @@ export const GATEWAYS: Gateway[] = [
         route: '→ 콩플뤼앙스 박물관 방면|→ towards the Musée des Confluences',
       },
     ],
-    maps: 'Gare de Lyon Part-Dieu',
+    maps: '45.76057,4.86016',
     checked: '2026-10',
   },
   {
@@ -239,7 +240,7 @@ export const GATEWAYS: Gateway[] = [
         route: '구항구까지 약 20분|About 20 min to the Old Port',
       },
     ],
-    maps: 'Gare de Marseille Saint-Charles',
+    maps: '43.30226,5.38075',
     checked: '2026-10',
   },
   {

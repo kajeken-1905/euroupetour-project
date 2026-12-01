@@ -56,7 +56,7 @@ export const GATEWAYS: Gateway[] = [
         route: '감라스탄(구시가지)까지 약 10분|About 10 min to Gamla stan (old town)',
       },
     ],
-    maps: 'Stockholm Centralstation',
+    maps: '59.33015,18.05821',
     checked: '2026-10',
   },
   {

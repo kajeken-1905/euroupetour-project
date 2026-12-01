@@ -26,7 +26,7 @@ export const GATEWAYS: Gateway[] = [
       },
     ],
     note: '보르고 마조레에서 케이블카를 타면 구시가까지 2분입니다.|From Borgo Maggiore the cable car reaches the old town in two minutes.',
-    maps: 'Stazione di Rimini',
+    maps: '44.06399,12.57376',
     site: 'https://www.bonellibus.it/shuttle-rimini-san-marino/',
     checked: '2026-11',
   },

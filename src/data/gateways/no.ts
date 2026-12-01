@@ -46,7 +46,7 @@ export const GATEWAYS: Gateway[] = [
         route: '오페라 하우스 약 5분, 카를 요한 거리를 따라 왕궁까지 약 20분|About 5 min to the Opera House, 20 min up Karl Johans gate to the Palace',
       },
     ],
-    maps: 'Oslo S',
+    maps: '59.91093,10.75284',
     checked: '2026-10',
   },
   {

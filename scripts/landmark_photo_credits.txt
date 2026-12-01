@@ -7245,3 +7245,89 @@ highlights/zielona-gora-3.jpg | https://commons.wikimedia.org/wiki/File:2023-08_
 highlights/zielona-gora-4.jpg | https://commons.wikimedia.org/wiki/File:Lubuskie_Centrum_Winiarstwa,_Zab%C3%B3r,_gmina_Zab%C3%B3r,_Nowe_Miasto,_Zielona_G%C3%B3ra,_Lubu%C5%A1sk%C3%A9_vojvodstv%C3%AD,_Polsko.jpg | CC BY-SA 4.0 | Fry72
 highlights/swinoujscie-3.jpg | https://commons.wikimedia.org/wiki/File:%C5%9Awinouj%C5%9Bcie,_Redita_Fortu_Gerharda.jpg | CC BY-SA 4.0 | Globtroter
 highlights/mikolajki-2.jpg | https://commons.wikimedia.org/wiki/File:Miko%C5%82ajki._Ab-012.JPG | CC0 | Antekbojar
+highlights/bratislava-13.jpg | https://commons.wikimedia.org/wiki/File:Slovensk%C3%A1_n%C3%A1rodn%C3%A1_gal%C3%A9ria05.jpg | CC BY-SA 3.0 | Lure
+highlights/nitra-6.jpg | https://commons.wikimedia.org/wiki/File:Kostol_sv._Michala_Archanjela,_Dra%C5%BEovce.jpg | CC BY-SA 4.0 | Peter ivancik
+highlights/levoca-7.jpg | https://commons.wikimedia.org/wiki/File:Levo%C4%8Da_-_n%C3%A1m._Majstra_Pavla_%C4%8D._20.JPG | CC BY-SA 3.0 | Patrik Kunec (talk)
+cities/trnava.jpg | https://www.flickr.com/photos/48503330@N08/14865400833 | BY-SA 2.0 | Kurayba
+highlights/trnava-1.jpg | https://commons.wikimedia.org/wiki/File:Trnava_-_St._Nicholas_Church.jpg | CC BY-SA 4.0 | Ingo Mehling
+highlights/trnava-2.jpg | https://commons.wikimedia.org/wiki/File:Cathedral_in_Trnava.jpg | Public domain | Marijan
+highlights/trnava-3.jpg | https://commons.wikimedia.org/wiki/File:Troji%C4%8Dn%C3%A9_n%C3%A1mestie_-_panoramio.jpg | CC BY 3.0 | Mister No
+highlights/trnava-4.jpg | https://commons.wikimedia.org/wiki/File:Mestsk%C3%A9_hradby_-_panoramio.jpg | CC BY 3.0 | Michal Jakubský
+cities/piestany.jpg | https://commons.wikimedia.org/wiki/File:Piestany_Dotyk.JPG | Public domain | Alexander Trizuljak (sculptor) - cc-by-3.0
+highlights/piestany-1.jpg | https://commons.wikimedia.org/wiki/File:Kolon%C3%A1dov%C3%BD_most,_Pie%C5%A1%C5%A5any_22_Slovakia_6.jpg | CC BY-SA 4.0 | Ing.Mgr.Jozef Kotulič
+highlights/piestany-2.jpg | https://commons.wikimedia.org/wiki/File:Park,_K%C3%BApe%C4%BEn%C3%BD_ostrov_Pie%C5%A1%C5%A5any_22_Slovakia_22.jpg | CC BY-SA 4.0 | Ing. Mgr. Jozef Kotulič
+highlights/piestany-3.jpg | https://commons.wikimedia.org/wiki/File:Pie%C5%A1%C5%A5any_-_muzeum.jpg | CC BY-SA 4.0 | Akul59
+highlights/piestany-4.jpg | https://commons.wikimedia.org/wiki/File:Vojensk%C3%A9_historick%C3%A9_m%C3%BAzeum_Pie%C5%A1%C5%A5any_-_panoramio.jpg | CC BY 3.0 | Michal Jakubský
+cities/skalica.jpg | https://commons.wikimedia.org/wiki/File:Christmas_square_in_skalica-panorama.jpg | CC BY-SA 3.0 | Peter cech
+highlights/skalica-1.jpg | https://commons.wikimedia.org/wiki/File:Skalica,_rotunda_(2).JPG | CC BY-SA 4.0 | Photograph:  palickap (talk)
+highlights/skalica-2.jpg | https://commons.wikimedia.org/wiki/File:View_from_tower_of_church_st_michal_during_skalica_days.JPG | CC BY-SA 2.5 | Peter Cech
+highlights/skalica-3.jpg | https://commons.wikimedia.org/wiki/File:Skalica,_Spolkov%C3%BD_dom_(2).jpg | CC BY-SA 4.0 | Palickap
+highlights/skalica-4.jpg | https://commons.wikimedia.org/wiki/File:Skalica_pr%C3%ADstav.JPG | CC BY-SA 3.0 | Lure
+cities/bojnice.jpg | https://commons.wikimedia.org/wiki/File:2020_08_Bojnice_castle_1.jpg | CC0 | Qasinka
+highlights/bojnice-1.jpg | https://www.flickr.com/photos/48503330@N08/8008326003 | BY-SA 2.0 | Kurayba
+highlights/bojnice-2.jpg | https://commons.wikimedia.org/wiki/File:Zebras_-_Bojnice_ZOO.jpg | CC BY-SA 4.0 | Jano Gallo
+highlights/bojnice-4.jpg | https://commons.wikimedia.org/wiki/File:K%C3%BApele_Bojnice_%E2%80%93_Ve%C5%BEa_2.jpg | CC0 | Pilifo
+cities/komarno.jpg | https://commons.wikimedia.org/wiki/File:Kom%C3%A1rno,_Slovakia_-_panoramio_(3).jpg | CC BY 3.0 | Milan Nobonn
+highlights/komarno-1.jpg | https://commons.wikimedia.org/wiki/File:N%C3%A1rodn%C3%A1_kult%C3%BArna_pamiatka,_nov%C3%A1_protitureck%C3%A1_pevnos%C5%A5._Kom%C3%A1rno_WMP_19_Slovakia156v.jpg | CC BY-SA 4.0 | Ing.Mgr.Jozef Kotulič
+highlights/komarno-2.jpg | https://commons.wikimedia.org/wiki/File:N%C3%A1dvorie_Eur%C3%B3py,_Kom%C3%A1rno_19_Slovakia14.jpg | CC BY-SA 4.0 | Ing.Mgr.Jozef Kotulič
+highlights/komarno-3.jpg | https://commons.wikimedia.org/wiki/File:Kom%C3%A1rno_4.JPG | CC BY-SA 3.0 | Husond
+highlights/komarno-4.jpg | https://commons.wikimedia.org/wiki/File:Kom%C3%A1rno_9.JPG | CC BY-SA 3.0 | Husond
+cities/zilina.jpg | https://commons.wikimedia.org/wiki/File:Stained_glass_in_%C5%BDilina_-_kraj_%C5%BDilina.jpg | CC BY-SA 3.0 | Pudelek (Marcin Szala) (photo)
+highlights/zilina-1.jpg | https://commons.wikimedia.org/wiki/File:Mari%C3%A1nske_Square_in_%C5%BDilina,_Slovakia,_Wednesday,_August_5,_2026_-_01.jpg | CC BY 4.0 | Oto Zapletal
+highlights/zilina-2.jpg | https://commons.wikimedia.org/wiki/File:%C5%BDilina,_Katedr%C3%A1la_Najsv%C3%A4tej%C5%A1ej_Trojice,_ve%C4%8Der.jpg | CC0 | LiMr
+highlights/zilina-3.jpg | https://commons.wikimedia.org/wiki/File:%C5%BDilina_-_neologick%C3%A1_synag%C3%B3ga_-_2019.jpg | CC BY-SA 4.0 | Patrik Kunec
+highlights/zilina-4.jpg | https://commons.wikimedia.org/wiki/File:Zilina_Schloss_Budat%C3%ADn-2.jpg | CC BY-SA 4.0 | Joergsam
+cities/martin.jpg | https://commons.wikimedia.org/wiki/File:Devonshire_Lodge_(Low-Martin_House),_Windsor,_Ontario,_2025-08-31_01.jpg | CC BY-SA 4.0 | Chris Woodrich
+highlights/martin-1.jpg | https://commons.wikimedia.org/wiki/File:M%C3%BAzeum_slovenskej_dediny_10.jpg | CC BY-SA 3.0 | Pudelek (Marcin Szala)
+highlights/martin-2.jpg | https://commons.wikimedia.org/wiki/File:Budova_Slovensk%C3%A9ho_n%C3%A1rodn%C3%A9ho_m%C3%BAzea,_Etnografick%C3%A9_m%C3%BAzeum,_Martin.jpg | CC BY-SA 4.0 | Kamil Korecz
+highlights/martin-3.jpg | https://commons.wikimedia.org/wiki/File:Martin_9998.jpg | CC BY-SA 3.0 | User:Darwinek
+highlights/martin-4.jpg | https://commons.wikimedia.org/wiki/File:Martin,_M%C3%BAzeum_Martina_Benku_DSC_0278.jpg | CC BY-SA 4.0 | Ladislav Rosival
+cities/ruzomberok.jpg | https://commons.wikimedia.org/wiki/File:Ru%C5%BEomberok_-_Hrabovo_pano.jpg | CC BY-SA 3.0 | Pudelek (Marcin Szala)
+highlights/ruzomberok-1.jpg | https://commons.wikimedia.org/wiki/File:Vlkol%C3%ADnec_jar_01.jpg | CC0 | Mineralysk
+highlights/ruzomberok-2.jpg | https://commons.wikimedia.org/wiki/File:Likavsk%C3%BD_hrad_GCH2.jpg | CC BY-SA 3.0 | Jerzy Opioła
+highlights/ruzomberok-3.jpg | https://commons.wikimedia.org/wiki/File:Gal%C3%A9ria_%C4%BDudov%C3%ADta_Fullu.jpg | CC BY-SA 3.0 | Branork
+highlights/ruzomberok-4.jpg | https://commons.wikimedia.org/wiki/File:Ru%C5%BEomberok_centrum_(kv%C4%9Bten_2024).jpg | CC BY 4.0 | Vojtasekd
+cities/liptovsky-mikulas.jpg | https://commons.wikimedia.org/wiki/File:Liptovsk%C3%BD_Mikul%C3%A1%C5%A1_-_pedestrian_zone.JPG | CC BY-SA 3.0 | Pudelek (Marcin Szala)
+highlights/liptovsky-mikulas-1.jpg | https://commons.wikimedia.org/wiki/File:Liptovsk%C3%BD_Mikul%C3%A1%C5%A1_(agost_2012)_-_panoramio_(2).jpg | CC BY-SA 3.0 | EliziR
+highlights/liptovsky-mikulas-2.jpg | https://commons.wikimedia.org/wiki/File:Dem%C3%A4novsk%C3%A1_jasky%C5%88a_slobody_-_Slovakia.jpg | CC BY-SA 4.0 | cezargas@poczta.fm
+highlights/liptovsky-mikulas-3.jpg | https://commons.wikimedia.org/wiki/File:Havr%C3%A1nok_-_archeoskanzen_keltsk%C3%A9ho_os%C3%ADdlenia_-_panoramio_(6).jpg | CC BY-SA 3.0 | Jan Starec
+highlights/liptovsky-mikulas-4.jpg | https://commons.wikimedia.org/wiki/File:Pribylina_-_muzeum_liptovskej_dediny_01.jpg | CC BY-SA 3.0 | Pernuska
+cities/oravsky-podzamok.jpg | https://commons.wikimedia.org/wiki/File:Oravsk%C3%BD_Podz%C3%A1mok_001.JPG | Public domain | Janericloebe
+highlights/oravsky-podzamok-1.jpg | https://commons.wikimedia.org/wiki/File:Oravsk%C3%BD_hrad,_Oravsk%C3%BD_Podz%C3%A1mok_09.jpg | CC BY-SA 4.0 | Fry72
+highlights/oravsky-podzamok-2.jpg | https://commons.wikimedia.org/wiki/File:Artikul%C3%A1rny_kostol_Le%C5%A1tiny.JPG | CC BY-SA 3.0 | hrusmar
+highlights/oravsky-podzamok-3.jpg | https://commons.wikimedia.org/wiki/File:Dreven%C3%BD_gotick%C3%BD_kostol_V%C5%A1etk%C3%BDch_sv%C3%A4t%C3%BDch.jpg | CC BY-SA 4.0 | Cvmu123
+highlights/oravsky-podzamok-4.jpg | https://commons.wikimedia.org/wiki/File:M%C3%BAzeum_oravskej_dediny_Zuberec_-_Brestov%C3%A1_(8).jpg | CC BY 3.0 | Dezidor
+cities/zvolen.jpg | https://commons.wikimedia.org/wiki/File:Zvolen_Pamatnik_zvolenskeho_manifestu.jpg | Public domain | Ladislav Berák (sculptor) - cc-by-3.0    Peter Zelizňák  (ph
+highlights/zvolen-1.jpg | https://commons.wikimedia.org/wiki/File:Zvolen_Castle_from_northwest_(2024-11).jpg | CC BY-SA 4.0 | Sebleouf
+highlights/zvolen-2.jpg | https://commons.wikimedia.org/wiki/File:Zvolen_-_N%C3%A1mestie_SNP_-2.jpg | CC BY-SA 4.0 | Ladislav Luppa
+highlights/zvolen-3.jpg | https://commons.wikimedia.org/wiki/File:Pust%C3%BD_hrad.png | CC BY-SA 3.0 | Igor Viszlai
+highlights/zvolen-4.jpg | https://commons.wikimedia.org/wiki/File:Arbor%C3%A9tum_Borov%C3%A1_Hora_2.jpg | CC BY-SA 4.0 | Sajbanovazuzana
+cities/kremnica.jpg | https://commons.wikimedia.org/wiki/File:Kremnica_1.JPG | Public domain | MBi5
+highlights/kremnica-1.jpg | https://commons.wikimedia.org/wiki/File:Kremnica,_hrad_(1).jpg | CC BY-SA 4.0 | Palickap
+highlights/kremnica-2.jpg | https://commons.wikimedia.org/wiki/File:Kremnica_-_Mincov%C5%88a_(1).jpg | CC BY-SA 4.0 | Ladislav Luppa
+highlights/kremnica-4.jpg | https://commons.wikimedia.org/wiki/File:Kremnica,_%C5%A0tef%C3%A1nikovo_n%C3%A1mestie_(8).jpg | CC BY-SA 4.0 | Palickap
+cities/presov.jpg | https://www.flickr.com/photos/53113704@N03/20623204958 | BY 2.0 | Govisity / Tip na Trip / kosice.guide
+highlights/presov-1.jpg | https://commons.wikimedia.org/wiki/File:Hlavn%C3%A1_1._m%C3%A1j._Pre%C5%A1ov_24_Slovakia_1.jpg | CC BY 4.0 | Ing. Mgr. Jozef Kotulič
+highlights/presov-2.jpg | https://commons.wikimedia.org/wiki/File:Synagogue_in_Presov,_Slovakia_(48860975551).jpg | CC BY 2.0 | Govisity.com from Košice, Slovakia
+highlights/presov-3.jpg | https://commons.wikimedia.org/wiki/File:Pre%C5%A1ov,_2.2._Hlavn%C3%A1_ulica,_Krajsk%C3%A9_m%C3%BAzeum_20_Slovakia.jpg | CC BY-SA 4.0 | Ing.Mgr.Jozef Kotulič
+highlights/presov-4.jpg | https://commons.wikimedia.org/wiki/File:M%C3%BAzeum,_Solivar_21_Slovakia_2.jpg | CC BY-SA 4.0 | Ing.Mgr.Jozef Kotulič
+cities/kezmarok.jpg | https://commons.wikimedia.org/wiki/File:Ke%C5%BEmarok,_2022_(01).jpg | CC BY-SA 4.0 | Draceane
+highlights/kezmarok-1.jpg | https://commons.wikimedia.org/wiki/File:Wooden_articular_church_in_Ke%C5%BEmarok,_Slovakia_16.jpg | CC BY-SA 4.0 | Michal Klajban
+highlights/kezmarok-2.jpg | https://commons.wikimedia.org/wiki/File:New_Evangelical_Church_in_Ke%C5%BEmarok.JPG | CC0 | PeterFyqö
+highlights/kezmarok-3.jpg | https://commons.wikimedia.org/wiki/File:Ke%C5%BEmarok_Castle_entance_2015_1.jpg | CC BY 3.0 | Karelj
+cities/stara-lubovna.jpg | https://commons.wikimedia.org/wiki/File:064_01_Star%C3%A1_%C4%BDubov%C5%88a,_Slovakia_-_panoramio_(7).jpg | CC BY-SA 3.0 | Juraj Habaj
+highlights/stara-lubovna-1.jpg | https://commons.wikimedia.org/wiki/File:%C4%BDubovniansky_hrad,_Apr%C3%ADl_2013.jpg | CC BY-SA 4.0 | Kateryna Baiduzha
+highlights/stara-lubovna-2.jpg | https://commons.wikimedia.org/wiki/File:Skansen_w_Starej_Lubowni_(Star%C3%A1_%C4%BDubov%C5%88a)._S%C5%82owacja._Po_prawej_stronie_widoczny_jest_ko%C5%9Bci%C3%B3%C5%82_grekokatolicki_z_Matysovej..jpg | CC BY-SA 4.0 | ElaWoReAfro
+highlights/stara-lubovna-3.jpg | https://commons.wikimedia.org/wiki/File:Star%C3%A1_%C4%BDubov%C5%88a_17_Slovakia4.jpg | CC BY-SA 4.0 | Ing.Mgr.Jozef Kotulič
+highlights/stara-lubovna-4.jpg | https://commons.wikimedia.org/wiki/File:Vy%C5%A1n%C3%A9_Ru%C5%BEbachy_(05).jpg | CC BY-SA 4.0 | Jiří Komárek
+cities/roznava.jpg | https://commons.wikimedia.org/wiki/File:Ro%C5%BE%C5%88ava_-_Kostol_sv._Anny_-_interi%C3%A9r_-1.jpg | CC BY-SA 4.0 | Ladislav Luppa
+highlights/roznava-1.jpg | https://commons.wikimedia.org/wiki/File:Ro%C5%BE%C5%88ava_-_N%C3%A1mestie_Ban%C3%ADkov_-4.jpg | CC BY-SA 4.0 | Ladislav Luppa
+highlights/roznava-2.jpg | https://commons.wikimedia.org/wiki/File:Ro%C5%BE%C5%88ava_(6).jpg | CC BY-SA 4.0 | PosoniumAster
+highlights/roznava-3.jpg | https://www.flickr.com/photos/53113704@N03/41736252894 | BY 2.0 | Govisity / Tip na Trip / kosice.guide
+highlights/roznava-4.jpg | https://commons.wikimedia.org/wiki/File:Jaskinia_Gombasecka_3.jpg | CC BY-SA 4.0 | Semu
+highlights/kosice-10.jpg | https://commons.wikimedia.org/wiki/File:Kosice_(Slovakia)_-_The_Slovak_Technical_Museum.jpg | CC BY-SA 3.0 | Maros M r a z (Maros)
+highlights/bojnice-3.jpg | https://www.flickr.com/photos/48503330@N08/8016321978 | BY-SA 2.0 | Kurayba
+highlights/kremnica-3.jpg | https://commons.wikimedia.org/wiki/File:Leopold_I.,_Taler_von_1662,_Kremnitz,_Wiener_Museum.jpg | CC BY 3.0 at | Wiener Museum
+highlights/kezmarok-4.jpg | https://www.flickr.com/photos/53113704@N03/39845339723 | BY 2.0 | Govisity / Tip na Trip / kosice.guide
+highlights/martin-1.jpg | https://commons.wikimedia.org/wiki/File:M%C3%BAzeum_slovenskej_dediny_10.jpg | CC BY-SA 3.0 | Pudelek (Marcin Szala)
+cities/presov.jpg | https://www.flickr.com/photos/53113704@N03/20811165145 | BY 2.0 | Govisity / Tip na Trip / kosice.guide

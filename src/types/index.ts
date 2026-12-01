@@ -171,8 +171,10 @@ export interface Gateway {
   about: string
   options: GatewayOption[]
   note?: string
-  /** Search words for Google Maps */
+  /** Search words (or "lat,lng") for Google Maps */
   maps: string
+  /** Google Maps place id, for search words that would open as a list of results */
+  placeId?: string
   /** Existing sight card for the same place; the ways in are shown on that card instead of a card of their own */
   highlightId?: string
   site?: string
@@ -232,7 +234,7 @@ export interface ThemePark {
   /** Featured on a TV programme (e.g. MBC's 놀러코스터) */
   tv?: string
   image?: string
-  /** Search words for Google Maps */
+  /** Search words (or "lat,lng") for Google Maps */
   maps: string
   site: string
   /** Month (YYYY-MM) the season and directions were checked */

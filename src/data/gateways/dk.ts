@@ -50,7 +50,7 @@ export const GATEWAYS: Gateway[] = [
         route: '→ 콩엔스 뉘토우(뉘하운)|→ Kongens Nytorv (Nyhavn)',
       },
     ],
-    maps: 'København H',
+    maps: '55.67276,12.56468',
     checked: '2026-10',
   },
   {

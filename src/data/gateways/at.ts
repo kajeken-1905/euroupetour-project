@@ -108,6 +108,7 @@ export const GATEWAYS: Gateway[] = [
       },
     ],
     maps: 'Salzburg Hauptbahnhof',
+    placeId: 'ChIJ90P2ZniQdkcRjgxp8tVvAXM',
     checked: '2026-10',
   },
   {

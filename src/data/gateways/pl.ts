@@ -50,7 +50,7 @@ export const GATEWAYS: Gateway[] = [
         route: '구시가지까지 약 30분|About 30 min to the old town',
       },
     ],
-    maps: 'Warszawa Centralna',
+    maps: '52.22882,21.00316',
     checked: '2026-10',
   },
   {

@@ -104,7 +104,7 @@ export const GATEWAYS: Gateway[] = [
       },
     ],
     note: '역 안에 유료 짐 보관소가 있습니다.|There is a paid left-luggage office in the station.',
-    maps: 'Roma Termini',
+    maps: '41.90120,12.50167',
     checked: '2026-10',
   },
   {
@@ -186,7 +186,7 @@ export const GATEWAYS: Gateway[] = [
         route: '→ 카도르나(최후의 만찬)·포르타 제노바(나빌리오)|→ Cadorna (Last Supper), Porta Genova (Navigli)',
       },
     ],
-    maps: 'Milano Centrale',
+    maps: '45.48588,9.20426',
     checked: '2026-10',
   },
   {
@@ -239,7 +239,7 @@ export const GATEWAYS: Gateway[] = [
         route: '리알토 다리까지 약 25분, 산 마르코 광장까지 약 40분|About 25 min to the Rialto Bridge, 40 min to St Mark’s Square',
       },
     ],
-    maps: 'Venezia Santa Lucia',
+    maps: '45.44108,12.32103',
     checked: '2026-10',
   },
   {
@@ -289,7 +289,7 @@ export const GATEWAYS: Gateway[] = [
         route: '공항 → 중앙역 → 베베렐로|Airport → Centrale → Beverello',
       },
     ],
-    maps: 'Molo Beverello Napoli',
+    maps: '40.83735,14.25475',
     checked: '2026-10',
   },
   {
@@ -329,7 +329,7 @@ export const GATEWAYS: Gateway[] = [
         route: '두오모까지 약 10분, 베키오 다리까지 약 15분|About 10 min to the Duomo, 15 min to the Ponte Vecchio',
       },
     ],
-    maps: 'Firenze Santa Maria Novella',
+    maps: '43.77757,11.24742',
     checked: '2026-10',
   },
   {
@@ -682,7 +682,7 @@ export const GATEWAYS: Gateway[] = [
         route: '→ 공항 또는 몰로 베베렐로(카프리행 배)|→ Airport, or Molo Beverello (Capri ferries)',
       },
     ],
-    maps: 'Napoli Centrale',
+    maps: '40.85302,14.27314',
     checked: '2026-10',
   },
   {
@@ -704,7 +704,7 @@ export const GATEWAYS: Gateway[] = [
         route: '메르젤리나 항·해안 산책로까지 약 5분|About 5 min to Mergellina harbour and the seafront',
       },
     ],
-    maps: 'Stazione di Napoli Mergellina',
+    maps: '40.83149,14.21921',
     checked: '2026-10',
   },
 ]

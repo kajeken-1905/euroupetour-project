@@ -451,7 +451,7 @@ export const placesPLExtra: Place[] = [
   place('elblag-fine_dining-5', 'elblag', 'fine_dining', 'Restauracja Propaganda', 'Studzienna 21/22e, Elbląg, Poland', '폴란드 요리 레스토랑. 구글 지도 평점 4.5(리뷰 967개).', 'Polish restaurant. Rated 4.5 on Google Maps (967 reviews).'),
   place('elblag-bakery-1', 'elblag', 'bakery', 'Piekarnia Gruzińska Swanetia', 'Stefana Żeromskiego 2, Elbląg, Poland', '조지아식 빵집. 구글 지도 평점 4.8(리뷰 133개).', 'Georgian bakery. Rated 4.8 on Google Maps (133 reviews).'),
   place('elblag-bakery-2', 'elblag', 'bakery', 'Aleja Słodkości', 'Słoneczna 3, Elbląg, Poland', '케이크 가게. 구글 지도 평점 5.0(리뷰 85개).', 'Cake shop. Rated 5.0 on Google Maps (85 reviews).'),
-  place('elblag-cafe-1', 'elblag', 'cafe', 'Cafelek Good Coffee Place', 'Wigilijna 19/21, Elbląg, Poland', '스페셜티 커피 바. 구글 지도 평점 4.9(리뷰 1139개).', 'Specialty coffee bar. Rated 4.9 on Google Maps (1139 reviews).'),
+  place('elblag-cafe-1', 'elblag', 'cafe', 'Cafelek Good Coffee Place', 'Wigilijna 19/21, Elbląg, Poland', '카페. 구글 지도 평점 4.9(리뷰 1139개).', 'Café. Rated 4.9 on Google Maps (1139 reviews).'),
   place('elblag-cafe-2', 'elblag', 'cafe', 'Molto Bene - Caffé Bar', 'Stary Rynek 66, Elbląg, Poland', '카페. 구글 지도 평점 4.8(리뷰 611개).', 'Café. Rated 4.8 on Google Maps (611 reviews).'),
   place('elblag-cafe-3', 'elblag', 'cafe', 'Kawiarnia Amarena', 'Rzeźnicka 7/8B, Elbląg, Poland', '카페. 구글 지도 평점 4.7(리뷰 410개).', 'Café. Rated 4.7 on Google Maps (410 reviews).'),
   place('elblag-cafe-4', 'elblag', 'cafe', 'BROWNIE - coffee, cake & people', 'Stary Rynek 50a, Elbląg, Poland', '카페. 구글 지도 평점 4.8(리뷰 328개).', 'Café. Rated 4.8 on Google Maps (328 reviews).'),
@@ -472,14 +472,14 @@ export const placesPLExtra: Place[] = [
   place('bialystok-cafe-5', 'bialystok', 'cafe', 'The White Bear Coffee Białystok Żelazna', 'Żelazna 7, Białystok, Poland', '카페. 구글 지도 평점 4.8(리뷰 612개).', 'Café. Rated 4.8 on Google Maps (612 reviews).'),
 
   // —— tykocin: restaurants, bakeries and cafés (2026-11-29) ——
-  place('tykocin-fine_dining-1', 'tykocin', 'fine_dining', 'Alumnat Restauracja i Noclegi', 'Poświętna 1, Tykocin, Poland', '폴란드 요리 레스토랑. 구글 지도 평점 4.7(리뷰 2218개).', 'Polish restaurant. Rated 4.7 on Google Maps (2218 reviews).'),
+  place('tykocin-fine_dining-1', 'tykocin', 'fine_dining', 'Alumnat Restauracja i Noclegi', 'Poświętna 1, Tykocin, Poland', '레스토랑. 구글 지도 평점 4.7(리뷰 2218개).', 'Restaurant. Rated 4.7 on Google Maps (2218 reviews).'),
   place('tykocin-fine_dining-2', 'tykocin', 'fine_dining', 'Opowieści z Narwi', 'plac Czarnieckiego 9, Tykocin, Poland', '레스토랑. 구글 지도 평점 4.4(리뷰 1447개).', 'Restaurant. Rated 4.4 on Google Maps (1447 reviews).'),
   place('tykocin-fine_dining-3', 'tykocin', 'fine_dining', 'Villa Regent', 'Sokołowska 3, Tykocin, Poland', '레스토랑. 구글 지도 평점 4.6(리뷰 1299개).', 'Restaurant. Rated 4.6 on Google Maps (1299 reviews).'),
   place('tykocin-fine_dining-4', 'tykocin', 'fine_dining', 'U Klemensa', 'plac Czarnieckiego 2, Tykocin, Poland', '레스토랑. 구글 지도 평점 4.9(리뷰 95개).', 'Restaurant. Rated 4.9 on Google Maps (95 reviews).'),
   place('tykocin-cafe-1', 'tykocin', 'cafe', 'Złota Kawiarenka', 'Złota 11, Tykocin, Poland', '카페. 구글 지도 평점 4.7(리뷰 697개).', 'Café. Rated 4.7 on Google Maps (697 reviews).'),
 
   // —— plock: restaurants, bakeries and cafés (2026-11-29) ——
-  place('plock-fine_dining-1', 'plock', 'fine_dining', 'Karczma Pod Strzechą', 'Grodzka 5, Płock, Poland', '폴란드 요리 레스토랑. 구글 지도 평점 4.4(리뷰 2592개).', 'Polish restaurant. Rated 4.4 on Google Maps (2592 reviews).'),
+  place('plock-fine_dining-1', 'plock', 'fine_dining', 'Karczma Pod Strzechą', 'Grodzka 5, Płock, Poland', '레스토랑. 구글 지도 평점 4.4(리뷰 2592개).', 'Restaurant. Rated 4.4 on Google Maps (2592 reviews).'),
   place('plock-fine_dining-2', 'plock', 'fine_dining', 'Oberża Pod Strzechą', 'Dobrzyńska 62C, Płock, Poland', '폴란드 요리 레스토랑. 구글 지도 평점 4.7(리뷰 2397개).', 'Polish restaurant. Rated 4.7 on Google Maps (2397 reviews).'),
   place('plock-fine_dining-3', 'plock', 'fine_dining', 'TIKKA MASALA', 'Tumska 5A/2, Płock, Poland', '파키스탄 요리 식당. 구글 지도 평점 4.9(리뷰 686개).', 'Pakistani restaurant. Rated 4.9 on Google Maps (686 reviews).'),
   place('plock-fine_dining-4', 'plock', 'fine_dining', 'Xin Chào Restaurants', 'aleja Jana Pawła II 23C, Płock, Poland', '베트남 요리 식당. 구글 지도 평점 4.8(리뷰 325개).', 'Vietnamese restaurant. Rated 4.8 on Google Maps (325 reviews).'),

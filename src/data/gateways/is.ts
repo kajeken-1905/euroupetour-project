@@ -153,7 +153,7 @@ export const GATEWAYS: Gateway[] = [
       },
     ],
     note: '바다 상태가 나쁘면 더 먼 토를라욱스회픈 항구로 바뀌니 출발 전 운항 공지를 확인하세요.|In rough seas sailings switch to the more distant port of Þorlákshöfn, so check the notices before setting off.',
-    maps: 'Landeyjahöfn',
+    maps: '63.53090,-20.11699',
     site: 'https://www.herjolfur.is/en/',
     checked: '2026-11',
   },

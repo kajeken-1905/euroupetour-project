@@ -1,0 +1,191 @@
+trnava|r|Forhaus|Kapitulská 470/28|steak|4.5/2194
+trnava|r|ENAK bistro + restaurant|Halenárska 415/10|asian|4.6/1123
+trnava|r|Green pig|Poštová 6905/10|modern|4.7/932
+trnava|r|Bistro Gallo|Tamaškovičova 2726/1|pizza|4.9/494
+trnava|r|Taraxacum|Dolné bašty 15/A|rest|4.8/187
+trnava|b|Pekáreň Violeta|Štefánikova 24|bakery|4.5/376
+trnava|b|Dobrá Bakery + Bistro|Štúrova 25|bakery|4.7/259
+trnava|b|Pekáreň Vrzukáč|Štefánikova 105/15|bakery|4.7/151
+trnava|b|ReBarbora|Trojičné námestie 3|cake|4.6/97
+trnava|b|CUKER Bakehouse|Vajanského 6756/13|bakery|5.0/96
+trnava|c|Synagogue Café|Haulíkova 405/3|cafe|4.7/3632
+trnava|c|Thalmeiner|Trojičné námestie 4|esp|4.7/1989
+trnava|c|Caffe Verdon|Hlavná 34/2|cafe|4.6/569
+trnava|c|Bezkydov|Hlavná 44|esp|4.8/259
+trnava|c|Ripit Roastery|Hlavná 42|roast|4.9/140
+piestany|r|Slavic Burger PIEŠŤANY|Penzión Sunflower, Bratislavská 5|rest|4.9/1687
+piestany|r|Slovenský dvor|Adama Trajana 4650|rest|4.5/1659
+piestany|r|Le Griffon|Winterova 29|rest|4.4/1080
+piestany|r|Mlynček Mulino|Winterova 12a|rest|4.8/565
+piestany|r|Chuťovka Piešťany - Pizza Napoletana|Ružová 3533/8|pizza|4.9/526
+piestany|b|Violeta|Teplická 11|bakery|4.5/188
+piestany|b|ÓDA pekáreň|Krajinská 2956/36|bakery|4.8/136
+piestany|b|Pekáreň na rožku|Kuzmányho 1128/1|bakery|4.7/117
+piestany|c|Elizabeth Caffé and Restaurant|Kúpeľný ostrov 3608|dessert|4.5/1581
+piestany|c|Concept Coffee Roasters|Teplická 46|coffee|4.8/1089
+piestany|c|Villa Vodička|Námestie Slobody 1712|esp|4.8/443
+piestany|c|Norma|Winterova 6976/1A|coffee|4.7/391
+piestany|c|Cafe Azték|Winterova 18-36|cafe|4.6/358
+skalica|r|Reštaurácia Srdiečko|Pplk. Pľjušťa 688/2|rest|4.3/1243
+skalica|r|Pension Svet SKALICA|Škarniclovská 122|rest|4.5/381
+skalica|r|Reštaurácia na Golfe|Štvrte v jazernom poli 2650|rest|4.5/297
+skalica|r|Pivovar Špicer|Komenského 408/2|brewery|4.6/216
+skalica|r|Reštaurácia U Felberu|Doktor Clementisa 1150/50|rest|4.5/139
+skalica|b|Lark Skalica|Pod hájkom 2|bakery|4.6/338
+skalica|b|Cukráreň Šagát|Škarniclovská 102/4|pastry|4.5/150
+skalica|b|Pekárstvo Křížák|Potočná 199/21|bakery|4.7/120
+skalica|b|Skalický trdelník - Trdlotéka Skalica|Potočná 199/21|trdelnik|4.8/115
+skalica|c|Kafé Knižnica|Potočná 50|cafe|4.8/390
+skalica|c|Piazza d'Oro|Potočná 252/22|esp|4.5/264
+skalica|c|CAFÉ CELIO|Sasinkova 4|cafe|4.4/186
+skalica|c|La Donuteria Skalica|Štefánikova 8|esp|4.7/150
+skalica|c|Koloniál Coffee|Kráľovská 2/2/14|roast|4.9/84
+bojnice|r|Muzika Restaurant|Hurbanovo námestie 15/29|modern|4.6/1635
+bojnice|r|Alej Restaurant Bojnice|Hurbanovo námestie 10/17|modern|4.7/1319
+bojnice|r|Biograf Winebar and Restaurant|Hurbanovo námestie 42|modern|4.6/1175
+bojnice|r|Casa Mia da Vittorio|Sládkovičova 193/16|pizza|4.5/1150
+bojnice|r|Panský pivovar Bojnice|Hurbanovo námestie 40|brewery|4.4/975
+bojnice|b|DUKE, s. r. o., Pekárstvo Bojnice|Nemocničná 1382/4|pie|4.5/156
+bojnice|b|MACKA. cukráreň - patisserie|M. R. Štefánika 32|cake|4.9/103
+bojnice|b|CUKRÁREŇ EMILI Ltd.|Šípková 180/10|dessert|4.8/98
+bojnice|c|BAŠTA PRI PRAMENI|kúpele SK, Kúpeľná 1|esp|4.6/1220
+bojnice|c|spa coffee-bar|Zámok a okolie 1420|cafe|4.7/706
+bojnice|c|Jedna báseň - Bojnice|Zámok a okolie 1434|coffee|4.8/389
+bojnice|c|Lavkafé|Hurbanovo námestie 1485/46|coffee|4.8/335
+bojnice|c|Moja šálka kávy|Hurbanovo námestie 48|cafe|4.8/333
+komarno|r|Klapka Restaurant-the best in the City|Nám. gen. Klapku 9|modern|4.6/1466
+komarno|r|Čárda pri Váhu|Elektrárenská cesta 4533/12A|fish|4.6/1417
+komarno|r|Bastion Tavern|Bašta VI. - Lapidárium, Okružná cesta 271|hungarian|4.6/1024
+komarno|r|Taverna Restaurant + Pizzeria|Nám. gen. Klapku|rest|4.6/327
+komarno|r|Reštaurácia FŐNIX|Pevnostný Rad 3|easteu|4.8/321
+komarno|b|Pekáreň Baker|Murgašova 1|bakery|4.7/279
+komarno|b|Bottéka|Nám. gen. Klapku 5|bakery|4.9/276
+komarno|b|Pekáreň Bott|Hadovce 13|bakery|4.9/168
+komarno|b|Cukráreň Praliné|Gútsky rad 714|cake|4.8/115
+komarno|b|Langelato Gelateria Komárno|Palatínova 16|icecream|4.9/90
+komarno|c|KÁVY SVETA / FRISS KÁVÉ / COFFEE WORLD|Nám. gen. Klapku 5|cafe|4.8/467
+komarno|c|CAFE FREI|Tržničné Námestie 4810|cafe|4.7/425
+komarno|c|Locals|Vnútorná Okružná 2|esp|4.7/416
+komarno|c|Cafe Laro Restobar + Vintage Gallery|Nám. M. R. Štefánika 6|esp|4.8/105
+komarno|c|Kút Café|Nádvorie Európy 46|coffee|4.4/89
+zilina|r|Žilinská Kozlovna|Mariánske námestie 191/14|rest|4.4/3245
+zilina|r|Olivia's restaurant|Antona Bernoláka 11|italian|4.8/1214
+zilina|r|Porkbelly Gastrohouse|Antona Bernoláka 9|rest|4.8/1163
+zilina|r|SPAGO|Antona Bernoláka 2203/8|rest|4.7/776
+zilina|r|Makalu|Horný Val 8349|nepal|4.7/659
+zilina|b|ZÁKUSKOVO|M. R. Štefánika 29|cake|4.6/192
+zilina|b|Straff Bakery|Jána Milca 22|bakery|4.8/165
+zilina|b|Anjelské koláče|Romualda Zaymusa 72|bakery|4.9/139
+zilina|b|Crosta Bakery|Farská ulička 2|bakery|4.3/104
+zilina|b|Pekáreň Alea|Horný Val 42/22|bakery|4.8/97
+zilina|c|Café Republika|Jozefa Vuruma č. 6|cafe|4.7/763
+zilina|c|Habesh café kaviareň|M. R. Štefánika 16|cafe|4.9/329
+zilina|c|KAFFKA COFFEE HUB|Jozefa Vuruma 157/2|cafe|4.8/224
+zilina|c|Static Coffee|Štúrova 9|cafe|4.5/151
+zilina|c|Street Cafe|Orolská 2|cafe|4.9/148
+liptovsky-mikulas|r|Route 66|Garbiarska 627|american|4.5/8974
+liptovsky-mikulas|r|Liptovská izba taverna|Námestie osloboditeľov 85/21|rest|4.6/4373
+liptovsky-mikulas|r|YUZA Restaurant|Námestie mieru 1|rest|4.8/961
+liptovsky-mikulas|r|La Simona bistro|Garbiarska 905|italian|4.8/691
+liptovsky-mikulas|r|Fabrica Bistro + Pub|Garbiarska 2032|rest|4.8/256
+liptovsky-mikulas|b|Moment|Garbiarska 695|bakery|4.8/641
+liptovsky-mikulas|b|Cafe Veronika|Štúrova 4|cake|4.3/298
+liptovsky-mikulas|b|Palúčanská pekáreň|Palúčanská 3|bakery|4.8/242
+liptovsky-mikulas|c|Arch Caffe|Družstevná 1774|esp|4.7/1096
+liptovsky-mikulas|c|Aurelica coffee|Námestie osloboditeľov 70/9|coffee|4.9/907
+liptovsky-mikulas|c|Karma Coffee|Námestie osloboditeľov 75|cafe|4.9/838
+liptovsky-mikulas|c|Fantasy coffee&cake|1. mája 135/41|cafe|4.7/264
+liptovsky-mikulas|c|... u nás|1. mája 1098|cafe|4.8/189
+ruzomberok|r|Familiya - Modern Family Cuisine|Bystrická cesta 5616/2C|rest|4.7/4560
+ruzomberok|r|Ristorante Camino|Čutkovská 105|italian|4.7/3530
+ruzomberok|r|Koliba Richtárka|Čremošná 8684|rest|4.7/1573
+ruzomberok|r|Yell cuisine - Šéfkuchárska Reštaurácia - Ružomberok|Bystrická cesta 5647/55C|rest|4.8/875
+ruzomberok|r|Bonsai restaurant Ružomberok|Mostová 1353/16|asian|4.8/587
+ruzomberok|b|Pekáreň Liptov|Karola Salvu 3|bakery|4.4/138
+ruzomberok|c|Cafe Bar Central|Mostová 1345/29|esp|4.7/620
+ruzomberok|c|Blaho od Aďky|Štefana Moyzesa 1|cafe|4.9/571
+ruzomberok|c|Trinity Beans|Mariánska 5291/9|cafe|4.9/534
+ruzomberok|c|Café Bistro Rínok|Námestie Andreja Hlinku 17|cafe|4.7/463
+ruzomberok|c|UDC Ružomberok|Bystrická cesta 55/B|coffee|5.0/235
+oravsky-podzamok|r|Thurzov mlyn|Oravský Podzámok 32|rest|4.4/939
+oravsky-podzamok|b|Cukráreň Kaviareň ALŽBETKA|Oravský Podzámok 5|cake|4.5/133
+martin|r|Koliba 77 - Slovak Restaurant|Francúzskych partizánov 2973/8|rest|4.3/2802
+martin|r|Česká hospoda + Flámmovňa|Ul. 29. augusta 632|czech|4.4/2466
+martin|r|Reštaurácia U Jakuba|Sklabinská 142/2|easteu|4.3/2248
+martin|r|NhàBè Martin|M. R. Štefánika 22|vietnamese|4.5/1366
+martin|r|Restaurant San Martin|Francúzskych partizánov 2976/7|italian|4.4/499
+martin|b|Ice cream Lukac, Lukáčová|Jilemnického 4003/47|icecream|4.7/318
+martin|b|Confectionery Eva|Hlinská 14|pastry|4.4/216
+martin|c|Metropola Cafe + Bistro|Andreja Kmeťa 13|cafe|4.8/264
+martin|c|La Vie Bel|Škultétyho 16|cafe|4.6/258
+martin|c|Café Strojár|Námestie Svetozára Hurbana Vajanského 2/2|coffee|4.6/238
+martin|c|Idylika|Ul. 29. augusta 630/1|roast|4.8/157
+martin|c|Spot Coffee Co.|Riadok 5515/1|cafe|4.8/146
+zvolen|r|KOLIBA NERESNICA|Neresnická cesta 2563|rest|4.5/1920
+zvolen|r|Haus Beer + Restaurant|Námestie SNP|rest|4.6/1053
+zvolen|r|Bistro Chef Art|Námestie SNP 27|rest|4.7/796
+zvolen|r|Ton Aoy Thai Kitchen|Andreja Sládkoviča 99/4|thai|4.9/631
+zvolen|r|Lemberg family bistro Zvolen|Námestie SNP 2202/19|rest|4.8/546
+zvolen|b|Mojasrdcovka Zvolen|Námestie SNP 87/8|pastry|4.5/558
+zvolen|b|Pekáreň ČATI|Jozefa Kozáčeka 14/9|bakery|4.6/319
+zvolen|b|Cukráreň Kamélia|Námestie SNP 12|pastry|4.5/171
+zvolen|c|Michelle Bakery + Coffee|Jozefa Kozáčeka 2|cafe|4.8/1148
+zvolen|c|City Caffe + Cocktail Bar|Námestie SNP 30|coffee|4.5/483
+zvolen|c|SpezaX Caffe Zvolen|Námestie SNP 86/10|cafe|4.4/444
+zvolen|c|Vintage Bistro Cafe|Štefana Moyzesa 41|cafe|4.8/283
+zvolen|c|Café Džezva|Tehelná 4|coffee|4.7/162
+kremnica|r|Reštaurácia Silvanus|Štefánikovo námestie 33/40|rest|4.3/1745
+kremnica|r|Zlatý Sivoň|Langsfeldova 3|rest|4.4/656
+kremnica|r|Reštaurácia Pod Čiernou vežou|Štefánikovo námestie 32/42|rest|4.6/580
+kremnica|r|Jeleň|Dolná 22|rest|4.5/283
+kremnica|b|Kremnická pekáreň|Dolná 73/14|bakery|4.6/165
+kremnica|b|Kremnické medovníky|Dolná 1|cake|4.5/156
+kremnica|c|Malinová Pani - Cukráreň a kaviareň|Námestie Slovenského národného povstania 37/3|coffee|4.8/543
+kremnica|c|: incité cafe bar - Speciality Coffee|Štefánikovo námestie 21/16|cafe|4.8/340
+kremnica|c|N caffe|Námestie Slovenského národného povstania 36|cafe|4.7/155
+presov|r|Steak House Preshow|Na Tablách 1|steak|4.7/3087
+presov|r|Staré dobré Mexiko|Jarková 63/3103|rest|4.5/1856
+presov|r|Pilsnerka Novum|Námestie legionárov 6824/1|czech|4.8/1735
+presov|r|Dal Maestro|Slovenská 13|italian|4.7/637
+presov|r|Poetika bistro + coffee + wine|Hlavná 20|rest|4.7/573
+presov|b|Čukoláda|Hlavná 89|choc|4.8/420
+presov|b|Patisserie Marcelle - kaviareň a cukráreň|Solivarská 1|pastry|4.5/406
+presov|b|Pekáreň Rustik|Švábska 108|bakery|4.9/165
+presov|b|Talianska Cukráreň Delizie|Hlavná 77|cake|4.7/149
+presov|b|Pekáreň KLASY|Kutuzovova 977/1|bakery|4.9/122
+presov|c|NICO CAFFÉ|17. novembra 8288|coffee|4.6/1512
+presov|c|Dublin Cafe|Hlavná 103|coffee|4.8/1003
+presov|c|Saint Coffee|Svätoplukova 6|cafe|4.4/586
+presov|c|Jimmey's coffee + drinks|Hlavná 67|cafe|4.6/333
+presov|c|Spojka Roastery Company|Pod Kalváriou 18|esp|4.7/217
+kezmarok|r|Paloma bistro + coffee , s.r.o|Hlavné námestie 180/10|bistro|4.5/440
+kezmarok|r|Fontána reštaurácia|Hlavné námestie 115|easteu|4.3/360
+kezmarok|r|Pizza v uličke|Baštová 1291/14|pizza|4.9/353
+kezmarok|r|zetKKo restaurant + bar|Dr. Alexandra 119/2|easteu|4.4/150
+kezmarok|r|Reštaurácia Poézia|Hlavné námestie 95|rest|4.8/116
+kezmarok|b|patisserie sweet dream|Hlavné námestie 39|cake|4.6/111
+kezmarok|c|naša kaviareň + bistro|Hviezdoslavova 195/6|esp|4.8/481
+kezmarok|c|Le Colonial Cafe|Hlavné námestie 34|esp|4.7/344
+kezmarok|c|Čajovňa AurA Kežmarok|Nová 418|tearoom|4.7/220
+kezmarok|c|KLEE lounge cafe|Dr. Alexandra 17|esp|4.8/96
+stara-lubovna|r|Motorest Salaš u Franka|Popradská 682|rest|4.5/6630
+stara-lubovna|r|Reštaurácia PALMA|Za vodou 1083/3|rest|4.5/955
+stara-lubovna|r|Reštaurácia Panorama|Popradská|rest|4.3/507
+stara-lubovna|r|Chaluj burger &beer|Obchodná 1110/3|rest|4.7/344
+stara-lubovna|r|Castle Distillery|Zámocká 766|rest|4.3/235
+stara-lubovna|c|Park Café|Námestie generála Štefánika 529|cafe|4.4/153
+stara-lubovna|c|UNICO Café|Levočská|cafe|4.6/149
+stara-lubovna|c|MP Cafe bar|Letná 6|coffee|4.4/121
+stara-lubovna|c|SOSKA - coffee-market-beauty|Námestie svätého Mikuláša 24/24|esp|4.9/95
+roznava|r|Plzenská U Micia|Kósu - Schoppera 1804/29|pizza|4.5/1363
+roznava|r|DAXNERKA Rožňava|Zlatá 3|burger|4.8/228
+roznava|r|Apetit reštaurácia|Šafárikova 477|lunch|4.6/227
+roznava|r|Kultúrno-kreatívne centrum Kláštor|Betliarska 74/2|rest|4.8/226
+roznava|r|PLACC Pizza|Námestie baníkov 31|pizza|4.9/166
+roznava|b|Cukráreň Piroška|Námestie baníkov 48|dessert|4.7/337
+roznava|b|Baretka|Námestie baníkov 12/31|bakery|4.8/160
+roznava|b|Zmrzlina Prestige - Fagylalt|Námestie baníkov 7/44|icecream|4.8/101
+roznava|c|PARKAFE kaviareň|Cyrila a Metoda 105/2|cafe|4.6/231
+roznava|c|Caffe Sana|Krásnohorská 65|cafe|4.8/161
+roznava|c|Leporello Kaviareň|J. A. Komenského 1797/4|cafe|4.4/149
+roznava|c|BELLISSIMO CAFFÈ|Šafárikova 22|cafe|4.5/98

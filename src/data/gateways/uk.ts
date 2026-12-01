@@ -156,7 +156,7 @@ export const GATEWAYS: Gateway[] = [
         route: '로열 마일까지 약 5분, 프린시스 스트리트 바로 위|About 5 min up to the Royal Mile; Princes Street is just above',
       },
     ],
-    maps: 'Edinburgh Waverley',
+    maps: '55.95190,-3.19042',
     checked: '2026-10',
   },
   {
