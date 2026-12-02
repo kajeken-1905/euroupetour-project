@@ -7331,3 +7331,95 @@ highlights/kremnica-3.jpg | https://commons.wikimedia.org/wiki/File:Leopold_I.,_
 highlights/martin-1.jpg | https://commons.wikimedia.org/wiki/File:M%C3%BAzeum_slovenskej_dediny_10.jpg | CC BY-SA 3.0 | Pudelek (Marcin Szala)
 cities/presov.jpg | https://www.flickr.com/photos/53113704@N03/20811165145 | BY 2.0 | Govisity / Tip na Trip / kosice.guide
 highlights/kezmarok-4.jpg | https://commons.wikimedia.org/wiki/File:Ke%C5%BEmarok_Basilica_Holy_Cross_interior_2015_1.jpg | CC BY-SA 3.0 | Karelj
+highlights/belgrade-12.jpg | https://commons.wikimedia.org/wiki/File:Crkva_svetog_Marka,_Beograd_(St._Mark%27s_Church,_Belgrade).jpg | CC BY-SA 4.0 | Petar Milošević
+highlights/novi-sad-7.jpg | https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D1%98%D0%B0_%D0%9C%D0%B0%D1%82%D0%B8%D1%86%D0%B5_%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B5_-_%D1%81%D0%BF%D0%BE%D1%99%D0%B0%D1%88%D0%BD%D0%B0_%D0%B7%D0%B3%D1%80%D0%B4%D0%B0.jpg | CC BY-SA 4.0 | Sunce Niš
+highlights/nis-6.jpg | https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D0%BA_%D0%B8_%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD_%D0%BF%D0%B0%D1%80%D0%BA_%D0%91%D1%83%D0%B1%D0%B0%D1%9A_-_%D0%BE%D0%BA%D1%82%D0%BE%D0%B1%D0%B0%D1%80_2025.jpg | CC BY-SA 4.0 | Anateacher78
+cities/vrsac.jpg | https://commons.wikimedia.org/wiki/File:Vr%C5%A1ac,_katedr%C3%A1la_II.jpg | CC BY 3.0 | I would appreciate being notified if you use my work outside
+highlights/vrsac-1.jpg | https://commons.wikimedia.org/wiki/File:%D0%92%D1%80%D1%88%D0%B0%D1%87%D0%BA%D0%B0_%D0%BA%D1%83%D0%BB%D0%B0_1.jpg | CC BY-SA 4.0 | Altitonantis
+highlights/vrsac-2.jpg | https://commons.wikimedia.org/wiki/File:Vr%C5%A1ac,_Vladi%C4%8Danski_dvor.jpg | CC BY 3.0 | László Székely
+highlights/vrsac-4.jpg | https://commons.wikimedia.org/wiki/File:Wiki.Vojvodina_VI_Mesi%C4%87_monastery_450.jpg | CC BY-SA 4.0 | Ванилица
+cities/sombor.jpg | https://commons.wikimedia.org/wiki/File:Communist_Coat_of_Arms_of_Sombor.png | CC BY-SA 4.0 | Ivan Jakobčić
+highlights/sombor-1.jpg | https://commons.wikimedia.org/wiki/File:Ba%C4%8Dko_Bodro%C5%A1ka_%C5%BDupanija_Sombor.jpg | CC BY-SA 4.0 | Vladislav Tot
+highlights/sombor-2.jpg | https://commons.wikimedia.org/wiki/File:Gradska_ku%C4%87a,_Sombor.jpg | CC BY-SA 4.0 | DjordjeMarkovic
+highlights/sombor-3.jpg | https://commons.wikimedia.org/wiki/File:Galerija_Milan_Konjovi%C4%87_-_izlo%C5%BEbeni_prostor.jpg | CC BY-SA 4.0 | DjordjeMarkovic
+cities/zrenjanin.jpg | https://commons.wikimedia.org/wiki/File:2023-Trg_Slobode_Zrenjanin.jpg | CC BY-SA 4.0 | Sascha.Googler
+highlights/zrenjanin-1.jpg | https://commons.wikimedia.org/wiki/File:%C5%BDupanijska_palata_u_Zrenjaninu.jpg | CC BY-SA 4.0 | Alexzr88
+highlights/zrenjanin-2.jpg | https://commons.wikimedia.org/wiki/File:Wiki.Vojvodina_I_Zrenjanin_Cathedral_082.jpg | CC BY-SA 4.0 | Ванилица
+highlights/zrenjanin-3.jpg | https://commons.wikimedia.org/wiki/File:Most_na_suvom_-_panoramio.jpg | CC BY 3.0 | Mister No
+highlights/zrenjanin-4.jpg | https://commons.wikimedia.org/wiki/File:Carska_bara_ujutru.JPG | CC BY-SA 4.0 | Upotrebi klikere
+cities/sremska-mitrovica.jpg | https://commons.wikimedia.org/wiki/File:%D0%A1%D1%80%D0%B5%D0%BC%D1%81%D0%BA%D0%B0_%D0%9C%D0%B8%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%86%D0%B0_-_%D0%A6%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D0%BD%D0%B0_%D0%BF%D0%B0%D0%BB%D0%B0%D1%82%D0%B0_%D0%B4%D0%B5%D1%82%D0%B0%D1%99_011.jpg | CC BY-SA 4.0 | Sunce Niš
+highlights/sremska-mitrovica-1.jpg | https://commons.wikimedia.org/wiki/File:Sirmium,_Pannonia_Inferior,_Serbia_(27426284097).jpg | CC BY-SA 2.0 | Carole Raddato from FRANKFURT, Germany
+highlights/sremska-mitrovica-2.jpg | https://commons.wikimedia.org/wiki/File:Sremska_Mitrovica_-_Museum_of_Srem_-_2022.jpg | CC BY-SA 4.0 | Patrik Kunec
+highlights/sremska-mitrovica-3.jpg | https://commons.wikimedia.org/wiki/File:Crkva_Svetog_Dimitrija_Sremska_Mitrovica_2.JPG | CC BY-SA 3.0 | Manedj
+highlights/sremska-mitrovica-4.jpg | https://commons.wikimedia.org/wiki/File:Zasavica_park_prirode_36.jpg | CC BY-SA 4.0 | Miomir Magdevski
+cities/kragujevac.jpg | https://commons.wikimedia.org/wiki/File:Cross_of_Saint_George,_Kragujevac,_Serbia_-_Front.jpg | CC BY-SA 4.0 | Bis-Serjetà?
+highlights/kragujevac-1.jpg | https://commons.wikimedia.org/wiki/File:%C5%A0umarice_panorama.jpg | CC BY-SA 4.0 | Ванилица
+highlights/kragujevac-2.jpg | https://commons.wikimedia.org/wiki/File:Amid%C5%BEin_konak_02.jpg | CC BY-SA 4.0 | Nikolina Šepić
+highlights/kragujevac-3.jpg | https://commons.wikimedia.org/wiki/File:Wiki_%C5%A0umadija_XI_Stara_crkva_(Kragujevac)_629.jpg | CC BY-SA 4.0 | Ванилица
+highlights/kragujevac-4.jpg | https://commons.wikimedia.org/wiki/File:Muzej_stara_livnica_24.jpg | CC BY-SA 4.0 | Miomir Magdevski
+cities/topola.jpg | https://commons.wikimedia.org/wiki/File:%D0%97%D0%BE%D0%B1%D0%BD%D0%B0%D1%82%D0%B8%D1%87%D0%BA%D0%BE_%D1%98%D0%B5%D0%B7%D0%B5%D1%80%D0%BE.jpg | CC BY-SA 4.0 | Ivanavpopov
+highlights/topola-2.jpg | https://commons.wikimedia.org/wiki/File:Oplenac,_Ku%C4%87a_Kralja_Petra_I.jpg | CC BY-SA 4.0 | BrankaVV
+highlights/topola-3.jpg | https://commons.wikimedia.org/wiki/File:Oplenac,_2013-10-12_-_panoramio_(1).jpg | CC BY-SA 3.0 | Zlatomir Bacic (Back…
+highlights/topola-4.jpg | https://commons.wikimedia.org/wiki/File:Kara%C4%91or%C4%91ev_grad,_Topola_-_panoramio_(1).jpg | CC BY-SA 3.0 | Fortunato32
+cities/valjevo.jpg | https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BD%D1%83%D1%82%D1%80%D0%B0%D1%88%D1%9A%D0%BE%D1%81%D1%82_%D0%A5%D1%80%D0%B0%D0%BC%D0%B0_%D1%81%D0%B2%D0%B5%D1%82%D0%BE%D0%B3_%D0%9D%D0%B5%D0%BA%D1%82%D0%B0%D1%80%D0%B8%D1%98%D0%B0_%D1%83_%D0%92%D0%B0%D1%99%D0%B5%D0%B2%D1%83.jpg | CC BY-SA 4.0 | Kostic.stef
+highlights/valjevo-1.jpg | https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B0%D1%80%D0%B0_%D1%87%D0%B0%D1%80%D1%88%D0%B8%D1%98%D0%B0_%D0%A2%D0%B5%D1%88%D1%9A%D0%B0%D1%80,_5.JPG | CC BY-SA 3.0 | Krumb77
+highlights/valjevo-3.jpg | https://commons.wikimedia.org/wiki/File:Kula_Nenadovi%C4%87a_u_Valjevu,_op%C5%A1ti_izgled.jpg | CC BY-SA 3.0 | Milan Marković
+highlights/valjevo-4.jpg | https://commons.wikimedia.org/wiki/File:053_-_Manastir_Celije.jpg | CC BY-SA 4.0 | Misa.stefanovic.07
+cities/despotovac.jpg | https://commons.wikimedia.org/wiki/File:Manastir_Manasija_Manasija_Monastery_Detail.jpg | CC BY-SA 4.0 | Marko osmanovic photo
+highlights/despotovac-1.jpg | https://commons.wikimedia.org/wiki/File:Manasija_monastery_II.JPG | CC BY-SA 3.0 | Petar Milošević
+highlights/despotovac-2.jpg | https://commons.wikimedia.org/wiki/File:Resava_cave_11.jpg | CC BY-SA 4.0 | Geograf208
+highlights/despotovac-3.jpg | https://commons.wikimedia.org/wiki/File:Veliki_Buk,_vodopad,_Hidrokompleks_Lisine,_01.JPG | CC BY-SA 4.0 | Djina
+highlights/despotovac-4.jpg | https://commons.wikimedia.org/wiki/File:2014-04-16_11-05-41_Ravanica.jpg | CC BY-SA 4.0 | Dekanski
+highlights/rjukan-3.jpg | https://commons.wikimedia.org/wiki/File:Torget_p%C3%A5_Rjukan.jpg | CC BY-SA 4.0 | Helge Høifødt
+highlights/siglufjordur-3.jpg | https://commons.wikimedia.org/wiki/File:Houses_in_Siglufj%C3%B6r%C3%B0ur_Iceland.jpg | CC BY-SA 4.0 | Lucida sidera
+highlights/alta-4.jpg | https://www.flickr.com/photos/21779865@N08/2111911973 | BY 2.0 | arcticroute.com
+highlights/reykjanesbaer-2.jpg | https://www.flickr.com/photos/79721788@N00/52374863563 | BY 2.0 | D-Stanley
+highlights/fludir-1.jpg | https://www.flickr.com/photos/89573828@N00/42021353231 | BY 2.0 | kabell
+highlights/karlstad-5.jpg | https://commons.wikimedia.org/wiki/File:Karlstad_Klar%C3%A4lven_1955-07-20.jpg | Public domain | Sven Gustaf Hellström
+highlights/vukovar-4.jpg | https://commons.wikimedia.org/wiki/File:Memorial_at_the_Hospital_in_Vukovar1.JPG | Public domain | Modzzak
+highlights/karlovac-2.jpg | https://commons.wikimedia.org/wiki/File:The_Aquatika_building_from_the_east,_Petrozavodsk,_2026.jpg | CC0 | AKA MBG
+highlights/korcula-7.jpg | https://commons.wikimedia.org/wiki/File:Saint_Mark_Cathedral_in_Kor%C4%8Dula_Old_town_with_town_flag.jpg | CC BY-SA 4.0 | Shawabunga
+highlights/sombor-4.jpg | https://commons.wikimedia.org/wiki/File:Narodno_pozoriste_Sombor.jpg | CC BY-SA 3.0 | Milan Djurdjevic
+cities/bajina-basta.jpg | https://commons.wikimedia.org/wiki/File:House_on_river_Drina_2.jpg | CC BY-SA 4.0 | Rasevic
+highlights/bajina-basta-1.jpg | https://commons.wikimedia.org/wiki/File:Ku%C4%87ica_na_Drini_2022_060.jpg | CC BY-SA 4.0 | Ванилица
+highlights/bajina-basta-2.jpg | https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%D1%86_%D0%91%D0%B0%D1%9A%D1%81%D0%BA%D0%B0_%D1%81%D1%82%D0%B5%D0%BD%D0%B0_%D0%A2%D0%B0%D1%80%D0%B0.jpg | CC BY-SA 4.0 | Jelena Nešić
+highlights/bajina-basta-3.jpg | https://commons.wikimedia.org/wiki/File:Ra%C4%8Da_Monastery_2022_031.jpg | CC BY-SA 4.0 | Ванилица
+highlights/bajina-basta-4.jpg | https://commons.wikimedia.org/wiki/File:Reka_Vrelo_(Reka_Godina),_Peru%C4%87ac_016.jpg | CC BY-SA 4.0 | Ванилица
+cities/novi-pazar.jpg | https://commons.wikimedia.org/wiki/File:Bronze_hydriai,_Novi_Pazar,_the_National_Museum,_Belgrade_01.jpg | CC BY-SA 4.0 | Beko
+highlights/novi-pazar-1.jpg | https://commons.wikimedia.org/wiki/File:Altun-Alem_D%C5%BEamija_10.jpg | CC BY-SA 4.0 | Miomir Magdevski
+highlights/novi-pazar-2.jpg | https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Pedro,_Novi_Pazar,_Serbia,_2014-04-15,_DD_03.JPG | CC BY-SA 3.0 | Diego Delso
+highlights/novi-pazar-3.jpg | https://commons.wikimedia.org/wiki/File:Manastir_Sopo%C4%87ani_(by_Pudelek)_3.JPG | CC BY-SA 3.0 | Pudelek
+highlights/novi-pazar-4.jpg | https://commons.wikimedia.org/wiki/File:%C4%90ur%C4%91evi_stupovi,_Berane,_MNE.jpg | CC BY-SA 4.0 | Pudelek
+cities/vrnjacka-banja.jpg | https://commons.wikimedia.org/wiki/File:Vrnja%C4%8Dka_Banja,_centar_001.jpg | CC BY 3.0 | Katarina Z
+highlights/vrnjacka-banja-1.jpg | https://commons.wikimedia.org/wiki/File:Wiki.Rasina_Spomen-park_Popina_I_081.jpg | CC BY-SA 4.0 | Ванилица
+highlights/vrnjacka-banja-3.jpg | https://commons.wikimedia.org/wiki/File:Zamak_Belimarkovi%C4%87,_Vrnja%C4%8Dka_Banja_001.jpg | CC BY 3.0 | Katarina Z
+highlights/vrnjacka-banja-4.jpg | https://commons.wikimedia.org/wiki/File:Manastir_Ljubostinja_2020.jpg | CC BY-SA 4.0 | Јованвб
+cities/krusevac.jpg | https://commons.wikimedia.org/wiki/File:Crkva_Svetog_Prvomucenika_Stefana_-_Lazarica,_Krusevac_(5).jpg | CC BY-SA 4.0 | BrankaVV
+highlights/krusevac-1.jpg | https://commons.wikimedia.org/wiki/File:Crkva_Svetog_Prvomucenika_Stefana_-_Lazarica,_Krusevac_(1).jpg | CC BY-SA 4.0 | BrankaVV
+highlights/krusevac-2.jpg | https://commons.wikimedia.org/wiki/File:Krusevacki_Grad_Donzon3.jpg | CC BY-SA 3.0 | CrniBombarder!!!
+highlights/krusevac-3.jpg | https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B8_%D0%BC%D1%83%D0%B7%D0%B5%D1%98_%D0%9A%D1%80%D1%83%D1%88%D0%B5%D0%B2%D0%B0%D1%86.JPG | CC BY-SA 4.0 | 
+highlights/krusevac-4.jpg | https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BB%D0%BE%D0%B1%D0%BE%D0%B4%D0%B8%D1%88%D1%82%D0%B5_2.JPG | CC BY-SA 3.0 | Bandzimir
+cities/smederevo.jpg | https://commons.wikimedia.org/wiki/File:Danube_as_seen_from_the_Smederevo_fort_-_panoramio.jpg | CC BY-SA 3.0 | ErMejo
+highlights/smederevo-1.jpg | https://www.flickr.com/photos/195633641@N06/52085471390 | PDM 1.0 | Dragan_Milošević
+highlights/smederevo-2.jpg | https://commons.wikimedia.org/wiki/File:Wiki_%C5%A0umadija_XV_Church_of_Saint_George_in_Smederevo_294.jpg | CC BY-SA 4.0 | Ванилица
+highlights/smederevo-3.jpg | https://commons.wikimedia.org/wiki/File:Museum_in_Smederevo_-_Permanent_exhibition_(2).jpg | CC BY-SA 4.0 | M Todorovic
+highlights/smederevo-4.jpg | https://commons.wikimedia.org/wiki/File:Obrenoviceva_vila_u_Smederevu.jpg | CC BY-SA 3.0 rs | The original uploader was Sdancuo at Serbian Wikipedia.
+cities/zajecar.jpg | https://www.flickr.com/photos/52942259@N00/5640264723 | BY-SA 2.0 | tm-tm
+highlights/zajecar-1.jpg | https://commons.wikimedia.org/wiki/File:Felix_Romuliana_1.jpg | CC BY-SA 3.0 | Pavle Marjanovic
+highlights/zajecar-2.jpg | https://commons.wikimedia.org/wiki/File:Wiki.Biseri_III_Zaje%C4%8Dar_Museum_639.jpg | CC BY-SA 4.0 | Ванилица
+highlights/zajecar-3.jpg | https://commons.wikimedia.org/wiki/File:Wiki.Biseri_III_Radul-begov_konak_916.jpg | CC BY-SA 4.0 | Ванилица
+highlights/zajecar-4.jpg | https://commons.wikimedia.org/wiki/File:Rehabilitation_clinic_in_Gamzigradska_Banja.jpg | CC BY-SA 4.0 | Stadtigel
+cities/pirot.jpg | https://commons.wikimedia.org/wiki/File:Panorama_of_Pirot,_03.JPG | CC BY-SA 4.0 | Mickey Mystique
+highlights/pirot-1.jpg | https://commons.wikimedia.org/wiki/File:Pirotski_Grad_(by_Pudelek).JPG | CC BY-SA 3.0 rs | Pudelek (Marcin Szala)
+highlights/pirot-2.jpg | https://commons.wikimedia.org/wiki/File:Muzej_Poni%C5%A1avlja,_Pirot,_17_09_2024.jpg | CC BY-SA 4.0 | Dkov92
+highlights/pirot-3.jpg | https://commons.wikimedia.org/wiki/File:Wiki.Ju%C5%BEnije_V_Manastir_Temska_276.jpg | CC BY-SA 4.0 | Ванилица
+highlights/pirot-4.jpg | https://commons.wikimedia.org/wiki/File:Zavojsko_jezero_09.jpg | CC BY-SA 4.0 | Geograf208
+cities/kursumlija.jpg | https://commons.wikimedia.org/wiki/File:Wiki.Rasina_II_Kur%C5%A1umlija_676.jpg | CC BY-SA 4.0 | Ванилица
+highlights/kursumlija-1.jpg | https://commons.wikimedia.org/wiki/File:%C4%90avolja_Varo%C5%A1.jpg | CC BY-SA 2.0 | Dimo Dimov
+highlights/kursumlija-2.jpg | https://commons.wikimedia.org/wiki/File:Manastir_Svetog_Nikole-_Kur%C5%A1umlija.jpg | CC BY-SA 4.0 | Katarina Pavličević
+highlights/kursumlija-3.jpg | https://commons.wikimedia.org/wiki/File:Wiki.Rasina_II_Manastir_Bogorodice_578.jpg | CC BY-SA 4.0 | Ванилица
+highlights/kursumlija-4.jpg | https://commons.wikimedia.org/wiki/File:Prolom_Banja_Izvor2.jpg | Public domain | Dragan Cvetković - original uploaded by/importé par sr:Корис
+highlights/golubac-6.jpg | https://commons.wikimedia.org/wiki/File:Manastir_Tumane_2025.jpg | CC0 | Limes Sorabicus
+highlights/topola-1.jpg | https://commons.wikimedia.org/wiki/File:Church_of_St._George_in_Topola_(by_Pudelek)_1.JPG | CC BY-SA 3.0 | Pudelek
+highlights/valjevo-2.jpg | https://commons.wikimedia.org/wiki/File:Muselimov_konak.jpg | CC BY-SA 4.0 | Nter25
+highlights/vrnjacka-banja-2.jpg | https://commons.wikimedia.org/wiki/File:Most_Ljubavi_overview.jpg | CC BY-SA 3.0 | Aca Srbin

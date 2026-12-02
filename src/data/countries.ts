@@ -1578,7 +1578,13 @@ export const countries: Country[] = [
       background: '#FCE8EA',
       text: '#2A0A10',
     },
-    cityIds: ['belgrade', 'golubac', 'novi-sad', 'sremski-karlovci', 'nis', 'zlatibor', 'kraljevo', 'subotica'],
+    cityIds: ['belgrade', 'novi-sad', 'sremski-karlovci', 'subotica', 'sombor', 'zrenjanin', 'vrsac', 'sremska-mitrovica', 'kragujevac', 'topola', 'kraljevo', 'vrnjacka-banja', 'novi-pazar', 'krusevac', 'despotovac', 'valjevo', 'bajina-basta', 'zlatibor', 'nis', 'pirot', 'kursumlija', 'zajecar', 'smederevo', 'golubac'],
+    cityGroups: [
+      { title: { ko: '베오그라드', en: 'Belgrade' }, cityIds: ['belgrade'] },
+      { title: { ko: '보이보디나', en: 'Vojvodina' }, cityIds: ['novi-sad', 'sremski-karlovci', 'subotica', 'sombor', 'zrenjanin', 'vrsac', 'sremska-mitrovica'] },
+      { title: { ko: '슈마디야·서부 세르비아', en: 'Šumadija & Western Serbia' }, cityIds: ['kragujevac', 'topola', 'kraljevo', 'vrnjacka-banja', 'novi-pazar', 'krusevac', 'despotovac', 'valjevo', 'bajina-basta', 'zlatibor'] },
+      { title: { ko: '남부·동부 세르비아', en: 'Southern & Eastern Serbia' }, cityIds: ['nis', 'pirot', 'kursumlija', 'zajecar', 'smederevo', 'golubac'] },
+    ],
   },
   {
     id: 'mk',

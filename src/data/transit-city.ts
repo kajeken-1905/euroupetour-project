@@ -10817,6 +10817,150 @@ export const cityTransitById: Record<string, CityTransit> = {
     apps: [
     ],
   },
+  vrsac: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 택시로 다닙니다.',
+      en: 'Walk the centre; car or taxi for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  sombor: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다.',
+      en: 'Walk the centre.',
+    },
+    apps: [
+    ],
+  },
+  zrenjanin: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 택시로 다닙니다.',
+      en: 'Walk the centre; car or taxi for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  'sremska-mitrovica': {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 택시로 다닙니다.',
+      en: 'Walk the centre; car or taxi for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  kragujevac: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 슈마리체는 버스나 택시로 갑니다.',
+      en: 'Walk the centre; bus or taxi to Šumarice.',
+    },
+    apps: [
+    ],
+  },
+  topola: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '시내와 오플레나츠는 걸어서 다닐 수 있습니다.',
+      en: 'The town and Oplenac can be walked.',
+    },
+    apps: [
+    ],
+  },
+  valjevo: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 택시로 다닙니다.',
+      en: 'Walk the centre; car or taxi for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  despotovac: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '동굴과 폭포, 라바니차는 차가 있어야 편합니다.',
+      en: 'A car is needed for the cave, waterfall and Ravanica.',
+    },
+    apps: [
+    ],
+  },
+  'bajina-basta': {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다. 타라산과 근교는 차가 있어야 편합니다.',
+      en: 'Walk the town; a car is best for Tara and the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  'novi-pazar': {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 택시로 다닙니다.',
+      en: 'Walk the centre; car or taxi for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  'vrnjacka-banja': {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 택시로 다닙니다.',
+      en: 'Walk the centre; car or taxi for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  krusevac: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다.',
+      en: 'Walk the centre.',
+    },
+    apps: [
+    ],
+  },
+  smederevo: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 택시로 다닙니다.',
+      en: 'Walk the centre; car or taxi for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  zajecar: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 택시로 다닙니다.',
+      en: 'Walk the centre; car or taxi for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  pirot: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 택시로 다닙니다.',
+      en: 'Walk the centre; car or taxi for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  kursumlija: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 자볼야 바로시와 온천은 차로 다닙니다.',
+      en: 'Walk the town; a car for Đavolja Varoš and the spas.',
+    },
+    apps: [
+    ],
+  },
   subotica: {
     modes: ['bus', 'taxi', 'rideshare', 'walk'],
     howTo: {

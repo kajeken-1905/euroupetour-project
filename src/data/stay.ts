@@ -3971,6 +3971,70 @@ export const STAY: Record<string, StayArea[]> = {
   kraljevo: [
     a('시내 중심', 'Town centre', 'Kraljevo centre', '거점에서 다녀오기|Base for day trips', '광장 주변에 호텔과 식당이 모여 있습니다. 수도원은 차나 투어로 다녀옵니다.|Hotels and restaurants cluster round the square; reach the monasteries by car or tour.'),
   ],
+  vrsac: [
+    a('시내', 'Centre', 'Vršac centre', '처음 가는 여행에 추천|Best for a first visit', '주교 궁과 약국이 걸어서 닿습니다.|The palace and pharmacy are on foot.'),
+    a('베오그라드에서 다녀오기', 'Base in Belgrade', 'Belgrade', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간 45분입니다.|About 1 hr 45 by bus.'),
+  ],
+  sombor: [
+    a('시내', 'Centre', 'Sombor centre', '처음 가는 여행에 추천|Best for a first visit', '시청과 미술관이 걸어서 닿습니다.|The town hall and gallery are on foot.'),
+    a('노비사드에서 다녀오기', 'Base in Novi Sad', 'Novi Sad', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간 50분입니다.|About 1 hr 50 by bus.'),
+  ],
+  zrenjanin: [
+    a('시내', 'Centre', 'Zrenjanin centre', '처음 가는 여행에 추천|Best for a first visit', '광장의 명소가 걸어서 닿습니다.|The sights on the square are on foot.'),
+    a('베오그라드에서 다녀오기', 'Base in Belgrade', 'Belgrade', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간 20분입니다.|About 1 hr 20 by bus.'),
+  ],
+  'sremska-mitrovica': [
+    a('시내', 'Centre', 'Sremska Mitrovica centre', '처음 가는 여행에 추천|Best for a first visit', '황궁과 박물관이 걸어서 닿습니다.|The palace and museum are on foot.'),
+    a('베오그라드에서 다녀오기', 'Base in Belgrade', 'Belgrade', '거점에서 다녀오기|Day trip from a base', '기차로 약 1시간 20분입니다.|About 1 hr 20 by train.'),
+  ],
+  kragujevac: [
+    a('시내', 'Centre', 'Kragujevac centre', '처음 가는 여행에 추천|Best for a first visit', '옛 궁정과 박물관이 걸어서 닿습니다.|The old court and museums are on foot.'),
+    a('베오그라드에서 다녀오기', 'Base in Belgrade', 'Belgrade', '거점에서 다녀오기|Day trip from a base', '버스로 약 2시간입니다.|About 2 hrs by bus.'),
+  ],
+  topola: [
+    a('시내', 'Centre', 'Topola centre', '처음 가는 여행에 추천|Best for a first visit', '오플레나츠 언덕까지 걸어서 갈 수 있습니다.|Walking distance of Oplenac hill.'),
+    a('베오그라드에서 다녀오기', 'Base in Belgrade', 'Belgrade', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간 15분에서 1시간 45분입니다.|About 1 hr 15 to 1 hr 45 by bus.'),
+  ],
+  valjevo: [
+    a('시내', 'Centre', 'Valjevo centre', '처음 가는 여행에 추천|Best for a first visit', '테슈냐르가 걸어서 닿습니다.|Tešnjar is on foot.'),
+    a('베오그라드에서 다녀오기', 'Base in Belgrade', 'Belgrade', '거점에서 다녀오기|Day trip from a base', '기차로 약 1시간 20분입니다.|About 1 hr 20 by train.'),
+  ],
+  despotovac: [
+    a('시내', 'Centre', 'Despotovac', '마을에서 묵기|Stay in the town', '마나시야 수도원이 가깝습니다.|Close to Manasija.'),
+    a('베오그라드에서 다녀오기', 'Base in Belgrade', 'Belgrade', '거점에서 다녀오기|Day trip from a base', '버스로 약 2시간 30분이며 편수가 적습니다.|About 2 hrs 30 by bus; few run.'),
+  ],
+  'bajina-basta': [
+    a('시내', 'Centre', 'Bajina Bašta', '마을에서 묵기|Stay in the town', '버스와 강변이 가깝습니다.|Close to the buses and river.'),
+    a('타라산', 'Mount Tara', 'Mitrovac na Tari', '산에서 묵기|Stay on the mountain', '전망대와 숲길이 가깝습니다.|Close to the viewpoints and forest trails.'),
+  ],
+  'novi-pazar': [
+    a('시내', 'Centre', 'Novi Pazar centre', '처음 가는 여행에 추천|Best for a first visit', '구시가와 버스가 가깝습니다.|Close to the old town and buses.'),
+    a('크랄레보에서 다녀오기', 'Base in Kraljevo', 'Kraljevo', '거점에서 다녀오기|Day trip from a base', '버스로 약 2시간입니다.|About 2 hrs by bus.'),
+  ],
+  'vrnjacka-banja': [
+    a('온천 공원 주변', 'Around the park', 'Vrnjačka Banja', '처음 가는 여행에 추천|Best for a first visit', '공원과 다리가 걸어서 닿습니다.|The park and bridge are on foot.'),
+    a('크랄레보에서 다녀오기', 'Base in Kraljevo', 'Kraljevo', '거점에서 다녀오기|Day trip from a base', '버스로 약 35분입니다.|About 35 min by bus.'),
+  ],
+  krusevac: [
+    a('시내', 'Centre', 'Kruševac centre', '처음 가는 여행에 추천|Best for a first visit', '성과 교회가 걸어서 닿습니다.|The fortress and church are on foot.'),
+    a('니시에서 다녀오기', 'Base in Niš', 'Niš', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간 30분입니다.|About 1 hr 30 by bus.'),
+  ],
+  smederevo: [
+    a('시내', 'Centre', 'Smederevo centre', '처음 가는 여행에 추천|Best for a first visit', '요새와 광장이 걸어서 닿습니다.|The fortress and square are on foot.'),
+    a('베오그라드에서 다녀오기', 'Base in Belgrade', 'Belgrade', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간 10분입니다.|About 1 hr 10 by bus.'),
+  ],
+  zajecar: [
+    a('시내', 'Centre', 'Zaječar centre', '처음 가는 여행에 추천|Best for a first visit', '박물관과 저택이 걸어서 닿습니다.|The museums are on foot.'),
+    a('니시에서 다녀오기', 'Base in Niš', 'Niš', '거점에서 다녀오기|Day trip from a base', '기차로 약 2시간 40분입니다.|About 2 hrs 40 by train.'),
+  ],
+  pirot: [
+    a('시내', 'Centre', 'Pirot centre', '처음 가는 여행에 추천|Best for a first visit', '요새와 박물관이 걸어서 닿습니다.|The fortress and museum are on foot.'),
+    a('니시에서 다녀오기', 'Base in Niš', 'Niš', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간 15분입니다.|About 1 hr 15 by bus.'),
+  ],
+  kursumlija: [
+    a('프롤롬 온천', 'Prolom Banja', 'Prolom Banja', '온천에서 묵기|Stay at a spa', '자볼야 바로시로 가기 좋습니다.|Handy for Đavolja Varoš.'),
+    a('니시에서 다녀오기', 'Base in Niš', 'Niš', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간 20분입니다.|About 1 hr 20 by bus.'),
+  ],
   subotica: [
     a('시내 중심 (시청·코르소 주변)', 'Centre (City Hall and the Korzo)', 'Subotica City Hall', '걸어서 아르누보 건축|Art Nouveau on foot', '시청과 시나고그 등 주요 볼거리를 걸어서 보고, 해 질 녘 건물이 가장 예쁩니다.|City Hall, the synagogue and the main sights on foot; the buildings glow best at sunset.'),
     a('팔리치 호숫가', 'Lake Palić', 'Palić', '호숫가 휴양|Lakeside', '8~10km 떨어진 호숫가 휴양지로 6번 버스가 30~40분마다 다닙니다.|A lakeside spa resort 8–10 km away, reached by bus 6 every 30–40 minutes.'),

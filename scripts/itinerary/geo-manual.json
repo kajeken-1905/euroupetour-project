@@ -20715,5 +20715,225 @@
     48.56242,
     20.46536,
     "OSM Nominatim: Gombasecká jaskyňa, 3009, Gombasek, Slavec, okres Rožňava, K (Wikipedia 34m)"
+  ],
+  "belgrade-h12": [
+    44.81045,
+    20.46893,
+    "OSM Nominatim: Црква Светог Марка, 17, Светог Марка, МЗ Ташмајдан, Београд  (Wikipedia 52m)"
+  ],
+  "novi-sad-h7": [
+    45.25251,
+    19.84574,
+    "OSM Nominatim: Галерија Матице српске, 1, Трг галерија, Стари град, МЗ Прва (Wikipedia 3m)"
+  ],
+  "nis-h6": [
+    43.30491,
+    21.87242,
+    "OSM Nominatim: Спомен-парк Бубањ, Војводе Путника, Бубањ, Ниш (Палилула), Н (Wikipedia 12m)"
+  ],
+  "golubac-h6": [
+    44.59134,
+    21.64516,
+    "OSM Nominatim: Манастир Светог Зосима Туманског, 17, Наталије Дугошевић, Сн (Wikipedia 79m)"
+  ],
+  "vrsac-h1": [
+    45.12281,
+    21.32565,
+    "OSM Nominatim: Вршачки замак, Туристички пут, Гудуричко насеље, МЗ 12. Војв (Wikipedia 33m)"
+  ],
+  "vrsac-h2": [
+    45.11892,
+    21.29638,
+    "OSM Nominatim: Владичански двор, 20, Дворска, Центар, МЗ Паја Јовановић, Вр (Wikipedia 45m)"
+  ],
+  "vrsac-h3": [
+    45.1223,
+    21.297,
+    "OSM Nominatim: Апотека на степеницама, 1, Стевана Немање, Центар, МЗ Паја Ј (Wikipedia 12m)"
+  ],
+  "vrsac-h4": [
+    45.10414,
+    21.39233,
+    "OSM Nominatim: Манастир Месић, Војвођанска, МЗ Месић, Месић, Град Вршац, Ју (Wikipedia 81m)"
+  ],
+  "sombor-h1": [
+    45.7695,
+    19.11868,
+    "OSM Nominatim: Зграда Бачко-бодрошке жупаније, 1, Трг цара Уроша, Венац, Со (Wikipedia 63m)"
+  ],
+  "sombor-h2": [
+    45.77281,
+    19.11492,
+    "OSM Nominatim: Стара градска кућа, 1, Трг Светог Ђорђа, Венац, Сомбор, Град (Wikipedia 45m)"
+  ],
+  "zrenjanin-h2": [
+    45.38079,
+    20.39074,
+    "OSM Nominatim: Катедрала Светог Ивана Непомука, 6, Трг слободе, МЗ Центар,  (Wikipedia 15m)"
+  ],
+  "kragujevac-h2": [
+    44.00935,
+    20.91178,
+    "OSM Nominatim: Амиџин конак, 1, Вука Караџића, Палилуле, Крагујевац, Град К (Wikipedia 3m)"
+  ],
+  "kragujevac-h3": [
+    44.00819,
+    20.91333,
+    "OSM Nominatim: Храм Свете Тројице (Стара Црква), Трг тополиваца, Пивара, Кр (Wikipedia 38m)"
+  ],
+  "kragujevac-h4": [
+    44.00694,
+    20.91289,
+    "OSM Nominatim: Музеј Стара Ливница, Васка Попе, Пивара, Крагујевац, Град Кр (Wikipedia 5m)"
+  ],
+  "valjevo-h1": [
+    44.26772,
+    19.88401,
+    "OSM Nominatim: Тешњар, Ваљево, Град Ваљево, Колубарски управни округ, Центр (Wikipedia 35m)"
+  ],
+  "valjevo-h2": [
+    44.26953,
+    19.88494,
+    "OSM Nominatim: Муселимов конак, Трг војводе Мишића, МЗ Андра Савчић, Ваљево (Wikipedia 10m)"
+  ],
+  "valjevo-h3": [
+    44.27811,
+    19.88534,
+    "OSM Nominatim: Кула Ненадовића, Јакова Ненадовића, Кличевац, Ваљево, Град В (Wikipedia 6m)"
+  ],
+  "valjevo-h4": [
+    44.23507,
+    19.86761,
+    "OSM Nominatim: Манастир Ћелије, Светосавска, Лелић, Град Ваљево, Колубарски (Wikipedia 47m)"
+  ],
+  "despotovac-h1": [
+    44.10049,
+    21.46894,
+    "OSM Nominatim: Манастир Манасија, Цара Уроша, Деспотовац, Општина Деспотова (Wikipedia 41m)"
+  ],
+  "despotovac-h2": [
+    44.07269,
+    21.62975,
+    "OSM Nominatim: Ресавска пећина, Јеловац, Општина Деспотовац, Поморавски упр (Wikipedia 21m)"
+  ],
+  "despotovac-h4": [
+    43.97282,
+    21.49678,
+    "OSM Nominatim: Манастир Раваница, Биковички пут, Сење, Општина Ћуприја, Пом (Wikipedia 54m)"
+  ],
+  "bajina-basta-h3": [
+    43.93139,
+    19.54148,
+    "OSM Nominatim: Манастир Рача, Стаза Лађевац, Ланишта, Мала Река, Општина Ба (Wikipedia 74m)"
+  ],
+  "novi-pazar-h2": [
+    43.16134,
+    20.52763,
+    "OSM Nominatim: Црква Светих апостола Петра и Павла, Слава Рашковића, Нови П (Wikipedia 5m)"
+  ],
+  "novi-pazar-h3": [
+    43.11805,
+    20.37396,
+    "OSM Nominatim: Манастир Сопоћани, Дољани, Град Нови Пазар, Рашки управни ок (Wikipedia 6m)"
+  ],
+  "novi-pazar-h4": [
+    43.16584,
+    20.49762,
+    "OSM Nominatim: Манастир Ђурђеви Ступови, Војниће, Ботуровина, Град Нови Паз (Wikipedia 83m)"
+  ],
+  "vrnjacka-banja-h2": [
+    43.62076,
+    20.89411,
+    "OSM Nominatim: Мост љубави, Пролетерских бригада, Врњачка Бања, Општина Врњ (Wikipedia 41m)"
+  ],
+  "vrnjacka-banja-h4": [
+    43.65173,
+    20.99794,
+    "OSM Nominatim: Манастир Љубостиња, Љубостињска, Прњавор, Општина Трстеник,  (Wikipedia 28m)"
+  ],
+  "smederevo-h1": [
+    44.66959,
+    20.9277,
+    "OSM Nominatim: Смедеревска тврђава, Деспота Ђурђа, Доњи град, Смедерево, Гр (Wikipedia 18m)"
+  ],
+  "smederevo-h2": [
+    44.66503,
+    20.92738,
+    "OSM Nominatim: Црква Светог Георгија, Трг републике, Карађорђев дуд, Смедер (Wikipedia 5m)"
+  ],
+  "smederevo-h4": [
+    44.65336,
+    20.8918,
+    "OSM Nominatim: Вила Златни брег, Тимочка, Плавинац, Смедерево, Град Смедере (Wikipedia 12m)"
+  ],
+  "zajecar-h1": [
+    43.89923,
+    22.18634,
+    "OSM Nominatim: Феликс Ромулијана, 394, Гамзиградска Бања, Гамзиград, Град З (Wikipedia 108m)"
+  ],
+  "zajecar-h3": [
+    43.90201,
+    22.2793,
+    "OSM Nominatim: Радул-бегов конак, 1, Његошева, Краљевица, Зајечар, Град Зај (Wikipedia 1m)"
+  ],
+  "pirot-h2": [
+    43.16191,
+    22.5885,
+    "OSM Nominatim: Музеј Понишавља, 47, Николе Пашића, Тијабара, Пирот, Град Пи (Wikipedia 5m)"
+  ],
+  "pirot-h3": [
+    43.26846,
+    22.5612,
+    "OSM Nominatim: Манастир Светог Ђорђа, Темска, Град Пирот, Пиротски управни  (Wikipedia 9m)"
+  ],
+  "kursumlija-h2": [
+    43.14003,
+    21.27699,
+    "OSM Nominatim: Манастир Светог Николе, Иве Андрића, Расадник, Куршумлија, О (Wikipedia 17m)"
+  ],
+  "sombor-h4": [
+    45.77232,
+    19.11217,
+    "OSM Nominatim: Народно позориште Сомбор, 2, Трг Косте Трифковића, Венац, Со (Wikipedia 20m)"
+  ],
+  "zadar-h12": [
+    44.11546,
+    15.22499,
+    "OSM Nominatim: Arheološki muzej Zadar (Wikidata 22m)"
+  ],
+  "varazdin-h1": [
+    46.31016,
+    16.33389,
+    "OSM Nominatim: Stari grad Varaždin (Wikidata 7m)"
+  ],
+  "karlovac-h3": [
+    45.49505,
+    15.52803,
+    "OSM Nominatim: Stari grad Dubovac (Wikidata 6m)"
+  ],
+  "makarska-h4": [
+    43.37087,
+    16.92269,
+    "OSM Nominatim: Punta Rata (Wikidata 68m)"
+  ],
+  "osijek-h1": [
+    45.56102,
+    18.69605,
+    "OSM Nominatim: Tvrđa (Wikidata 7m)"
+  ],
+  "vukovar-h1": [
+    45.344,
+    19.01228,
+    "OSM Nominatim: Vukovarski vodotoranj (Wikidata 5m)"
+  ],
+  "cavtat-h1": [
+    42.58474,
+    18.21378,
+    "OSM Nominatim: Mauzolej obitelji Račić (Wikidata 0m)"
+  ],
+  "rijeka-h2": [
+    45.33111,
+    14.45718,
+    "OSM Nominatim: Crkva Gospe Trsatske, Frankopanski trg, Mjesni odbor Grad Tr (Wikipedia 24m)"
   ]
 }

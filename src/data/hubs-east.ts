@@ -704,6 +704,77 @@ export const hubsEast: Record<string, RawCityHubs> = {
     rail: [['Kraljevo', '크랄레보역']],
     bus: [['Autobuska stanica Kraljevo', '크랄레보 버스터미널']],
   },
+  vrsac: {
+    air: [BEG()],
+    rail: [['Vršac', '브르샤츠역']],
+    bus: [['Autobuska stanica Vršac', '브르샤츠 버스터미널']],
+  },
+  sombor: {
+    air: [BEG()],
+    rail: [['Sombor', '솜보르역']],
+    bus: [['Autobuska stanica Sombor', '솜보르 버스터미널']],
+  },
+  zrenjanin: {
+    air: [BEG()],
+    rail: [['Zrenjanin', '즈레냐닌역']],
+    bus: [['Autobuska stanica Zrenjanin', '즈레냐닌 버스터미널']],
+  },
+  'sremska-mitrovica': {
+    air: [BEG()],
+    rail: [['Sremska Mitrovica', '스렘스카 미트로비차역']],
+    bus: [['Autobuska stanica Sremska Mitrovica', '스렘스카 미트로비차 버스터미널']],
+  },
+  kragujevac: {
+    air: [BEG()],
+    rail: [['Kragujevac', '크라구예바츠역']],
+    bus: [['Autobuska stanica Kragujevac', '크라구예바츠 버스터미널']],
+  },
+  topola: {
+    air: [BEG()],
+    bus: [['Autobuska stanica Topola', '토폴라 버스터미널']],
+  },
+  valjevo: {
+    air: [BEG()],
+    rail: [['Valjevo', '발레보역']],
+    bus: [['Autobuska stanica Valjevo', '발레보 버스터미널']],
+  },
+  despotovac: {
+    air: [BEG()],
+    bus: [['Autobuska stanica Despotovac', '데스포토바츠 버스터미널']],
+  },
+  'bajina-basta': {
+    air: [BEG()],
+    bus: [['Autobuska stanica Bajina Bašta', '바이나 바슈타 버스터미널']],
+  },
+  'novi-pazar': {
+    air: [BEG(), ['Morava Airport (KVO)', '모라바 공항 (KVO)', '크랄레보|Kraljevo']],
+    bus: [['Autobuska stanica Novi Pazar', '노비파자르 버스터미널']],
+  },
+  'vrnjacka-banja': {
+    air: [['Morava Airport (KVO)', '모라바 공항 (KVO)', '크랄레보|Kraljevo'], BEG()],
+    bus: [['Autobuska stanica Vrnjačka Banja', '브르냐치카바냐 버스터미널']],
+  },
+  krusevac: {
+    air: [['Niš Constantine the Great (INI)', '니시 공항 (INI)', '니시|Niš'], BEG()],
+    bus: [['Autobuska stanica Kruševac', '크루셰바츠 버스터미널']],
+  },
+  smederevo: {
+    air: [BEG()],
+    bus: [['Autobuska stanica Smederevo', '스메데레보 버스터미널']],
+  },
+  zajecar: {
+    air: [['Niš Constantine the Great (INI)', '니시 공항 (INI)', '니시|Niš'], BEG()],
+    rail: [['Zaječar', '자예차르역']],
+    bus: [['Autobuska stanica Zaječar', '자예차르 버스터미널']],
+  },
+  pirot: {
+    air: [['Niš Constantine the Great (INI)', '니시 공항 (INI)', '니시|Niš']],
+    bus: [['Autobuska stanica Pirot', '피로트 버스터미널']],
+  },
+  kursumlija: {
+    air: [['Niš Constantine the Great (INI)', '니시 공항 (INI)', '니시|Niš']],
+    bus: [['Autobuska stanica Kuršumlija', '쿠르슈믈리야 버스터미널']],
+  },
   subotica: {
     air: [BEG()],
     rail: [['Subotica', '수보티차역']],
