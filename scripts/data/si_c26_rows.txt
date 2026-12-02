@@ -1,0 +1,148 @@
+novo-mesto|r|Gostilnica Barba|Topliška cesta 2a|med|4.7/356|sel
+novo-mesto|r|Vira azijski bistro|Rozmanova ulica 4|asian|5.0/506
+novo-mesto|r|Don Bobi|Kandijska cesta 14|italian|4.7/666
+novo-mesto|r|Gostilna Gedžo|Bršljin 37|rest|4.7/856
+novo-mesto|r|Jernejev hram|Ljubljanska cesta 22|rest|4.6/673
+novo-mesto|r|Gostilna Pr' leseni žlici|Podbevškova ulica 2|rest|4.5/523
+novo-mesto|b|Pekarna Rekord|Koštialova ulica 1|bakery|4.6/230
+novo-mesto|b|Pralina|Otoška cesta 5|dessertshop|4.5/1167
+novo-mesto|c|Kavarna Meščanka|Glavni trg 17|coffee|4.9/172
+novo-mesto|c|Brivbarnica|Foersterjeva ulica 4|cafe|4.7/170
+novo-mesto|c|KCJT Art Caffe|Novi trg 5|coffee|4.6/115
+novo-mesto|c|Mestna kavarna|Glavni trg 11|cafe|4.5/126
+novo-mesto|c|Bistro Lira|Novi trg 10|cafe|4.4/390
+kamnik|r|Tsnim|Šutna 68|syrian|4.8/1315
+kamnik|r|Korobač|Šutna 76|bistro|4.7/549
+kamnik|r|Pr' Jakcu|Prešernova ulica 14c|bistro|4.9/156
+kamnik|r|Kordun Grill|Perovo 27|grill|4.7/1254
+kamnik|r|Stari grad nad Kamnikom|Novi trg 5|rest|4.5/582
+kamnik|b|Kamniška pekarna|Ljubljanska cesta 3d|bakery|4.5/290
+kamnik|b|Kavarna in slaščičarna Toscana|Ljubljanska cesta 3c|pastry|4.3/880
+kamnik|c|Caferacer Bar pr' Jodlu|Glavni trg 1|cafebar|4.7/572
+kamnik|c|Moja zgodba Cafe|Glavni trg 25|cafe|4.7/270
+kamnik|c|Čarobni vrtiček|Novi trg 26b|cafe|4.5/205
+radovljica|r|Hiša Linhart|Linhartov trg 17|contemp|4.6/419|star1
+radovljica|r|Gostilna Avguštin|Linhartov trg 15|easteu|4.5/1235
+radovljica|r|Gostilna Lectar|Linhartov trg 2|rest|4.4/1610
+radovljica|r|Grajska gostilnica|Kranjska cesta 2|easteu|4.5/931
+radovljica|r|Baffi House of Pizza|Gorenjska cesta 24|pizza|4.8/1351
+radovljica|r|Roza Slon|Kranjska cesta 4a|thai|4.9/139
+radovljica|b|Radolska čokolada|Gorenjska cesta 4|choc|4.8/216
+radovljica|b|Kepca domači sladoled|Linhartov trg 12|icecream|4.9/244
+radovljica|c|Čajna soba & kavarna Knjižnica|Vurnikov trg 1|tearoom|4.9/121
+radovljica|c|Academia Coffee Shop|Ljubljanska cesta 9|coffee|4.7/354
+radovljica|c|Caffeteria|Kranjska cesta 4|cafe|4.6/171
+radovljica|c|Kavarna Kino|Gorenjska cesta 19a|cafe|4.6/353
+radovljica|c|Cafe Vidic|Linhartov trg 2|cafe|4.4/615
+kranj|r|Gostilna Krištof|Predoslje 22|fine|4.8/845|sel
+kranj|r|Restavracija Stara Pravda|Partizanska cesta 17|rest|4.7/1858
+kranj|r|Gostilna Ivan|Prešernova ulica 16|rest|4.8/249
+kranj|r|Gostilna Rekar|Zasavska cesta 13|easteu|4.7/724
+kranj|r|400 Gradi Kranj|Prešernova ulica 5|pizza|4.7/1105
+kranj|r|Projekt Burger|Jelenčeva ulica 1|burger|4.8/1890
+kranj|b|Slaščičarna in kavarna Evropa|Poštna ulica 3|pastry|4.6/702
+kranj|b|Kavarna in slaščičarna Rendez Vous|Oprešnikova ulica 28|pastry|4.5/335
+kranj|c|Kavarna in Cukrarija|Glavni trg 11|cafe|4.8/269
+kranj|c|Layer House|Tomšičeva ulica 32|cafe|4.7/679
+kranj|c|Cafe Gallery Pungert|Trubarjev trg 6|coffee|4.6/943
+kranj|c|Kavarna Cukr|Pot za krajem 36|cafe|4.6/693
+kranj|c|Kavka kava bar|Maistrov trg 6|cafe|4.5/442
+kranjska-gora|r|Milka|Vršiška cesta 45|creative|4.8/126|star2
+kranjska-gora|r|Restaurant Oštarija|Borovška cesta 102b|rest|4.7/4529
+kranjska-gora|r|Bedanc Pizza & BBQ|Borovška cesta 105|rest|4.8/4026
+kranjska-gora|r|Figo Gourmet|Koroška ulica 11|pizza|4.8/843
+kranjska-gora|r|Okrepčevalnica Lačni Kekec|Smerinje 11|grill|4.7/5474
+kranjska-gora|r|Magic Story|Log 12b|rest|4.7/1461
+kranjska-gora|b|Slaščičarna Kala|Koroška ulica 13|dessertshop|4.7/669
+kranjska-gora|b|Kavarna – slaščičarna Charlie|Kolodvorska ulica 1|pastry|4.4/284
+kranjska-gora|c|Kavarna Midva|Borovška cesta 71|coffee|4.9/404
+kranjska-gora|c|Bivak V Laundromat & Cafe|Naselje Slavka Černeta 34|cafe|4.7/113
+tolmin|r|Grajski vrt Art & Deco Café|Mestni trg 5|bistro|4.7/636
+tolmin|r|Pizzeria Soča 202|Gregorčičeva ulica 8|pizza|4.6/2481
+tolmin|r|Hiša Polonka|Gregorčičeva ulica 1|rest|4.5/1808
+tolmin|r|Pizzeria Tmin|Prešernova ulica 2|pizza|4.4/756
+tolmin|r|Kavarna in gostilna Pri Noni|Ulica padlih borcev 13|rest|4.3/1190
+tolmin|b|T'Minska pekarna|Ulica padlih borcev 1h|bakery|4.5/227
+slovenj-gradec|r|Gostilna Murko|Francetova cesta 24|rest|4.7/869
+slovenj-gradec|r|Tajska restavracija Bangkok|Celjska cesta 10|thai|4.8/127
+slovenj-gradec|r|Italian Lab|Trg svobode 7|bistro|4.7/205
+slovenj-gradec|r|Stara Pošta Pivnica & Picerija|Poštna ulica 3|beerhall|4.6/808
+slovenj-gradec|r|Pizzeria Fantom – Hiša Ančka|Celjska cesta 5|pizza|4.5/302
+slovenj-gradec|b|Slaščičarna Šrimpf|Glavni trg 14|icecream|4.3/159
+slovenj-gradec|c|ARS Cafe Mestna kavarna|Trg svobode 7|cafe|4.6/217
+slovenj-gradec|c|Royal Cafe|Glavni trg 23|cafe|4.5/247
+celje|r|LALÚ Bistro|Trg celjskih knezov 3|modern|4.8/448|sel
+celje|r|Gostilna Francl|Zagrad 77|regional|4.7/869|sel
+celje|r|Gostilna Matjaž|Gosposka ulica 16|med|4.8/340
+celje|r|Bistro Ponvica|Levstikova ulica 1a|bistro|4.8/171
+celje|r|Stari Pisker|Savinova ulica 9|rest|4.6/6237
+celje|r|Restavracija Oštirka|Linhartova ulica 6|modeu|4.4/788
+celje|b|Pekarna Geršak|Cesta na Ljubečno 26|bakery|4.7/198
+celje|b|Pekarna Drapšinova|Drapšinova ulica 8|bakery|4.6/308
+celje|b|Piškot|Miklošičeva ulica 2|bakery|4.4/101
+celje|b|Valentinin kotiček|Kukovčeva ulica 2|pastry|4.6/677
+celje|b|Polonine sladke skrivnosti|Glavni trg 1|icecream|4.7/100
+celje|c|Kavarna Anatolia|Stanetova ulica 19|coffee|4.8/131
+celje|c|Kavarna Prešernova 15|Prešernova ulica 15a|cafe|4.8/218
+celje|c|KUBA kafe|Gubčeva ulica 4-6|cafe|4.6/183
+celje|c|Miško Knjižko|Muzejski trg 1a|cafe|4.5/890
+celje|c|Mestna kavarna Celje|Trg celjskih knezov 9|cafe|4.4/443
+velenje|r|Kitajska restavracija Pekinško mesto|Partizanska cesta 1|chinese|4.7/1391
+velenje|r|Azijska restavracija HAO|Stari trg 28|asian|4.7/199
+velenje|r|Pizzerija Kovač|Cesta Simona Blatnika 6|pizza|4.7/345
+velenje|r|Restavracija James' Place|Partizanska cesta 11a|rest|4.6/539
+velenje|r|Bistro Bianca|Stari trg 3|bistro|4.6/324
+velenje|b|Slaščičarna Pr'Pek|Kajuhova cesta 5-7|bakery|4.7/237
+velenje|b|Pekarna Arena 2019|Cesta talcev 3|bakery|4.5/206
+velenje|c|Carlos Caffe|Cesta Simona Blatnika 13|cafe|4.7/615
+velenje|c|Vista bar|Cesta Simona Blatnika 26b|cafe|4.6/300
+logarska-dolina|r|Restavracija Plesnik|Logarska Dolina 10|regional|4.7/925|sel
+logarska-dolina|r|Planšarija Logarski kot|Logarska Dolina 15|inn|4.7/326
+brezice|r|Ošterija Debeluh|Trg izgnancev 7|rest|4.7/574|sel
+brezice|r|Reset Brewery|Prečna pot 3|brewery|4.8/840
+brezice|r|huda.|Cesta prvih borcev 7|pizza|4.7/1434
+brezice|r|Mk mesarija Krošelj|Bizeljska cesta 5|rest|4.7/270
+brezice|r|Pr' Šefu|Prešernova cesta 17|rest|4.6/1381
+brezice|b|TACA Slaščičarna & Bar|Ulica Alenke Gerlovič 3|pastry|4.7/128
+brezice|b|Slaščičarna Urška|Černelčeva cesta 3a|pastry|4.5/310
+brezice|b|Day & Night Bakery|Trg izgnancev 2|bakery|4.3/122
+brezice|b|Slastičarna Dzabir|Trg izgnancev 5|icecream|4.8/364
+brezice|c|Kavarna Vodovodni stolp|Ulica stare pravde 30|coffee|4.9/114
+brezice|c|Carllo's Caffe|Pleteršnikova ulica 4a|cafe|4.4/268
+murska-sobota|r|Kodila|Markišavci 44|grill|4.8/2298|sel
+murska-sobota|r|Gostilna Rajh|Soboška ulica 32, Bakovci|regional|4.7/1177|sel
+murska-sobota|r|Jasha Brewing|Plese 2|brewpub|4.8/355
+murska-sobota|r|Taverna Huber|Cankarjeva ulica 56|rest|4.8/99
+murska-sobota|r|uno.|Cvetkova ulica 21|rest|4.7/883
+murska-sobota|r|Gostilna-Pizzeria Nona|Lendavska ulica 73|rest|4.7/4947
+murska-sobota|b|Pekarna Arena|Cankarjeva ulica 60|bakery|4.4/160
+murska-sobota|b|Kavarna in slaščičarna DaVinci|Trg zmage 2|dessertshop|4.6/287
+murska-sobota|b|Sladoled Niki|Kocljeva ulica 3|icecream|4.7/344
+murska-sobota|c|Kavarna Il Cafe|Gregorčičeva ulica 38|cafe|4.5/378
+murska-sobota|c|Caffe City|Slovenska ulica 27|cafe|4.5/160
+cerknica|r|Gostilna Glaž'k|Partizanska cesta 17|easteu|4.4/390
+cerknica|r|Valvasorjev hram|Partizanska cesta 1|rest|4.3/465
+cerknica|b|Pekarna in sladoledarna Eli & Eldi|Cesta 4. maja 14|bakery|4.6/210
+idrija|r|Restavracija Jožef|Vojkova ulica 9a|regional|4.8/9|sel
+idrija|r|Gostilna Mlinar|Žirovska cesta 4|rest|4.8/488
+idrija|r|Pri Škafarju|Ulica sv. Barbare 9|rest|4.5/618
+idrija|b|Slaščičarna Emilija|Lapajnetova ulica 3|cake|4.6/145
+idrija|c|Kavarna Vega|Mestni trg 1|coffee|4.7/119
+nova-gorica|r|Dam|Ulica Vinka Vodopivca 24|modern|4.8/267|star1
+nova-gorica|r|Calypso|Kidričeva ulica 7|rest|4.5/20|sel
+nova-gorica|r|Restavracija Miki|Kidričeva ulica 13|rest|4.9/111
+nova-gorica|r|Gostilna pri Hrastu|Kromberška cesta 2|rest|4.5/2107
+nova-gorica|r|Le Cité|Bevkov trg|pizza|4.7/532
+nova-gorica|r|Fabrika|Bevkov trg 1|rest|4.4/3138
+nova-gorica|b|Kukaj|Ulica Gradnikove brigade 11|bakery|4.3/109
+nova-gorica|b|Bakery Goriška|Delpinova ulica 8|bakery|4.3/139
+nova-gorica|b|Sladoledarna Pinjola|Bevkov trg 6|icecream|4.5/184
+nova-gorica|c|Dnevna|Ulica Gradnikove brigade 7|coffee|4.8/353
+nova-gorica|c|Maks – knjigarna in kavarna|Delpinova ulica 10|bookcafe|4.7/112
+nova-gorica|c|Caffè Dolce Vita|Kidričeva ulica 7|cafe|4.6/751
+vipava|r|Gostilna pri Lojzetu|Dvorec Zemono|modern|4.8/883|star1
+vipava|r|Gustl – Vipavski posebnež|Ulica Ivana Ščeka 6|fine|4.8/130
+vipava|r|Gostilna Podfarovž|Glavni trg 1|rest|4.7/806
+vipava|r|Krhne|Glavni trg 5|rest|4.7/393
+vipava|r|Jolly Vipava Bar & Grill|Glavni trg 12|grill|4.7/374
+vipava|r|Nora Nona Picerija|Glavni trg 5|pizza|4.7/132

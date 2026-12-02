@@ -7423,3 +7423,74 @@ highlights/golubac-6.jpg | https://commons.wikimedia.org/wiki/File:Manastir_Tuma
 highlights/topola-1.jpg | https://commons.wikimedia.org/wiki/File:Church_of_St._George_in_Topola_(by_Pudelek)_1.JPG | CC BY-SA 3.0 | Pudelek
 highlights/valjevo-2.jpg | https://commons.wikimedia.org/wiki/File:Muselimov_konak.jpg | CC BY-SA 4.0 | Nter25
 highlights/vrnjacka-banja-2.jpg | https://commons.wikimedia.org/wiki/File:Most_Ljubavi_overview.jpg | CC BY-SA 3.0 | Aca Srbin
+highlights/ljubljana-13.jpg | https://www.flickr.com/photos/7831824@N04/48701453817 | CC BY 2.0 | Bex.Walton
+highlights/bled-7.jpg | https://commons.wikimedia.org/wiki/File:%C5%BDupnijska_cerkev_sv._Martina_-_panoramio_(1).jpg | CC BY 3.0 | Mister No
+highlights/maribor-9.jpg | https://www.flickr.com/photos/39097287@N04/4001124435 | CC BY-SA 2.0 | Unsworn
+cities/kamnik.jpg | https://commons.wikimedia.org/wiki/File:Sutna_in_Kamnik_(4).jpg | CC BY-SA 4.0 | Krzysztof Golik
+highlights/kamnik-1.jpg | https://commons.wikimedia.org/wiki/File:Mali_grad_full_from_southeast.JPG | CC BY-SA 3.0 | U5K0
+highlights/kamnik-2.jpg | https://commons.wikimedia.org/wiki/File:Postcard_of_Zaprice_Castle_2.jpg | Public domain | Atelje Aparnik
+highlights/kamnik-3.jpg | https://commons.wikimedia.org/wiki/File:Kamniska_Bistrica_River_at_Dol_pri_Ljubljani,_near_it%27s_confluence_with_the_Sava_River.jpg | CC BY 4.0 | Bob Ramsak
+highlights/kamnik-4.jpg | https://commons.wikimedia.org/wiki/File:Arboretum_Vol%C4%8Dji_Potok,_labirint_(Slovenija).jpg | CC BY-SA 4.0 | Petar Milošević
+cities/kranj.jpg | https://commons.wikimedia.org/wiki/File:Kranj_-_2019-04-21_01.jpg | CC BY-SA 4.0 | TadejM
+highlights/kranj-1.jpg | https://commons.wikimedia.org/wiki/File:Pre%C5%A1ernova_Hi%C5%A1a_Pre%C5%A1eren_House.jpg | CC0 | Muzealka1973
+highlights/kranj-2.jpg | https://commons.wikimedia.org/wiki/File:Cerkev_sv.Kancijana.jpg | CC BY-SA 4.0 | Živa Rant
+highlights/kranj-3.jpg | https://commons.wikimedia.org/wiki/File:Obrambni_stolp_grad_Khislstein_Kranj.jpg | CC BY-SA 3.0 | Mravlja Matjaz at Slovenian Wikipedia
+highlights/kranj-4.jpg | https://commons.wikimedia.org/wiki/File:Kranj._Reka_Kokra._Kanjon_reke_Kokre._Town_Kranj._River_Kokra_Januar_2016.jpg | CC BY-SA 3.0 | Mravlja Matjaz at Slovenian Wikipedia
+cities/kranjska-gora.jpg | https://commons.wikimedia.org/wiki/File:Kranjska_Gora-2736048.jpg | CC0 | benj500
+highlights/kranjska-gora-1.jpg | https://commons.wikimedia.org/wiki/File:View_of_LAke_Jasna,_November_2022_-_04.jpg | CC BY-SA 4.0 | Ajznponar
+highlights/kranjska-gora-2.jpg | https://commons.wikimedia.org/wiki/File:Zelenci-2165609.jpg | CC0 | CosmoShiva
+highlights/kranjska-gora-3.jpg | https://commons.wikimedia.org/wiki/File:Ruska_Cesta_-_Ruska_Kapelica_-_Ruska_Kapela_(41627950121).jpg | CC BY 2.0 | Dage - Looking For Europe
+highlights/kranjska-gora-4.jpg | https://commons.wikimedia.org/wiki/File:Planica_(38964538311).jpg | CC BY 2.0 | Miran Hojnik
+cities/radovljica.jpg | https://commons.wikimedia.org/wiki/File:Beehive_panel_at_the_Museum_of_Apiculture,_Radovljica_(alt).jpg | Public domain | Unknown authorUnknown author
+highlights/radovljica-1.jpg | https://commons.wikimedia.org/wiki/File:Beehive_panel_at_the_Museum_of_Apiculture,_Radovljica_(alt).jpg | Public domain | Unknown authorUnknown author
+highlights/radovljica-3.jpg | https://commons.wikimedia.org/wiki/File:Radovljica_Linhartov_trg_22_%C5%A0ivec-Haus_Galerie_10042017_7442.jpg | CC BY-SA 4.0 | Johann Jaritz
+highlights/radovljica-4.jpg | https://commons.wikimedia.org/wiki/File:Kropa_subsidiary_church_of_the_Moter_of_God_26102009_91.jpg | CC BY-SA 3.0 | Johann Jaritz
+cities/idrija.jpg | https://commons.wikimedia.org/wiki/File:Idrija-view-2025-Luka-Peternel.jpg | CC BY-SA 4.0 | Luka Peternel
+highlights/idrija-1.jpg | https://commons.wikimedia.org/wiki/File:Antonijev_rov.jpg | CC BY 4.0 | Jani Peternelj
+highlights/idrija-3.jpg | https://commons.wikimedia.org/wiki/File:Kam%C5%A1t_Building_Idrija,_Slovenia_(6918860617).jpg | CC BY 2.0 | Stephen Colebourne from London, UK
+highlights/nova-gorica-1.jpg | https://commons.wikimedia.org/wiki/File:Kostanjevica_Monastery.JPG | CC BY-SA 3.0 | Viator slovenicus
+highlights/nova-gorica-2.jpg | https://commons.wikimedia.org/wiki/File:Nova_Gorica_-_%C5%BDelezni%C5%A1ka_postaja.jpg | CC BY-SA 4.0 | Terragio67
+highlights/nova-gorica-4.jpg | https://commons.wikimedia.org/wiki/File:Sveta_Gora_-_Nova_Gorica.jpg | CC BY-SA 3.0 | T137
+cities/tolmin.jpg | https://commons.wikimedia.org/wiki/File:Tolmin_Castle_(3).jpg | CC BY-SA 4.0 | Krzysztof Golik
+highlights/tolmin-1.jpg | https://commons.wikimedia.org/wiki/File:Tolmin-Gorges-2-2021-Luka-Peternel.jpg | CC BY-SA 4.0 | Luka Peternel
+highlights/tolmin-4.jpg | https://commons.wikimedia.org/wiki/File:Ruins_of_Tolmin_Castle_06.jpg | CC BY-SA 4.0 | Ajznponar
+cities/vipava.jpg | https://commons.wikimedia.org/wiki/File:Vipava_Slovenia.jpg | CC BY-SA 4.0 | Doremo
+highlights/vipava-2.jpg | https://commons.wikimedia.org/wiki/File:Vipava,_Lanthieri_Manor_01.jpg | CC0 | Ajznponar
+highlights/vipava-3.jpg | https://commons.wikimedia.org/wiki/File:Vipava_Zemono_Jagdschloss_15092007_91.jpg | CC BY-SA 3.0 | Johann Jaritz
+highlights/vipava-4.jpg | https://commons.wikimedia.org/wiki/File:Vipavski_Kri%C5%BE_z_jugozahoda.jpg | CC BY-SA 4.0 | Lan G.
+highlights/piran-8.jpg | https://commons.wikimedia.org/wiki/File:Franciscan_monastery%27s_atrium_(Piran)_2.JPG | CC BY-SA 3.0 | DancingPhilosopher
+highlights/idrija-4.jpg | https://commons.wikimedia.org/wiki/File:DivjeJezero1.JPG | Public domain | No machine-readable author provided. Žiga assumed (based on 
+highlights/nova-gorica-3.jpg | https://commons.wikimedia.org/wiki/File:Solkanski_most_%C4%8Dez_So%C4%8Do.jpg | CC BY-SA 2.5 si | Miran Hladnik
+highlights/tolmin-2.jpg | https://commons.wikimedia.org/wiki/File:Cerkev_sv._Duha_Javorca_2.jpg | CC BY-SA 4.0 | Bojan Marušič
+highlights/vipava-1.jpg | https://commons.wikimedia.org/wiki/File:Vipava_sources.jpg | CC BY-SA 4.0 | Vid Pogacnik
+cities/cerknica.jpg | https://commons.wikimedia.org/wiki/File:Dolenje_Jezero_(Cerknica).jpg | CC BY-SA 4.0 | Petar Milošević
+highlights/cerknica-1.jpg | https://www.flickr.com/photos/44124332252@N01/4241608744 | CC BY 2.0 | markos
+highlights/cerknica-2.jpg | https://commons.wikimedia.org/wiki/File:Rakov_Skocjan_01.jpg | CC BY 4.0 | Ajznponar
+highlights/cerknica-3.jpg | https://commons.wikimedia.org/wiki/File:Kri%C5%BEna_jama_cave_-_Kalvarija_1973.jpg | CC BY-SA 4.0 | Tomaž Planina
+highlights/cerknica-4.jpg | https://commons.wikimedia.org/wiki/File:Sne%C5%BEnik_castle_-_januar_2016.jpg | CC BY-SA 4.0 | Mihael Grmek
+cities/celje.jpg | https://commons.wikimedia.org/wiki/File:View_of_Celje_(28189851435).jpg | CC BY 2.0 | Bernd Thaller from Graz, Austria
+highlights/celje-1.jpg | https://commons.wikimedia.org/wiki/File:Old_castle_of_Celje.jpg | CC BY-SA 4.0 | Klemen1972
+highlights/celje-3.jpg | https://commons.wikimedia.org/wiki/File:Celje_Cathedral_13.jpg | CC0 | Janezdrilc
+cities/velenje.jpg | https://commons.wikimedia.org/wiki/File:The_pier_at_Velenje_Lake_(Velenje,_Slovenia,_2026).jpg | CC BY-SA 4.0 | Petar Milošević
+highlights/velenje-1.jpg | https://commons.wikimedia.org/wiki/File:Grad_Velenje,_Slovenija_(Velenje_Castle).jpg | CC BY-SA 4.0 | Petar Milošević
+highlights/velenje-3.jpg | https://commons.wikimedia.org/wiki/File:Velenjsko_jezero_-_panoramio.jpg | CC BY-SA 3.0 | Miha Kukovec
+highlights/velenje-4.jpg | https://commons.wikimedia.org/wiki/File:Velenje,_ruins_of_castle_Salek_01.jpg | CC BY-SA 4.0 | Ajznponar
+cities/logarska-dolina.jpg | https://commons.wikimedia.org/wiki/File:Logarska_dolina,_Slovenia_(Unsplash).jpg | CC0 | Jonatan Pie r3dmax
+highlights/logarska-dolina-1.jpg | https://commons.wikimedia.org/wiki/File:Logar_Valley_(42135156630).jpg | CC BY 2.0 | Jernej Furman from Maribor, Slovenia
+highlights/logarska-dolina-2.jpg | https://commons.wikimedia.org/wiki/File:Rinka_falls.jpg | CC BY-SA 3.0 | MPhernambucq
+highlights/logarska-dolina-3.jpg | https://www.flickr.com/photos/35044553@N02/25314177117 | CC BY 2.0 | ad551
+highlights/logarska-dolina-4.jpg | https://commons.wikimedia.org/wiki/File:RobanovKot.jpg | CC BY-SA 3.0 | Alenka Veber
+cities/murska-sobota.jpg | https://www.flickr.com/photos/13035092@N00/5906282857 | CC BY-SA 2.0 | philstephenrichards
+highlights/murska-sobota-3.jpg | https://commons.wikimedia.org/wiki/File:Izakovci,_floating_watermill_01.jpg | CC BY-SA 4.0 | Ajznponar
+highlights/slovenj-gradec-1.jpg | https://commons.wikimedia.org/wiki/File:659,_Cerkev_sv._Elizabete,_Slovenj_Gradec12.jpg | CC BY-SA 4.0 | Neža Ferk
+highlights/slovenj-gradec-3.jpg | https://commons.wikimedia.org/wiki/File:Slovenj_Gradec-Hugo_wolf_birth_house.jpg | CC BY-SA 3.0 | Ajznponar
+highlights/slovenj-gradec-4.jpg | https://commons.wikimedia.org/wiki/File:Dvorec_Rotenturn,_Slovenj_Gradec.jpg | CC BY-SA 4.0 | VKaja
+cities/brezice.jpg | https://commons.wikimedia.org/wiki/File:Brezice,_view_of_Cesta_prvih_borcev_02.jpg | CC BY-SA 4.0 | Ajznponar
+highlights/brezice-2.jpg | https://commons.wikimedia.org/wiki/File:Vodovodni_stolp_v_Bre%C5%BEicah_1.jpg | CC BY-SA 4.0 | Darkoj82
+highlights/brezice-3.jpg | https://commons.wikimedia.org/wiki/File:Terme_Catez_indianendorp_-_panoramio.jpg | CC BY 3.0 | Sietze Kraak
+highlights/brezice-4.jpg | https://commons.wikimedia.org/wiki/File:Pleterje_(11)_(3981017305).jpg | CC BY-SA 2.0 | János Korom Dr. from Wien, Austria
+cities/novo-mesto.jpg | https://commons.wikimedia.org/wiki/File:Novo_mesto_Breg_2.JPG | CC BY-SA 3.0 | Andrej Jakobčič
+highlights/novo-mesto-1.jpg | https://commons.wikimedia.org/wiki/File:Novo_mesto,_cathedral_of_St._Nicholas_01.jpg | CC BY-SA 4.0 | Ajznponar
+highlights/novo-mesto-2.jpg | https://commons.wikimedia.org/wiki/File:Dolenjski_muzej_2.jpg | CC BY-SA 4.0 | Andrejj
+highlights/novo-mesto-3.jpg | https://commons.wikimedia.org/wiki/File:Grad_Oto%C4%8Dec_z_juga.jpg | CC BY-SA 4.0 | Vid Pogacnik
+highlights/novo-mesto-4.jpg | https://commons.wikimedia.org/wiki/File:Rotov%C5%BE_Novo_mesto,_27._10._2025.jpg | CC BY-SA 4.0 | Andrejj

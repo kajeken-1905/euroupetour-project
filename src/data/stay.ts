@@ -3541,6 +3541,70 @@ export const STAY: Record<string, StayArea[]> = {
   postojna: [
     a('류블랴나에서 다녀오기', 'Base in Ljubljana', 'Ljubljana city centre', '당일치기|Day trip', '차나 기차로 45분쯤이고 프레드야마성과 묶은 당일 투어가 많습니다.|About 45 minutes by car or train, with many day tours that add Predjama Castle.'),
   ],
+  kamnik: [
+    a('구시가', 'Old town', 'Kamnik old town', '처음 가는 여행에 추천|Best for a first visit', '성 언덕과 역이 걸어서 닿습니다.|The castle hill and station are on foot.'),
+    a('류블랴나에서 다녀오기', 'Base in Ljubljana', 'Ljubljana', '거점에서 다녀오기|Day trip from a base', '기차로 약 40분입니다.|About 40 min by train.'),
+  ],
+  kranj: [
+    a('구시가', 'Old town', 'Kranj old town', '처음 가는 여행에 추천|Best for a first visit', '박물관과 성당, 협곡이 걸어서 닿습니다.|The museums, church and canyon are on foot.'),
+    a('류블랴나에서 다녀오기', 'Base in Ljubljana', 'Ljubljana', '거점에서 다녀오기|Day trip from a base', '버스로 약 30분입니다.|About 30 min by bus.'),
+  ],
+  'kranjska-gora': [
+    a('마을 중심', 'Village centre', 'Kranjska Gora', '마을에서 묵기|Stay in the village', '버스 정류장과 리프트, 식당이 가깝습니다.|Close to the bus stop, lifts and restaurants.'),
+    a('블레드에서 다녀오기', 'Base in Bled', 'Bled', '거점에서 다녀오기|Day trip from a base', '차로 약 40분입니다.|About 40 min by car.'),
+  ],
+  radovljica: [
+    a('구시가', 'Old town', 'Linhartov trg Radovljica', '처음 가는 여행에 추천|Best for a first visit', '박물관과 성당이 모두 걸어서 닿습니다.|The museum and church are on foot.'),
+    a('블레드에서 다녀오기', 'Base in Bled', 'Bled', '거점에서 다녀오기|Day trip from a base', '버스로 약 15분입니다.|About 15 min by bus.'),
+  ],
+  idrija: [
+    a('시내', 'Centre', 'Idrija centre', '처음 가는 여행에 추천|Best for a first visit', '광산 갱도와 성이 걸어서 닿습니다.|The mine and castle are on foot.'),
+    a('류블랴나에서 다녀오기', 'Base in Ljubljana', 'Ljubljana', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간입니다.|About 1 hr by bus.'),
+  ],
+  'nova-gorica': [
+    a('시내', 'Centre', 'Nova Gorica centre', '처음 가는 여행에 추천|Best for a first visit', '역과 국경 광장이 걸어서 닿습니다.|The station and border square are on foot.'),
+    a('류블랴나에서 다녀오기', 'Base in Ljubljana', 'Ljubljana', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간 40분입니다.|About 1 hr 40 by bus.'),
+  ],
+  tolmin: [
+    a('시내', 'Centre', 'Tolmin centre', '처음 가는 여행에 추천|Best for a first visit', '버스터미널과 박물관이 가깝습니다.|Close to the bus station and museum.'),
+    a('보베츠에서 다녀오기', 'Base in Bovec', 'Bovec', '거점에서 다녀오기|Day trip from a base', '차로 약 40분입니다.|About 40 min by car.'),
+  ],
+  vipava: [
+    a('시내', 'Centre', 'Vipava centre', '처음 가는 여행에 추천|Best for a first visit', '샘과 저택이 걸어서 닿습니다.|The springs and mansion are on foot.'),
+    a('류블랴나에서 다녀오기', 'Base in Ljubljana', 'Ljubljana', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간입니다.|About 1 hr by bus.'),
+  ],
+  cerknica: [
+    a('시내', 'Centre', 'Cerknica centre', '처음 가는 여행에 추천|Best for a first visit', '호숫가 산책로가 가깝습니다.|Close to the lakeside paths.'),
+    a('포스토이나에서 다녀오기', 'Base in Postojna', 'Postojna', '거점에서 다녀오기|Day trip from a base', '차로 약 20분입니다.|About 20 min by car.'),
+  ],
+  celje: [
+    a('구시가', 'Old town', 'Celje old town', '처음 가는 여행에 추천|Best for a first visit', '역과 궁, 대성당이 걸어서 닿습니다.|The station, palace and cathedral are on foot.'),
+    a('류블랴나에서 다녀오기', 'Base in Ljubljana', 'Ljubljana', '거점에서 다녀오기|Day trip from a base', '기차로 약 1시간 15분입니다.|About 1 hr 15 by train.'),
+  ],
+  velenje: [
+    a('시내', 'Centre', 'Velenje centre', '처음 가는 여행에 추천|Best for a first visit', '버스터미널과 성이 가깝습니다.|Close to the bus station and castle.'),
+    a('첼레에서 다녀오기', 'Base in Celje', 'Celje', '거점에서 다녀오기|Day trip from a base', '버스로 약 45분입니다.|About 45 min by bus.'),
+  ],
+  'logarska-dolina': [
+    a('계곡 안 농가 민박', 'Farm stays in the valley', 'Logarska dolina', '계곡에서 묵기|Stay in the valley', '저녁과 이른 아침에 조용한 계곡을 걸을 수 있습니다.|Walk the valley at its quietest in the evening and early morning.'),
+    a('첼레에서 다녀오기', 'Base in Celje', 'Celje', '거점에서 다녀오기|Day trip from a base', '차로 약 1시간 15분입니다.|About 1 hr 15 by car.'),
+  ],
+  'murska-sobota': [
+    a('시내', 'Centre', 'Murska Sobota centre', '처음 가는 여행에 추천|Best for a first visit', '성과 역이 걸어서 닿습니다.|The castle and station are on foot.'),
+    a('모라우스케 토플리체', 'Moravske Toplice', 'Moravske Toplice', '온천에서 묵기|Stay at a spa', '시내에서 차로 약 10분입니다.|About 10 min by car from town.'),
+  ],
+  'slovenj-gradec': [
+    a('구시가', 'Old town', 'Slovenj Gradec old town', '처음 가는 여행에 추천|Best for a first visit', '성당과 미술관이 걸어서 닿습니다.|The church and gallery are on foot.'),
+    a('마리보르에서 다녀오기', 'Base in Maribor', 'Maribor', '거점에서 다녀오기|Day trip from a base', '버스로 약 2시간이고 한 번 갈아탑니다.|About 2 hrs by bus with one change.'),
+  ],
+  brezice: [
+    a('시내', 'Centre', 'Brežice centre', '처음 가는 여행에 추천|Best for a first visit', '성과 급수탑이 걸어서 닿습니다.|The castle and tower are on foot.'),
+    a('차테시 온천', 'Čatež spa', 'Terme Čatež', '온천에서 묵기|Stay at a spa', '시내에서 차로 약 5분입니다.|About 5 min by car from town.'),
+  ],
+  'novo-mesto': [
+    a('구시가', 'Old town', 'Novo mesto old town', '처음 가는 여행에 추천|Best for a first visit', '대성당과 박물관이 걸어서 닿습니다.|The cathedral and museum are on foot.'),
+    a('류블랴나에서 다녀오기', 'Base in Ljubljana', 'Ljubljana', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간입니다.|About 1 hr by bus.'),
+  ],
   levoca: [
     a('마을에서 묵기', 'In the town', 'Levoča', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
     a('포프라트에서 다녀오기', 'Base in Poprad', 'Poprad', '거점에서 다녀오기|Day trip from a base', '기차와 버스로 약 50분입니다.|About 50 min by train and bus.'),

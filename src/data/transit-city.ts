@@ -10575,6 +10575,150 @@ export const cityTransitById: Record<string, CityTransit> = {
     ],
   },
   // —— ba ——
+  kamnik: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  kranj: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  'kranjska-gora': {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서, 고개와 플라니차는 차로 다닙니다.',
+      en: 'Walk the village; a car for the pass and Planica.',
+    },
+    apps: [
+    ],
+  },
+  radovljica: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  idrija: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  'nova-gorica': {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  tolmin: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서, 협곡과 교회는 차로 다닙니다.',
+      en: 'Walk the town; a car for the gorges and church.',
+    },
+    apps: [
+    ],
+  },
+  vipava: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 와인 마을은 차로 다닙니다.',
+      en: 'Walk the town; a car for the wine villages.',
+    },
+    apps: [
+    ],
+  },
+  cerknica: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 호수와 동굴은 차로 다닙니다.',
+      en: 'Walk the town; a car for the lake and caves.',
+    },
+    apps: [
+    ],
+  },
+  celje: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  velenje: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  'logarska-dolina': {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '계곡 안은 걸어서, 오가는 길은 차가 편합니다.',
+      en: 'Walk within the valley; a car is easiest to get there.',
+    },
+    apps: [
+    ],
+  },
+  'murska-sobota': {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차로 다닙니다.',
+      en: 'Walk the town; a car for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  'slovenj-gradec': {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다.',
+      en: 'Walk the centre.',
+    },
+    apps: [
+    ],
+  },
+  brezice: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  'novo-mesto': {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
   sarajevo: {
     modes: ['tram', 'bus', 'train', 'rideshare', 'taxi', 'walk'],
     howTo: {

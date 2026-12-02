@@ -20935,5 +20935,190 @@
     45.33111,
     14.45718,
     "OSM Nominatim: Crkva Gospe Trsatske, Frankopanski trg, Mjesni odbor Grad Tr (Wikipedia 24m)"
+  ],
+  "ljubljana-h13": [
+    46.04753,
+    14.50372,
+    "OSM Nominatim: Narodna in univerzitetna knjižnica, 1, Turjaška ulica, Žabja (Wikipedia 22m)"
+  ],
+  "bled-h7": [
+    46.37048,
+    14.1044,
+    "OSM Nominatim: Župnijska cerkev sv. Martina, Riklijeva cesta, Bled, 4260, S (Wikipedia 5m)"
+  ],
+  "maribor-h9": [
+    46.55641,
+    15.64842,
+    "OSM Nominatim: Vodni stolp, 10, Usnjarska ulica, Lent, Center, Maribor, 200 (Wikipedia 44m)"
+  ],
+  "kamnik-h1": [
+    46.22463,
+    14.61167,
+    "OSM Nominatim: Mali grad, Parmova ulica, Šutna, Spodnje Perovo, Kamnik, Upr (Wikipedia 46m)"
+  ],
+  "kamnik-h2": [
+    46.22311,
+    14.60566,
+    "OSM Nominatim: Grad Zaprice, Muzejska pot, Šutna, Žale, Kamnik, Upravna Eno (Wikipedia 35m)"
+  ],
+  "kranj-h1": [
+    46.24024,
+    14.35618,
+    "OSM Nominatim: Prešernova hiša, 7, Prešernova ulica, Huje, Kranj, 4000, Slo (Wikipedia 27m)"
+  ],
+  "kranj-h3": [
+    46.2384,
+    14.35429,
+    "OSM Nominatim: Grad Khislstein, 44, Tomšičeva ulica, Huje, Kranj, 4000, Slo (Wikipedia 5m)"
+  ],
+  "kranjska-gora-h1": [
+    46.47473,
+    13.78268,
+    "OSM Nominatim: 5 - Trim steza Drčev rut: Jezero Jasna, Vršiška cesta, Jasna (Wikipedia 105m)"
+  ],
+  "kranjska-gora-h3": [
+    46.44256,
+    13.76768,
+    "OSM Nominatim: Ruska kapelica, Vršiška cesta, Kranjska Gora, 4280, Slovenij (Wikipedia 4m)"
+  ],
+  "radovljica-h2": [
+    46.34057,
+    14.17671,
+    "OSM Nominatim: Župnijska cerkev svetega Petra, Linhartov trg, Radovljica, 4 (Wikipedia 63m)"
+  ],
+  "radovljica-h3": [
+    46.34061,
+    14.17534,
+    "OSM Nominatim: Šivčeva hiša (Gallery), 22, Linhartov trg, Radovljica, 4240, (Wikipedia 61m)"
+  ],
+  "idrija-h2": [
+    46.00069,
+    14.01892,
+    "OSM Nominatim: Grad Gewerkenegg, 9, Prelovčeva ulica, Riže, Bašerija, Idrij (Wikipedia 47m)"
+  ],
+  "idrija-h4": [
+    45.98207,
+    14.028,
+    "OSM Nominatim: Divje Jezero, Podroteja, Idrija, Slovenija (Wikipedia 25m)"
+  ],
+  "nova-gorica-h2": [
+    45.95519,
+    13.63524,
+    "OSM Nominatim: Železniška postaja Nova Gorica, 8, Kolodvorska pot, Majske p (Wikipedia 21m)"
+  ],
+  "nova-gorica-h3": [
+    45.97858,
+    13.65178,
+    "OSM Nominatim: Solkanski most, Soška cesta, Solkan, Nova Gorica, 5250, Slov (Wikipedia 45m)"
+  ],
+  "tolmin-h2": [
+    46.23484,
+    13.71976,
+    "OSM Nominatim: Sv. Duh, Stara mulatjera, Javorca, Čadrg, Tolmin, Slovenija (Wikipedia 26m)"
+  ],
+  "vipava-h2": [
+    45.84542,
+    13.96284,
+    "OSM Nominatim: Dvorec Lanthieri, 8, Glavni trg, Vipava, 5271, Slovenija (Wikipedia 50m)"
+  ],
+  "vipava-h3": [
+    45.85554,
+    13.94917,
+    "OSM Nominatim: Dvorec Zemono, Zemono, Duplje, Vipava, 5271, Slovenija (Wikipedia 67m)"
+  ],
+  "vipava-h4": [
+    45.88081,
+    13.86128,
+    "OSM Nominatim: Vipavski Križ, Ajdovščina, 5263, Slovenija (Wikipedia 39m)"
+  ],
+  "cerknica-h4": [
+    45.68269,
+    14.46909,
+    "OSM Nominatim: Grad Snežnik, 67, 915, Stari trg pri Ložu, Loška Dolina, 138 (Wikipedia 43m)"
+  ],
+  "celje-h1": [
+    46.21904,
+    15.27321,
+    "OSM Nominatim: Stari grad, Cesta na grad, Zagrad, Celje, 3000, Slovenija (Wikipedia 141m)"
+  ],
+  "celje-h2": [
+    46.22888,
+    15.26055,
+    "OSM Nominatim: Knežji dvorec, Celje, 8, Trg celjskih knezov, Center, Celje, (Wikipedia 43m)"
+  ],
+  "celje-h3": [
+    46.22711,
+    15.26479,
+    "OSM Nominatim: stolnica svetega Danijela, Slomškov trg, Center, Celje, 3000 (Wikipedia 10m)"
+  ],
+  "velenje-h1": [
+    46.35679,
+    15.1099,
+    "OSM Nominatim: Velenjski grad, Pot na grad, Staro Velenje, Velenje, 3320, S (Wikipedia 19m)"
+  ],
+  "velenje-h2": [
+    46.37246,
+    15.09844,
+    "OSM Nominatim: Muzej premogovništva Slovenije, Koroška cesta, Stara vas, Ve (Wikipedia 67m)"
+  ],
+  "velenje-h3": [
+    46.3762,
+    15.08812,
+    "OSM Nominatim: Velenjsko jezero, Podgorje, Šoštanj, Velenje, Slovenija (Wikipedia 11m)"
+  ],
+  "velenje-h4": [
+    46.36163,
+    15.12725,
+    "OSM Nominatim: Šaleški grad, 4, Šalek, Velenje, 3320, Slovenija (Wikipedia 41m)"
+  ],
+  "murska-sobota-h2": [
+    46.67893,
+    16.27772,
+    "OSM Nominatim: Župnijska cerkev Gospodovega vnebohoda, 147a, Bogojina, Mora (Wikipedia 26m)"
+  ],
+  "slovenj-gradec-h1": [
+    46.50858,
+    15.07992,
+    "OSM Nominatim: Župnijska cerkev svete Elizabete, Gosposvetska cesta, Sloven (Wikipedia 58m)"
+  ],
+  "brezice-h1": [
+    45.9016,
+    15.59229,
+    "OSM Nominatim: Grad Brežice, 1, Cesta prvih borcev, Zakot, Brežice, 8250, S (Wikipedia 47m)"
+  ],
+  "brezice-h2": [
+    45.90389,
+    15.59366,
+    "OSM Nominatim: Vodovodni stolp Brežice, Bizeljska cesta, Zakot, Brežice, 82 (Wikipedia 17m)"
+  ],
+  "brezice-h4": [
+    45.8178,
+    15.35507,
+    "OSM Nominatim: Kartuzija Pleterje, 1, Drča, Apnenik, Šentjernej, 8310, Slov (Wikipedia 95m)"
+  ],
+  "novo-mesto-h1": [
+    45.80338,
+    15.16687,
+    "OSM Nominatim: Stolnica sv. Nikolaja, 20, Kapiteljska ulica, Drska, Kandija (Wikipedia 36m)"
+  ],
+  "novo-mesto-h3": [
+    45.83814,
+    15.23469,
+    "OSM Nominatim: Grad Otočec, 448, Lutrško selo, Novo mesto, 8222, Slovenija (Wikipedia 26m)"
+  ],
+  "kranjska-gora-h2": [
+    46.49243,
+    13.73779,
+    "OSM Nominatim: Zelenci (Izvir Save Dolinke), 202, Podkoren, Kranjska Gora,  (Wikipedia 48m)"
+  ],
+  "nova-gorica-h4": [
+    45.99927,
+    13.65528,
+    "OSM Nominatim: Bazilika Marijinega vnebovzetja, Sveta Gora, Grgar, Nova Gor (Wikipedia 47m)"
+  ],
+  "murska-sobota-h1": [
+    46.66233,
+    16.16044,
+    "OSM Nominatim: Pomurski muzej, 4, Trubarjev drevored, Murska Sobota, 9000,  (Wikipedia 54m)"
   ]
 }

@@ -592,6 +592,81 @@ export const hubsEast: Record<string, RawCityHubs> = {
     bus: [['Avtobusna postaja Postojna', '포스토이나 버스터미널']],
   },
 
+  kamnik: {
+    air: [LJU()],
+    rail: [['Kamnik Graben', '캄니크 그라벤역']],
+    bus: [['Avtobusna postaja Kamnik', '캄니크 버스터미널']],
+  },
+  kranj: {
+    air: [LJU('크란에서 가까움|close to Kranj')],
+    rail: [['Kranj', '크란역']],
+    bus: [['Avtobusna postaja Kranj', '크란 버스터미널']],
+  },
+  'kranjska-gora': {
+    air: [LJU()],
+    bus: [['Kranjska Gora', '크란스카고라 버스 정류장']],
+  },
+  radovljica: {
+    air: [LJU()],
+    rail: [['Radovljica', '라도블리차역']],
+    bus: [['Radovljica', '라도블리차 버스 정류장']],
+  },
+  idrija: {
+    air: [LJU()],
+    bus: [['Avtobusna postaja Idrija', '이드리야 버스터미널']],
+  },
+  'nova-gorica': {
+    air: [['Trieste Airport (TRS)', '트리에스테 공항 (TRS)', '이탈리아 트리에스테|Trieste, Italy'], LJU()],
+    rail: [['Nova Gorica', '노바고리차역']],
+    bus: [['Avtobusna postaja Nova Gorica', '노바고리차 버스터미널']],
+  },
+  tolmin: {
+    air: [LJU(), ['Trieste Airport (TRS)', '트리에스테 공항 (TRS)', '이탈리아 트리에스테|Trieste, Italy']],
+    rail: [['Most na Soči', '모스트 나 소치역']],
+    bus: [['Avtobusna postaja Tolmin', '톨민 버스터미널']],
+  },
+  vipava: {
+    air: [LJU(), ['Trieste Airport (TRS)', '트리에스테 공항 (TRS)', '이탈리아 트리에스테|Trieste, Italy']],
+    bus: [['Vipava', '비파바 버스 정류장']],
+  },
+  cerknica: {
+    air: [LJU()],
+    rail: [['Rakek', '라케크역']],
+    bus: [['Cerknica', '체르크니차 버스 정류장']],
+  },
+  celje: {
+    air: [LJU()],
+    rail: [['Celje', '첼레역']],
+    bus: [['Avtobusna postaja Celje', '첼레 버스터미널']],
+  },
+  velenje: {
+    air: [LJU()],
+    rail: [['Velenje', '벨레녜역']],
+    bus: [['Avtobusna postaja Velenje', '벨레녜 버스터미널']],
+  },
+  'logarska-dolina': {
+    air: [LJU()],
+    bus: [['Logarska dolina', '로가르스카 돌리나 버스 정류장']],
+  },
+  'murska-sobota': {
+    air: [['Graz (GRZ)', '그라츠 공항 (GRZ)', '오스트리아 그라츠|Graz, Austria'], LJU()],
+    rail: [['Murska Sobota', '무르스카소보타역']],
+    bus: [['Avtobusna postaja Murska Sobota', '무르스카소보타 버스터미널']],
+  },
+  'slovenj-gradec': {
+    air: [LJU(), ['Graz (GRZ)', '그라츠 공항 (GRZ)', '오스트리아 그라츠|Graz, Austria']],
+    bus: [['Avtobusna postaja Slovenj Gradec', '슬로베니그라데츠 버스터미널']],
+  },
+  brezice: {
+    air: [ZAG('브레지체에서 가까움|close to Brežice'), LJU()],
+    rail: [['Brežice', '브레지체역']],
+    bus: [['Avtobusna postaja Brežice', '브레지체 버스터미널']],
+  },
+  'novo-mesto': {
+    air: [LJU(), ZAG()],
+    rail: [['Novo mesto', '노보메스토역']],
+    bus: [['Avtobusna postaja Novo mesto', '노보메스토 버스터미널']],
+  },
   // —— ba ——
   sarajevo: {
     air: [['Sarajevo (SJJ)', '사라예보 공항 (SJJ)']],
