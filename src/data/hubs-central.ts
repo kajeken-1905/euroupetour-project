@@ -787,6 +787,40 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     air: [['Hurghada International (HRG)', '후르가다 공항 (HRG)']],
     bus: [['Go Bus Hurghada', '고버스 터미널', '룩소르·카이로행|to Luxor and Cairo']],
   },
+  rashid: {
+    air: [['Borg El Arab (HBE)', '보르그 엘 아랍 공항 (HBE)', '알렉산드리아|Alexandria']],
+  },
+  faiyum: {
+    air: [['Cairo International (CAI)', '카이로 국제공항 (CAI)', '카이로|Cairo']],
+  },
+  bahariya: {
+    air: [['Cairo International (CAI)', '카이로 국제공항 (CAI)', '카이로, 차로 약 4시간 30분|Cairo, about 4 hr 30 by car']],
+  },
+  'el-quseir': {
+    air: [['Marsa Alam International (RMF)', '마르사알람 국제공항 (RMF)', '차로 약 1시간|about 1 hr by car'], ['Hurghada International (HRG)', '후르가다 공항 (HRG)', '차로 약 1시간 45분|about 1 hr 45 by car']],
+    bus: [['Go Bus El Quseir', '고버스 정류장', '카이로행|to Cairo']],
+  },
+  'marsa-alam': {
+    air: [['Marsa Alam International (RMF)', '마르사알람 국제공항 (RMF)', '차로 약 55분|about 55 min by car']],
+    bus: [['Go Bus Marsa Alam', '고버스 정류장', '카이로행|to Cairo']],
+  },
+  'el-alamein': {
+    air: [['Borg El Arab (HBE)', '보르그 엘 아랍 공항 (HBE)', '알렉산드리아, 차로 약 1시간 30분|Alexandria, about 1 hr 30 by car']],
+  },
+  siwa: {
+    air: [['Marsa Matruh (MUH)', '마르사마트루흐 공항 (MUH)', '차로 약 3시간 45분|about 3 hr 45 by car']],
+  },
+  'sharm-el-sheikh': {
+    air: [['Sharm El Sheikh International (SSH)', '샴엘셰이크 국제공항 (SSH)']],
+    bus: [['Go Bus Sharm El Sheikh', '고버스 정류장', '카이로·다합행|to Cairo and Dahab']],
+  },
+  dahab: {
+    air: [['Sharm El Sheikh International (SSH)', '샴엘셰이크 국제공항 (SSH)', '차로 약 1시간 15분|about 1 hr 15 by car']],
+    bus: [['Go Bus Dahab', '고버스 정류장', '카이로행|to Cairo']],
+  },
+  'saint-catherine': {
+    air: [['Sharm El Sheikh International (SSH)', '샴엘셰이크 국제공항 (SSH)', '차로 약 2시간 35분|about 2 hr 35 by car']],
+  },
   amman: {
     air: [['Queen Alia International (AMM)', '퀸 알리아 국제공항 (AMM)']],
     bus: [['JETT Abdali', 'JETT 압달리 터미널', '페트라·아카바행|to Petra and Aqaba']],

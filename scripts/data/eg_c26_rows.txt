@@ -1,0 +1,95 @@
+cairo|r|Koshary Abou Tarek|16 Maarouf St, Downtown|koshari|4.3/45167
+cairo|r|Fasahet Somaya|59 Al Falaki St, Downtown|egypt|4.5/1210
+cairo|c|Al-Yemeni Cafe|1 Mazloum Basha St, Downtown|coffee|4.5/5759
+cairo|c|Daily Dose Coffee Roasters|20 Adly St, Downtown|roast|4.8/282
+cairo|c|Qahwet Atlas|Mohammed Roushdy St, Downtown|coffee|4.8/173
+cairo|b|Latif Wassily|8 El-Mahdi St, Downtown|bakery|4.5/6695
+cairo|b|Simonds|112 26th of July Corridor, Zamalek|pastry|4.4/2682
+cairo|b|Pain des Rois|13 Brazil St, Zamalek|bakery|4.7/575
+cairo|b|Kalāmantina|2 Taha Hussein St, Zamalek|bakery|4.9/264
+luxor|r|Thebes (Tebaa) Restaurant|West Bank|egypt|4.9/1488
+luxor|r|Snobs Restaurant|Al Rawda Al Sharifa|rest|4.8/1322
+luxor|c|Golden Mug|8 Mohamed Farid St|coffee|4.9/687
+luxor|c|Rmallah Cafe|East Bank|coffee|4.7/358
+luxor|c|Nine One One 911|Khaled Ibn Al Walid St|coffee|4.8/181
+luxor|c|Varanda Cafe|El Manshia St|cafe|4.7/117
+luxor|c|Wannas Art Cafe|Al Jazeera Hotel St, West Bank|cafe|4.9/433
+aswan|r|King Jamaica Restaurant & Café||rest|4.7/1733
+aswan|r|Ismailia Restaurant||seafood|4.8/444
+aswan|r|Kana Kato Restaurant & Cafe||nubian|4.7/350
+aswan|c|Sukoon Cafe|Corniche El Nil|cafe|4.8/129
+aswan|c|Estkana Cafe||coffee|4.3/352
+alexandria|r|Ma Sera|67 El Horreya Rd|italian|4.7/1220
+alexandria|r|Santa Lucia|40 Safia Zaghloul St|fine|4.5/714
+alexandria|r|Bahig Malek El Fosfour (بهيج)|9 Saad Zaghloul Sq, Raml Station|fish|4.6/3490
+alexandria|c|Brazilian Coffee Stores|Saad Zaghloul St|roast|4.4/8651
+alexandria|c|Ecuador Coffee (Fouad St)|88 El Horreya Rd|coffee|4.5/407
+alexandria|c|Mugs|9 Sisostris St|coffee|4.5/885
+alexandria|b|Angelina Kyria Pâtisserie|Fouad St|pastry|4.6/765
+alexandria|b|Génoise Patisserie|48 Safia Zaghloul St, Raml Station|pastry|4.5/645
+alexandria|b|Bakery House|50 Port Said St, Camp Shizar|bakery|4.5/661
+alexandria|b|Mokambo Patisserie (Raml Station)|Raml Station Sq|pastry|4.5/490
+alexandria|b|Süss Kafr Abdu|Ahmed Abd El-Aziz St, Kafr Abdu|pastry|4.7/252
+hurghada|r|Granada Restaurant & Pub|Old Sheraton Rd|rest|4.6/5474
+hurghada|r|Mandarine Lebanese Restaurant|Siva Mall, El Mamsha|lebanese|4.9/3230
+hurghada|r|Meat And Mood|Hurghada Marina|steak|4.9/1372
+hurghada|c|Caravan Specialty Coffee|El Kawther|coffee|4.8/146
+hurghada|c|Mokka Cafe|Sheraton Rd|cafe|4.5/940
+hurghada|c|Coffee Studio Hurghada|Bella Vista Hotel, Sheraton Rd|coffee|4.6/377
+hurghada|c|Scorpio|El-Bahr St|cafe|4.6/299
+abu-simbel|r|New Abu Simbel Restaurant||egypt|4.8/1268
+abu-simbel|r|Elmodhesh Fish Restaurant||fish|4.6/918
+abu-simbel|r|Kabara Nubian House & Restaurant||nubian|4.8/909
+abu-simbel|r|Kush Restaurant|El Souq El Togary|rest|4.3/412
+rashid|r|TAG Restaurant||rest|4.7/219
+rashid|r|Welad El Am Seafood (ولاد العم)|El Sekka El Gedida St, by the ferry|seafood|4.3/303
+rashid|r|El Zohour Fish (أسماك الزهور)||fish|4.3/139
+faiyum|r|Shaaban Restaurant|Adli Yakan St|grill|4.4/129
+faiyum|r|Rome Pizza||pizza|4.3/116
+faiyum|b|Sablée Patisserie|El-Farouk Omar St|pastry|4.4/1716
+faiyum|c|Leila Cafe||cafe|4.3/177
+bahariya|r|Twist Restaurant|El Bawiti|egypt|4.8/246
+bahariya|r|Abu Helmy Grill (أبو حلمي)|El Wahat Rd, El Bawiti|grill|4.4/429
+el-quseir|r|El Fardous Fish Restaurant||fish|4.4/1193
+el-quseir|r|Madeira Seafood|New Corniche promenade|seafood|4.4/184
+el-quseir|r|Abdul Rahman Fish|Al Gabal|seafood|4.3/235
+el-quseir|r|Mawqa'i (موقعي)||falafel|4.4/91
+el-quseir|c|Arabica Coffee Roaster||roast|4.3/188
+el-quseir|c|Grand Cafe||cafe|4.4/327
+marsa-alam|r|South Lagoon|next to the Fishing Club|seafood|4.7/424
+marsa-alam|r|Principessa Ristorante Pizzeria||italian|4.6/231
+marsa-alam|r|El-Aomda Restaurant (العمده)|19 Halayeb We Shalateen Rd|falafel|4.3/122
+marsa-alam|r|La Perla del Mare Restaurant & Bar||italian|4.3/111
+el-alamein|r|Little Ocean|Blue Side Mall|seafood|4.8/237
+el-alamein|r|Labash|North Coast|rest|4.8/246
+el-alamein|r|Hamata Island Seafood Restaurant|Downtown Marina Mall|seafood|4.4/351
+el-alamein|r|Asmak Restaurant||seafood|4.3/539
+el-alamein|r|Qasr El Kababgy (قصر الكبابجي)|North Coast|grill|4.3/740
+el-alamein|c|Milano|opposite Marina 5|coffee|4.9/114
+el-alamein|c|Espresso Lab||coffee|4.3/94
+siwa|r|OLA Restaurant (عُلا)|opposite Palm Trees Hotel|egypt|4.6/446
+siwa|r|Abu Ayman Restaurant (أبو أيمن)|Anwar El Sadat St|egypt|4.7/207
+siwa|r|Tekeyet Elamir Restaurant & Café|El Taba El Kebera St|rest|4.5/295
+siwa|r|Nacho Siwa Restaurant & Cafe|Old Market, next to Shali|egypt|4.7/88
+siwa|r|Bedouin Roof Restaurant (بدو)|Marsa Matrouh–Siwa Rd|egypt|4.6/96
+siwa|c|Zarda Cafe|Market Square|coffee|4.9/100
+siwa|c|Beda Cafe|Palm Trees Hotel|cafe|4.8/85
+sharm-el-sheikh|r|Mahony Restaurant|Naama Bay Mall 6|seafood|4.6/4160
+sharm-el-sheikh|r|Dananeer Restaurant|Hussein Salem St|seafood|4.6/1303
+sharm-el-sheikh|r|Boharat Restaurant|Naama Bay|egypt|4.5/673
+sharm-el-sheikh|r|Ayosha Restaurant|Ezzat St|rest|4.6/631
+sharm-el-sheikh|r|Rangoli|Naama Bay|indian|4.7/394
+sharm-el-sheikh|c|Grand Astro|Malek Al Bahrein St|coffee|4.8/1426
+sharm-el-sheikh|c|Coffee Market|El Salam St|cafe|4.8/124
+sharm-el-sheikh|b|German Bakery|Kennedy Mall 6, Peace Rd, Old Market|bakery|4.5/530
+sharm-el-sheikh|b|Tseppas|38 Halomy Rd, Naama Bay|dessert|4.4/859
+sharm-el-sheikh|b|La Casa del Pane|Ahmed Omar St|bakery|4.7/187
+dahab|r|Zanooba Slow Cooking|El Malel St|egypt|4.8/2294
+dahab|r|Ali Baba Restaurant|El Masbat St|rest|4.5/2707
+dahab|r|Nawaem Restaurant|El Fanar St|med|4.8/922
+dahab|r|Seaduction|Lighthouse|lebanese|4.7/1333
+dahab|r|Bayside Eatery|78 El Fanar St|rest|4.7/1169
+dahab|c|Flat White|El Mashraba|coffee|4.9/1058
+dahab|c|11:11 Avenue Specialty Coffee House|Assalah Square|coffee|4.8/1049
+dahab|c|Coffee & Cotton|Peace Rd|coffee|4.7/385
+dahab|c|Tea Garden Dahab|El Mashraba St|cafe|4.5/253

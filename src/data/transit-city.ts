@@ -4564,6 +4564,96 @@ export const cityTransitById: Record<string, CityTransit> = {
     apps: [
     ],
   },
+  rashid: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 알렉산드리아에서는 차나 택시로 갑니다(약 50분).',
+      en: 'Walk the town; car or taxi from Alexandria (about 50 min).',
+    },
+    apps: [
+    ],
+  },
+  faiyum: {
+    modes: ['taxi', 'walk'],
+    howTo: {
+      ko: '근교는 차를 빌리거나 투어로 다닙니다. 카이로에서 차로 약 1시간 15분입니다.',
+      en: 'Hire a car or join a tour for the surroundings; about 1 hr 15 by car from Cairo.',
+    },
+    apps: [
+    ],
+  },
+  bahariya: {
+    modes: ['taxi'],
+    howTo: {
+      ko: '사막은 투어 차량(사륜구동)으로만 다닙니다. 카이로에서 차로 약 4시간 30분입니다.',
+      en: 'The desert is reached only on 4×4 tours; about 4 hr 30 by car from Cairo.',
+    },
+    apps: [
+    ],
+  },
+  'el-quseir': {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 해변 리조트는 택시로 다닙니다.',
+      en: 'Walk the town; taxis to the beach resorts.',
+    },
+    apps: [
+    ],
+  },
+  'marsa-alam': {
+    modes: ['taxi'],
+    howTo: {
+      ko: '리조트가 흩어져 있어 택시나 투어 차량으로 다닙니다.',
+      en: 'Resorts are spread out; use taxis or tour transport.',
+    },
+    apps: [
+    ],
+  },
+  'el-alamein': {
+    modes: ['taxi'],
+    howTo: {
+      ko: '기념관들은 서로 떨어져 있어 차나 택시로 다닙니다.',
+      en: 'The memorials are spread out; get around by car or taxi.',
+    },
+    apps: [
+    ],
+  },
+  siwa: {
+    modes: ['walk', 'bike', 'taxi'],
+    howTo: {
+      ko: '마을과 유적은 자전거나 당나귀 수레, 툭툭으로 다닙니다. 마르사마트루흐에서 차로 약 3시간 45분입니다.',
+      en: 'Get around by bike, donkey cart or tuk-tuk; about 3 hr 45 by car from Marsa Matruh.',
+    },
+    apps: [
+    ],
+  },
+  'sharm-el-sheikh': {
+    modes: ['taxi', 'rideshare'],
+    howTo: {
+      ko: '리조트와 나마 베이 사이는 택시로 다닙니다.',
+      en: 'Use taxis between the resorts and Naama Bay.',
+    },
+    apps: [
+    ],
+  },
+  dahab: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서, 블루홀은 택시로 갑니다.',
+      en: 'Walk the town; take a taxi to the Blue Hole.',
+    },
+    apps: [
+    ],
+  },
+  'saint-catherine': {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '마을과 수도원은 걸어서, 다합·샴엘셰이크에서는 차나 투어로 갑니다.',
+      en: 'Walk around the village and monastery; car or tour from Dahab or Sharm.',
+    },
+    apps: [
+    ],
+  },
   amman: {
     modes: ['taxi', 'rideshare', 'bus', 'walk'],
     howTo: {

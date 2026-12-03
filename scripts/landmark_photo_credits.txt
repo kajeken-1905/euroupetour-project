@@ -7619,3 +7619,61 @@ highlights/brcko-1.jpg | https://commons.wikimedia.org/wiki/File:Vije%C4%87nica_
 highlights/fojnica-1.jpg | https://commons.wikimedia.org/wiki/File:An%C4%91eo_Zvizdovi%C4%87,_statua_kod_samostana_u_Fojnici.jpg | CC BY-SA 4.0 | Zavičajac
 highlights/tuzla-2.jpg | https://commons.wikimedia.org/wiki/File:Tuzla_-_Pannonian_Lakes_-_Geology_Museum_(2019).jpg | CC BY-SA 4.0 | Sebleouf
 highlights/prijedor-3.jpg | https://commons.wikimedia.org/wiki/File:Musej_prijedor.jpg | CC BY-SA 3.0 | User:Cdti87
+highlights/cairo-9.jpg | https://commons.wikimedia.org/wiki/File:Architectural_views_and_courtyard_details_of_the_Al-Azhar_Mosque_in_Cairo_from_2026_18.jpg | CC BY-SA 4.0 | CumaliOnal
+highlights/cairo-10.jpg | https://www.flickr.com/photos/21013862@N08/2273040182 | CC BY-SA 2.0 | twiga_swala
+highlights/cairo-11.jpg | https://www.flickr.com/photos/21013862@N08/2272351007 | CC BY-SA 2.0 | twiga_swala
+highlights/cairo-12.jpg | https://www.flickr.com/photos/18259771@N00/3168240682 | CC BY 2.0 | Paul Keller
+highlights/cairo-13.jpg | https://commons.wikimedia.org/wiki/File:Gayer-Anderson_Museum_0W254.jpg | Public domain | ولاء
+highlights/cairo-14.jpg | https://commons.wikimedia.org/wiki/File:Museum_of_Islamic_Art,_Cairo.jpg | CC BY-SA 2.0 | richardavis
+highlights/cairo-15.jpg | https://www.flickr.com/photos/43714545@N06/52087101181 | CC BY 2.0 | Prof. Mortel
+highlights/cairo-16.jpg | https://commons.wikimedia.org/wiki/File:Azhar_Park.jpg | CC BY-SA 3.0 | Yasser Nazmi
+highlights/luxor-7.jpg | https://commons.wikimedia.org/wiki/File:Medinet_Habu_Temple_R01.jpg | CC BY 3.0 | Marc Ryckaert (MJJR)
+highlights/luxor-8.jpg | https://commons.wikimedia.org/wiki/File:Luxor_Ramesseum_R12.jpg | CC BY-SA 4.0 | Marc Ryckaert
+highlights/luxor-9.jpg | https://www.flickr.com/photos/85049097@N00/1858628629 | CC BY-SA 2.0 | astique
+highlights/luxor-10.jpg | https://commons.wikimedia.org/wiki/File:Deir_el-Medina,_Luxor,_Egipto,_2022-04-03,_DD_18.jpg | CC BY-SA 4.0 | Diego Delso
+highlights/luxor-11.jpg | https://www.flickr.com/photos/81402356@N00/2427804013 | CC BY-SA 2.0 | MichaelTyler
+highlights/luxor-12.jpg | https://commons.wikimedia.org/wiki/File:Luxor_Museum_01.jpg | CC BY 3.0 | Olaf Tausch
+highlights/luxor-13.jpg | https://commons.wikimedia.org/wiki/File:Temple_of_Hathor_at_Dendera_(2).jpg | CC BY-SA 4.0 | Hamerani
+highlights/luxor-14.jpg | https://commons.wikimedia.org/wiki/File:Temple_of_Seti_I,_Abydos,_Egypt.jpg | CC BY 4.0 | Vyacheslav Argenberg
+highlights/luxor-15.jpg | https://commons.wikimedia.org/wiki/File:Front_Esna_Tempel.jpg | CC BY-SA 4.0 | Rabax63
+highlights/aswan-6.jpg | https://commons.wikimedia.org/wiki/File:Nubian_Museum,_Aswan,_Egypt,_Horses,_Argenberg.jpg | CC BY 4.0 | Vyacheslav Argenberg
+highlights/aswan-7.jpg | https://commons.wikimedia.org/wiki/File:Aswan,_Elephantine,_felucca,_Egypt,_Oct_2004.jpg | CC BY-SA 2.0 | Przemyslaw "Blueshade" Idzkiewicz.
+highlights/aswan-8.jpg | https://www.flickr.com/photos/37174512@N03/52070994747 | CC BY-SA 2.0 | Panegyrics of Granovetter
+highlights/aswan-9.jpg | https://www.flickr.com/photos/37174512@N03/52057051552 | CC BY-SA 2.0 | Panegyrics of Granovetter
+highlights/aswan-10.jpg | https://commons.wikimedia.org/wiki/File:The_Temple_of_Kalabsha_by_Dennis_G._Jarvis.jpg | CC BY 2.0 | Dennis G. Jarvis
+highlights/alexandria-6.jpg | https://commons.wikimedia.org/wiki/File:Pompey%27s_Pillar,_Alexandria_2016.jpg | CC BY-SA 4.0 | Aya Mahmoud Naguib Ibrahim
+highlights/alexandria-7.jpg | https://commons.wikimedia.org/wiki/File:Odeon_at_Kom_el_Dikka_(I).jpg | CC BY 2.0 | isawnyu
+highlights/alexandria-8.jpg | https://commons.wikimedia.org/wiki/File:Greco-_Roman_Museum.jpg | CC BY-SA 4.0 | Sohilaali869
+highlights/alexandria-9.jpg | https://www.flickr.com/photos/79721788@N00/8578194442 | CC BY 2.0 | D-Stanley
+highlights/alexandria-10.jpg | https://commons.wikimedia.org/wiki/File:Mosque_of_Abu_Abbas_al-Mursi.jpg | CC BY 2.0 | D-Stanley
+cities/rashid.jpg | https://commons.wikimedia.org/wiki/File:Rashid_6.jpg | CC BY-SA 4.0 | 7oda 3mr
+highlights/rashid-1.jpg | https://commons.wikimedia.org/wiki/File:Rashid_Museum_08.jpg | CC BY-SA 4.0 | لا روسا
+highlights/rashid-2.jpg | https://commons.wikimedia.org/wiki/File:Citadel_of_Qaitbay,_Rosetta,_Egypt_77.jpg | CC BY-SA 4.0 | لا روسا
+cities/faiyum.jpg | https://commons.wikimedia.org/wiki/File:Faiyum_Oasis_by_Zorbey_Tun%C3%A7er.jpg | CC BY-SA 2.0 | cynic zagor (Zorbey Tunçer)
+highlights/faiyum-2.jpg | https://commons.wikimedia.org/wiki/File:Lake_Moeris_015.JPG | CC BY-SA 3.0 | لا روسا
+highlights/faiyum-3.jpg | https://commons.wikimedia.org/wiki/File:Waterfalls_of_Wadi_El_Rayan,_Fayoum,_Egypt.jpg | CC BY-SA 4.0 | Ibrahim El-Mezayen
+highlights/faiyum-4.jpg | https://commons.wikimedia.org/wiki/File:The_whales_fossils_at_Wadi_El-Hitan,_Egypt_2017.jpg | CC BY-SA 4.0 | AhmedMosaad
+cities/bahariya.jpg | https://commons.wikimedia.org/wiki/File:Bahariya_Village_through_the_Forest.jpg | CC BY-SA 2.0 | Neil Carey
+highlights/bahariya-1.jpg | https://commons.wikimedia.org/wiki/File:White_Desert,_Egypt.jpg | CC BY 4.0 | Vyacheslav Argenberg
+cities/el-quseir.jpg | https://www.flickr.com/photos/24866547@N02/2781579752 | CC BY 2.0 | andrea.prave
+highlights/el-quseir-1.jpg | https://commons.wikimedia.org/wiki/File:Al-Quseir_Fort_200.jpg | CC BY-SA 4.0 | Summering2018
+cities/marsa-alam.jpg | https://commons.wikimedia.org/wiki/File:Marsa_Alam,_Egypt_2007feb08_byDanielCsorfoly.JPG | Public domain | Daniel Csörföly
+highlights/marsa-alam-1.jpg | https://www.flickr.com/photos/50037840@N02/6335205162 | CC BY 2.0 | Gigi Ibrahim
+highlights/marsa-alam-2.jpg | https://commons.wikimedia.org/wiki/File:Wadi_el_Gemal_National_Red_Sea.jpg | CC BY-SA 3.0 | Wusel007
+cities/el-alamein.jpg | https://commons.wikimedia.org/wiki/File:Porto_Marina_(El_Alamein).jpg | CC BY-SA 3.0 | Original uploader was TheEgyptian at en.wikipedia
+highlights/el-alamein-1.jpg | https://commons.wikimedia.org/wiki/File:El_Alamein_-_Graves_at_the_Commonwealth_Cemetery.jpg | CC BY 3.0 | Peter Astbury
+highlights/el-alamein-2.jpg | https://commons.wikimedia.org/wiki/File:El_Alamein_Italian_memorial_entrance.jpeg | CC BY-SA 3.0 | Ricval1982 at Italian Wikipedia
+cities/siwa.jpg | https://commons.wikimedia.org/wiki/File:Siwa_Oasis,_Sahara_Desert,_Egypt.jpg | CC BY 4.0 | Vyacheslav Argenberg
+highlights/siwa-1.jpg | https://commons.wikimedia.org/wiki/File:Shali_(Historic_Center_of_Siwa)_02.JPG | CC BY-SA 4.0 | Michael Hermann
+highlights/siwa-2.jpg | https://commons.wikimedia.org/wiki/File:Siwa_Oasis,_Temple_of_the_Oracle_of_Amun_2,_Egypt.jpg | CC BY 4.0 | Vyacheslav Argenberg
+highlights/siwa-3.jpg | https://commons.wikimedia.org/wiki/File:Mountain_of_the_Dead_Siwa.JPG | Public domain | Kevin Gabbert - User: (WT-shared) Kevin James at  wts wikivo
+highlights/siwa-4.jpg | https://commons.wikimedia.org/wiki/File:Cleopatra%27s_Pool_-_Spring_of_Juba.jpg | CC BY-SA 4.0 | Ahmed Emad Hamdy
+cities/sharm-el-sheikh.jpg | https://www.flickr.com/photos/62806367@N00/3252025764 | CC BY 2.0 | bigpresh
+highlights/sharm-el-sheikh-1.jpg | https://commons.wikimedia.org/wiki/File:Naama_Bay_R01.jpg | CC BY 3.0 | Marc Ryckaert
+highlights/sharm-el-sheikh-2.jpg | https://commons.wikimedia.org/wiki/File:Coral_(Sarcophyton_glaucum),_parque_nacional_Ras_Muhammad,_Egipto,_2022-03-27,_DD_24.jpg | CC BY-SA 4.0 | Diego Delso
+cities/dahab.jpg | https://commons.wikimedia.org/wiki/File:Dahab_(Blue_Whole).jpg | CC BY-SA 4.0 | Petar Milošević
+highlights/dahab-1.jpg | https://commons.wikimedia.org/wiki/File:Dahab_Blue_Hole.jpg | CC BY-SA 4.0 | Ggerdel - Fotografía tomada por: Gustavo Gerdel
+cities/saint-catherine.jpg | https://commons.wikimedia.org/wiki/File:Saint_James_Intercisus_Sinai(12th-13th_Century).jpg | Public domain | 
+highlights/saint-catherine-1.jpg | https://commons.wikimedia.org/wiki/File:A_full_view_of_Saint_Catherine%27s_Monastery.jpg | CC BY 4.0 | Dr. Ondřej Havelka (cestovatel)
+highlights/saint-catherine-2.jpg | https://commons.wikimedia.org/wiki/File:Mount_Sinai_morning_02.jpg | CC BY-SA 4.0 | Abraham
+highlights/faiyum-1.jpg | https://commons.wikimedia.org/wiki/File:MadinatFayyumWaterWheel.jpg | CC BY-SA 3.0 | Roland Unger

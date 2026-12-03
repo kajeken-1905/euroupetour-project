@@ -860,6 +860,40 @@ export const STAY: Record<string, StayArea[]> = {
   hurghada: [
     a('시내 남쪽 해변 리조트', 'Beach resorts', 'Hurghada', '처음 가는 여행에 추천|Best for a first visit', '해변 리조트가 길게 이어지고 공항이 가깝습니다.|A long strip of beach resorts close to the airport.'),
   ],
+  rashid: [
+    a('알렉산드리아에서 다녀오기', 'Base in Alexandria', 'Alexandria', '거점에서 다녀오기|Day trip from a base', '차로 약 50분입니다.|About 50 min by car.'),
+    a('시내', 'Town', 'Rashid', '처음 가는 여행에 추천|Best for a first visit', '박물관과 옛 저택이 걸어서 닿습니다.|The museum and old houses are on foot.'),
+  ],
+  faiyum: [
+    a('카이로에서 다녀오기', 'Base in Cairo', 'Cairo', '거점에서 다녀오기|Day trip from a base', '차로 약 1시간 15분입니다.|About 1 hr 15 by car.'),
+    a('카룬 호숫가', 'Lake Qarun shore', 'Lake Qarun', '처음 가는 여행에 추천|Best for a first visit', '호수와 사막 투어 출발이 가깝습니다.|Close to the lake and desert tours.'),
+  ],
+  bahariya: [
+    a('바위티', 'El Bawiti', 'Bawiti', '처음 가는 여행에 추천|Best for a first visit', '사막 투어가 출발하는 중심 마을입니다.|The main village, where desert tours start.'),
+  ],
+  'el-quseir': [
+    a('구시가와 해변', 'Old town & beaches', 'El Quseir', '처음 가는 여행에 추천|Best for a first visit', '요새와 옛 항구가 걸어서 닿습니다.|The fort and old harbour are on foot.'),
+  ],
+  'marsa-alam': [
+    a('해변 리조트', 'Beach resorts', 'Marsa Alam', '처음 가는 여행에 추천|Best for a first visit', '리조트마다 바다 앞 산호초가 있습니다.|Most resorts have a house reef.'),
+  ],
+  'el-alamein': [
+    a('알렉산드리아에서 다녀오기', 'Base in Alexandria', 'Alexandria', '거점에서 다녀오기|Day trip from a base', '차로 약 1시간 30분입니다.|About 1 hr 30 by car.'),
+    a('해변 리조트', 'Beach resorts', 'El Alamein', '처음 가는 여행에 추천|Best for a first visit', '여름 휴가철에 붐빕니다.|Busy in the summer holidays.'),
+  ],
+  siwa: [
+    a('시와 마을', 'Siwa town', 'Siwa', '처음 가는 여행에 추천|Best for a first visit', '샬리 요새 아래 마을로, 자전거로 유적을 돌 수 있습니다.|The town below the Shali; the sights are a bike ride away.'),
+  ],
+  'sharm-el-sheikh': [
+    a('나마 베이', 'Naama Bay', 'Naama Bay', '처음 가는 여행에 추천|Best for a first visit', '식당과 가게가 모여 있어 걸어 다니기 좋습니다.|Restaurants and shops within walking distance.'),
+  ],
+  dahab: [
+    a('마스밧(아살라)', 'Masbat (Asalah)', 'Masbat Dahab', '처음 가는 여행에 추천|Best for a first visit', '바닷가 산책로에 식당과 다이빙 센터가 모여 있습니다.|Restaurants and dive centres line the seafront promenade.'),
+  ],
+  'saint-catherine': [
+    a('수도원 근처', 'Near the monastery', 'Saint Catherine', '처음 가는 여행에 추천|Best for a first visit', '수도원과 등산로 입구가 가깝습니다.|Close to the monastery and the trailhead.'),
+    a('다합에서 다녀오기', 'Base in Dahab', 'Dahab', '거점에서 다녀오기|Day trip from a base', '차로 약 1시간 35분입니다.|About 1 hr 35 by car.'),
+  ],
   amman: [
     a('제벨 암만 (레인보 거리)', 'Jabal Amman (Rainbow Street)', 'Rainbow Street Amman', '처음 가는 여행에 추천|Best for a first visit', '카페 거리와 시내 유적이 가깝고 분위기가 좋습니다.|Close to the café street and the downtown sights, with a pleasant atmosphere.'),
   ],

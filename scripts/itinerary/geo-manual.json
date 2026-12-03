@@ -21345,5 +21345,140 @@
     43.34658,
     18.68982,
     "OSM Nominatim (Wikidata Q1253404 201m)"
+  ],
+  "cairo-h9": [
+    30.04575,
+    31.26268,
+    "OSM Nominatim (Wikidata Q312342 4m)"
+  ],
+  "cairo-h11": [
+    30.03284,
+    31.2571,
+    "OSM Nominatim (Wikidata Q311441 42m)"
+  ],
+  "cairo-h12": [
+    30.02871,
+    31.25025,
+    "OSM Nominatim (Wikidata Q915413 69m)"
+  ],
+  "cairo-h13": [
+    30.02838,
+    31.25073,
+    "OSM Nominatim (Wikidata Q2190649 3m)"
+  ],
+  "cairo-h14": [
+    30.04479,
+    31.25273,
+    "OSM Nominatim (Wikidata Q3330629 9m)"
+  ],
+  "cairo-h15": [
+    30.00761,
+    31.24836,
+    "OSM Nominatim (Wikidata Q29017001 12m)"
+  ],
+  "cairo-h16": [
+    30.0401,
+    31.26408,
+    "OSM Nominatim (Wikidata Q286446 67m)"
+  ],
+  "luxor-h7": [
+    25.71997,
+    32.60073,
+    "OSM Nominatim (Wikidata Q932622 11m)"
+  ],
+  "luxor-h8": [
+    25.72805,
+    32.61,
+    "OSM Nominatim (Wikidata Q311581 63m)"
+  ],
+  "luxor-h9": [
+    25.72772,
+    32.59276,
+    "OSM Nominatim (Wikidata Q260386 38m)"
+  ],
+  "luxor-h10": [
+    25.72838,
+    32.60104,
+    "OSM Nominatim (Wikidata Q750212 35m)"
+  ],
+  "luxor-h12": [
+    25.70766,
+    32.64449,
+    "OSM Nominatim (Wikidata Q1878362 7m)"
+  ],
+  "luxor-h13": [
+    26.14341,
+    32.67077,
+    "OSM Nominatim (Wikidata Q735254 200m)"
+  ],
+  "luxor-h15": [
+    25.29347,
+    32.5562,
+    "OSM Nominatim (Wikidata Q1131024 6m)"
+  ],
+  "aswan-h6": [
+    24.07949,
+    32.88915,
+    "OSM Nominatim (Wikidata Q2354677 19m)"
+  ],
+  "aswan-h7": [
+    24.09106,
+    32.89011,
+    "OSM Nominatim (Wikidata Q284009 118m)"
+  ],
+  "aswan-h8": [
+    24.10144,
+    32.88764,
+    "OSM Nominatim (Wikidata Q1518125 173m)"
+  ],
+  "aswan-h9": [
+    24.09376,
+    32.88685,
+    "OSM Nominatim (Wikidata Q1743861 20m)"
+  ],
+  "aswan-h10": [
+    23.96085,
+    32.86746,
+    "OSM Nominatim (Wikidata Q11704302 13m)"
+  ],
+  "alexandria-h6": [
+    31.18194,
+    29.89652,
+    "OSM Nominatim (Wikidata Q492487 63m)"
+  ],
+  "alexandria-h7": [
+    31.19508,
+    29.90397,
+    "OSM Nominatim (Wikidata Q12236559 53m)"
+  ],
+  "alexandria-h8": [
+    31.19926,
+    29.90687,
+    "OSM Nominatim (Wikidata Q1546319 24m)"
+  ],
+  "alexandria-h9": [
+    31.20114,
+    29.91315,
+    "OSM Nominatim (Wikidata Q201383 7m)"
+  ],
+  "rashid-h1": [
+    31.40489,
+    30.42212,
+    "OSM Nominatim (Wikidata Q42332082 217m)"
+  ],
+  "rashid-h2": [
+    31.43965,
+    30.38947,
+    "OSM Nominatim (Wikidata Q3077898 9m)"
+  ],
+  "el-alamein-h1": [
+    30.8376,
+    28.94674,
+    "OSM Nominatim (Wikidata Q16161233 69m)"
+  ],
+  "dahab-h1": [
+    28.5723,
+    34.53736,
+    "OSM Nominatim (Wikidata Q885734 9m)"
   ]
 }
