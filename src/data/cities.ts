@@ -63551,14 +63551,6 @@ export const cities: City[] = [
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ljetnjikovac%20Bu%C4%87a%20Tivat",
       },
       {
-        id: "tivat-h3",
-        name: { ko: "꽃의 섬(미홀스카 프레블라카)", en: "Island of Flowers (Miholjska Prevlaka)" },
-        description: { ko: "코토르만 크르톨리 군도의 첫 섬으로, 옛 제타 주교좌였던 대천사 미카엘 수도원이 있습니다.", en: "The first of the Krtoli islands in the bay, home to the Monastery of the Archangel Michael, historic seat of the bishops of Zeta." },
-        image: "/highlights/tivat-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ostrvo%20cvije%C4%87a%20Tivat",
-        group: { ko: "근교", en: "Nearby" },
-      },
-      {
         id: "tivat-h4",
         name: { ko: "고르냐 라스트바", en: "Gornja Lastva" },
         description: { ko: "해발 300m 언덕 위의 옛 마을로, 돌집 사이로 만이 내려다보입니다.", en: "An old village core 300 m up the hillside, its stone houses looking down over the bay." },
@@ -63918,13 +63910,6 @@ export const cities: City[] = [
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ada%20Bojana",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
-      {
-        id: "ulcinj-h7",
-        name: { ko: "스바치 유적", en: "Svač ruins" },
-        description: { ko: "샤스 호수 위 언덕의 중세 도시 유적으로, 1242년 몽골군에게 파괴되었습니다. ‘1년의 날 수만큼 교회가 있었다’는 전설이 전하며 로마네스크 대성당 터가 남아 있습니다.", en: "The ruins of a medieval town on a hill above Lake Šas, destroyed by the Mongols in 1242. Legend says it once had as many churches as there are days in the year; the remains of its Romanesque cathedral still stand." },
-        image: "/highlights/ulcinj-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sva%C4%8D%20%C5%A0as%20Ulcinj",
-      },
     ],
   },
   {
@@ -64101,13 +64086,6 @@ export const cities: City[] = [
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tvr%C4%91ava%20Bedem%20Nik%C5%A1i%C4%87",
       },
       {
-        id: "niksic-h2",
-        name: { ko: "니콜라 왕 궁(향토 박물관)", en: "King Nikola’s Palace (Heritage Museum)" },
-        description: { ko: "니콜라 왕이 지은 궁으로, 지금은 도시 역사를 보여 주는 향토 박물관입니다.", en: "A palace built for King Nikola, now the heritage museum telling the city’s history." },
-        image: "/highlights/niksic-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zavi%C4%8Dajni%20muzej%20Nik%C5%A1i%C4%87",
-      },
-      {
         id: "niksic-h3",
         name: { ko: "성 바실리예 오스트로시키 대성당", en: "Cathedral of St Basil of Ostrog" },
         description: { ko: "19세기에 시내가 내려다보이는 언덕에 세운 정교회 대성당입니다.", en: "A 19th-century Orthodox cathedral on a hill overlooking the town." },
@@ -64264,13 +64242,6 @@ export const cities: City[] = [
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Manastir%20Sveta%20Trojica%20Pljevlja",
       },
       {
-        id: "pljevlja-h3",
-        name: { ko: "플랴블랴 향토 박물관", en: "Pljevlja Heritage Museum" },
-        description: { ko: "로마 도시 무니키피움 S의 코미니 묘지에서 나온 유리 잔 디아트레타 등 유물을 보여 줍니다.", en: "Shows finds from the Komini necropolis of the Roman town Municipium S, including a glass cage cup." },
-        image: "/highlights/pljevlja-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zavi%C4%8Dajni%20muzej%20Pljevlja",
-      },
-      {
         id: "pljevlja-h4",
         name: { ko: "주르제비차 타라 다리", en: "Đurđevića Tara Bridge" },
         description: { ko: "타라 협곡을 가로지르는 아치 다리로, 자블야크·플랴블랴 사이 길에 있습니다.", en: "The arched bridge across the Tara Canyon, on the road between Žabljak and Pljevlja." },
@@ -64308,13 +64279,6 @@ export const cities: City[] = [
         image: "/highlights/kolasin-2.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Manastir%20Mora%C4%8Da",
         group: { ko: "근교", en: "Nearby" },
-      },
-      {
-        id: "kolasin-h3",
-        name: { ko: "콜라신 향토 박물관", en: "Kolašin Heritage Museum" },
-        description: { ko: "마을 한가운데의 작은 박물관으로, 모라차 지역의 역사를 보여 줍니다.", en: "A small museum in the centre of town on the history of the Morača region." },
-        image: "/highlights/kolasin-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zavi%C4%8Dajni%20muzej%20Kola%C5%A1in",
       }
     ],
   },
@@ -64366,13 +64330,6 @@ export const cities: City[] = [
         description: { ko: "1213년 완공한 수도원으로, 1219년 성 사바가 이곳에 부딤랴 주교좌를 세웠습니다.", en: "A monastery completed in 1213, where St Sava established the Bishopric of Budimlja in 1219." },
         image: "/highlights/berane-1.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Manastir%20%C4%90ur%C4%91evi%20stupovi%20Berane",
-      },
-      {
-        id: "berane-h2",
-        name: { ko: "폴림레 박물관", en: "Polimlje Museum" },
-        description: { ko: "베라네·플라브·로자예 등 림강 상류 지역의 역사를 보여 주는 박물관입니다.", en: "A museum on the history of the upper Lim region — Berane, Plav, Rožaje and beyond." },
-        image: "/highlights/berane-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Polimski%20muzej%20Berane",
       }
     ],
   },
@@ -64427,13 +64384,6 @@ export const cities: City[] = [
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plavsko%20jezero",
       },
       {
-        id: "plav-h2",
-        name: { ko: "레제파기치 탑", en: "Redžepagić Tower" },
-        description: { ko: "1671년 하산 베그 레제파기치가 방어와 손님맞이를 위해 지은 돌탑입니다.", en: "A stone tower built in 1671 by Hasan Beg Redžepagić for defence and for receiving guests." },
-        image: "/highlights/plav-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Red%C5%BEepagi%C4%87a%20kula%20Plav",
-      },
-      {
         id: "plav-h3",
         name: { ko: "옛 나무 모스크", en: "Old Wooden Mosque" },
         description: { ko: "1471년에 지은 플라브의 옛 모스크입니다.", en: "Plav’s old mosque, built in 1471." },
@@ -64455,13 +64405,6 @@ export const cities: City[] = [
       en: "A small town right below the Prokletije mountains, the base for the Ali Pasha springs and the trails of Prokletije National Park.",
     },
     highlights: [
-      {
-        id: "gusinje-h1",
-        name: { ko: "알리 파샤 샘", en: "Ali Pasha Springs" },
-        description: { ko: "마을 가까이 산기슭에서 솟는 샘들로, 구시녜의 알리 파샤 이름을 따서 부릅니다.", en: "Springs welling up at the foot of the mountains near town, named after Ali Pasha of Gusinje." },
-        image: "/highlights/gusinje-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Alipa%C5%A1ini%20izvori%20Gusinje",
-      },
       {
         id: "gusinje-h2",
         name: { ko: "베지르 모스크", en: "Vizier’s Mosque" },

@@ -5375,7 +5375,6 @@ export const HIGHLIGHT_GEO: Record<string, [number, number]> = {
   'kotor-h3': [42.42208, 18.77488],
   'kotor-h4': [42.42607, 18.76822],
   'kotor-h6': [42.48687, 18.68859],
-  'tivat-h3': [42.40601, 18.70381],
   'tivat-h4': [42.45392, 18.70761],
   'perast-h1': [42.48616, 18.69865],
   'perast-h2': [42.48795, 18.69571],
