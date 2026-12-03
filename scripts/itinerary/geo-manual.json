@@ -2861,7 +2861,7 @@
     18.69068,
     "OSM Nominatim: Sveti Đorđe, Perast, Crna Gora / Црна Гора"
   ],
-  "perast-h5": [
+  "risan-h1": [
     42.51282,
     18.69702,
     "OSM Nominatim: Rimski mozaici, Ulica  X, Risan, Opština Kotor, 85337, Crna  (Wikipedia 268m)"
@@ -21120,5 +21120,120 @@
     46.66233,
     16.16044,
     "OSM Nominatim: Pomurski muzej, 4, Trubarjev drevored, Murska Sobota, 9000,  (Wikipedia 54m)"
+  ],
+  "podgorica-h10": [
+    42.46741,
+    19.26498,
+    "OSM Nominatim: Duklja, Podgorica, Glavni grad Podgorica, Crna Gora / Црна Г (Wikipedia 105m)"
+  ],
+  "tivat-h4": [
+    42.45392,
+    18.70761,
+    "OSM Nominatim: Gornja Lastva, Opština Tivat, 85320, Crna Gora / Црна Гора (Wikipedia 311m)"
+  ],
+  "sveti-stefan-h1": [
+    42.2559,
+    18.89118,
+    "OSM Nominatim: Sveti Stefan, Opština Budva, 85315, Crna Gora / Црна Гора (Wikipedia 9m)"
+  ],
+  "kolasin-h1": [
+    42.89706,
+    19.60271,
+    "OSM Nominatim: Biogradsko jezero, Katunina, Opština Kolašin, Crna Gora / Цр (Wikipedia 193m)"
+  ],
+  "plav-h1": [
+    42.59486,
+    19.92707,
+    "OSM Nominatim: Plavsko jezero, Šarkinovići, Opština Plav, Crna Gora / Црна  (Wikipedia 202m)"
+  ],
+  "cetinje-h7": [
+    42.38931,
+    18.92316,
+    "OSM Nominatim (Wikidata Q28731186 19m)"
+  ],
+  "niksic-h4": [
+    42.73137,
+    18.96039,
+    "OSM Nominatim (Wikidata Q12744906 30m)"
+  ],
+  "tivat-h3": [
+    42.40601,
+    18.70381,
+    "OSM Nominatim (Wikidata Q886246 40m)"
+  ],
+  "bar-h1": [
+    42.09394,
+    19.13384,
+    "OSM Nominatim (Wikidata Q1190321 38m)"
+  ],
+  "bar-h2": [
+    42.08017,
+    19.12941,
+    "OSM Nominatim (Wikidata Q3497092 18m)"
+  ],
+  "bar-h3": [
+    42.10073,
+    19.09121,
+    "OSM Nominatim (Wikidata Q3361179 17m)"
+  ],
+  "bar-h4": [
+    42.10151,
+    19.09395,
+    "OSM Nominatim (Wikidata Q61133033 37m)"
+  ],
+  "virpazar-h2": [
+    42.2444,
+    19.09268,
+    "OSM Nominatim (Wikidata Q12748877 11m)"
+  ],
+  "virpazar-h3": [
+    42.27162,
+    19.11972,
+    "OSM Nominatim (Wikidata Q11000712 22m)"
+  ],
+  "virpazar-h4": [
+    42.31701,
+    19.1565,
+    "OSM Nominatim (Wikidata Q393311 43m)"
+  ],
+  "pluzine-h2": [
+    43.11009,
+    18.81838,
+    "OSM Nominatim (Wikidata Q1550605 21m)"
+  ],
+  "pljevlja-h1": [
+    43.35673,
+    19.35773,
+    "OSM Nominatim (Wikidata Q1639036 49m)"
+  ],
+  "pljevlja-h2": [
+    43.36973,
+    19.35825,
+    "OSM Nominatim (Wikidata Q16466156 17m)"
+  ],
+  "pljevlja-h4": [
+    43.14971,
+    19.29447,
+    "OSM Nominatim (Wikidata Q342168 100m)"
+  ],
+  "kolasin-h2": [
+    42.76756,
+    19.39177,
+    "OSM Nominatim (Wikidata Q1395885 56m)"
+  ],
+  "bijelo-polje-h1": [
+    43.03569,
+    19.74472,
+    "OSM Nominatim (Wikidata Q12761081 15m)"
+  ],
+  "bijelo-polje-h2": [
+    43.02638,
+    19.73964,
+    "OSM Nominatim (Wikidata Q16086123 6m)"
+  ],
+  "berane-h1": [
+    42.8527,
+    19.86102,
+    "OSM Nominatim (Wikidata Q3180511 29m)"
   ]
 }

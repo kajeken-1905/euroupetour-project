@@ -745,6 +745,77 @@ export const hubsEast: Record<string, RawCityHubs> = {
     bus: [['Autobuska stanica Herceg Novi', '헤르체그노비 버스터미널']],
   },
 
+  niksic: {
+    air: [TGD()],
+    rail: [['Nikšić', '니크시치역']],
+    bus: [['Autobuska stanica Nikšić', '니크시치 버스터미널']],
+  },
+  danilovgrad: {
+    air: [TGD()],
+    rail: [['Danilovgrad', '다닐로브그라드역']],
+    bus: [['Danilovgrad', '다닐로브그라드 버스 정류장']],
+  },
+  risan: {
+    air: [TIV(), DBV()],
+    bus: [['Risan', '리산 버스 정류장']],
+  },
+  tivat: {
+    air: [TIV('시내에서 가까움|close to town'), TGD()],
+    bus: [['Autobuska stanica Tivat', '티바트 버스터미널']],
+  },
+  'sveti-stefan': {
+    air: [TIV(), TGD()],
+    bus: [['Sveti Stefan', '스베티스테판 버스 정류장']],
+  },
+  petrovac: {
+    air: [TGD(), TIV()],
+    bus: [['Autobuska stanica Petrovac', '페트로바츠 버스 정류장']],
+  },
+  bar: {
+    air: [TGD(), TIV()],
+    rail: [['Bar', '바르역']],
+    bus: [['Autobuska stanica Bar', '바르 버스터미널']],
+    port: [['Luka Bar', '바르항']],
+  },
+  virpazar: {
+    air: [TGD()],
+    rail: [['Virpazar', '비르파자르역']],
+    bus: [['Virpazar', '비르파자르 버스 정류장']],
+  },
+  pluzine: {
+    air: [TGD()],
+    bus: [['Plužine', '플루지네 버스 정류장']],
+  },
+  pljevlja: {
+    air: [TGD()],
+    bus: [['Autobuska stanica Pljevlja', '플랴블랴 버스터미널']],
+  },
+  kolasin: {
+    air: [TGD()],
+    rail: [['Kolašin', '콜라신역']],
+    bus: [['Autobuska stanica Kolašin', '콜라신 버스터미널']],
+  },
+  'bijelo-polje': {
+    air: [TGD()],
+    rail: [['Bijelo Polje', '비옐로폴레역']],
+    bus: [['Autobuska stanica Bijelo Polje', '비옐로폴레 버스터미널']],
+  },
+  berane: {
+    air: [TGD()],
+    bus: [['Autobuska stanica Berane', '베라네 버스터미널']],
+  },
+  rozaje: {
+    air: [TGD()],
+    bus: [['Autobuska stanica Rožaje', '로자예 버스터미널']],
+  },
+  plav: {
+    air: [TGD()],
+    bus: [['Autobuska stanica Plav', '플라브 버스터미널']],
+  },
+  gusinje: {
+    air: [TGD()],
+    bus: [['Gusinje', '구시녜 버스 정류장']],
+  },
   // —— rs ——
   belgrade: {
     air: [['Beograd Nikola Tesla (BEG)', '베오그라드 공항 (BEG)']],

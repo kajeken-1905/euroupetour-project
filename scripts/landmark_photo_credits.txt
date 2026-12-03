@@ -7494,3 +7494,61 @@ highlights/novo-mesto-1.jpg | https://commons.wikimedia.org/wiki/File:Novo_mesto
 highlights/novo-mesto-2.jpg | https://commons.wikimedia.org/wiki/File:Dolenjski_muzej_2.jpg | CC BY-SA 4.0 | Andrejj
 highlights/novo-mesto-3.jpg | https://commons.wikimedia.org/wiki/File:Grad_Oto%C4%8Dec_z_juga.jpg | CC BY-SA 4.0 | Vid Pogacnik
 highlights/novo-mesto-4.jpg | https://commons.wikimedia.org/wiki/File:Rotov%C5%BE_Novo_mesto,_27._10._2025.jpg | CC BY-SA 4.0 | Andrejj
+highlights/risan-1.jpg | https://commons.wikimedia.org/wiki/File:Risan_-_Hypnos.JPG | CC BY-SA 4.0 | Janusz Recław
+highlights/cetinje-7.jpg | https://commons.wikimedia.org/wiki/File:Vladin_Dom_(Dom_Rz%C4%85dowy)_w_Cetinje_02.jpg | CC BY-SA 4.0 | Marcin Konsek
+highlights/podgorica-10.jpg | https://commons.wikimedia.org/wiki/File:Ancient_city_Doclea_-_ruins_02.jpg | CC BY-SA 4.0 | BuhaM
+cities/niksic.jpg | https://commons.wikimedia.org/wiki/File:Castillo_de_Bedem,_Niksic,_Montenegro,_2014-04-14,_DD_02.JPG | CC BY-SA 3.0 | Diego Delso
+highlights/niksic-1.jpg | https://commons.wikimedia.org/wiki/File:Castillo_de_Bedem,_Niksic,_Montenegro,_2014-04-14,_DD_02.JPG | CC BY-SA 3.0 | Diego Delso
+highlights/niksic-3.jpg | https://commons.wikimedia.org/wiki/File:Nik%C5%A1i%C4%87,_Montenegro_-_church.jpg | CC BY-SA 3.0 | This image is a work by Mercy.
+When reusing, please credit m
+highlights/niksic-4.jpg | https://commons.wikimedia.org/wiki/File:Carev_most,_Montenegro_01.jpg | CC BY-SA 4.0 | Pudelek
+cities/danilovgrad.jpg | https://www.flickr.com/photos/202454551@N02/54401808598 | CC BY 2.0 | Alek_1919
+highlights/danilovgrad-1.jpg | https://commons.wikimedia.org/wiki/File:Ostrog_izdaleka_2015.jpg | CC BY 3.0 | Alexey Komarov
+cities/risan.jpg | https://commons.wikimedia.org/wiki/File:Risan,_Bah%C3%ADa_de_Kotor,_Montenegro,_2014-04-19,_DD_05.JPG | CC BY-SA 3.0 | Diego Delso
+highlights/risan-2.jpg | https://commons.wikimedia.org/wiki/File:Risan,_monastero_banja,_cimitero_04.JPG | CC BY 3.0 | Sailko
+highlights/risan-3.jpg | https://commons.wikimedia.org/wiki/File:Lipci_rock_art3.jpg | CC BY-SA 4.0 | Clemens Schmillen
+cities/tivat.jpg | https://commons.wikimedia.org/wiki/File:Tivat_(39402964831).jpg | CC BY-SA 2.0 | Alex Alishevskikh
+highlights/tivat-1.jpg | https://commons.wikimedia.org/wiki/File:Porto_Montenegro.jpg | CC BY-SA 3.0 | Daniel Nyul
+highlights/tivat-4.jpg | https://commons.wikimedia.org/wiki/File:Sunset_over_the_Bay_of_Kotor_seen_from_Gornja_Lastva_1.jpg | CC BY 4.0 | Alexkom000
+cities/sveti-stefan.jpg | https://commons.wikimedia.org/wiki/File:Sveti_Stefan_(05).jpg | CC BY-SA 4.0 | Marcin Konsek
+highlights/sveti-stefan-1.jpg | https://commons.wikimedia.org/wiki/File:Sveti_Stefan_Montenegro_may_2021_(9).jpg | CC BY-SA 4.0 | Daniya.Mostovaya
+highlights/sveti-stefan-2.jpg | https://commons.wikimedia.org/wiki/File:Sveti_Stefan_Beach_-_public_beach_on_the_left_side_of_the_peninsula.jpg | CC BY-SA 4.0 | BuhaM
+highlights/sveti-stefan-3.jpg | https://commons.wikimedia.org/wiki/File:Praskvica_Monastery_(49007348918).jpg | CC BY-SA 2.0 | Jean-Marc Astesana from Voisins le Bretonneux, France
+cities/petrovac.jpg | https://commons.wikimedia.org/wiki/File:Petrovac,_Montenegro,_2014-04-18,_DD_05.JPG | CC BY-SA 3.0 | Diego Delso
+highlights/petrovac-1.jpg | https://commons.wikimedia.org/wiki/File:Bjelajska_tvr%C4%91ava_2.jpg | CC BY-SA 4.0 | Zavičajac
+highlights/petrovac-2.jpg | https://commons.wikimedia.org/wiki/File:Beach_of_Petrovac_na_Moru,_Montenegro.JPG | CC BY-SA 3.0 | Mazbln
+cities/bar.jpg | https://commons.wikimedia.org/wiki/File:%C5%BDCG_461_039_with_IC_Beograd_-_Bar_at_Lutovo.jpg | CC BY-SA 4.0 | Kabelleger / David Gubler
+highlights/bar-1.jpg | https://commons.wikimedia.org/wiki/File:Stari_Bar,_Montenegro,_2014-04-18,_DD_01.JPG | CC BY-SA 3.0 | Diego Delso
+highlights/bar-2.jpg | https://commons.wikimedia.org/wiki/File:Old_olive_tree_in_Bar,_Montenegro.jpg | CC BY-SA 4.0 | Sergeagle
+highlights/bar-3.jpg | https://commons.wikimedia.org/wiki/File:King_Nicola%27s_Palace_2011.jpg | CC BY-SA 3.0 | Fabizor
+cities/virpazar.jpg | https://www.flickr.com/photos/21925196@N08/35998116162 | CC BY-SA 2.0 | luca.sartoni
+highlights/virpazar-1.jpg | https://commons.wikimedia.org/wiki/File:City_view_from_Virpazar_03.jpg | CC BY 4.0 | MOs810
+highlights/virpazar-2.jpg | https://commons.wikimedia.org/wiki/File:Besac_0107_02.jpg | CC BY-SA 4.0 | BuhaM
+highlights/virpazar-3.jpg | https://commons.wikimedia.org/wiki/File:X06.15_Festung_Lesendro,_Oberburg.jpg | CC BY-SA 4.0 | Falk2
+highlights/virpazar-4.jpg | https://commons.wikimedia.org/wiki/File:%C5%BDabljak_Crnojevi%C4%87a_-_Golubovci_-_panoramio.jpg | CC BY-SA 3.0 | Zoran Kurelić Rabko
+cities/pluzine.jpg | https://www.flickr.com/photos/84292292@N00/5128953334 | CC BY-SA 2.0 | Aleksandr Zykov
+highlights/pluzine-1.jpg | https://commons.wikimedia.org/wiki/File:Piva_Lake_2.JPG | CC BY-SA 4.0 | Julian Nyča
+highlights/pluzine-2.jpg | https://commons.wikimedia.org/wiki/File:Manastir_Piva_3.jpg | Public domain | Wiki surfer bcr
+cities/pljevlja.jpg | https://commons.wikimedia.org/wiki/File:Pljevlja_View.jpg | CC BY-SA 3.0 | Julian Nyča
+highlights/pljevlja-1.jpg | https://commons.wikimedia.org/wiki/File:Huseinpa%C5%A1aMosque.jpg | CC BY-SA 4.0 | Desemeus
+highlights/pljevlja-2.jpg | https://commons.wikimedia.org/wiki/File:Holy_Trinity_Pljevlja_-_Montenegro.jpg | CC BY-SA 3.0 | Solumija
+highlights/pljevlja-4.jpg | https://commons.wikimedia.org/wiki/File:%C4%90ur%C4%91evi%C4%87a_Tara_Bridge_B1.jpg | CC BY-SA 4.0 | Jerzy Opioła
+cities/kolasin.jpg | https://commons.wikimedia.org/wiki/File:Kolasin_-_Town_view.JPG | Public domain | Ant83 at Serbian Wikipedia
+highlights/kolasin-1.jpg | https://commons.wikimedia.org/wiki/File:Biogradsko_jezero_(2).JPG | CC BY-SA 4.0 | Avi1111 dr. avishai teicher
+highlights/kolasin-2.jpg | https://commons.wikimedia.org/wiki/File:Mora%C4%8Da_Monastery_(Manastir_Mora%C4%8Da)_-_panoramio.jpg | CC BY 3.0 | josefec
+cities/bijelo-polje.jpg | https://commons.wikimedia.org/wiki/File:Etno_selo_Vukovic,_Bijelo_Polje,_2013-06-18_-_panoramio.jpg | CC BY-SA 3.0 | Zlatomir Bacic (Back…
+cities/berane.jpg | https://commons.wikimedia.org/wiki/File:5160_Berane_-_Donje_Zaostro_Montenegro_Landschap.jpg | CC BY 4.0 | JakobHosp
+highlights/berane-1.jpg | https://commons.wikimedia.org/wiki/File:Durdevi_Stupovi_Monstry_1213_Berane_10_53_20_429000.jpeg | CC BY 4.0 | JakobHosp
+cities/rozaje.jpg | https://commons.wikimedia.org/wiki/File:FA_%22Ro%C5%BEaje%22_Turkey.jpg | CC BY-SA 4.0 | Alminnurkovic
+highlights/rozaje-1.jpg | https://commons.wikimedia.org/wiki/File:Rozaje_Ganica_Kula.JPG | CC BY-SA 3.0 | Mazbln
+highlights/rozaje-2.jpg | https://commons.wikimedia.org/wiki/File:White_Hajla_2403_m.jpg | CC BY-SA 3.0 | Snownjeri
+highlights/plav-1.jpg | https://commons.wikimedia.org/wiki/File:Plav_Lake_Winter_Aerial_View_2.jpg | CC0 | Albinfo
+cities/gusinje.jpg | https://commons.wikimedia.org/wiki/File:Asciugamano_ricamato_da_gusinje,_xix_sec_01.JPG | CC BY 3.0 | Sailko
+highlights/kotor-9.jpg | https://commons.wikimedia.org/wiki/File:Collegiate_Church_of_St_Mary,_Warwick.jpg | CC BY-SA 4.0 | DeFacto
+highlights/danilovgrad-2.jpg | https://commons.wikimedia.org/wiki/File:Q11785025.jpg | CC BY-SA 3.0 | Wikiwiki
+highlights/danilovgrad-3.jpg | https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%98%D0%B5%D1%82%D0%BB%D0%BE%D0%BF%D0%B8%D1%81_%D1%81%D1%80%D0%B1._%D0%BF%D1%80._%D1%86%D1%80._%D0%A1%D0%B2._%D0%A2%D0%B5%D0%BA%D0%BB%D0%B5_%D1%83_%D0%94%D0%B0%D0%BD%D0%B8%D0%BB%D0%B8%D0%B2%D0%B3%D1%80%D0%B0%D0%B4%D1%83.jpg | CC BY 4.0 | Andrija12345678
+highlights/tivat-2.jpg | https://commons.wikimedia.org/wiki/File:Turm_der_Residenz_Bu%C4%87a_Lukovi%C4%87_in_Tivat.jpg | CC BY-SA 4.0 | Schokifaktor
+highlights/bar-4.jpg | https://commons.wikimedia.org/wiki/File:Saborni_hram,_Bar.jpg | CC BY-SA 4.0 | August Dominus
+highlights/bijelo-polje-1.jpg | https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%98%D0%B5%D1%82%D0%BB%D0%BE%D0%BF%D0%B8%D1%81_%D1%81%D1%80%D0%B1%D1%81%D0%BA%D0%B5_%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%BD%D0%B5_%D1%86%D1%80%D0%BA%D0%B2%D0%B5_%D0%A1%D0%B2%D0%B5%D1%82%D0%B8%D1%85_%D0%B0%D0%BF%D0%BE%D1%81%D1%82%D0%BE%D0%BB%D0%B0_%D0%9F%D0%B5%D1%82%D1%80%D0%B0_%D0%B8_%D0%9F%D0%B0%D0%B2%D0%BB%D0%B0_%D1%83_%D0%91%D0%B8%D1%98%D0%B5%D0%BB%D0%BE%D0%BC_%D0%9F%D0%BE%D1%99%D1%8310.jpg | CC BY-SA 4.0 | Andrija12345678
+highlights/bijelo-polje-2.jpg | https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%98%D0%B5%D1%82%D0%BB%D0%BE%D0%BF%D0%B8%D1%81_%D1%81%D1%80%D0%B1._%D0%BF%D1%80._%D1%86%D1%80._%D0%9D%D0%B8%D0%BA%D0%BE%D1%99%D0%B0%D1%86_%D1%83_%D0%91%D0%B8%D1%98%D0%B5%D0%BB%D0%BE%D0%BC_%D0%9F%D0%BE%D1%99%D1%83.jpg | CC BY-SA 4.0 | Andrija12345678
+cities/plav.jpg | https://commons.wikimedia.org/wiki/File:Plav_Montenegro_Peaks_(56811).jpg | CC BY 4.0 | Andre Hospers

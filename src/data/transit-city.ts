@@ -10865,6 +10865,150 @@ export const cityTransitById: Record<string, CityTransit> = {
     apps: [
     ],
   },
+  niksic: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  danilovgrad: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 오스트로그 수도원은 차나 택시로 다닙니다.',
+      en: 'Walk the town; a car or taxi for Ostrog.',
+    },
+    apps: [
+    ],
+  },
+  risan: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서, 코토르·헤르체그노비는 해안 버스로 다닙니다.',
+      en: 'Walk the village; coastal buses to Kotor and Herceg Novi.',
+    },
+    apps: [
+    ],
+  },
+  tivat: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  'sveti-stefan': {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서, 부드바·페트로바츠는 해안 버스로 다닙니다.',
+      en: 'Walk the village; coastal buses to Budva and Petrovac.',
+    },
+    apps: [
+    ],
+  },
+  petrovac: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서, 부드바·바르는 해안 버스로 다닙니다.',
+      en: 'Walk the village; coastal buses to Budva and Bar.',
+    },
+    apps: [
+    ],
+  },
+  bar: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 스타리 바르는 버스나 택시로 다닙니다.',
+      en: 'Walk the centre; bus or taxi up to Stari Bar.',
+    },
+    apps: [
+    ],
+  },
+  virpazar: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서, 호수는 배로, 요새들은 차로 다닙니다.',
+      en: 'Walk the village; boats on the lake and a car for the fortresses.',
+    },
+    apps: [
+    ],
+  },
+  pluzine: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서, 수도원과 호숫길은 차로 다닙니다.',
+      en: 'Walk the village; a car for the monastery and lake roads.',
+    },
+    apps: [
+    ],
+  },
+  pljevlja: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  kolasin: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서, 국립공원과 수도원은 차나 택시로 다닙니다.',
+      en: 'Walk the village; a car or taxi for the park and monastery.',
+    },
+    apps: [
+    ],
+  },
+  'bijelo-polje': {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  berane: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  rozaje: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  plav: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서, 구시녜와 산길은 차로 다닙니다.',
+      en: 'Walk the village; a car for Gusinje and the mountains.',
+    },
+    apps: [
+    ],
+  },
+  gusinje: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서, 산길 입구는 차로 다닙니다.',
+      en: 'Walk the village; a car to the trailheads.',
+    },
+    apps: [
+    ],
+  },
   zabljak: {
     modes: ['walk', 'bus', 'taxi'],
     howTo: {

@@ -1562,7 +1562,12 @@ export const countries: Country[] = [
       background: '#FCE8EA',
       text: '#3A0A10',
     },
-    cityIds: ['kotor', 'perast', 'budva', 'ulcinj', 'podgorica', 'cetinje', 'zabljak', 'herceg-novi'],
+    cityIds: ['podgorica', 'cetinje', 'niksic', 'danilovgrad', 'kotor', 'perast', 'risan', 'herceg-novi', 'tivat', 'budva', 'sveti-stefan', 'petrovac', 'bar', 'virpazar', 'ulcinj', 'zabljak', 'pluzine', 'pljevlja', 'kolasin', 'bijelo-polje', 'berane', 'rozaje', 'plav', 'gusinje'],
+    cityGroups: [
+      { title: { ko: '중부', en: 'Central' }, cityIds: ['podgorica', 'cetinje', 'niksic', 'danilovgrad'] },
+      { title: { ko: '해안', en: 'Coastal' }, cityIds: ['kotor', 'perast', 'risan', 'herceg-novi', 'tivat', 'budva', 'sveti-stefan', 'petrovac', 'bar', 'virpazar', 'ulcinj'] },
+      { title: { ko: '북부', en: 'Northern' }, cityIds: ['zabljak', 'pluzine', 'pljevlja', 'kolasin', 'bijelo-polje', 'berane', 'rozaje', 'plav', 'gusinje'] },
+    ],
   },
   {
     id: 'rs',

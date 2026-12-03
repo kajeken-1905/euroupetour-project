@@ -1,0 +1,95 @@
+niksic|r|Restaurant Merak|5. proleterske brigade|rest|4.7/365
+niksic|r|Restoran Knjaz||rest|4.7/186
+niksic|r|Konoba Vidikovac|Miločani bb|easteu|4.7/1429
+niksic|r|Bistro Vuk|Dr Nika Miljanića|bistro|4.9/89
+niksic|r|Restaurant Trebjesa|Trebjesa|rest|4.7/140
+niksic|b|La Parisienne|Njegoševa 10|bakery|4.8/276
+niksic|b|Ginger Cakes|Trg Slobode 2|cake|4.4/312
+niksic|b|Pekara|Marka Miljanova|bakery|4.5/511
+niksic|b|Wienerbrød Merlin||dessert|4.5/81
+niksic|c|Priča caffe bar|Trg Slobode|cafebar|4.7/115
+niksic|c|Blues Brothers Bar|Njegoševa 9|cafebar|4.9/141
+niksic|c|Lounge Bar Piatto|Bulevar Vuka Mićunovića|cafe|4.8/489
+niksic|c|Gastro Caffe Mašta|Dr Josipa Sladea 12|cafe|4.6/97
+danilovgrad|r|Alimento||family|5.0/208
+danilovgrad|r|Restoran Muštuluk|Ćurilac bb|easteu|4.6/384
+danilovgrad|r|Restoran Mastika||rest|4.5/292
+danilovgrad|r|Picerija restoran Obala||pizza|4.5/212
+danilovgrad|r|Restoran i domaćinstvo Jovanović||rest|4.6/142
+risan|r|Onogošt||grill|4.6/270
+risan|c|Piccoletto||coffee|4.5/91
+tivat|r|Korzo Kitchen|Bogišići bb|rest|4.9/529
+tivat|r|Lumière Bistrot|Porto Montenegro|med|4.9/238
+tivat|r|MILÃ Restaurant|Kapetana Marka Martinovića 3|asian|4.8/574
+tivat|r|Sofi|Šetalište Kapetana Iva Vizina 28|rest|4.7/937
+tivat|r|Macaroni Handmade Pasta|Palih Boraca|italian|4.8/1296
+tivat|b|Pekara Davidović|II Dalmatinske|bakery|4.4/328
+tivat|b|Bakery Kordić|Kalimanjska 54|bakery|4.4/337
+tivat|b|Pekara Zupa|Zupa|bakery|4.5/121
+tivat|b|Bakery Seljanovo|Bokeljska|bakery|4.3/206
+tivat|b|Yummy|21. Novembra 12a|dessert|4.8/151
+tivat|c|Capulus Coffee|Kamelija 6|coffee|4.9/471
+tivat|c|COVERY specialty coffee & bar|Seljanovo|coffee|4.9/261
+tivat|c|Coffee Novi|Pod Kuk 2|coffee|4.6/182
+tivat|c|Lotta|Porto Montenegro, Strada Navale|cafe|4.7/93
+tivat|c|Caffe Vergnano 1882|Porto Montenegro|coffee|4.5/115
+sveti-stefan|r|Paštrovića Dvori|Blizikuće bb|rest|4.6/798
+sveti-stefan|r|Bankada|Blizikuće bb|med|4.5/1271
+sveti-stefan|r|Konoba More|Obala 18, Pržno|fish|4.7/1506
+sveti-stefan|r|Muse Restaurant & Bar|Vukice Mitrović|med|4.3/176
+sveti-stefan|r|Konoba Zago|Obala 5, Pržno|med|4.3/210
+sveti-stefan|c|St. Stefan Beach Bar||cafe|4.5/112
+petrovac|r|Pellegrino|Obala 33|rest|4.7/689
+petrovac|r|Mali trg brunch & pizza|Ulica II 19|pizza|4.7/1125
+petrovac|r|Restoran Orada|Ulica II|rest|4.6/545
+petrovac|r|Pinus Maritimum by Taste of Asia|Plaža Lučice|asian|4.6/1113
+petrovac|r|Mediteraneo|Obala 17|rest|4.5/460
+petrovac|b|Pekara Diki||bakery|4.6/305
+petrovac|c|Mia Monte Cafe|Nika Anđusa 4|coffee|4.9/278
+petrovac|c|Ruštulato gelato||icecream|4.9/175
+petrovac|c|MoMo Gelato||icecream|4.7/91
+bar|r|Food Stories|Bulevar 24. Novembra|rest|4.9/366
+bar|r|Banjalučki Ćevap|Požarevačka|grill|4.9/988
+bar|r|Morski Vuk|Rista Lekića|fish|4.8/156
+bar|r|Mediteran|Mila Damjanovića 1|med|4.8/1029
+bar|r|Konoba Akvadukt|Starobarska čaršija|rest|4.7/422
+bar|b|Figaro - Radionica slatkih ukusa|Makedonska|cake|4.8/228
+bar|b|Burekdžinica Fontana||pie|4.7/83
+bar|b|Pekara Slovenska|Rista Lekića|bakery|4.5/95
+bar|b|Pekara Evropa|Jadranska magistrala|bakery|4.4/346
+bar|c|YOUR TIME|Maršala Tita 10|cafe|4.7/919
+bar|c|Crazy Ice cream|Šetalište Kralja Nikole|icecream|4.7/140
+bar|c|Caffe Dolce Factory|Vladimira Rolovića 3|cafe|4.3/100
+bar|c|Macchiato|Maršala Tita|cafe|4.3/91
+virpazar|r|De'Andros Restaurant|Virpazar bb|fine|4.9/943
+virpazar|r|Restaurant Pelikan|Trg Ustanka 34|fish|4.7/8138
+virpazar|r|Restoran Stari Konak||rest|4.6/723
+virpazar|r|Konoba Demidžana||fish|4.5/555
+virpazar|r|Boat restaurant Silistria||fish|4.5/811
+pluzine|r|Restoran Jezero||rest|4.3/461
+pljevlja|r|Tri Šešira|Njegoševa|rest|4.8/147
+pljevlja|r|Restaurant Taša||rest|4.7/603
+pljevlja|r|Cafe Bar 4 Sobe|Tršova|rest|4.8/159
+pljevlja|r|Restoran Ognjište||rest|4.7/224
+kolasin|r|Planinska trpeza|Mojkovačka 12|regional|4.9/191
+kolasin|r|Sherpas Restaurant|Boška Rašovića|rest|4.6/1346
+kolasin|r|Savardak||regional|4.6/817
+kolasin|r|Restoran Vodenica||rest|4.5/1055
+kolasin|r|Nišavić Tavern|IV Proleterske|rest|4.5/703
+kolasin|b|La Parisienne Kolašin|Buda Tomovića|bakery|4.7/241
+kolasin|c|Caffe Napoleon|13. jula|coffee|4.6/230
+kolasin|c|Caffe bar SFRJ|IV Proleterske|cafebar|4.8/91
+bijelo-polje|r|Ćevabdžinica Kod Senča|Tršova|grill|4.6/295
+bijelo-polje|r|Stari Grad 1984|Kneza Miroslava|pizza|4.7/109
+bijelo-polje|r|Restoran Durmitor||rest|4.5/460
+bijelo-polje|r|Hotel-Restoran Dvor||rest|4.6/675
+bijelo-polje|b|Pekara Šar||bakery|4.5/119
+bijelo-polje|b|Pekara 6||bakery|4.5/235
+berane|r|Studio Food & Wine bar|Mojsija Zečevića|bistro|4.9/91
+berane|r|Plavi Lim||regional|4.7/131
+berane|r|Caffe Restoran Viaggio|Buče bb|rest|4.4/398
+rozaje|r|Restoran Kero|Jaha Kurtagića bb|grill|4.8/176
+rozaje|r|Gastro bar Gastroli||rest|4.6/117
+rozaje|r|Ethno Restaurant Ognjište||regional|4.6/327
+rozaje|r|Restoran Duga||serb|4.5/227
+plav|r|Redžić Grill House||grill|5.0/95

@@ -3711,6 +3711,64 @@ export const STAY: Record<string, StayArea[]> = {
   ulcinj: [
     a('구시가와 작은 해변 주변', 'Old town & Small Beach', 'Ulcinj old town', '처음 가는 여행에 추천|Best for a first visit', '구시가와 시내 해변, 식당이 걸어서 닿습니다.|The old town, town beach and restaurants on foot.'),
   ],
+  niksic: [
+    a('시내 중심', 'Centre', 'Nikšić centre', '처음 가는 여행에 추천|Best for a first visit', '역과 궁, 요새가 걸어서 닿습니다.|The station, palace and fortress are on foot.'),
+    a('포드고리차에서 다녀오기', 'Base in Podgorica', 'Podgorica', '거점에서 다녀오기|Day trip from a base', '기차로 약 1시간 5분입니다.|About 1 hr 5 by train.'),
+  ],
+  danilovgrad: [
+    a('시내', 'Centre', 'Danilovgrad centre', '처음 가는 여행에 추천|Best for a first visit', '역과 강변이 가깝습니다.|Close to the station and the river.'),
+    a('포드고리차에서 다녀오기', 'Base in Podgorica', 'Podgorica', '거점에서 다녀오기|Day trip from a base', '기차로 약 30분입니다.|About 30 min by train.'),
+  ],
+  risan: [
+    a('마을 중심', 'Village centre', 'Risan', '마을에서 묵기|Stay in the village', '모자이크와 버스 정류장이 걸어서 닿습니다.|The mosaics and the bus stop are on foot.'),
+    a('코토르에서 다녀오기', 'Base in Kotor', 'Kotor', '거점에서 다녀오기|Day trip from a base', '차로 약 30분입니다.|About 30 min by car.'),
+  ],
+  tivat: [
+    a('시내·포르토 몬테네그로', 'Centre & Porto Montenegro', 'Tivat centre', '처음 가는 여행에 추천|Best for a first visit', '해안 산책로와 항구가 걸어서 닿습니다.|The promenade and marina are on foot.'),
+    a('코토르에서 다녀오기', 'Base in Kotor', 'Kotor', '거점에서 다녀오기|Day trip from a base', '차로 약 15분입니다.|About 15 min by car.'),
+  ],
+  'sveti-stefan': [
+    a('마을과 해변', 'Village & beach', 'Sveti Stefan', '마을에서 묵기|Stay in the village', '해변과 전망 지점이 걸어서 닿습니다.|The beach and viewpoints are on foot.'),
+    a('부드바에서 다녀오기', 'Base in Budva', 'Budva', '거점에서 다녀오기|Day trip from a base', '차로 약 20분입니다.|About 20 min by car.'),
+  ],
+  petrovac: [
+    a('해변 앞', 'Beachfront', 'Petrovac na Moru', '마을에서 묵기|Stay in the village', '해변과 요새가 걸어서 닿습니다.|The beach and fortress are on foot.'),
+    a('부드바에서 다녀오기', 'Base in Budva', 'Budva', '거점에서 다녀오기|Day trip from a base', '차로 약 30분입니다.|About 30 min by car.'),
+  ],
+  bar: [
+    a('토폴리차·시내', 'Topolica & centre', 'Bar centre', '처음 가는 여행에 추천|Best for a first visit', '역과 항구, 바닷가 산책로가 가깝습니다.|Close to the station, port and promenade.'),
+  ],
+  virpazar: [
+    a('마을 중심', 'Village centre', 'Virpazar', '마을에서 묵기|Stay in the village', '부두와 역이 걸어서 닿습니다.|The quay and station are on foot.'),
+    a('포드고리차에서 다녀오기', 'Base in Podgorica', 'Podgorica', '거점에서 다녀오기|Day trip from a base', '기차로 약 30분입니다.|About 30 min by train.'),
+  ],
+  pluzine: [
+    a('마을 중심', 'Village centre', 'Plužine', '마을에서 묵기|Stay in the village', '호숫가와 버스 정류장이 가깝습니다.|Close to the lake and bus stop.'),
+    a('자블야크에서 다녀오기', 'Base in Žabljak', 'Žabljak', '거점에서 다녀오기|Day trip from a base', '차로 약 1시간입니다.|About 1 hr by car.'),
+  ],
+  pljevlja: [
+    a('시내 중심', 'Centre', 'Pljevlja centre', '처음 가는 여행에 추천|Best for a first visit', '모스크와 박물관이 걸어서 닿습니다.|The mosque and museum are on foot.'),
+    a('자블야크에서 다녀오기', 'Base in Žabljak', 'Žabljak', '거점에서 다녀오기|Day trip from a base', '차로 약 1시간 20분입니다.|About 1 hr 20 by car.'),
+  ],
+  kolasin: [
+    a('마을 중심', 'Village centre', 'Kolašin centre', '처음 가는 여행에 추천|Best for a first visit', '버스터미널과 식당이 가깝습니다.|Close to the bus station and restaurants.'),
+  ],
+  'bijelo-polje': [
+    a('시내 중심', 'Centre', 'Bijelo Polje centre', '처음 가는 여행에 추천|Best for a first visit', '역과 교회가 가깝습니다.|Close to the station and churches.'),
+  ],
+  berane: [
+    a('시내 중심', 'Centre', 'Berane centre', '처음 가는 여행에 추천|Best for a first visit', '버스터미널과 박물관이 가깝습니다.|Close to the bus station and museum.'),
+  ],
+  rozaje: [
+    a('시내 중심', 'Centre', 'Rožaje centre', '처음 가는 여행에 추천|Best for a first visit', '버스터미널과 박물관이 가깝습니다.|Close to the bus station and museum.'),
+  ],
+  plav: [
+    a('마을 중심', 'Village centre', 'Plav centre', '처음 가는 여행에 추천|Best for a first visit', '호수와 탑이 걸어서 닿습니다.|The lake and tower are on foot.'),
+  ],
+  gusinje: [
+    a('마을 중심', 'Village centre', 'Gusinje', '마을에서 묵기|Stay in the village', '산길 출발점까지 차로 가깝습니다.|A short drive to the trailheads.'),
+    a('플라브에서 다녀오기', 'Base in Plav', 'Plav', '거점에서 다녀오기|Day trip from a base', '차로 약 20분입니다.|About 20 min by car.'),
+  ],
   podgorica: [
     a('시내 중심', 'City centre', 'Podgorica city centre', '걸어서 구경·가성비|Walkable, good value', '숙소 대부분이 모여 있고 볼거리가 걸어서 닿으며 값이 싼 편입니다.|Most hotels are here, the sights are walkable and prices are low.'),
   ],
