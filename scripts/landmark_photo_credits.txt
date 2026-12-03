@@ -7554,3 +7554,68 @@ highlights/bijelo-polje-2.jpg | https://commons.wikimedia.org/wiki/File:%D0%A1%D
 cities/plav.jpg | https://commons.wikimedia.org/wiki/File:Plav_Montenegro_Peaks_(56811).jpg | CC BY 4.0 | Andre Hospers
 highlights/plav-3.jpg | https://commons.wikimedia.org/wiki/File:Peaks_of_the_Balkans_-_144_(38004414575).jpg | CC BY 2.0 | Bruno Rijsman
 highlights/gusinje-2.jpg | https://commons.wikimedia.org/wiki/File:Peaks_of_the_Balkans_-_228_(38175751894).jpg | CC BY 2.0 | Bruno Rijsman
+highlights/sarajevo-11.jpg | https://commons.wikimedia.org/wiki/File:Sarajevo_emperors_mosque_IMG_1132.jpg | CC BY-SA 3.0 | Bjoertvedt
+highlights/sarajevo-12.jpg | https://commons.wikimedia.org/wiki/File:Sarajevo_Old_Orthodox_Church_02.jpg | CC BY-SA 4.0 | Bernard Gagnon
+highlights/sarajevo-13.jpg | https://commons.wikimedia.org/wiki/File:Sarajevo_-_Katedrala_Srca_Isusova_(49094383781).jpg | CC BY 2.0 | Fred Romero from Paris, France
+highlights/sarajevo-14.jpg | https://commons.wikimedia.org/wiki/File:National_Museum_of_BiH_Aerial.JPG | CC BY-SA 4.0 | Julian Nyča
+highlights/mostar-10.jpg | https://commons.wikimedia.org/wiki/File:Mostar_%E2%80%93_Partizansko_groblje_(2022)_01.jpg | CC BY-SA 3.0 | Julian Nyča
+cities/bjelasnica.jpg | https://commons.wikimedia.org/wiki/File:Krvavac_(2062_mnv,_Bjela%C5%A1nica).jpg | CC BY-SA 4.0 | A81t
+highlights/bjelasnica-1.jpg | https://commons.wikimedia.org/wiki/File:Pogled_na_stazu_Babin_do_(2022).jpg | CC BY-SA 4.0 | Panassko
+highlights/bjelasnica-2.jpg | https://commons.wikimedia.org/wiki/File:Lukomir_Village_(3886707753).jpg | CC BY 2.0 | NH53
+highlights/bjelasnica-3.jpg | https://commons.wikimedia.org/wiki/File:Igman.jpg | CC BY-SA 3.0 | Xe0us at English Wikipedia
+cities/kraljeva-sutjeska.jpg | https://commons.wikimedia.org/wiki/File:Kraljeva_Sutjeska%CC%9E_banner.jpg | CC BY-SA 4.0 | AnToni
+highlights/kraljeva-sutjeska-1.jpg | https://commons.wikimedia.org/wiki/File:Samostan_i_%C5%BEupa_sv._Ivana_Krstitelja-Kraljeva-Sutjeska.jpg | CC BY-SA 3.0 | http://www.bosnasrebrena.ba
+highlights/kraljeva-sutjeska-2.jpg | https://commons.wikimedia.org/wiki/File:D%C5%BEamija_sultana_Mehmeda_Fatiha_Kraljeva_Sutjeska.jpg | CC BY 3.0 | Vrtleska225 (talk · contribs)
+highlights/kraljeva-sutjeska-4.jpg | https://commons.wikimedia.org/wiki/File:Bobovac_11.jpg | CC BY-SA 4.0 | Mr.Strandman
+cities/fojnica.jpg | https://www.flickr.com/photos/94684302@N02/8656079702 | CC BY 2.0 | alterural
+highlights/fojnica-2.jpg | https://commons.wikimedia.org/wiki/File:Prokosko_jezero.jpg | CC BY-SA 2.0 | rejflinger
+cities/konjic.jpg | https://commons.wikimedia.org/wiki/File:Konjic_mosque_and_Neretva.jpg | CC BY-SA 4.0 | Mhare
+highlights/konjic-1.jpg | https://commons.wikimedia.org/wiki/File:Historic_Konjic_Bridge_2024_2.jpg | CC0 | Bdx
+highlights/konjic-2.jpg | https://commons.wikimedia.org/wiki/File:ARK_Konjic.jpg | CC BY-SA 4.0 | Zavičajac
+highlights/konjic-3.jpg | https://commons.wikimedia.org/wiki/File:Boracko_jezero.JPG | Public domain | Rochass
+cities/medjugorje.jpg | https://www.flickr.com/photos/34409164@N06/4693704796 | CC0 1.0 | gnuckx
+highlights/medjugorje-1.jpg | https://www.flickr.com/photos/34409164@N06/4695236472 | CC0 1.0 | gnuckx
+highlights/medjugorje-2.jpg | https://commons.wikimedia.org/wiki/File:Podbrdo_(Me%C4%91ugorje)_03.jpg | CC0 | Elbert Hampton
+highlights/medjugorje-3.jpg | https://www.flickr.com/photos/38194020@N00/48005786061 | CC BY 2.0 | kpaulsen
+cities/stolac.jpg | https://commons.wikimedia.org/wiki/File:Stolac,_%C5%BEupna_ku%C4%87a.jpg | CC BY-SA 4.0 | Cruz.croce
+highlights/stolac-1.jpg | https://commons.wikimedia.org/wiki/File:Radimlja_Southwest.jpg | CC BY 4.0 | Prof saxx
+highlights/stolac-2.jpg | https://commons.wikimedia.org/wiki/File:Stari_grad_Stolac_(01).JPG | CC BY 3.0 | Ma▀▄Ga
+highlights/stolac-3.jpg | https://commons.wikimedia.org/wiki/File:Begovina_architectural_ensemble_in_Stolac,_Bosnia_and_Herzegovina_(November_2026)-bs.jpg | CC BY-SA 4.0 | Minja Klarić
+highlights/stolac-4.jpg | https://commons.wikimedia.org/wiki/File:Daorson_(45).jpg | CC BY 3.0 | Ma▀▄Ga
+cities/livno.jpg | https://www.flickr.com/photos/27813593@N00/7608974202 | CC BY 2.0 | brian395
+highlights/livno-1.jpg | https://commons.wikimedia.org/wiki/File:Samostan_sv._Petra_i_Pavla,_Livno_(Gorica).jpg | CC BY-SA 3.0 | http://www.bosnasrebrena.ba
+highlights/livno-2.jpg | https://commons.wikimedia.org/wiki/File:Odles_da_Seceda_da_duman_tl_nibl_Gherd%C3%ABina.jpg | CC BY-SA 3.0 | This Photo was taken by Wolfgang Moroder.  
+
+Feel free to us
+highlights/livno-3.jpg | https://commons.wikimedia.org/wiki/File:Livno_wild_horses_(1).jpg | CC BY 2.0 | Brian Eager from Livno, Bosnia and Herzegovina
+cities/bihac.jpg | https://commons.wikimedia.org/wiki/File:Bihac_Una2.jpg | CC BY-SA 3.0 | Sti2
+highlights/bihac-1.jpg | https://commons.wikimedia.org/wiki/File:D%C5%BEamija_Fethija_(30._4._2017._-_16-45).jpg | CC BY-SA 4.0 | Golden Bosnian Lily
+highlights/bihac-2.jpg | https://commons.wikimedia.org/wiki/File:Biha%C4%87_%E2%80%93_Kapetanova_kula.jpg | CC BY-SA 3.0 | Julian Nyča
+highlights/bihac-3.jpg | https://commons.wikimedia.org/wiki/File:%C5%A0TRBA%C4%8CKI_BUK_2.JPG | CC BY-SA 4.0 | Nacionalni park Una
+highlights/bihac-4.jpg | https://commons.wikimedia.org/wiki/File:Waterfalls_in_Martin_Brod_2.jpg | CC BY-SA 4.0 | This Photo was taken by Miha Peče.  Feel free to use my phot
+cities/cazin.jpg | https://commons.wikimedia.org/wiki/File:Stijena,_Cazin.jpg | CC BY-SA 4.0 | A81t
+highlights/cazin-1.jpg | https://commons.wikimedia.org/wiki/File:Hrad_Ostrozac_ze_stejnojmenne_visky.jpg | CC BY 3.0 | Martin Brož
+cities/tuzla.jpg | https://commons.wikimedia.org/wiki/File:Tuzla_Sahil.jpg | CC BY-SA 4.0 | Tuzla Belediyesi
+highlights/tuzla-1.jpg | https://commons.wikimedia.org/wiki/File:Pannonian_Lakes,_Winter.jpg | CC BY-SA 4.0 | KalyEV.
+highlights/tuzla-3.jpg | https://commons.wikimedia.org/wiki/File:Tuzla_-_Poljska_(Turali-begova)_d%C5%BEamija_(2019).jpg | CC BY-SA 4.0 | Sebleouf
+cities/prijedor.jpg | https://commons.wikimedia.org/wiki/File:Main_Square_in_Prijedor.jpg | CC0 | Đana Talić
+highlights/prijedor-1.jpg | https://commons.wikimedia.org/wiki/File:Memorial_park_Mrakovica.JPG | CC BY-SA 3.0 | Banovic
+highlights/prijedor-2.jpg | https://commons.wikimedia.org/wiki/File:Kozara_national_park.jpg | CC BY-SA 4.0 | Wikimedia user:Haraldharbinger
+cities/doboj.jpg | https://commons.wikimedia.org/wiki/File:Tvr%C4%91ava_Doboj_2.jpg | CC BY-SA 4.0 | Inga Cvijanovic
+highlights/doboj-1.jpg | https://commons.wikimedia.org/wiki/File:Doboj_fortress.JPG | Public domain | Ogidog at English Wikipedia
+cities/bijeljina.jpg | https://commons.wikimedia.org/wiki/File:Bijeljina,_centar_grada.jpg | CC0 | Emin Tarahija
+highlights/bijeljina-1.jpg | https://commons.wikimedia.org/wiki/File:EtnoSeloStanisicCrkva.jpg | CC BY-SA 3.0 | Original uploader was Дарко Максимовић at sr.wikipedia
+highlights/bijeljina-2.jpg | https://commons.wikimedia.org/wiki/File:Muzej_Semberije,_Bijeljina_0.jpg | CC BY-SA 4.0 | Aleksandra Đuričić
+highlights/bijeljina-3.jpg | https://commons.wikimedia.org/wiki/File:Manastir_Svetog_Vasilija_Ostro%C5%A1kog,_Bijeljina_03.jpg | CC BY-SA 4.0 | Gordanaignjatic
+cities/jahorina.jpg | https://commons.wikimedia.org/wiki/File:Jahorina_Jabuka_1.JPG | CC BY-SA 3.0 | Julian Nyča
+highlights/jahorina-1.jpg | https://commons.wikimedia.org/wiki/File:Jahorina,_view_from_Poljice.jpg | CC BY 2.0 | Ratko Bozovic from BgD, Sr
+highlights/jahorina-2.jpg | https://www.flickr.com/photos/38844604@N07/3575222329 | CC BY 2.0 | Ratko Bozovic
+cities/foca.jpg | https://commons.wikimedia.org/wiki/File:Fo%C4%8Da_-_Panorama.jpg | CC0 | ТодорС
+highlights/foca-1.jpg | https://commons.wikimedia.org/wiki/File:Alad%C5%BEa_d%C5%BEamija--.jpg | CC BY-SA 4.0 | Aleksandar Jovancevic
+highlights/foca-2.jpg | https://www.flickr.com/photos/33143388@N04/3886659393 | CC BY 2.0 | NH53
+highlights/foca-3.jpg | https://commons.wikimedia.org/wiki/File:Peru%C4%87ica_primeval_forest_(7901927430).jpg | CC BY 2.0 | Erwan Martin from Plouzané, France
+cities/brcko.jpg | https://www.flickr.com/photos/76517699@N06/9475747365 | CC BY 2.0 | IDBancroft
+highlights/brcko-1.jpg | https://commons.wikimedia.org/wiki/File:Vije%C4%87nica_i_Hotel_Posavina_Br%C4%8Dko.jpg | CC BY-SA 4.0 | Vladanovski
+highlights/fojnica-1.jpg | https://commons.wikimedia.org/wiki/File:An%C4%91eo_Zvizdovi%C4%87,_statua_kod_samostana_u_Fojnici.jpg | CC BY-SA 4.0 | Zavičajac
+highlights/tuzla-2.jpg | https://commons.wikimedia.org/wiki/File:Tuzla_-_Pannonian_Lakes_-_Geology_Museum_(2019).jpg | CC BY-SA 4.0 | Sebleouf
+highlights/prijedor-3.jpg | https://commons.wikimedia.org/wiki/File:Musej_prijedor.jpg | CC BY-SA 3.0 | User:Cdti87

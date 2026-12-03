@@ -1,0 +1,151 @@
+bihac|r|Restoran Bedem Krajina|Bosanska 31|easteu|4.7/293
+bihac|r|Restoran River Una|Džemala Bijedića 12|easteu|4.3/2036
+bihac|r|Čardak na Uni|Ulica 502. viteške brdske brigade|halal|4.3/2407
+bihac|r|Restoran KD|Harmani H-15|pizza|4.7/1059
+bihac|r|Pitara Friško|Trg Slobode bb|pie|4.8/157
+bihac|b|Pekara Ozimice|Dr. Irfana Ljubijankića 37|bakery|4.6/285
+bihac|b|Pekara Harmani|Vazduhoplovne grupe 6|bakery|4.4/349
+bihac|b|Domaća radinost Dinka|Murat-bega Ibrahimpašića|bakery|4.7/82
+bihac|b|Slastičarna Ozimice|Himze Polovine 14|cake|4.4/225
+bihac|c|Nostro Cafe|502. viteške brigade 3|coffee|4.8/99
+bihac|c|EURO caffe|Trg maršala Tita 18|cafe|4.7/267
+bihac|c|Kafeterija|Bosanska bb|coffee|4.5/407
+bihac|c|Caffe bar Imperial|Murat-bega Ibrahimpašića 10|cafebar|4.6/216
+bihac|c|Flash Art|Gazi Husrev-begova 2|cafe|4.5/254
+konjic|r|Donja Mahala|Donje polje 14|easteu|4.8/339
+konjic|r|La Ruche|Zuke Džumhura 15|rest|4.5/436
+konjic|r|Mezzanotte|Maršala Tita 68|pizza|4.7/312
+konjic|r|Ćevabdžinica Hajduk|Trg državnosti bb|grill|4.7/223
+konjic|r|Buregdžinica SAČ|Pave Anđelića|pie|4.9/272
+konjic|b|Caffe slastičarna & pizzeria Amore|Kolonija bb|pastry|4.7/359
+konjic|b|Bakery Aroma|Kolonija 2|bakery|4.4/444
+konjic|b|Pekara Centar|Maršala Tita 70|bakery|4.4/163
+konjic|b|Caffe Slastičarna Cup|Maršala Tita 2|cake|4.3/115
+konjic|c|Café Garage|Varda 20|cafebar|4.7/115
+konjic|c|Caffe Bar Dijalog|Donje polje|cafebar|4.8/118
+konjic|c|Admiral|Maršala Tita|cafe|4.7/90
+konjic|c|Caffe Intermezzo|Maršala Tita 81|cafe|4.3/876
+medjugorje|r|Restaurant Filii|Krstine 67|rest|4.8/3605
+medjugorje|r|Pivnica Međugorje|Pape Ivana Pavla II 7|rest|4.7/3339
+medjugorje|r|Grace Restaurant|Pape Ivana Pavla II|rest|4.7/676
+medjugorje|r|Martin’s Wine Restaurant|Krstine 51|rest|4.8/152
+medjugorje|r|Restoran Pitoma drača|Kardinala Stepinca 46|regional|4.8/105
+medjugorje|b|Bellissima caffe & pastry|Franjevačkih mučenika 31|pastry|4.6/190
+medjugorje|c|Brother’s Cafe Bar|Kardinala Stepinca 20|cafebar|4.7/93
+medjugorje|c|Old School Bar (Kaffe)|Bijakovići|cafe|4.7/128
+medjugorje|c|Sweets Snack & Crepe Cafe|Fra Vandelina Vasilja|cafe|4.5/484
+stolac|r|Old Town|Hrvatskih branitelja|easteu|4.8/407
+stolac|r|Stolac Mlinica Old Mill||easteu|4.6/1701
+stolac|r|Behar Restaurant||rest|4.7/496
+stolac|r|Restoran Han||easteu|4.5/1187
+stolac|r|Caffe pizzeria NOTA|Banovinka bb|pizza|4.8/309
+stolac|c|Amigos Coffee Shop||coffee|4.7/116
+stolac|c|Caffe bar Corona|Hrvatskih branitelja|cafebar|4.6/90
+stolac|c|Caffe Bar Epicentar||cafebar|4.6/106
+tuzla|r|Restaurant Limenka|Patriotske lige 24|rest|4.6/4884
+tuzla|r|Restoran Čaršijska česma|Trg žrtava genocida u Srebrenici 2|rest|4.5/1491
+tuzla|r|Sarajka|Jevrejska 6|rest|4.6/1394
+tuzla|r|MamaMia|Trg slobode bb|rest|4.6/2181
+tuzla|r|Zmaj od Bosne|Klosterska 11|easteu|4.5/190
+tuzla|b|Pekara Kabil|Aleja Alije Izetbegovića 46|bakery|4.8/368
+tuzla|b|Pekara Tušanj|Meše Selimovića|bakery|4.6/653
+tuzla|b|Hukić Bakery|Gradska 57|bakery|4.4/518
+tuzla|b|Choco Loco|Prekinute mladosti 10|cake|4.9/136
+tuzla|b|Papi Gelato Tuzla|Hadžihasanage Pašića 3|icecream|4.8/342
+tuzla|c|Coffee Zone|Fra Grge Martića 30|cafe|4.8/997
+tuzla|c|Lijepa priča|Turalibegova 18|cafe|4.7/288
+tuzla|c|Caffe Bar Friends|Pozorišna 15|esp|4.7/177
+tuzla|c|Cafe Bar Sloboda|Solni trg|cafebar|4.5/2012
+tuzla|c|Cafe New York|Turalibegova|cafe|4.6/492
+livno|r|Pivnica Livno|Kneza Mutimira|gastropub|4.7/1526
+livno|r|Restoran Bacchus|Splitska bb|easteu|4.5/915
+livno|r|Ašćinica Happiness|Gabrijela Jurkića|family|4.9/538
+livno|r|Ćevabdžinica Kula|Trg domovinskog rata 4|grill|4.9/216
+livno|r|Fokus - Domaće pite|Trg domovinskog rata 4|pie|4.6/390
+livno|b|Pekarna Anita|Splitska 8|bakery|4.5/83
+livno|c|Caffe Fontana|Kneza Mutimira bb|cafe|4.8/81
+livno|c|Caffe E’viva|Vlade Marijanovića|cafe|4.9/96
+livno|c|Mala Kavana|Kneza Mutimira|cafe|4.6/116
+livno|c|Caffe Tradicija|Obrtnička|cafe|4.7/104
+cazin|r|A-Mirela|Žrtava domovinskog rata|rest|4.7/632
+cazin|r|Restaurant Papillon||rest|4.6/149
+cazin|r|Restoran Čardak|Ulica 1. marta 3|rest|4.6/359
+cazin|r|Restoran i prenoćište Šedrvan|Kasima Ljubijankića|rest|4.5/325
+cazin|r|Restoran Trend|Generala Izeta Nanića|rest|4.3/736
+cazin|c|Club FB|Bošnjačkih šehida|cafe|4.8/109
+cazin|c|Caffe Captain Morgan|Tržni centar Ljiljan|cafe|4.5/233
+cazin|c|City Caffe|Trg Zlatnih ljiljana|cafe|4.3/132
+fojnica|r|Restaurant Stari grad|ZAVNOBiH-a|rest|4.5/567
+fojnica|r|Restoran Kamin Stara Banja|Banjska 3|rest|4.6/342
+fojnica|r|Restoran Ribnjak||fish|4.5/647
+fojnica|r|Restoran Aurora|Novo Naselje 7|rest|4.3/515
+fojnica|c|Caffe bar DANSI|ZAVNOBiH-a|cafebar|4.7/426
+fojnica|c|Caffe Bar Omerta|ZAVNOBiH-a|cafebar|4.6/156
+fojnica|c|Caffe Aiss|Mehmeda spahe 5|cafe|4.6/140
+bjelasnica|r|Planinska kuća Bjelašnica|Babin do|family|4.8/284
+bjelasnica|r|Piccolo Mondo Bjelašnica|Babin do|pizza|4.5/700
+bjelasnica|r|Restoran i pansion Staza|Babin do|rest|4.5/228
+bjelasnica|r|Restoran Javorov Do|Javorov do bb|grill|4.4/170
+jahorina|r|Etno Restoran Koliba|Olimpijska 4|serb|4.5/1138
+jahorina|r|Ski Caffe Peggy|Miloša Crnjanskog|rest|4.4/777
+jahorina|r|Kinder Jaje Jahorina|Miloša Crnjanskog 159|rest|4.6/406
+jahorina|r|Bijeli Javor||rest|4.4/226
+foca|r|Zlatna Dunja Restaurant|Njegoševa 1|family|4.7/823
+foca|r|Mocart (Моцарт)|Kralja Petra I|rest|4.6/2063
+foca|r|Monte Cristo|Principova|easteu|4.6/845
+foca|r|Fish Restaurant Focha|Petra Bojovića|fish|4.5/642
+foca|r|Devetka (Деветка)|Beogradska|serb|4.6/469
+foca|c|Sinema Klub Foča||cafe|4.7/235
+foca|c|Gold (Голд)||cafe|4.7/182
+foca|c|Caffe Attase|Njegoševa 10|cafe|4.6/112
+prijedor|r|Konoba Jelen|Prvomajska|rest|4.7/1227
+prijedor|r|Restoran SOVA|Srpskih velikana 47|rest|4.7/581
+prijedor|r|Restoran Ćorda|Žarka Zgonjanina|rest|4.6/606
+prijedor|r|Papa Joe|Kralja Petra I Oslobodioca 17|rest|4.5/1137
+prijedor|r|Napoli|Dr. Mladena Stojanovića|pizza|4.5/509
+prijedor|b|KozaraPek 2|Kozarska 50|bakery|4.4/391
+prijedor|b|KozaraPek 1|Miloša Obrenovića|bakery|4.3/206
+prijedor|c|Preduzeće|Vuka Karadžića 15|cafebar|4.8/383
+prijedor|c|Caffe Intermezzo Prijedor|Vuka Karadžića 15|cafebar|4.7/857
+prijedor|c|Global Cafe|Vožda Karađorđa|cafe|4.6/227
+prijedor|c|Kafe Kafanica|Zanatska|cafe|4.6/158
+prijedor|c|Caffe Bar Akademija|Miloša Obrenovića|cafebar|4.5/162
+doboj|r|Restoran Rustique|Nikole Tesle 23|rest|4.9/233
+doboj|r|Grill Milenijum|Nemanjina bb|grill|4.7/1061
+doboj|r|Roštiljnica Flamingo|Nemanjina 5|grill|4.8/552
+doboj|r|Šumadija|Vidovdanska 7|rest|4.6/498
+doboj|r|Konoba Grazia|Vidovdanska 22|rest|4.4/638
+doboj|b|Gradska Pekara Dobojka|Nikole Pašića 4|bakery|4.6/371
+doboj|b|Pekara Aljo|Karađorđeva 24|bakery|4.5/190
+doboj|b|Pekara Manja|Cara Dušana|bakery|4.4/337
+doboj|b|Medenjak poslastičarnica|Kneza Miloša 36|pastry|4.8/508
+doboj|c|Buena Vista Social Club Café|Filipa Višnjića 6a|cafe|4.8/81
+doboj|c|Cinema|Kneza Lazara 6|cafe|4.7/350
+doboj|c|Caffe Gothic||cafe|4.7/159
+doboj|c|Caffe Bar Welcome|Vojvode Sinđelića|cafebar|4.8/125
+doboj|c|Gianni|Svetog Save 45|icecream|4.9/146
+bijeljina|r|Restoran Peron|Živojina Mišića 4|rest|4.7/523
+bijeljina|r|Vučko|Nikole Tesle 21|rest|4.6/1150
+bijeljina|r|Ćevabdžinica Semberka|Nikole Tesle 24|grill|4.6/1552
+bijeljina|r|National Restaurant Shampion|Majevička 156|rest|4.7/217
+bijeljina|r|Lovac|Meše Selimovića 15|rest|4.5/791
+bijeljina|b|Mozart|Save Kovačevića 11|dessert|4.7/425
+bijeljina|b|Pastry & Co|Meše Selimovića 5|pastry|4.5/166
+bijeljina|b|Lipa (Липа)|Srpske vojske 102|bakery|4.5/248
+bijeljina|b|Braća Lazić|Gavrila Principa|bakery|4.3/357
+bijeljina|c|Kafeterij4|Nikole Tesle 4|coffee|4.9/197
+bijeljina|c|Bašta Kafe|Jove Jovanovića Zmaja 4|cafe|4.8/215
+bijeljina|c|Zen coffee & bar|Neznanih junaka 4|cafebar|4.7/384
+bijeljina|c|VPN Coffee ’N’ Cake|Majora Dragutina Gavrilovića 51|cafe|4.8/218
+bijeljina|c|Kolektiv|Jove Jovanovića Zmaja 3|cafe|4.8/112
+brcko|r|Marco Polo|Svetoga Save|easteu|4.6/972
+brcko|r|Pivnica Silver Wings||brewpub|4.7/887
+brcko|r|Restoran Elti|Bosne Srebrene 16|family|4.4/816
+brcko|r|Hotel & Restaurant Divanhana||rest|4.6/290
+brcko|r|Big Ben|Bosne Srebrene 37|easteu|4.6/288
+brcko|b|Caffe & Poslastičarnica Merci|Branislava Nušića 32|pastry|4.5/164
+brcko|c|Boa|Trg mladih|cafe|4.6/657
+brcko|c|Caffe Paris|Reisa Džemaludina Čauševića 20|cafe|4.7/334
+brcko|c|Kafeterija Brčko 1|Bulevar mira 36|cafe|4.6/203
+brcko|c|San Marco|Bulevar mira 5|cafe|4.5/803
+brcko|c|Pub Otpisani|Cvijete Zuzorić 5|cafebar|4.9/147

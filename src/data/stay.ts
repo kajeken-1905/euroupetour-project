@@ -3708,6 +3708,63 @@ export const STAY: Record<string, StayArea[]> = {
   neum: [
     a('네움 해변 마을', 'Neum seafront', 'Neum', '해변·가성비|Beach, value', '작아서 걸어 다니기 쉽고 크로아티아보다 싸고 덜 붐빕니다. 두브로브니크까지 차로 1시간쯤이며 국경을 넘으니 여권을 챙기세요.|Small and walkable, cheaper and calmer than Croatia; Dubrovnik is about an hour’s drive across a border, so bring your passport.'),
   ],
+  bjelasnica: [
+    a('바빈 도', 'Babin Do', 'Babin Do Bjelašnica', '산에서 묵기|Stay on the mountain', '스키장 바로 앞입니다.|Right by the slopes.'),
+    a('사라예보에서 다녀오기', 'Base in Sarajevo', 'Sarajevo', '거점에서 다녀오기|Day trip from a base', '차로 약 35분입니다.|About 35 min by car.'),
+  ],
+  'kraljeva-sutjeska': [
+    a('마을', 'Village', 'Kraljeva Sutjeska', '마을에서 묵기|Stay in the village', '수도원 바로 옆입니다.|Right by the monastery.'),
+    a('사라예보에서 다녀오기', 'Base in Sarajevo', 'Sarajevo', '거점에서 다녀오기|Day trip from a base', '차로 약 1시간입니다.|About 1 hr by car.'),
+  ],
+  fojnica: [
+    a('시내', 'Town', 'Fojnica centre', '처음 가는 여행에 추천|Best for a first visit', '수도원이 걸어서 닿습니다.|The monastery is on foot.'),
+    a('사라예보에서 다녀오기', 'Base in Sarajevo', 'Sarajevo', '거점에서 다녀오기|Day trip from a base', '차로 약 1시간입니다.|About 1 hr by car.'),
+  ],
+  konjic: [
+    a('시내 중심', 'Centre', 'Konjic centre', '처음 가는 여행에 추천|Best for a first visit', '다리와 버스터미널이 가깝습니다.|Close to the bridge and bus station.'),
+    a('사라예보에서 다녀오기', 'Base in Sarajevo', 'Sarajevo', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간 20분입니다.|About 1 hr 20 by bus.'),
+  ],
+  medjugorje: [
+    a('마을 중심', 'Village centre', 'Međugorje', '마을에서 묵기|Stay in the village', '성당과 언덕이 걸어서 닿습니다.|The church and hills are on foot.'),
+    a('모스타르에서 다녀오기', 'Base in Mostar', 'Mostar', '거점에서 다녀오기|Day trip from a base', '차로 약 40분입니다.|About 40 min by car.'),
+  ],
+  stolac: [
+    a('시내', 'Town', 'Stolac centre', '처음 가는 여행에 추천|Best for a first visit', '요새와 베고비나가 걸어서 닿습니다.|The fortress and Begovina are on foot.'),
+    a('모스타르에서 다녀오기', 'Base in Mostar', 'Mostar', '거점에서 다녀오기|Day trip from a base', '차로 약 50분입니다.|About 50 min by car.'),
+  ],
+  livno: [
+    a('시내', 'Town', 'Livno centre', '처음 가는 여행에 추천|Best for a first visit', '샘과 수도원이 걸어서 닿습니다.|The spring and monastery are on foot.'),
+  ],
+  bihac: [
+    a('시내 중심', 'Centre', 'Bihać centre', '처음 가는 여행에 추천|Best for a first visit', '모스크와 탑, 강변이 걸어서 닿습니다.|The mosque, tower and riverside are on foot.'),
+  ],
+  cazin: [
+    a('시내', 'Town', 'Cazin centre', '처음 가는 여행에 추천|Best for a first visit', '옛 성이 걸어서 닿습니다.|The old town is on foot.'),
+    a('비하치에서 다녀오기', 'Base in Bihać', 'Bihać', '거점에서 다녀오기|Day trip from a base', '차로 약 35분입니다.|About 35 min by car.'),
+  ],
+  tuzla: [
+    a('시내 중심', 'Centre', 'Tuzla centre', '처음 가는 여행에 추천|Best for a first visit', '호수와 광장이 걸어서 닿습니다.|The lake and squares are on foot.'),
+  ],
+  prijedor: [
+    a('시내 중심', 'Centre', 'Prijedor centre', '처음 가는 여행에 추천|Best for a first visit', '버스터미널과 박물관이 가깝습니다.|Close to the bus station and museum.'),
+    a('바냐루카에서 다녀오기', 'Base in Banja Luka', 'Banja Luka', '거점에서 다녀오기|Day trip from a base', '버스로 약 55분입니다.|About 55 min by bus.'),
+  ],
+  doboj: [
+    a('시내 중심', 'Centre', 'Doboj centre', '처음 가는 여행에 추천|Best for a first visit', '역과 요새가 걸어서 닿습니다.|The station and fortress are on foot.'),
+  ],
+  bijeljina: [
+    a('시내 중심', 'Centre', 'Bijeljina centre', '처음 가는 여행에 추천|Best for a first visit', '박물관과 수도원이 걸어서 닿습니다.|The museum and monastery are on foot.'),
+  ],
+  jahorina: [
+    a('스키장 주변', 'Ski resort', 'Jahorina', '산에서 묵기|Stay on the mountain', '리프트가 가깝습니다.|Close to the lifts.'),
+    a('사라예보에서 다녀오기', 'Base in Sarajevo', 'Sarajevo', '거점에서 다녀오기|Day trip from a base', '차로 약 50분입니다.|About 50 min by car.'),
+  ],
+  foca: [
+    a('시내', 'Town', 'Foča centre', '처음 가는 여행에 추천|Best for a first visit', '버스터미널과 모스크가 가깝습니다.|Close to the bus station and mosque.'),
+  ],
+  brcko: [
+    a('시내 중심', 'Centre', 'Brčko centre', '처음 가는 여행에 추천|Best for a first visit', '시청과 강변이 걸어서 닿습니다.|The city hall and riverside are on foot.'),
+  ],
   ulcinj: [
     a('구시가와 작은 해변 주변', 'Old town & Small Beach', 'Ulcinj old town', '처음 가는 여행에 추천|Best for a first visit', '구시가와 시내 해변, 식당이 걸어서 닿습니다.|The old town, town beach and restaurants on foot.'),
   ],

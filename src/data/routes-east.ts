@@ -232,6 +232,16 @@ export const routesEast: RawRoute[] = [
 
   // —— ba / me / rs ——
   r('sarajevo', 'mostar', 'train', 120, { n: '하루 2회 안팎|about two trains a day' }),
+  r('sarajevo', 'foca', 'bus', 105),
+  r('sarajevo', 'bijeljina', 'bus', 330),
+  r('sarajevo', 'doboj', 'bus', 167),
+  r('banja-luka', 'doboj', 'bus', 150),
+  r('banja-luka', 'prijedor', 'bus', 55),
+  r('sarajevo', 'tuzla', 'bus', 190),
+  r('sarajevo', 'bihac', 'bus', 400),
+  r('mostar', 'medjugorje', 'bus', 45, { n: '운행편 적음|few buses' }),
+  r('konjic', 'mostar', 'bus', 77),
+  r('sarajevo', 'konjic', 'bus', 80),
   r('sarajevo', 'travnik', 'bus', 105),
   r('sarajevo', 'srebrenica', 'bus', 230, { n: '주 몇 편뿐 · 투어나 차가 편함|only a few buses a week · a tour or car is easier' }),
   r('sarajevo', 'visegrad', 'bus', 165, { n: '추정 시간 · 운행편 적어 시간표 확인|estimated time · few buses, check the timetable' }),

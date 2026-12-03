@@ -710,6 +710,68 @@ export const hubsEast: Record<string, RawCityHubs> = {
     air: [DBV(), ['Mostar (OMO)', '모스타르 공항 (OMO)', '모스타르 · 운항편 적음|Mostar · few flights']],
   },
 
+  bjelasnica: {
+    air: [SJJ()],
+  },
+  'kraljeva-sutjeska': {
+    air: [SJJ()],
+  },
+  fojnica: {
+    air: [SJJ()],
+  },
+  konjic: {
+    air: [SJJ('버스로 약 1시간 20분|About 1 hr 20 by bus')],
+    rail: [['Konjic', '코니츠역']],
+    bus: [['Autobuska stanica Konjic', '코니츠 버스터미널']],
+  },
+  medjugorje: {
+    air: [['Mostar (OMO)', '모스타르 공항 (OMO)', '운항편 적음|few flights'], SJJ()],
+    bus: [['Međugorje', '메주고레 버스 정류장']],
+  },
+  stolac: {
+    air: [['Mostar (OMO)', '모스타르 공항 (OMO)', '운항편 적음|few flights'], DBV()],
+    bus: [['Autobuska stanica Stolac', '스톨라츠 버스 정류장']],
+  },
+  livno: {
+    air: [SPU('차로 약 1시간 45분|About 1 hr 45 by car'), SJJ()],
+    bus: [['Autobuska stanica Livno', '리브노 버스터미널']],
+  },
+  bihac: {
+    air: [['Banja Luka (BNX)', '바냐루카 공항 (BNX)'], ZAG()],
+    bus: [['Autobuska stanica Bihać', '비하치 버스터미널']],
+  },
+  cazin: {
+    air: [['Banja Luka (BNX)', '바냐루카 공항 (BNX)'], ZAG()],
+    bus: [['Autobuska stanica Cazin', '차진 버스터미널']],
+  },
+  tuzla: {
+    air: [['Tuzla (TZL)', '투즐라 공항 (TZL)'], SJJ('버스로 약 3시간 10분|About 3 hrs 10 by bus')],
+    bus: [['Autobuska stanica Tuzla', '투즐라 버스터미널']],
+  },
+  prijedor: {
+    air: [['Banja Luka (BNX)', '바냐루카 공항 (BNX)']],
+    bus: [['Autobuska stanica Prijedor', '프리예도르 버스터미널']],
+  },
+  doboj: {
+    air: [['Banja Luka (BNX)', '바냐루카 공항 (BNX)'], ['Tuzla (TZL)', '투즐라 공항 (TZL)']],
+    rail: [['Doboj', '도보이역']],
+    bus: [['Autobuska stanica Doboj', '도보이 버스터미널']],
+  },
+  bijeljina: {
+    air: [['Tuzla (TZL)', '투즐라 공항 (TZL)']],
+    bus: [['Autobuska stanica Bijeljina', '비옐리나 버스터미널']],
+  },
+  jahorina: {
+    air: [SJJ('약 30km|about 30 km')],
+  },
+  foca: {
+    air: [SJJ('버스로 약 1시간 45분|About 1 hr 45 by bus')],
+    bus: [['Autobuska stanica Foča', '포차 버스터미널']],
+  },
+  brcko: {
+    air: [['Tuzla (TZL)', '투즐라 공항 (TZL)']],
+    bus: [['Autobuska stanica Brčko', '브르치코 버스터미널']],
+  },
   // —— me ——
   kotor: {
     air: [TIV(), TGD()],

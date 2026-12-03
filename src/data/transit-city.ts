@@ -10798,6 +10798,150 @@ export const cityTransitById: Record<string, CityTransit> = {
       ta('flixbus'),
     ],
   },
+  bjelasnica: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '스키장 안은 걸어서, 사라예보와 루코미르는 차로 다닙니다.',
+      en: 'Walk around the resort; a car to Sarajevo and Lukomir.',
+    },
+    apps: [
+    ],
+  },
+  'kraljeva-sutjeska': {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서, 보보바츠는 차로 다닙니다.',
+      en: 'Walk the village; a car for Bobovac.',
+    },
+    apps: [
+    ],
+  },
+  fojnica: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 호수는 차로 다닙니다.',
+      en: 'Walk the town; a car to the lake.',
+    },
+    apps: [
+    ],
+  },
+  konjic: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  medjugorje: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the village.',
+    },
+    apps: [
+    ],
+  },
+  stolac: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 라디믈랴와 다오르손은 차로 다닙니다.',
+      en: 'Walk the town; a car for Radimlja and Daorson.',
+    },
+    apps: [
+    ],
+  },
+  livno: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 고원은 차로 다닙니다.',
+      en: 'Walk the town; a car to the plateau.',
+    },
+    apps: [
+    ],
+  },
+  bihac: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  cazin: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  tuzla: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  prijedor: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  doboj: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  bijeljina: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
+  jahorina: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '스키장 안은 걸어서, 사라예보에서는 차나 택시로 갑니다.',
+      en: 'Walk around the resort; car or taxi from Sarajevo.',
+    },
+    apps: [
+    ],
+  },
+  foca: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 국립공원은 차로 다닙니다.',
+      en: 'Walk the town; a car for the national park.',
+    },
+    apps: [
+    ],
+  },
+  brcko: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 근교는 차나 버스로 다닙니다.',
+      en: 'Walk the centre; car or bus for the surroundings.',
+    },
+    apps: [
+    ],
+  },
   // —— me ——
   kotor: {
     modes: ['bus', 'taxi', 'rideshare', 'walk'],

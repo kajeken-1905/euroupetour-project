@@ -1533,7 +1533,12 @@ export const countries: Country[] = [
       background: '#E8ECF8',
       text: '#0A1A30',
     },
-    cityIds: ['sarajevo', 'visegrad', 'srebrenica', 'mostar', 'trebinje', 'banja-luka', 'travnik', 'jajce', 'neum'],
+    cityIds: ['sarajevo', 'bjelasnica', 'kraljeva-sutjeska', 'fojnica', 'konjic', 'mostar', 'medjugorje', 'stolac', 'neum', 'travnik', 'jajce', 'livno', 'bihac', 'cazin', 'tuzla', 'banja-luka', 'prijedor', 'doboj', 'bijeljina', 'visegrad', 'srebrenica', 'jahorina', 'foca', 'trebinje', 'brcko'],
+    cityGroups: [
+      { title: { ko: '보스니아헤르체고비나 연방', en: 'Federation of Bosnia and Herzegovina' }, cityIds: ['sarajevo', 'bjelasnica', 'kraljeva-sutjeska', 'fojnica', 'konjic', 'mostar', 'medjugorje', 'stolac', 'neum', 'travnik', 'jajce', 'livno', 'bihac', 'cazin', 'tuzla'] },
+      { title: { ko: '스릅스카 공화국', en: 'Republika Srpska' }, cityIds: ['banja-luka', 'prijedor', 'doboj', 'bijeljina', 'visegrad', 'srebrenica', 'jahorina', 'foca', 'trebinje'] },
+      { title: { ko: '브르치코 특별구', en: 'Brčko District' }, cityIds: ['brcko'] },
+    ],
   },
   {
     id: 'me',

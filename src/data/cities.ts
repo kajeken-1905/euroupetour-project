@@ -62951,6 +62951,20 @@ export const cities: City[] = [
         group: { ko: "바슈차르시야와 구시가", en: "Baščaršija & old town" },
       },
       {
+        id: "sarajevo-h12",
+        name: { ko: "옛 정교회 성당(성 미카엘·가브리엘 대천사 성당)", en: "Old Orthodox Church (Holy Archangels Michael and Gabriel)" },
+        description: { ko: "1539년 더 오래된 터 위에 세운 세르비아 정교회 성당으로, 국가 기념물입니다.", en: "A Serbian Orthodox church established in 1539 on older foundations, listed as a National Monument." },
+        image: "/highlights/sarajevo-12.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Stara%20pravoslavna%20crkva%20Sarajevo",
+      },
+      {
+        id: "sarajevo-h13",
+        name: { ko: "예수 성심 대성당", en: "Sacred Heart Cathedral" },
+        description: { ko: "보스니아 헤르체고비나에서 가장 큰 대성당으로, 브르흐보스나 대주교좌이자 사라예보 가톨릭 신앙의 중심입니다.", en: "The largest cathedral in Bosnia and Herzegovina, seat of the Archbishop of Vrhbosna and the centre of Catholic worship in the city." },
+        image: "/highlights/sarajevo-13.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Katedrala%20Srca%20Isusova%20Sarajevo",
+      },
+      {
         id: "sarajevo-h2",
         name: { ko: "가지 후스레브베그 모스크", en: "Gazi Husrev-beg Mosque" },
         description: { ko: "1531년에 세운 보스니아에서 가장 중요한 오스만 모스크로, 안뜰의 분수와 시계탑이 볼거리입니다.", en: "The most important Ottoman mosque in Bosnia, built in 1531, with its courtyard fountain and clock tower." },
@@ -62965,6 +62979,13 @@ export const cities: City[] = [
         image: "/highlights/sarajevo-6.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vije%C4%87nica%20Sarajevo",
         group: { ko: "바슈차르시야와 구시가", en: "Baščaršija & old town" },
+      },
+      {
+        id: "sarajevo-h11",
+        name: { ko: "황제 모스크(차레바 자미야)", en: "Emperor’s Mosque (Careva džamija)" },
+        description: { ko: "1457년에 완공한 모스크로, 오스만이 보스니아를 정복한 뒤 처음 지었고 정복자 메흐메트 2세에게 바쳤습니다. 돔 하나로 된 모스크로는 나라에서 가장 큽니다.", en: "Completed in 1457, the first mosque built after the Ottoman conquest of Bosnia, dedicated to Sultan Mehmed the Conqueror; the largest single-dome mosque in the country." },
+        image: "/highlights/sarajevo-11.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Careva%20d%C5%BEamija%20Sarajevo",
       },
       {
         id: "sarajevo-h4",
@@ -62999,6 +63020,13 @@ export const cities: City[] = [
         group: { ko: "바슈차르시야와 구시가", en: "Baščaršija & old town" },
       },
       {
+        id: "sarajevo-h14",
+        name: { ko: "국립 박물관", en: "National Museum of Bosnia and Herzegovina" },
+        description: { ko: "1888년에 세운 박물관으로, 1913년 체코 건축가 카렐 파르지크가 고고학·민속·자연사 전시관과 도서관 네 동을 더했습니다. 가장 오래된 세파르디 유대 문서로 꼽히는 채색 필사본 ‘사라예보 하가다’를 소장하고 있습니다.", en: "Founded in 1888 and expanded in 1913 by the Czech architect Karel Pařík with four pavilions for archaeology, ethnology, natural history and the library; it holds the Sarajevo Haggadah, an illuminated manuscript regarded as the oldest Sephardic Jewish document." },
+        image: "/highlights/sarajevo-14.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zemaljski%20muzej%20Bosne%20i%20Hercegovine",
+      },
+      {
         id: "sarajevo-h5",
         name: { ko: "트레베비치 케이블카", en: "Trebević cable car" },
         description: { ko: "1984년 동계 올림픽 때의 케이블카를 다시 놓은 것으로, 산 위에서 시내가 내려다보이고 버려진 봅슬레이 트랙을 걸을 수 있습니다.", en: "The rebuilt cable car from the 1984 Winter Olympics, with city views from the mountain and the abandoned bobsleigh track to walk." },
@@ -63022,6 +63050,148 @@ export const cities: City[] = [
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vrelo%20Bosne",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
+    ],
+  },
+  {
+    id: "bjelasnica",
+    countryId: "ba",
+    lat: 43.7165,
+    lng: 18.2867,
+    signatureImage: "/cities/bjelasnica.jpg",
+    name: { ko: "비옐라시니차", en: "Bjelašnica" },
+    nativeName: "Bjelašnica",
+    blurb: {
+      ko: "사라예보 남서쪽의 산(최고봉 2,067m)으로, 1984년 동계올림픽 남자 알파인 경기가 열렸고 나라에서 가장 높은 마을 루코미르가 있습니다.",
+      en: "The mountain south-west of Sarajevo (2,067 m), where the men’s alpine events of the 1984 Winter Olympics were held and home to Lukomir, the country’s highest village.",
+    },
+    highlights: [
+      {
+        id: "bjelasnica-h1",
+        name: { ko: "비옐라시니차 스키장(바빈 도)", en: "Bjelašnica ski area (Babin Do)" },
+        description: { ko: "1984년 동계올림픽 남자 알파인 경기를 위해 개발한 바빈 도 지역으로, 바빈 도에서 정상까지 긴 리프트가 놓였고 그때 지은 호텔과 시설이 남아 있습니다.", en: "The Babin Do area developed for the men’s alpine events of the 1984 Winter Olympics, with a long lift from Babin Do to the summit and hotels and facilities from that time." },
+        image: "/highlights/bjelasnica-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Babin%20Do%20Bjela%C5%A1nica",
+      },
+      {
+        id: "bjelasnica-h2",
+        name: { ko: "루코미르", en: "Lukomir" },
+        description: { ko: "해발 최고 1,495m로 나라에서 가장 높은 마을로, 2013년 상주민은 13명이고 여름이면 17가구가 돌아옵니다.", en: "The highest village in the country, up to 1,495 m; 13 people lived there year-round in 2013, and 17 families return every summer." },
+        image: "/highlights/bjelasnica-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lukomir",
+        group: { ko: "근교", en: "Nearby" },
+      },
+      {
+        id: "bjelasnica-h3",
+        name: { ko: "이그만 고원", en: "Mount Igman" },
+        description: { ko: "비옐라시니차와 맞닿은 사라예보 남서쪽의 숲 고원으로, 가장 높은 곳은 1,510m입니다.", en: "The forested plateau south-west of Sarajevo next to Bjelašnica, rising to 1,510 m." },
+        image: "/highlights/bjelasnica-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Igman",
+      }
+    ],
+  },
+  {
+    id: "kraljeva-sutjeska",
+    countryId: "ba",
+    lat: 44.1198,
+    lng: 18.2009,
+    signatureImage: "/cities/kraljeva-sutjeska.jpg",
+    name: { ko: "크랄레바 수트예스카", en: "Kraljeva Sutjeska" },
+    nativeName: "Kraljeva Sutjeska",
+    blurb: {
+      ko: "중세 보스니아 바나트의 수도였던 마을로, 14세기 프란치스코회 수도원이 있고 왕의 요새 보보바츠가 가깝습니다.",
+      en: "A village that was the capital of the medieval Banate of Bosnia, with a 14th-century Franciscan monastery and the royal fortress of Bobovac nearby.",
+    },
+    highlights: [
+      {
+        id: "kraljeva-sutjeska-h1",
+        name: { ko: "프란치스코회 수도원과 세례자 요한 성당", en: "Franciscan Monastery and Church of St John the Baptist" },
+        description: { ko: "14세기 전반에 세운 프란치스코회 수도원으로, 이 지역의 정신·문화 중심이었습니다.", en: "A Franciscan monastery founded in the first half of the 14th century, long the spiritual and cultural centre of the area." },
+        image: "/highlights/kraljeva-sutjeska-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Franjeva%C4%8Dki%20samostan%20Kraljeva%20Sutjeska",
+      },
+      {
+        id: "kraljeva-sutjeska-h2",
+        name: { ko: "술탄 메흐메트 파티흐 모스크", en: "Sultan Mehmed Fatih Mosque" },
+        description: { ko: "마을 입구의 모스크로, 전승에 따르면 1463년에 지은 나라에서 가장 오래된 모스크 가운데 하나입니다.", en: "The mosque at the entrance to the village, by tradition built in 1463 and one of the oldest in the country." },
+        image: "/highlights/kraljeva-sutjeska-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=D%C5%BEamija%20Kraljeva%20Sutjeska",
+      },
+      {
+        id: "kraljeva-sutjeska-h4",
+        name: { ko: "보보바츠", en: "Bobovac" },
+        description: { ko: "14~15세기 보스니아 왕들이 머문 요새 도시 유적으로, 국가 기념물입니다.", en: "The ruins of the fortified royal seat of the Bosnian rulers in the 14th and 15th centuries, a National Monument." },
+        image: "/highlights/kraljeva-sutjeska-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bobovac",
+        group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
+    id: "fojnica",
+    countryId: "ba",
+    lat: 43.9617,
+    lng: 17.8925,
+    signatureImage: "/cities/fojnica.jpg",
+    name: { ko: "포이니차", en: "Fojnica" },
+    nativeName: "Fojnica",
+    blurb: {
+      ko: "포이니차강 계곡의 온천 휴양 도시로, 16세기에 세운 성령 프란치스코회 수도원에 귀한 장서와 문서가 남아 있습니다.",
+      en: "A spa town in the Fojnička valley whose 16th-century Franciscan Monastery of the Holy Spirit keeps a precious library and archive.",
+    },
+    highlights: [
+      {
+        id: "fojnica-h1",
+        name: { ko: "성령 프란치스코회 수도원", en: "Franciscan Monastery of the Holy Spirit" },
+        description: { ko: "16세기에 처음 세운 프란치스코회 수도원으로, 박물관·문서고와 1만 권이 넘는 도서관을 갖추고 있습니다.", en: "A Franciscan monastery first built in the 16th century, with a museum, an archive and a library of more than 10,000 titles." },
+        image: "/highlights/fojnica-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Franjeva%C4%8Dki%20samostan%20Fojnica",
+      },
+      {
+        id: "fojnica-h2",
+        name: { ko: "프로코슈코 호수", en: "Prokoško Lake" },
+        description: { ko: "해발 1,670m의 산정 호수로, 해마다 약 2만 명이 찾습니다.", en: "A mountain lake at 1,670 m visited by around 20,000 people a year." },
+        image: "/highlights/fojnica-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Proko%C5%A1ko%20jezero",
+        group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
+    id: "konjic",
+    countryId: "ba",
+    lat: 43.6544,
+    lng: 17.9608,
+    signatureImage: "/cities/konjic.jpg",
+    name: { ko: "코니츠", en: "Konjic" },
+    nativeName: "Konjic",
+    blurb: {
+      ko: "네레트바강 양쪽에 자리한 헤르체고비나 북부 도시로, 1682~1683년에 놓은 오스만 돌다리와 냉전 시대 티토의 핵 벙커가 있습니다.",
+      en: "A town on both banks of the Neretva in northern Herzegovina, with an Ottoman stone bridge of 1682–1683 and Tito’s Cold War nuclear bunker.",
+    },
+    highlights: [
+      {
+        id: "konjic-h1",
+        name: { ko: "스타라 추프리야(옛 다리)", en: "Stara Ćuprija (Old Bridge)" },
+        description: { ko: "1682~1683년 알리아가 하세치치가 놓은 오스만 다리로, 나라에서 가장 잘 보존된 오스만 다리로 꼽힙니다. 2003~2009년 원래 모습으로 다시 지었고 국가 기념물입니다.", en: "An Ottoman bridge built in 1682–1683 by Ali-aga Hasečić and among the best preserved in the country; rebuilt to its original form in 2003–2009, it is a National Monument." },
+        image: "/highlights/konjic-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Stara%20%C4%87uprija%20Konjic",
+      },
+      {
+        id: "konjic-h2",
+        name: { ko: "티토의 벙커(ARK D-0)", en: "Tito’s Bunker (ARK D-0)" },
+        description: { ko: "핵전쟁 때 티토와 측근 350명까지 지키도록 지은 냉전 시대 핵 벙커이자 지휘 본부로, 유고슬라비아가 해체될 때까지 국가 기밀이었습니다.", en: "A Cold War nuclear bunker and command centre built to protect Tito and up to 350 of his inner circle, kept a state secret until the break-up of Yugoslavia." },
+        image: "/highlights/konjic-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=ARK%20D-0%20Konjic",
+        group: { ko: "근교", en: "Nearby" },
+      },
+      {
+        id: "konjic-h3",
+        name: { ko: "보라치코 호수", en: "Boračko Lake" },
+        description: { ko: "프레니산 북동쪽 기슭 해발 397m의 빙하호로, 길이 786m, 가장 깊은 곳은 약 17m입니다.", en: "A glacial lake at 397 m at the north-eastern foot of Mount Prenj, 786 m long and about 17 m at its deepest." },
+        image: "/highlights/konjic-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bora%C4%8Dko%20jezero",
+        group: { ko: "근교", en: "Nearby" },
+      }
     ],
   },
   {
@@ -63105,6 +63275,73 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "jahorina",
+    countryId: "ba",
+    lat: 43.7227,
+    lng: 18.5976,
+    signatureImage: "/cities/jahorina.jpg",
+    name: { ko: "야호리나", en: "Jahorina" },
+    nativeName: "Јахорина / Jahorina",
+    blurb: {
+      ko: "사라예보 남동쪽의 산(최고봉 오고리엘리차 1,916m)으로, 1984년 동계올림픽 여자 알파인 경기가 열린 나라 최대의 스키장이 있습니다.",
+      en: "The mountain south-east of Sarajevo (Ogorjelica, 1,916 m), home to the country’s largest ski resort, which hosted the women’s alpine events of the 1984 Winter Olympics.",
+    },
+    highlights: [
+      {
+        id: "jahorina-h1",
+        name: { ko: "야호리나 올림픽 센터(스키장)", en: "Jahorina Olympic Centre (ski resort)" },
+        description: { ko: "나라에서 가장 크고 인기 있는 겨울 휴양지로, 1984년 동계올림픽 알파인 경기가 열렸습니다. 팔레에서 15km, 사라예보 공항에서 30km 떨어져 있습니다.", en: "The largest and most popular winter resort in the country, which hosted alpine skiing at the 1984 Winter Olympics; 15 km from Pale and 30 km from Sarajevo airport." },
+        image: "/highlights/jahorina-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Jahorina%20ski%20centar",
+      },
+      {
+        id: "jahorina-h2",
+        name: { ko: "오고리엘리차 봉", en: "Ogorjelica peak" },
+        description: { ko: "야호리나의 가장 높은 봉우리(1,916m)로, 사라예보를 둘러싼 산 가운데 비옐라시니차 다음으로 높습니다.", en: "Jahorina’s highest summit (1,916 m), second only to Bjelašnica among Sarajevo’s mountains." },
+        image: "/highlights/jahorina-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ogorjelica%20Jahorina",
+      }
+    ],
+  },
+  {
+    id: "foca",
+    countryId: "ba",
+    lat: 43.5064,
+    lng: 18.7747,
+    signatureImage: "/cities/foca.jpg",
+    name: { ko: "포차", en: "Foča" },
+    nativeName: "Фоча / Foča",
+    blurb: {
+      ko: "드리나강 기슭의 남동부 도시로, 나라에서 가장 오래된 수트예스카 국립공원의 관문입니다.",
+      en: "A south-eastern town on the Drina and the gateway to Sutjeska, the country’s oldest national park.",
+    },
+    highlights: [
+      {
+        id: "foca-h1",
+        name: { ko: "알라자 모스크", en: "Aladža Mosque" },
+        description: { ko: "1549년에 지은 ‘알록달록한 모스크’로 오스만 건축의 걸작으로 꼽혔으나 1992년 전쟁 초에 폭파되었고, 2014년부터 다시 지어 2019년 5월 문을 열었습니다.", en: "The “Colourful Mosque” of 1549, counted among the finest Ottoman buildings in Europe; blown up at the start of the war in 1992, it was rebuilt from 2014 and reopened in May 2019." },
+        image: "/highlights/foca-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Alad%C5%BEa%20d%C5%BEamija%20Fo%C4%8Da",
+      },
+      {
+        id: "foca-h2",
+        name: { ko: "티엔티슈테 영웅의 계곡", en: "Valley of Heroes, Tjentište" },
+        description: { ko: "1943년 수트예스카 전투를 기리는 기념지로, 1971년 미오드라그 지브코비치가 만든 기념비와 유골 안치소가 있습니다.", en: "The memorial to the 1943 Battle of the Sutjeska, with Miodrag Živković’s 1971 monument and an ossuary." },
+        image: "/highlights/foca-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tjenti%C5%A1te%20spomenik",
+        group: { ko: "근교", en: "Nearby" },
+      },
+      {
+        id: "foca-h3",
+        name: { ko: "페루치차 원시림", en: "Perućica primeval forest" },
+        description: { ko: "유럽에 마지막으로 남은 원시림 가운데 하나로, 수트예스카 국립공원 안에 있으며 길이 6km, 넓이 1,400ha입니다. 300년 된 나무가 많고 숲 안쪽은 공원 관리인과 함께만 들어갈 수 있습니다.", en: "One of the last primeval forests in Europe, inside Sutjeska National Park, 6 km long and 1,400 ha; many trees are 300 years old, and parts can only be explored with rangers." },
+        image: "/highlights/foca-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Peru%C4%87ica",
+        group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
     id: "mostar",
     countryId: "ba",
     lat: 43.3438,
@@ -63160,6 +63397,13 @@ export const cities: City[] = [
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muslibegovi%C4%87%20House",
       },
       {
+        id: "mostar-h10",
+        name: { ko: "파르티잔 묘지 기념공원", en: "Partisan Memorial Cemetery" },
+        description: { ko: "제2차 세계대전 때 숨진 모스타르의 유고슬라비아 파르티잔을 기려 1965년 비옐리 브리예그에 만든 묘역으로, 건축과 조경을 하나로 설계한 기념 공간입니다.", en: "Built in 1965 on Bijeli Brijeg to honour Mostar’s Yugoslav Partisans killed in World War II, a memorial designed as one architectural and landscape composition." },
+        image: "/highlights/mostar-10.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Partizansko%20spomen-groblje%20Mostar",
+      },
+      {
         id: "mostar-h5",
         name: { ko: "블라가이 테키예", en: "Blagaj Tekke" },
         description: { ko: "부나강 샘이 솟는 절벽 아래 16세기 수피 수도원입니다.", en: "A 16th-century Sufi lodge beneath the cliff where the Buna river springs out." },
@@ -63183,6 +63427,86 @@ export const cities: City[] = [
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Po%C4%8Ditelj",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
+    ],
+  },
+  {
+    id: "medjugorje",
+    countryId: "ba",
+    lat: 43.1909,
+    lng: 17.6783,
+    signatureImage: "/cities/medjugorje.jpg",
+    name: { ko: "메주고레", en: "Međugorje" },
+    nativeName: "Međugorje",
+    blurb: {
+      ko: "1981년부터 여섯 아이가 성모 발현을 보았다고 전해지면서 가톨릭 순례지가 된 헤르체고비나의 마을입니다. 이름은 ‘산과 산 사이’라는 뜻입니다.",
+      en: "A Herzegovinian village that has been a Catholic pilgrimage site since 1981, when six local children reported apparitions of the Virgin Mary; the name means “between mountains”.",
+    },
+    highlights: [
+      {
+        id: "medjugorje-h1",
+        name: { ko: "성 야고보 성당", en: "St James Church" },
+        description: { ko: "1969년에 축성한 본당 성당으로, 보스니아 프란치스코회가 맡고 있으며 순례의 중심입니다. 2024년 9월 교황청 신앙교리부가 이곳의 신심에 대해 ‘니힐 옵스타트’(막을 것이 없다)를 선언했습니다.", en: "The parish church consecrated in 1969, run by the Bosnian Franciscans and the centre of the pilgrimage; in September 2024 the Vatican’s Dicastery for the Doctrine of the Faith declared a “nihil obstat” on the devotion here." },
+        image: "/highlights/medjugorje-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Crkva%20svetog%20Jakova%20Me%C4%91ugorje",
+      },
+      {
+        id: "medjugorje-h2",
+        name: { ko: "발현 언덕(포드브르도)", en: "Apparition Hill (Podbrdo)" },
+        description: { ko: "아이들이 성모를 보았다고 전하는 포드브르도 언덕으로, 순례객이 기도하며 오릅니다.", en: "Podbrdo, the hill where the children said they saw the Virgin, climbed by pilgrims in prayer." },
+        image: "/highlights/medjugorje-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Brdo%20ukazanja%20Me%C4%91ugorje",
+      },
+      {
+        id: "medjugorje-h3",
+        name: { ko: "크리제바츠(십자가 산)", en: "Križevac (Cross Mountain)" },
+        description: { ko: "본당의 십자가의 길이 끝나는 산으로, 꼭대기에 1934년에 완성한 높이 12m의 십자가가 있습니다.", en: "The mountain where the parish Stations of the Cross end, topped by a 12-metre cross completed in 1934." },
+        image: "/highlights/medjugorje-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kri%C5%BEevac%20Me%C4%91ugorje",
+      }
+    ],
+  },
+  {
+    id: "stolac",
+    countryId: "ba",
+    lat: 43.0825,
+    lng: 17.9558,
+    signatureImage: "/cities/stolac.jpg",
+    name: { ko: "스톨라츠", en: "Stolac" },
+    nativeName: "Stolac",
+    blurb: {
+      ko: "브레가바강 기슭의 헤르체고비나 옛 도시로, 유네스코 세계유산인 라디믈랴 중세 묘비군과 일리리아 도시 다오르손 유적이 가깝습니다.",
+      en: "An old Herzegovinian town on the Bregava, close to the UNESCO-listed medieval tombstones of Radimlja and the Illyrian city of Daorson.",
+    },
+    highlights: [
+      {
+        id: "stolac-h1",
+        name: { ko: "라디믈랴 스테차크 묘지", en: "Radimlja stećak necropolis" },
+        description: { ko: "스톨라츠 서쪽 3km 비도보 폴레의 중세 묘비(스테차크) 묘지로, 유네스코 세계유산입니다.", en: "A necropolis of medieval tombstones (stećci) in Vidovo polje, 3 km west of Stolac, on the UNESCO World Heritage List." },
+        image: "/highlights/stolac-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Radimlja%20Stolac",
+      },
+      {
+        id: "stolac-h2",
+        name: { ko: "비도스키 요새", en: "Vidoški Fortress" },
+        description: { ko: "시내 한가운데 언덕의 요새로, 이 지역에서 가장 넓은 요새 가운데 하나이며 1444년 문서에 이름이 나옵니다.", en: "The hilltop fortress in the middle of town, one of the most extensive in the region, named in a document of 1444." },
+        image: "/highlights/stolac-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Stari%20grad%20Vido%C5%A1ki%20Stolac",
+      },
+      {
+        id: "stolac-h3",
+        name: { ko: "베고비나", en: "Begovina" },
+        description: { ko: "1840~1860년에 지은 오스만 양식 주택 단지로, 옛 요새 아래 브레가바강 동쪽에 있으며 국가 기념물입니다.", en: "An Ottoman-style residential complex built in 1840–1860 on the east side of the Bregava below the old fortress, a National Monument." },
+        image: "/highlights/stolac-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Begovina%20Stolac",
+      },
+      {
+        id: "stolac-h4",
+        name: { ko: "다오르손", en: "Daorson" },
+        description: { ko: "기원전 300~50년 네레트바 계곡에 살던 일리리아 다오르시족의 수도 유적으로, 그리스 문명의 영향을 받았고 자체 동전을 만들었습니다.", en: "The ruins of the capital of the Illyrian Daorsi, who lived in the Neretva valley in 300–50 BC; influenced by Greek civilisation, they minted their own coins." },
+        image: "/highlights/stolac-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Daorson%20O%C5%A1anji%C4%87i",
+        group: { ko: "근교", en: "Nearby" },
+      }
     ],
   },
   {
@@ -63233,6 +63557,28 @@ export const cities: City[] = [
         image: "/highlights/trebinje-4.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Manastir%20Tvrdo%C5%A1",
       },
+    ],
+  },
+  {
+    id: "brcko",
+    countryId: "ba",
+    lat: 44.8772,
+    lng: 18.8111,
+    signatureImage: "/cities/brcko.jpg",
+    name: { ko: "브르치코", en: "Brčko" },
+    nativeName: "Brčko / Брчко",
+    blurb: {
+      ko: "사바강 건너 크로아티아와 마주한 브르치코 특별구의 중심 도시로, 나라에서 가장 큰 강 항구가 있습니다.",
+      en: "The seat of Brčko District, facing Croatia across the Sava, with the largest river port in the country.",
+    },
+    highlights: [
+      {
+        id: "brcko-h1",
+        name: { ko: "브르치코 시청(비예치니차)", en: "Brčko City Hall (Vijećnica)" },
+        description: { ko: "나라에서 손꼽히는 유사 무어 양식 건물로 국가 기념물이며, 2013년부터 방문객에게 열려 있습니다.", en: "One of the finest pseudo-Moorish buildings in the country, a National Monument open to visitors since 2013." },
+        image: "/highlights/brcko-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vije%C4%87nica%20Br%C4%8Dko",
+      }
     ],
   },
   {
@@ -63290,6 +63636,102 @@ export const cities: City[] = [
         image: "/highlights/banja-luka-4.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rijeka%20Vrbas%20Banja%20Luka",
       },
+    ],
+  },
+  {
+    id: "prijedor",
+    countryId: "ba",
+    lat: 44.9808,
+    lng: 16.7133,
+    signatureImage: "/cities/prijedor.jpg",
+    name: { ko: "프리예도르", en: "Prijedor" },
+    nativeName: "Приједор / Prijedor",
+    blurb: {
+      ko: "사나강 기슭 코자라산 아래의 도시로, 1942년 코자라 공세를 기리는 므라코비차 기념비와 코자라 국립공원이 가깝습니다.",
+      en: "A town on the Sana below Mount Kozara, close to the Mrakovica memorial to the 1942 Kozara Offensive and Kozara National Park.",
+    },
+    highlights: [
+      {
+        id: "prijedor-h1",
+        name: { ko: "혁명 기념비(므라코비차)", en: "Monument to the Revolution (Mrakovica)" },
+        description: { ko: "코자라산 므라코비차에 1972년 완성한 두샨 자모냐의 기념 조형물로, 1942년 코자라 공세 때 숨지거나 수용소로 끌려간 파르티잔과 민간인을 기립니다.", en: "Dušan Džamonja’s memorial at Mrakovica on Mount Kozara, completed in 1972, for the Partisans and civilians killed or deported to camps during the 1942 Kozara Offensive." },
+        image: "/highlights/prijedor-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Spomenik%20revoluciji%20Mrakovica",
+        group: { ko: "근교", en: "Nearby" },
+      },
+      {
+        id: "prijedor-h2",
+        name: { ko: "코자라 국립공원", en: "Kozara National Park" },
+        description: { ko: "1967년 보호림으로 지정된 숲으로, 산길 걷기와 산악자전거로 많이 찾습니다.", en: "A forest protected since 1967, popular for hiking and mountain biking." },
+        image: "/highlights/prijedor-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Nacionalni%20park%20Kozara",
+        group: { ko: "근교", en: "Nearby" },
+      },
+      {
+        id: "prijedor-h3",
+        name: { ko: "코자라 박물관", en: "Museum of Kozara" },
+        description: { ko: "1953년에 세운 박물관으로, 지역의 역사와 문화를 보여 줍니다.", en: "A museum founded in 1953 on the history and culture of the region." },
+        image: "/highlights/prijedor-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muzej%20Kozare%20Prijedor",
+      }
+    ],
+  },
+  {
+    id: "doboj",
+    countryId: "ba",
+    lat: 44.7314,
+    lng: 18.0844,
+    signatureImage: "/cities/doboj.jpg",
+    name: { ko: "도보이", en: "Doboj" },
+    nativeName: "Добој / Doboj",
+    blurb: {
+      ko: "보스나강 기슭의 북부 도시로, 나라에서 가장 큰 철도 교차점이며 13세기 코트로마니치 왕가의 요새가 시내를 내려다봅니다.",
+      en: "A northern town on the Bosna, the country’s largest railway junction, overlooked by a 13th-century fortress of the Kotromanić kings.",
+    },
+    highlights: [
+      {
+        id: "doboj-h1",
+        name: { ko: "도보이 요새(그라디나)", en: "Doboj Fortress (Gradina)" },
+        description: { ko: "13세기 초에 짓고 1415년에 넓힌 코트로마니치 왕가의 요새로, 공식 기록으로만 18번 공격을 받았습니다.", en: "A royal Kotromanić fortress built in the early 13th century and enlarged in 1415, attacked at least 18 times by official record." },
+        image: "/highlights/doboj-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dobojska%20tvr%C4%91ava",
+      }
+    ],
+  },
+  {
+    id: "bijeljina",
+    countryId: "ba",
+    lat: 44.7567,
+    lng: 19.2156,
+    signatureImage: "/cities/bijeljina.jpg",
+    name: { ko: "비옐리나", en: "Bijeljina" },
+    nativeName: "Бијељина / Bijeljina",
+    blurb: {
+      ko: "나라 북동쪽 셈베리야 지역의 중심 도시로, 스릅스카 공화국에서 바냐루카 다음으로 큽니다.",
+      en: "The centre of the Semberija region in the north-east, the second-largest town in Republika Srpska after Banja Luka.",
+    },
+    highlights: [
+      {
+        id: "bijeljina-h1",
+        name: { ko: "스타니시치 민속 마을", en: "Stanišići ethno village" },
+        description: { ko: "2003년 보리슬라프 스타니시치가 만든 민속 마을로, 1917년·1937년 물레방앗간과 옛 건물, 성 니콜라 수도원이 있습니다. 입장은 무료입니다.", en: "An ethno village created in 2003 by Borislav Stanišić, with watermills from 1917 and 1937, old farm buildings and the Monastery of St Nicholas; entry is free." },
+        image: "/highlights/bijeljina-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Etno%20selo%20Stani%C5%A1i%C4%87i",
+      },
+      {
+        id: "bijeljina-h2",
+        name: { ko: "셈베리야 박물관", en: "Semberija Museum" },
+        description: { ko: "역사적인 건물에 전시실 네 곳을 둔 지역 박물관입니다.", en: "A regional museum with four exhibition halls in a historic building." },
+        image: "/highlights/bijeljina-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muzej%20Semberije%20Bijeljina",
+      },
+      {
+        id: "bijeljina-h3",
+        name: { ko: "성 바실리예 오스트로시키 수도원", en: "Monastery of St Basil of Ostrog" },
+        description: { ko: "시내 한가운데에 2001년 새로 지은 수도원입니다.", en: "A monastery newly built in 2001 in the centre of town." },
+        image: "/highlights/bijeljina-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Manastir%20Svetog%20Vasilija%20Ostro%C5%A1kog%20Bijeljina",
+      }
     ],
   },
   {
@@ -63404,6 +63846,147 @@ export const cities: City[] = [
         description: { ko: "호수 사이 물길에 나무 물레방아 오두막 20여 채가 늘어선 곳입니다.", en: "Some twenty wooden watermill huts lined up along the channels between the Pliva lakes." },
         image: "/highlights/jajce-6.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mlin%C4%8Di%C4%87i%20Jajce",
+      }
+    ],
+  },
+  {
+    id: "livno",
+    countryId: "ba",
+    lat: 43.8269,
+    lng: 17.0075,
+    signatureImage: "/cities/livno.jpg",
+    name: { ko: "리브노", en: "Livno" },
+    nativeName: "Livno",
+    blurb: {
+      ko: "리브노 들판 남동쪽 끝 비스트리차강 기슭의 도시로, 892년 처음 기록에 나옵니다. 근처 고원에는 들말 무리가 삽니다.",
+      en: "A town on the Bistrica at the south-eastern edge of the Livno field, first recorded in 892; herds of wild horses live on the nearby plateau.",
+    },
+    highlights: [
+      {
+        id: "livno-h1",
+        name: { ko: "고리차 프란치스코회 수도원", en: "Gorica Franciscan Monastery" },
+        description: { ko: "리브노 시내 가까이의 프란치스코회 수도원으로, 성 베드로·바오로 성당이 있습니다.", en: "A Franciscan monastery by the town, with the Church of Sts Peter and Paul." },
+        image: "/highlights/livno-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Franjeva%C4%8Dki%20samostan%20Gorica%20Livno",
+      },
+      {
+        id: "livno-h2",
+        name: { ko: "두만 샘", en: "Duman spring" },
+        description: { ko: "크르베니체 절벽 아래에서 솟는 비스트리차강의 수원으로, 지형 자연 기념물입니다. 이름은 물이 많을 때 피어오르는 물보라를 ‘연기’에 빗댄 튀르크어에서 왔다고도 합니다.", en: "The source of the Bistrica below the Crvenice cliffs, a geomorphological natural monument; the name may come from the Turkish word for smoke, after the spray seen at high water." },
+        image: "/highlights/livno-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Duman%20Livno",
+      },
+      {
+        id: "livno-h3",
+        name: { ko: "리브노의 들말", en: "Wild horses of Livno" },
+        description: { ko: "크루그 고원에 사는 말 무리로, 농사일을 하던 말들이 기계화 뒤 풀려나 야생으로 살게 된 것입니다. 2015년 7월 기준 418마리였습니다.", en: "Herds on the Krug plateau descended from farm horses set free once machines replaced them; there were 418 in July 2015." },
+        image: "/highlights/livno-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Livanjski%20divlji%20konji",
+        group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
+    id: "bihac",
+    countryId: "ba",
+    lat: 44.8147,
+    lng: 15.8692,
+    signatureImage: "/cities/bihac.jpg",
+    name: { ko: "비하치", en: "Bihać" },
+    nativeName: "Bihać",
+    blurb: {
+      ko: "우나강 기슭의 우나사나 칸톤 중심 도시로, 나라에서 가장 큰 우나 국립공원으로 가는 거점입니다.",
+      en: "The centre of Una-Sana Canton on the banks of the Una, and the base for Una National Park, the largest in the country.",
+    },
+    highlights: [
+      {
+        id: "bihac-h1",
+        name: { ko: "페티야 모스크", en: "Fethija Mosque" },
+        description: { ko: "1266년 파도바의 성 안토니오 성당으로 지은 건물을 모스크로 바꾼 곳으로, 나라에서 가장 오래된 고딕 건물이며 국가 기념물입니다.", en: "Built in 1266 as the Church of St Anthony of Padua and later turned into a mosque, the oldest Gothic building in the country and a National Monument." },
+        image: "/highlights/bihac-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fethija%20d%C5%BEamija%20Biha%C4%87",
+      },
+      {
+        id: "bihac-h2",
+        name: { ko: "카페탄 탑", en: "Captain’s Tower" },
+        description: { ko: "우나강 왼쪽 기슭에 남은 옛 요새의 탑으로, 2007년부터 국가 기념물입니다. 성벽 안 옛 도시 구조가 남아 있는 것이 비하치 요새의 특징입니다.", en: "A tower of the former fortress on the left bank of the Una, a National Monument since 2007; the fortress is notable for its preserved street layout within the walls." },
+        image: "/highlights/bihac-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kapetanova%20kula%20Biha%C4%87",
+      },
+      {
+        id: "bihac-h3",
+        name: { ko: "슈트르바치 부크 폭포", en: "Štrbački buk" },
+        description: { ko: "크로아티아 국경의 우나강에 있는 높이 25m 폭포로, 우나 국립공원에서 가장 높습니다.", en: "A 25-metre waterfall on the Una on the Croatian border, the highest in Una National Park." },
+        image: "/highlights/bihac-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C5%A0trba%C4%8Dki%20buk",
+        group: { ko: "근교", en: "Nearby" },
+      },
+      {
+        id: "bihac-h4",
+        name: { ko: "마르틴 브로드", en: "Martin Brod" },
+        description: { ko: "우나 국립공원 안의 마을로, 우나강이 석회화 단구와 폭포를 이루다 우나츠강과 만나며, 합류점에 중세 르마니 요새와 르마니 수도원이 있습니다.", en: "A village in Una National Park where the Una forms sinter terraces and cascades before meeting the Unac, with the medieval Rmanj fortress and Rmanj Monastery at the confluence." },
+        image: "/highlights/bihac-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Martin%20Brod",
+        group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
+    id: "cazin",
+    countryId: "ba",
+    lat: 44.9667,
+    lng: 15.9333,
+    signatureImage: "/cities/cazin.jpg",
+    name: { ko: "차진", en: "Cazin" },
+    nativeName: "Cazin",
+    blurb: {
+      ko: "우나사나 칸톤에서 가장 큰 도시로, 13세기에 처음 기록된 오스트로자츠 성이 가깝습니다.",
+      en: "The largest town in Una-Sana Canton, close to Ostrožac Castle, first recorded in the 13th century.",
+    },
+    highlights: [
+      {
+        id: "cazin-h1",
+        name: { ko: "오스트로자츠 성", en: "Ostrožac Castle" },
+        description: { ko: "13세기 바보니치 가문의 성으로 1592년 오스만이 차지했고, 1900~1906년 비하치 시장 로타르 폰 베르크스가 아내의 생일 선물로 다시 지었습니다. 2013년 국가 기념물이 되었습니다.", en: "A 13th-century castle of the Babonić family, taken by the Ottomans in 1592 and rebuilt in 1900–1906 by Lothar von Berks, mayor of Bihać, as a birthday present for his wife; a National Monument since 2013." },
+        image: "/highlights/cazin-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ostro%C5%BEac%20Cazin",
+        group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
+    id: "tuzla",
+    countryId: "ba",
+    lat: 44.5381,
+    lng: 18.6761,
+    signatureImage: "/cities/tuzla.jpg",
+    name: { ko: "투즐라", en: "Tuzla" },
+    nativeName: "Tuzla",
+    blurb: {
+      ko: "나라 셋째 도시로, 이름이 오스만 튀르크어로 ‘소금 광산’을 뜻합니다. 도심에 유럽 본토의 하나뿐인 소금 호수 판노니아 호수가 있습니다.",
+      en: "The country’s third city, whose name means “salt mine” in Ottoman Turkish; its centre has the Pannonian Lake, the only salt lake in mainland Europe.",
+    },
+    highlights: [
+      {
+        id: "tuzla-h1",
+        name: { ko: "판노니아 호수", en: "Pannonian Lakes" },
+        description: { ko: "2003년에 문을 연 도심의 소금 호수로, 해마다 35만 명 넘게 찾습니다.", en: "The salt lake in the city centre, opened in 2003 and visited by more than 350,000 people a year." },
+        image: "/highlights/tuzla-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Panonska%20jezera%20Tuzla",
+      },
+      {
+        id: "tuzla-h2",
+        name: { ko: "소금 광장 야외 박물관", en: "Salt Square open-air museum" },
+        description: { ko: "2004년에 문을 연 솔니 트르그의 야외 박물관으로, 투즐라의 소금 생산 이야기를 보여 줍니다.", en: "An open-air museum on Solni trg, opened in 2004, telling the story of salt production in Tuzla." },
+        image: "/highlights/tuzla-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Solni%20trg%20Tuzla",
+      },
+      {
+        id: "tuzla-h3",
+        name: { ko: "투랄리베그 모스크", en: "Turali-beg Mosque" },
+        description: { ko: "도심 한가운데의 모스크로 국가 기념물이며, 마지막 보수를 마치고 2014년 9월에 다시 문을 열었습니다.", en: "A mosque in the very centre, a National Monument, reopened in September 2014 after its latest restoration." },
+        image: "/highlights/tuzla-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Turali-begova%20d%C5%BEamija%20Tuzla",
       }
     ],
   },

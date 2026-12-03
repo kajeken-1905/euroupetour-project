@@ -21230,5 +21230,120 @@
     42.8527,
     19.86102,
     "OSM Nominatim (Wikidata Q3180511 29m)"
+  ],
+  "sarajevo-h11": [
+    43.85743,
+    18.43067,
+    "OSM Nominatim (Wikidata Q1628496 10m)"
+  ],
+  "sarajevo-h12": [
+    43.86025,
+    18.42999,
+    "OSM Nominatim (Wikidata Q1283757 3m)"
+  ],
+  "sarajevo-h13": [
+    43.85943,
+    18.42536,
+    "OSM Nominatim (Wikidata Q1267112 16m)"
+  ],
+  "sarajevo-h14": [
+    43.85446,
+    18.4027,
+    "OSM Nominatim (Wikidata Q568938 60m)"
+  ],
+  "mostar-h10": [
+    43.34181,
+    17.79684,
+    "OSM Nominatim (Wikidata Q85181 73m)"
+  ],
+  "bjelasnica-h2": [
+    43.63732,
+    18.18313,
+    "OSM Nominatim (Wikidata Q3178918 19m)"
+  ],
+  "kraljeva-sutjeska-h1": [
+    44.12232,
+    18.20247,
+    "OSM Nominatim (Wikidata Q931577 12m)"
+  ],
+  "kraljeva-sutjeska-h4": [
+    44.13719,
+    18.23808,
+    "OSM Nominatim (Wikidata Q33186 58m)"
+  ],
+  "fojnica-h1": [
+    43.96142,
+    17.89659,
+    "OSM Nominatim (Wikidata Q3509630 11m)"
+  ],
+  "fojnica-h2": [
+    43.95754,
+    17.75464,
+    "OSM Nominatim (Wikidata Q1572368 36m)"
+  ],
+  "konjic-h2": [
+    43.6353,
+    17.99511,
+    "OSM Nominatim (Wikidata Q40405374 113m)"
+  ],
+  "konjic-h3": [
+    43.55216,
+    18.03093,
+    "OSM Nominatim (Wikidata Q1272636 44m)"
+  ],
+  "medjugorje-h1": [
+    43.19056,
+    17.67754,
+    "OSM Nominatim (Wikidata Q19544347 5m)"
+  ],
+  "stolac-h4": [
+    43.10537,
+    17.92959,
+    "OSM Nominatim (Wikidata Q43951417 267m)"
+  ],
+  "livno-h1": [
+    43.81898,
+    17.01564,
+    "OSM Nominatim (Wikidata Q3023627 9m)"
+  ],
+  "bihac-h1": [
+    44.81607,
+    15.87,
+    "OSM Nominatim (Wikidata Q19951168 1m)"
+  ],
+  "tuzla-h1": [
+    44.53955,
+    18.68008,
+    "OSM Nominatim (Wikidata Q7131459 39m)"
+  ],
+  "tuzla-h3": [
+    44.53637,
+    18.67937,
+    "OSM Nominatim (Wikidata Q13081933 7m)"
+  ],
+  "prijedor-h1": [
+    45.01361,
+    16.90947,
+    "OSM Nominatim (Wikidata Q16088138 34m)"
+  ],
+  "bijeljina-h1": [
+    44.78415,
+    19.27863,
+    "OSM Nominatim (Wikidata Q1371615 52m)"
+  ],
+  "brcko-h1": [
+    44.87818,
+    18.80967,
+    "OSM Nominatim (Wikidata Q20526431 1m)"
+  ],
+  "foca-h1": [
+    43.50537,
+    18.77979,
+    "OSM Nominatim (Wikidata Q473049 9m)"
+  ],
+  "foca-h2": [
+    43.34658,
+    18.68982,
+    "OSM Nominatim (Wikidata Q1253404 201m)"
   ]
 }
