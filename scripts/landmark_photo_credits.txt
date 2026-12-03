@@ -7677,3 +7677,52 @@ cities/saint-catherine.jpg | https://commons.wikimedia.org/wiki/File:Saint_James
 highlights/saint-catherine-1.jpg | https://commons.wikimedia.org/wiki/File:A_full_view_of_Saint_Catherine%27s_Monastery.jpg | CC BY 4.0 | Dr. Ondřej Havelka (cestovatel)
 highlights/saint-catherine-2.jpg | https://commons.wikimedia.org/wiki/File:Mount_Sinai_morning_02.jpg | CC BY-SA 4.0 | Abraham
 highlights/faiyum-1.jpg | https://commons.wikimedia.org/wiki/File:MadinatFayyumWaterWheel.jpg | CC BY-SA 3.0 | Roland Unger
+highlights/marrakech-9.jpg | https://www.flickr.com/photos/12940826@N02/6636705961 | CC BY-SA 2.0 | dibaer
+highlights/marrakech-10.jpg | https://commons.wikimedia.org/wiki/File:Dar_Si_Said_1465.jpg | CC BY-SA 4.0 | C messier
+highlights/marrakech-11.jpg | https://commons.wikimedia.org/wiki/File:Mellah_de_Marrakech_07.JPG | CC BY-SA 4.0 | Yastay
+highlights/marrakech-12.jpg | https://commons.wikimedia.org/wiki/File:Pavilion_of_the_Menara_Gardens.jpg | CC0 | Mustang Joe
+highlights/marrakech-13.jpg | https://commons.wikimedia.org/wiki/File:Architetti_studio_ko,_museo_YSL_a_Marrakech.jpg | CC BY 4.0 | Pivari
+highlights/fez-9.jpg | https://commons.wikimedia.org/wiki/File:Batha_Museum_(4317468784).jpg | CC BY 2.0 | Henry Zbyszynski from Capitola California, USA
+highlights/fez-10.jpg | https://commons.wikimedia.org/wiki/File:Fondouk_el-Nejjarine(Old_name_%3D_Fes_(5364126281)).jpg | CC BY-SA 2.0 | Michal Osmenda from Brussels, Belgium
+highlights/fez-11.jpg | https://commons.wikimedia.org/wiki/File:Marinid_tombs_1.jpg | CC BY 3.0 | Abdul muhib
+highlights/rabat-6.jpg | https://commons.wikimedia.org/wiki/File:Sal%C3%A9_Medina_-_Medina_Bastion.jpg | CC BY-SA 4.0 | Aemazy
+highlights/rabat-7.jpg | https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Saint-Pierre_de_Rabat.JPG | CC BY-SA 3.0 | Nawalbennani
+highlights/rabat-8.jpg | https://commons.wikimedia.org/wiki/File:Museum_of_History_and_Civilizations_in_Rabat_(90573).jpg | CC BY-SA 4.0 | Ideophagous
+highlights/tangier-6.jpg | https://commons.wikimedia.org/wiki/File:Church_of_St_Andrew,_Tangier.jpg | CC BY-SA 4.0 | KJP1
+highlights/essaouira-6.jpg | https://commons.wikimedia.org/wiki/File:Bayt_Dakira_Essaouira_11.jpg | CC BY-SA 4.0 | Nassima Chahboun
+cities/meknes.jpg | https://commons.wikimedia.org/wiki/File:Meknes.jpg | CC BY-SA 3.0 | Bernard Gagnon
+highlights/meknes-1.jpg | https://commons.wikimedia.org/wiki/File:Bab_Mansour_Gate.jpg | CC BY-SA 2.0 | Chris Martin from Decatur, Georgia, USA
+highlights/meknes-2.jpg | https://commons.wikimedia.org/wiki/File:Mausoleum_of_Moulay_Ismail_(23558279159).jpg | CC BY 2.0 | john581
+highlights/meknes-3.jpg | https://commons.wikimedia.org/wiki/File:Prayer_Hall_Bou_Inania_Fez_Nov25_A7CR_09148-52_HDR0.jpg | CC BY-SA 4.0 | This Photo was taken by Timothy A. Gonsalves.  Feel free to 
+highlights/meknes-4.jpg | https://commons.wikimedia.org/wiki/File:Meknes_Wall_and_Sahrij_es-Swani.jpg | CC BY-SA 4.0 | FuriousYogi
+highlights/meknes-5.jpg | https://commons.wikimedia.org/wiki/File:Volubilis_1990.jpg | CC BY-SA 4.0 | Chrisi1964
+highlights/meknes-6.jpg | https://commons.wikimedia.org/wiki/File:Moulay_Idriss_Zerhoun,_Morocco_-_panoramio.jpg | CC BY-SA 3.0 | Ben Bender
+cities/ifrane.jpg | https://commons.wikimedia.org/wiki/File:Ifrane_pictures2.JPG | CC BY-SA 4.0 | Mohammed-ali louanate
+highlights/ifrane-1.jpg | https://commons.wikimedia.org/wiki/File:Ifrane,_a_prestigious_town.jpg | CC BY-SA 4.0 | Karima Lb
+highlights/ifrane-2.jpg | https://commons.wikimedia.org/wiki/File:Ifrane_National_Park_0.jpg | CC BY-SA 3.0 | Reda Abouakil
+cities/tetouan.jpg | https://www.flickr.com/photos/38812695@N06/26765208044 | CC BY 2.0 | Yassine Abbadi
+highlights/tetouan-1.jpg | https://commons.wikimedia.org/wiki/File:Tetouan,_near_the_Medina_and_Qasba.jpg | CC BY-SA 4.0 | Ideophagous
+highlights/tetouan-2.jpg | https://commons.wikimedia.org/wiki/File:Tetouan-musee-archeologie-pipes.jpg | CC BY 4.0 | Maciej Poltorak
+cities/asilah.jpg | https://commons.wikimedia.org/wiki/File:Borj_Sidi_Mimoun_in_Asilah_city.jpg | CC BY-SA 4.0 | OussamaHamama
+highlights/asilah-1.jpg | https://commons.wikimedia.org/wiki/File:Asilah_seafront.jpg | CC BY-SA 4.0 | Robert Prazeres
+cities/al-hoceima.jpg | https://commons.wikimedia.org/wiki/File:DSC03776_a_beach_in_al_hoceima_twon_called_Izdi.jpg | CC BY-SA 4.0 | SAMI AZAROUK
+highlights/al-hoceima-1.jpg | https://commons.wikimedia.org/wiki/File:Quemado.jpg | CC BY-SA 3.0 | Med-Did
+highlights/al-hoceima-2.jpg | https://commons.wikimedia.org/wiki/File:Parc_national_d%27Alhoceima_,_au_nord_du_Maroc.JPG | CC BY-SA 3.0 | Boudra2015
+cities/el-jadida.jpg | https://commons.wikimedia.org/wiki/File:Forteresse_Jadida_03.JPG | CC BY-SA 3.0 | M. Rais
+highlights/el-jadida-1.jpg | https://commons.wikimedia.org/wiki/File:Forteresse_Jadida_03.JPG | CC BY-SA 3.0 | M. Rais
+highlights/el-jadida-2.jpg | https://commons.wikimedia.org/wiki/File:La_citerne_portugaise.jpg | CC BY-SA 4.0 | AMINE BOURHILI
+cities/ouarzazate.jpg | https://commons.wikimedia.org/wiki/File:Kasbah_Taourirt_in_Ouarzazate_2011.jpg | CC BY-SA 3.0 | Bjørn Christian Tørrissen
+highlights/ouarzazate-1.jpg | https://commons.wikimedia.org/wiki/File:Ksar_of_Taourirt,_Ouarzazate,_Morocco_(%D9%82%D8%B5%D8%A8%D8%A9_%D8%AA%D8%A7%D9%88%D8%B1%D9%8A%D8%B1%D8%AA,_%E2%B5%9C%E2%B4%B0%E2%B5%A1%E2%B5%94%E2%B5%89%E2%B5%94%E2%B5%9C).jpg | CC BY-SA 4.0 | Petar Milošević
+highlights/ouarzazate-2.jpg | https://commons.wikimedia.org/wiki/File:Ksar_A%C3%AFt_Benhaddou,_Marocco_(%D8%A3%D9%8A%D8%AA_%D8%A8%D9%86_%D8%AD%D8%AF%D9%88%D8%8C_%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8,_%E2%B4%B0%E2%B5%A2%E2%B5%9C_%E2%B5%83%E2%B4%B0%E2%B4%B7%E2%B4%B7%E2%B5%93).jpg | CC BY-SA 4.0 | Petar Milošević
+cities/tinghir.jpg | https://commons.wikimedia.org/wiki/File:Tinerhir_view_oasis.jpg | CC BY-SA 4.0 | Catatine
+highlights/tinghir-1.jpg | https://commons.wikimedia.org/wiki/File:Todgha_Gorge_from_above.jpg | CC BY-SA 4.0 | ThartmannWiki
+highlights/tinghir-2.jpg | https://commons.wikimedia.org/wiki/File:Dades_gorges_in_the_Anti-Atlas_mountain_range,_Morocco.jpg | CC BY-SA 3.0 | Anderson sady
+cities/agadir.jpg | https://commons.wikimedia.org/wiki/File:Agadir_Areal_view_cropped.jpg | CC BY-SA 3.0 | Marco Riss
+highlights/agadir-1.jpg | https://commons.wikimedia.org/wiki/File:Agadir_Beach_Sunset_(Summer_time).jpg | CC BY-SA 4.0 | Hatim.laajini
+highlights/agadir-2.jpg | https://commons.wikimedia.org/wiki/File:Kasbah_of_Agadir_Oufella.jpg | CC BY-SA 4.0 | Mwintirew
+cities/taroudant.jpg | https://commons.wikimedia.org/wiki/File:Taroudant_City_Walls_2011.jpg | CC BY-SA 3.0 | Bjørn Christian Tørrissen
+highlights/taroudant-1.jpg | https://commons.wikimedia.org/wiki/File:Taroudant_banner_City_walls.jpg | CC BY-SA 3.0 | Taroudant_City_Walls_2011.jpg: Bjørn Christian Tørrissen
+der
+highlights/taroudant-2.jpg | https://www.flickr.com/photos/87546301@N00/8566112440 | CC BY 2.0 | Wingingit
+highlights/casablanca-6.jpg | https://commons.wikimedia.org/wiki/File:Casablanca_(5281127436).jpg | CC BY-SA 2.0 | Antony Stanley from Gloucester, UK
+highlights/casablanca-7.jpg | https://commons.wikimedia.org/wiki/File:Jewelry,_once_belonged_to_a_Jewish_family._Moroccan_Jewish_Museum,_Casablanca.jpg | CC BY-SA 4.0 | Osama Shukir Muhammed Amin FRCP(Glasg)

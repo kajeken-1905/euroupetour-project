@@ -21480,5 +21480,70 @@
     28.5723,
     34.53736,
     "OSM Nominatim (Wikidata Q885734 9m)"
+  ],
+  "marrakech-h9": [
+    31.618179,
+    -7.986486,
+    "OSM Nominatim (Wikidata Q1277747 64m)"
+  ],
+  "marrakech-h10": [
+    31.623402,
+    -7.983868,
+    "OSM Nominatim (Wikidata Q3329122 25m)"
+  ],
+  "marrakech-h13": [
+    31.642543,
+    -8.003419,
+    "OSM Nominatim (Wikidata Q30727522 38m)"
+  ],
+  "fez-h9": [
+    34.060737,
+    -4.980912,
+    "OSM Nominatim (Wikidata Q3330322 168m)"
+  ],
+  "fez-h10": [
+    34.064832,
+    -4.975961,
+    "OSM Nominatim (Wikidata Q609167 10m)"
+  ],
+  "rabat-h7": [
+    34.01798,
+    -6.831247,
+    "OSM Nominatim (Wikidata Q2942435 9m)"
+  ],
+  "casablanca-h6": [
+    33.591181,
+    -7.624501,
+    "OSM Nominatim (Wikidata Q2415827 9m)"
+  ],
+  "meknes-h1": [
+    33.892584,
+    -5.564639,
+    "OSM Nominatim (Wikidata Q2877688 3m)"
+  ],
+  "meknes-h2": [
+    33.890933,
+    -5.562922,
+    "OSM Nominatim (Wikidata Q3301845 38m)"
+  ],
+  "meknes-h4": [
+    33.88076,
+    -5.557333,
+    "OSM Nominatim (Wikidata Q18420143 29m)"
+  ],
+  "tetouan-h2": [
+    35.570636,
+    -5.370667,
+    "OSM Nominatim (Wikidata Q16335733 36m)"
+  ],
+  "ouarzazate-h1": [
+    30.920124,
+    -6.899434,
+    "OSM Nominatim (Wikidata Q16593169 2m)"
+  ],
+  "tinghir-h1": [
+    31.587352,
+    -5.591495,
+    "OSM Nominatim (Wikidata Q3111026 209m)"
   ]
 }

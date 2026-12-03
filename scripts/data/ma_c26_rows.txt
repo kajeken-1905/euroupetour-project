@@ -1,0 +1,139 @@
+meknes|r|Restaurant Dar Lalla Khadra|Bab Berdaine, Medina|moroccan|4.9/2119
+meknes|r|Restaurant Lahboul Tafilalet|55 bis Avenue Lahboul|moroccan|4.9/568
+meknes|r|Restaurant Dar Baraka|5 Rue Moulay Abdellah Ben Ahmed, Medina|moroccan|4.8/1216
+meknes|r|Aisha|4 Derb Lachkar, Koubat Souk Kababine, Medina|moroccan|4.6/2219
+meknes|r|Gout De Meknes|2 Rue Kerestoure, Medina|moroccan|4.5/810
+meknes|c|Reference Garden|Avenue Moulay Ismail|coffee|4.8/1112
+meknes|c|coffeshopmeknes|Rue Bab Aïssi|coffee|4.9/105
+meknes|c|Gili Kitchen Meknes|Avenue Moulay Ismail|coffee|4.6/153
+meknes|c|Café 13|Résidence Les Jardins de Hamria|cafe|4.4/301
+meknes|c|Café 212|Rue de Bendoeng|cafe|4.5/98
+ifrane|r|La Mamma by My Lil Rome|Rue des Églantiers|italian|4.7/639
+ifrane|r|La Bella Napoli|Biranzarane|pizza|4.9/313
+ifrane|r|Foodies Ifrane|Rue des Églantiers|burger|4.5/1598
+ifrane|r|Houari Grill||grill|4.3/269
+ifrane|c|Le Chalet Coffee Shop||coffee|4.6/170
+ifrane|c|Perk & Roll||coffee|5.0/95
+tetouan|r|Dar La Médina Tetawen|5 Rue Jamaâ Kbir, Medina|moroccan|4.7/725
+tetouan|r|El Reducto|Medina|rest|4.3/1268
+tetouan|r|Dar Bomba|Medina|fine|4.6/167
+tetouan|r|Restaurant Al Fateh|Medina|moroccan|4.6/215
+tetouan|r|Maison Montei|Avenue de Meknès|rest|4.6/339
+tetouan|c|Norte Coffee Gallery|Avenue Ahmed Ghanmia|coffee|4.9/223
+tetouan|c|Kaffeehaus Morocco|4 Galerie Opera, Avenue des FAR|coffee|4.7/451
+tetouan|c|Olaso Coffee|Avenue Mohamed Daoud|coffee|4.8/261
+tetouan|c|Sans Titre Coffee Shop|River Residences, Avenue 9 Avril|coffee|4.5/193
+tetouan|b|Atelier à Croquer||pastry|4.6/220
+tetouan|b|Chez BaBa : La Maison des Gourmandises|49 Avenue Lamrabet Mohamed|bakery|5.0/92
+asilah|r|Dar Al Maghrebia|7 Rue Al Banafsaj, Medina|moroccan|4.5/1291
+asilah|r|Port XIV Restaurant|Avenue Moulay Hassan Ben Mahdi|rest|4.4/669
+asilah|r|Al Alba Restaurant|35 Lotissement Nakhil|rest|4.9/534
+asilah|r|La Perle|Rue Allal Ben Abdallah|rest|4.4/424
+asilah|r|Cultural Restaurant Andalusian|13 Rue Al Okhouane, Medina|rest|4.4/383
+asilah|c|Jus Farid Medina|Rue Mjima'a, Medina|cafe|4.7/120
+al-hoceima|r|Barbecue Brother's|Avenue Sidi Abid|grill|4.9/402
+al-hoceima|r|Break|25 Avenue Hassan II|burger|4.3/514
+al-hoceima|c|Jawhara Coffee||cafe|4.6/119
+el-jadida|r|Restaurant La Portugaise|10 Rue Hachmi Bahbah|rest|4.6/1248
+el-jadida|r|Star Fish|Avenue Ahfir|rest|4.8/789
+el-jadida|r|Dar Alfassi||moroccan|4.9/310
+el-jadida|r|Little Mamma El Jadida|20 Avenue des Nations Unies|italian|4.6/744
+el-jadida|r|NAWA|2 Avenue Annakhil|rest|4.7/260
+el-jadida|c|Le Duo Brunch Club|20 Avenue des Nations Unies|brunch|4.8/273
+el-jadida|c|Le Lokal||cafe|4.5/394
+ouarzazate|r|The Full Sun|706 Avenue Moulay Rachid|rest|4.7/2397
+ouarzazate|r|La Datte d'Or|Avenue Moulay Rachid|moroccan|4.8/840
+ouarzazate|r|Restaurant Toudgha|506 Oued Eddahab|grill|4.9/741
+ouarzazate|r|Restaurant Douyria|Avenue Mohammed V|moroccan|4.5/740
+ouarzazate|r|La Rose des Sables|Route de Zagora (N9), Tabounte|rest|4.7/1437
+ouarzazate|c|Anwal Coffee Kitchen|Rue Figuig|coffee|4.9/268
+ouarzazate|c|Relax BS|Jardin 6 Novembre|cafe|4.4/117
+tinghir|r|Café & Restaurant Central|48 Rue Hassan II|moroccan|4.8/1416
+tinghir|r|Restaurant Chez Michèle|Aït Ourjdal, Route de Toudra|rest|4.7/308
+tinghir|r|Restaurant La Zone Tinghir|Boulevard Mohamed V|pizza|4.7/457
+tinghir|r|Happy Nomad Restaurant|Tizgui, Todra Gorge|moroccan|4.7/329
+tinghir|r|Café Restaurant Source des Poissons Sacrés|R703, Todra Gorge road|moroccan|4.9/616
+agadir|r|Blacksmith|2 Rue des Orangers|rest|4.7/4021
+agadir|r|Restaurant La Pastilla|Complexe Tagadirt, Boulevard du 20 Août|moroccan|4.7/1541
+agadir|r|Ma Poêle Smoke House|Rue de l'Hôtel de Ville|rest|4.8/1263
+agadir|r|Restaurant Rafiq|Immeuble Assoulil, Boulevard Hassan II|rest|4.5/2042
+agadir|r|L'Ardoise Gourmande|Immeuble Hasna, Boulevard Hassan II|rest|4.8/583
+agadir|c|Positive Coffee Shop|Rue 2 Mars|coffee|4.8/297
+agadir|c|Wake UP|Avenue Mohamed El Fassi|coffee|4.5/976
+agadir|c|By The Way||coffee|4.4/767
+agadir|c|Café l'Annexe|Rue Changuit|coffee|4.6/109
+agadir|c|Arabica Café|Avenue des FAR|coffee|4.5/174
+agadir|b|Ô Fruits d'Argana|Boulevard Mohammed V|pastry|4.8/336
+agadir|b|L'Artisan by Lacen||pastry|4.9/157
+agadir|b|Pâtisserie Galavan|Avenue des FAR|pastry|4.4/598
+agadir|b|Happy Delices|Rue Aksri, Souika|cake|4.9/287
+agadir|b|Plaisirs Sucrés|Immeuble Yasmine, Founty|pastry|4.4/241
+taroudant|r|Restaurant Atlas|15 Avenue Moulay Rachid|moroccan|4.7/201
+taroudant|r|Chouwaya Tinzert||grill|4.3/252
+taroudant|r|Sushi Perla||asian|4.7/108
+taroudant|c|Hôtel-Restaurant Roudani|Place Assarag|cafe|4.6/154
+marrakech|r|Restaurant Le Grand Bazar|Zanket El Guassabine, Medina|moroccan|4.8/9410
+marrakech|r|Le Bistro Arabe|4 Derb Lahbab, Rue Riad Zitoun el Kdim, Medina|moroccan|4.8/16872
+marrakech|r|Naranj|84 Rue Riad Zitoun el Jdid, Medina|lebanese|4.7/5141
+marrakech|c|Cafe Clock|224 Derb Chtouka, Kasbah|cafe|4.4/2697
+marrakech|c|Kesh Cup|29 Route Sidi Abdelaziz, Medina|coffee|4.9/508
+marrakech|c|Atay Cafe|62 Rue Amsafah, Route Sidi Abdelaziz, Medina|cafe|4.4/2082
+marrakech|b|Maison Sucrée (Riad Zitoun Lakdim)|125 Rue Riad Zitoun el Kdim, Medina|pastry|4.9/225
+marrakech|b|Patisserie Belkabir Medina|65 Souk Semmarine, Medina|pastry|4.5/220
+marrakech|b|Maison Moka|Résidence Majorelle, 12 Rue Mekka, Guéliz|pastry|4.8/342
+fez|r|Le Tarbouche|Ras Tyaline, Rue Talaa Kebira, Fes el Bali|moroccan|4.6/2286
+fez|r|Fondouk Bazaar|16 Talaa Kebira, Fes el Bali|med|4.7/1606
+fez|r|Veggie Pause|9 Rue de la Poste, Fes el Bali|vegetarian|4.9/1108
+fez|c|Cafe Clock|7 Derb el Magana, Talaa Kebira, Fes el Bali|cafe|4.4/4253
+fez|c|Cinema Cafe|8 Sidi Lkhayat, Fes el Bali|cafe|4.6/1755
+fez|c|Médina Coffee Mug|Fes el Bali|coffee|5.0/627
+fez|c|Café Turath Almadeena|47 Kantret Bou Rous, Talaa Kebira, Fes el Bali|coffee|4.9/130
+fez|b|Pâtisserie Chef Imad||pastry|4.9/123
+rabat|r|Restaurant Dar Al Arsa|12 Avenue Hassan II|moroccan|4.4/3108
+rabat|r|Restaurant Taghazout|Rue Sebbahi, Medina|moroccan|4.7/1111
+rabat|r|Restaurant Marea|9 Rue Al Marinyine|seafood|4.6/1453
+rabat|c|Bokeh Café|51 Rue Joutia|coffee|4.7/170
+rabat|c|Cafe Bellona|Avenue Moulay Ismail|coffee|4.6/373
+rabat|c|Awal Cafe|35 Avenue Oqba Ibn Naafi, Agdal|cafe|4.4/814
+rabat|b|Pâtisserie Boulangerie Rhouni|Rue Abdelaziz Benchekroun|bakery|4.7/127
+rabat|b|Al Hayba Sweets|Avenue El Hadj Ahmed Cherkaoui, Agdal|cake|4.8/172
+rabat|b|Halawiat Sbai|Rue Sidi Fateh, Medina|pastry|4.3/387
+casablanca|r|Le Cuistot Traditionnel|3 Rue Abderrahman Sahraoui|moroccan|4.4/2249
+casablanca|r|Restaurant Dar El Kaid|Rue Mohamed El Alaoui|moroccan|4.3/1296
+casablanca|c|Holy Brunch|Rue Al Bouhtouri|brunch|4.6/1836
+casablanca|c|Kiki's Café Zerktouni|237 Boulevard Zerktouni|cafe|4.5/915
+casablanca|c|Browse Coffee & Brunch|12 Rue Abou Omar Al Harite|coffee|4.5/320
+casablanca|c|Ben's Coffee Shop|Boulevard Abdelmoumen & Rue Bachir Laalej|coffee|4.5/307
+casablanca|c|La Boutique du Café|8 Rue Salim Cherkaoui|coffee|4.7/95
+casablanca|b|Pâtisserie Bennis Habous|2 Rue Fkih El Gabbas, Habous|pastry|4.4/2005
+casablanca|b|Petits Beurres|84 Boulevard de Khouribga|bakery|4.4/1056
+casablanca|b|Boulangerie Pâtisserie Al Barakata|20 Rue Faidi Khalifa|bakery|4.3/1211
+casablanca|b|Maison Subtilité|Résidence El Hamd, Rue Aïn|pastry|4.8/145
+tangier|r|Restaurant Al Maimouni|Bab Dar Dbagh, Medina|moroccan|4.6/3085
+tangier|r|Chez Hassan|8 Rue de la Kasbah|moroccan|4.6/2225
+tangier|c|Omeza Coffee Gallery|20 Rue Allal Ben Abdellah|coffee|4.4/1031
+tangier|c|Tsood|Rue de la Kasbah|coffee|4.8/788
+tangier|c|MARH Coffee Roasters|Immeuble Les Lumières|roast|4.7/292
+tangier|c|Benny's|118 Avenue Sidi Mohamed Ben Abdellah|brunch|4.6/370
+tangier|c|Café Baba|Rue Zaitouni, Kasbah|cafe|4.3/703
+tangier|b|Bab Al Madina Pastry|28 Rue d'Italie|bakery|4.3/1096
+tangier|b|Patisserie Alafrah|33 Rue de la Kasbah|pastry|4.8/227
+tangier|b|Pasteis de Nata by Yasmina|Avenue Tariq Ibn Ziad|pastry|4.8/241
+tangier|b|Rose Pastry|Résidence Sanabil, Al Khayr|pastry|4.7/158
+chefchaouen|r|Restaurant Paloma (Hamama)|Plaza Outa el Hammam|moroccan|4.6/3729
+chefchaouen|r|Restaurant Bab Ssour|31 Rue Benjelloun, Medina|moroccan|4.5/2225
+chefchaouen|c|Coffee Break Chaouen|Plaza Outa el Hammam|coffee|5.0/853
+chefchaouen|c|Coffee Baba||coffee|5.0/666
+chefchaouen|c|Fornaccio Coffee & Kitchen|Avenue Sidi Abdelhamid|coffee|4.8/601
+chefchaouen|c|Moonlight Café & Restaurant|Immeuble Nour 2, Avenue Maghreb Arabe|cafe|4.8/650
+chefchaouen|c|Cafe Clock|3 Derb Tijani, Medina|cafe|4.5/2272
+essaouira|r|Restaurant Sayef|7 Rue d'Agadir, Medina|moroccan|4.8/1305
+essaouira|r|Fishburger Essaouira|1 Rue de Tanger, Medina|seafood|4.6/2874
+essaouira|c|Café L'Esprit|32 Rue Touahen, Medina|coffee|4.8/682
+essaouira|c|Brotherhood Coffee Shop|125 Avenue Sidi Mohamed Ben Abdellah, Medina|coffee|5.0/465
+essaouira|c|Mutalat|71 Rue Touahen, Medina|cafe|4.9/329
+essaouira|c|Bonzo|Medina|coffee|4.8/491
+essaouira|c|Arabico Coffee Bar & Brunch|Avenue de l'Istiqlal, Medina|coffee|4.6/325
+merzouga|r|Restaurant Nora|Khamlia village, Route de Taouz|moroccan|4.6/1180
+merzouga|r|Café Snack Restaurant Hamid|Ksar Hassi Labied|rest|4.9/1554
+merzouga|r|Restaurant Africa|Ksar Khamlia|moroccan|4.9/617

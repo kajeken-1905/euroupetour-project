@@ -4483,6 +4483,96 @@ export const cityTransitById: Record<string, CityTransit> = {
     apps: [
     ],
   },
+  meknes: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '메디나는 걸어서, 볼루빌리스와 물레이 이드리스는 택시를 대절해 갑니다.',
+      en: 'Walk the medina; hire a taxi for Volubilis and Moulay Idriss.',
+    },
+    apps: [
+    ],
+  },
+  ifrane: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 국립공원은 차나 택시로 갑니다.',
+      en: 'Walk the town; car or taxi to the national park.',
+    },
+    apps: [
+    ],
+  },
+  tetouan: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '메디나는 걸어서, 셰프샤우엔은 차로 약 1시간 15분입니다.',
+      en: 'Walk the medina; Chefchaouen is about 1 hr 15 by car.',
+    },
+    apps: [
+    ],
+  },
+  asilah: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '작은 마을이라 걸어서 다닙니다. 역에서 메디나까지는 택시로 갑니다.',
+      en: 'A small town to walk; take a taxi from the station to the medina.',
+    },
+    apps: [
+    ],
+  },
+  'al-hoceima': {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 국립공원과 먼 해변은 차나 택시로 갑니다.',
+      en: 'Walk the town; car or taxi to the park and outlying beaches.',
+    },
+    apps: [
+    ],
+  },
+  'el-jadida': {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '요새와 바닷가는 걸어서, 역에서는 택시로 갑니다.',
+      en: 'Walk the fortress and seafront; taxi from the station.',
+    },
+    apps: [
+    ],
+  },
+  ouarzazate: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서, 아이트 벤 하두는 택시나 투어로 갑니다.',
+      en: 'Walk the town; taxi or tour to Aït Benhaddou.',
+    },
+    apps: [
+    ],
+  },
+  tinghir: {
+    modes: ['taxi'],
+    howTo: {
+      ko: '협곡은 택시나 차로 갑니다. 우아르자자트에서 차로 약 3시간, 메르주가까지 약 3시간 30분입니다.',
+      en: 'Taxi or car to the gorges; about 3 hr by car from Ouarzazate and 3 hr 30 to Merzouga.',
+    },
+    apps: [
+    ],
+  },
+  agadir: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '해변은 걸어서, 카스바 언덕과 수크는 택시로 갑니다.',
+      en: 'Walk the beachfront; taxi to the kasbah hill and souk.',
+    },
+    apps: [
+    ],
+  },
+  taroudant: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '메디나는 걸어서 다닙니다. 아가디르에서 차로 약 1시간 15분입니다.',
+      en: 'Walk the medina; about 1 hr 15 by car from Agadir.',
+    },
+    apps: [
+    ],
+  },
   tunis: {
     modes: ['walk', 'tram', 'train', 'taxi'],
     howTo: {

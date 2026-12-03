@@ -750,6 +750,47 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     air: [['Casablanca Mohammed V (CMN)', '카사블랑카 모하메드 5세 공항 (CMN)', '시내까지 기차로 약 35분|about 35 min to the city by train']],
     rail: [['Casa-Voyageurs', '카사블랑카 보야죄르역', '고속열차·마라케시행|high-speed and to Marrakech'], ['Casa-Port', '카사블랑카 포르역']],
   },
+  meknes: {
+    air: [['Fès–Saïs (FEZ)', '페스 사이스 공항 (FEZ)', '차로 약 1시간|about 1 hr by car']],
+    rail: [['Meknès', '메크네스역 (ONCF)']],
+    bus: [['Gare CTM', 'CTM 버스터미널']],
+  },
+  ifrane: {
+    air: [['Fès–Saïs (FEZ)', '페스 사이스 공항 (FEZ)', '차로 약 1시간|about 1 hr by car']],
+    bus: [['Gare CTM', 'CTM 버스터미널']],
+  },
+  tetouan: {
+    air: [['Tangier Ibn Battouta (TNG)', '탕헤르 이븐 바투타 공항 (TNG)', '차로 약 1시간|about 1 hr by car']],
+    bus: [['Gare CTM', 'CTM 버스터미널']],
+  },
+  asilah: {
+    air: [['Tangier Ibn Battouta (TNG)', '탕헤르 이븐 바투타 공항 (TNG)', '차로 약 40분|about 40 min by car']],
+    rail: [['Asilah', '아실라역 (ONCF)']],
+  },
+  'al-hoceima': {
+    air: [['Al Hoceima Cherif Al Idrissi (AHU)', '알호세이마 공항 (AHU)']],
+    bus: [['Gare CTM', 'CTM 버스터미널']],
+  },
+  'el-jadida': {
+    air: [['Casablanca Mohammed V (CMN)', '카사블랑카 모하메드 5세 공항 (CMN)', '차로 약 1시간|about 1 hr by car']],
+    rail: [['El Jadida', '엘자디다역 (ONCF)']],
+  },
+  ouarzazate: {
+    air: [['Ouarzazate (OZZ)', '우아르자자트 공항 (OZZ)']],
+    bus: [['Gare CTM', 'CTM 버스터미널']],
+  },
+  tinghir: {
+    air: [['Ouarzazate (OZZ)', '우아르자자트 공항 (OZZ)', '차로 약 3시간|about 3 hr by car']],
+    bus: [['Gare CTM', 'CTM 버스터미널']],
+  },
+  agadir: {
+    air: [['Agadir–Al Massira (AGA)', '아가디르 알마시라 공항 (AGA)']],
+    bus: [['Gare CTM', 'CTM 버스터미널']],
+  },
+  taroudant: {
+    air: [['Agadir–Al Massira (AGA)', '아가디르 알마시라 공항 (AGA)', '차로 약 1시간 15분|about 1 hr 15 by car']],
+    bus: [['Gare CTM', 'CTM 버스터미널']],
+  },
   tunis: {
     air: [['Tunis–Carthage (TUN)', '튀니스 카르타고 공항 (TUN)']],
     rail: [['Tunis Ville', '튀니스 역 (SNCFT)'], ['Tunis Marine', '튀니스 마린역', '카르타고·시디 부 사이드행 TGM|TGM to Carthage and Sidi Bou Said']],

@@ -831,6 +831,43 @@ export const STAY: Record<string, StayArea[]> = {
   casablanca: [
     a('시내 중심', 'City centre', 'Place Mohammed V Casablanca', '처음 가는 여행에 추천|Best for a first visit', '아르데코 거리와 카사 포르역이 가깝고 트램이 다닙니다.|Near the Art Deco streets and Casa-Port station, on the tram line.'),
   ],
+  meknes: [
+    a('메디나', 'Medina', 'Medina Meknes', '처음 가는 여행에 추천|Best for a first visit', '엘헤딤 광장과 바브 만수르가 걸어서 닿습니다.|El-Hedim square and Bab Mansour on foot.'),
+    a('페스에서 다녀오기', 'Base in Fez', 'Fez', '거점에서 다녀오기|Day trip from a base', '기차로 약 36분입니다.|About 36 min by train.'),
+  ],
+  ifrane: [
+    a('시내 중심', 'Town centre', 'Ifrane', '처음 가는 여행에 추천|Best for a first visit', '공원과 식당이 걸어서 닿습니다.|Parks and restaurants on foot.'),
+    a('페스에서 다녀오기', 'Base in Fez', 'Fez', '거점에서 다녀오기|Day trip from a base', '차로 약 1시간 10분입니다.|About 1 hr 10 by car.'),
+  ],
+  tetouan: [
+    a('메디나와 신시가지 경계', 'Medina edge & Ensanche', 'Place Hassan II Tetouan', '처음 가는 여행에 추천|Best for a first visit', '메디나와 스페인풍 신시가지가 모두 가깝습니다.|Close to both the medina and the Spanish-era new town.'),
+    a('탕헤르에서 다녀오기', 'Base in Tangier', 'Tangier', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간입니다.|About 1 hr by bus.'),
+  ],
+  asilah: [
+    a('메디나', 'Medina', 'Medina Asilah', '처음 가는 여행에 추천|Best for a first visit', '성벽 안 숙소에서 바다와 골목이 가깝습니다.|Inside the walls, by the sea and the lanes.'),
+    a('탕헤르에서 다녀오기', 'Base in Tangier', 'Tangier', '거점에서 다녀오기|Day trip from a base', '기차로 약 35분입니다.|About 35 min by train.'),
+  ],
+  'al-hoceima': [
+    a('시내와 케마도 해변', 'Town & Quemado beach', 'Al Hoceima', '처음 가는 여행에 추천|Best for a first visit', '해변과 식당이 걸어서 닿습니다.|Beach and restaurants on foot.'),
+  ],
+  'el-jadida': [
+    a('포르투갈 도시 주변', 'Around the Portuguese City', 'Cité portugaise El Jadida', '처음 가는 여행에 추천|Best for a first visit', '요새와 해변이 걸어서 닿습니다.|The fortress and beach on foot.'),
+    a('카사블랑카에서 다녀오기', 'Base in Casablanca', 'Casablanca', '거점에서 다녀오기|Day trip from a base', '기차로 약 1시간 30분입니다.|About 1 hr 30 by train.'),
+  ],
+  ouarzazate: [
+    a('시내 중심', 'Town centre', 'Ouarzazate', '처음 가는 여행에 추천|Best for a first visit', '카스바와 버스터미널이 가깝습니다.|Close to the kasbah and the bus station.'),
+  ],
+  tinghir: [
+    a('토드가 협곡 길', 'Todgha Gorge road', 'Todgha Gorge', '처음 가는 여행에 추천|Best for a first visit', '협곡 입구와 오아시스가 가깝습니다.|Close to the gorge and the oasis.'),
+    a('시내', 'Town', 'Tinghir', '처음 가는 여행에 추천|Best for a first visit', '버스터미널과 식당이 가깝습니다.|Close to the bus station and restaurants.'),
+  ],
+  agadir: [
+    a('해변 지구', 'Beachfront', 'Agadir Beach', '처음 가는 여행에 추천|Best for a first visit', '해변과 산책로, 식당이 가깝습니다.|Beach, promenade and restaurants close by.'),
+  ],
+  taroudant: [
+    a('메디나', 'Medina', 'Taroudant', '처음 가는 여행에 추천|Best for a first visit', '광장과 수크가 걸어서 닿습니다.|The squares and souks on foot.'),
+    a('아가디르에서 다녀오기', 'Base in Agadir', 'Agadir', '거점에서 다녀오기|Day trip from a base', '차로 약 1시간 15분입니다.|About 1 hr 15 by car.'),
+  ],
   tunis: [
     a('메디나 근처 시내', 'City centre by the medina', 'Avenue Habib Bourguiba Tunis', '처음 가는 여행에 추천|Best for a first visit', '메디나와 대로가 걸어서 닿고 TGM 역이 가깝습니다.|The medina and boulevard on foot, near the TGM station.'),
     a('시디 부 사이드', 'Sidi Bou Said', 'Sidi Bou Said', '조용히 머물기|For a quiet stay', '바다를 내려다보는 언덕 마을로, 시내까지 TGM으로 약 35분입니다.|The hillside village above the sea, about 35 min to the city by TGM.'),
