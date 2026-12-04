@@ -2609,6 +2609,66 @@ export const STAY: Record<string, StayArea[]> = {
     a('마을 중심', 'Village centre', 'Andermatt', '처음 가는 여행에 추천|Best for a first visit', '역과 케이블카가 걸어서 가깝습니다.|Station and lifts on foot.'),
     a('루체른에서 당일치기', 'Day trip from Lucerne', 'Lucerne', '당일치기|As a day trip', '기차로 약 1시간 50분입니다.|About 1 hr 50 by train.'),
   ],
+  winterthur: [
+    a('구시가', 'Old town', 'Winterthur Altstadt', '처음 가는 여행에 추천|Best for a first visit', '역과 미술관, 식당이 모두 걸어서 가깝습니다.|Station, museums and restaurants all within walking distance.'),
+    a('취리히에서 다녀오기', 'Base in Zurich', 'Zürich', '거점에서 다녀오기|Day trip from a base', '취리히 중앙역에서 기차로 약 20분, 30분마다 몇 대씩 다닙니다.|About 20 min by train from Zurich HB, several trains every half hour.'),
+  ],
+  eglisau: [
+    a('마을에서 묵기', 'In the town', 'Eglisau', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('취리히에서 다녀오기', 'Base in Zurich', 'Zürich', '거점에서 다녀오기|Day trip from a base', '취리히 중앙역에서 S9 기차로 약 30분, 30분마다 다닙니다.|About 30 min from Zurich HB on the S9, every half hour.'),
+  ],
+  vitznau: [
+    a('마을에서 묵기', 'In the town', 'Vitznau', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('루체른에서 다녀오기', 'Base in Lucerne', 'Luzern', '거점에서 다녀오기|Day trip from a base', '루체른에서 배로 약 55분, 또는 기차와 버스로 약 50분입니다.|About 55 min by boat from Lucerne, or about 50 min by train and bus.'),
+  ],
+  sursee: [
+    a('마을에서 묵기', 'In the town', 'Sursee', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('루체른에서 다녀오기', 'Base in Lucerne', 'Luzern', '거점에서 다녀오기|Day trip from a base', '루체른에서 기차로 약 20분, 자주 다닙니다.|About 20 min by frequent train from Lucerne.'),
+  ],
+  altdorf: [
+    a('알트도르프에서 묵기', 'In Altdorf', 'Altdorf', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('루체른에서 다녀오기', 'Base in Lucerne', 'Luzern', '거점에서 다녀오기|Day trip from a base', '루체른에서 기차로 약 1시간입니다.|About 1 hr by train from Lucerne.'),
+  ],
+  flueelen: [
+    a('플뤼엘렌에서 묵기', 'In Flüelen', 'Flüelen', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('루체른에서 다녀오기', 'Base in Lucerne', 'Luzern', '거점에서 다녀오기|Day trip from a base', '루체른에서 기차로 약 1시간이며, 여름엔 배로 돌아오는 길도 좋습니다.|About 1 hr by train from Lucerne; in summer the boat makes a fine way back.'),
+  ],
+  sarnen: [
+    a('자르넨에서 묵기', 'In Sarnen', 'Sarnen', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('루체른에서 다녀오기', 'Base in Lucerne', 'Luzern', '거점에서 다녀오기|Day trip from a base', '루체른에서 기차로 약 20분입니다.|About 20 min by train from Lucerne.'),
+  ],
+  'flueeli-ranft': [
+    a('플뤼엘리에서 묵기', 'In Flüeli', 'Flüeli-Ranft', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('루체른에서 다녀오기', 'Base in Lucerne', 'Luzern', '거점에서 다녀오기|Day trip from a base', '루체른에서 기차로 자르넨까지 가서 버스로 갈아타 약 50분입니다.|About 50 min from Lucerne: train to Sarnen, then the bus.'),
+  ],
+  dornach: [
+    a('도르나흐에서 묵기', 'In Dornach', 'Dornach', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('바젤에서 다녀오기', 'Base in Basel', 'Basel', '거점에서 다녀오기|Day trip from a base', '바젤 SBB역에서 S3 기차로 약 10분입니다.|About 10 min from Basel SBB on the S3.'),
+  ],
+  'rapperswil-jona': [
+    a('구시가', 'Old town', 'Rapperswil Altstadt', '처음 가는 여행에 추천|Best for a first visit', '성과 호숫가, 역이 걸어서 가깝습니다.|Castle, lakefront and station on foot.'),
+    a('취리히에서 다녀오기', 'Base in Zurich', 'Zürich', '거점에서 다녀오기|Day trip from a base', '취리히 중앙역에서 S반으로 약 40분입니다.|About 40 min from Zurich HB on the S-Bahn.'),
+  ],
+  'bad-ragaz': [
+    a('바트라가츠 온천 지구', 'Bad Ragaz spa quarter', 'Bad Ragaz', '처음 가는 여행에 추천|Best for a first visit', '온천 호텔이 모여 있고 역까지 걸어서 갑니다.|Spa hotels together, within walking distance of the station.'),
+    a('쿠어에서 다녀오기', 'Base in Chur', 'Chur', '거점에서 다녀오기|Day trip from a base', '쿠어에서 기차로 약 15분입니다.|About 15 min by train from Chur.'),
+  ],
+  walenstadt: [
+    a('발렌슈타트에서 묵기', 'In Walenstadt', 'Walenstadt', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('취리히에서 다녀오기', 'Base in Zurich', 'Zürich', '거점에서 다녀오기|Day trip from a base', '취리히 중앙역에서 기차로 약 1시간입니다.|About 1 hr by train from Zurich HB.'),
+  ],
+  'la-chaux-de-fonds': [
+    a('역 주변·레오폴로베르 거리', 'Station and Avenue Léopold-Robert', 'La Chaux-de-Fonds gare', '처음 가는 여행에 추천|Best for a first visit', '박물관과 세계유산 거리가 걸어서 가깝습니다.|Museum and World Heritage streets within walking distance.'),
+    a('뇌샤텔에서 다녀오기', 'Base in Neuchâtel', 'Neuchâtel', '거점에서 다녀오기|Day trip from a base', '뇌샤텔에서 기차로 약 30분입니다.|About 30 min by train from Neuchâtel.'),
+  ],
+  'le-locle': [
+    a('르로클에서 묵기', 'In Le Locle', 'Le Locle', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('라쇼드퐁에서 다녀오기', 'Base in La Chaux-de-Fonds', 'La Chaux-de-Fonds', '거점에서 다녀오기|Day trip from a base', '라쇼드퐁에서 기차로 약 7분입니다.|About 7 min by train from La Chaux-de-Fonds.'),
+  ],
+  carouge: [
+    a('카루주 구시가', 'Old Carouge', 'Carouge', '조용한 동네|Quieter area', '제네바보다 조용하고 식당이 많습니다.|Quieter than Geneva, with plenty of restaurants.'),
+    a('제네바에서 다녀오기', 'Base in Geneva', 'Genève', '거점에서 다녀오기|Day trip from a base', '코르나뱅역에서 트램으로 약 15분입니다.|About 15 min by tram from Cornavin station.'),
+  ],
   montserrat: [
     a('바르셀로나에서 다녀오기', 'Day trip from Barcelona', 'Plaça d’Espanya, Barcelona', '당일치기로 많이 감|The usual day trip', '편도 1시간쯤이라 반나절·하루 투어나 기차와 산악 열차로 다녀옵니다. 산 위 수도원 숙소는 방이 적고 소박합니다.|About an hour each way by tour or train and rack railway; the monastery’s own rooms on the mountain are few and basic.'),
   ],

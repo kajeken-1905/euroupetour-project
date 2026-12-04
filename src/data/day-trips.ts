@@ -1136,6 +1136,14 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'chur',
       tip: '기차로 쿠어에 가 구시가와 대성당을 보고, 버스로 플림스에 가 라인 협곡 전망대까지 걷습니다.|By train to Chur for the old town and cathedral, then the bus to Flims and a walk to the Rhine Gorge viewpoint.',
     },
+    {
+      to: 'winterthur',
+      tip: '기차로 20분, 뢰머홀츠와 빈터투어 미술관에서 인상파를 보고 구시가를 걷습니다. 월요일엔 미술관이 쉽니다.|Twenty minutes by train for the Impressionists at the Römerholz and the Kunst Museum, plus the old town; museums close on Mondays.',
+    },
+    {
+      to: 'rapperswil-jona',
+      tip: 'S반으로 40분, 성과 장미 정원을 보고 841m 나무다리로 호수를 건넙니다. 여름엔 돌아올 때 배를 타도 좋습니다.|Forty minutes on the S-Bahn for the castle, the rose gardens and the 841 m footbridge across the lake; in summer, come back by boat.',
+    },
   ],
   geneva: [
     {
@@ -1154,6 +1162,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'annecy',
       tip: '운하가 흐르는 구시가와 호숫가를 걷습니다.|The canal-side old town and the lakefront.',
+    },
+    {
+      to: 'carouge',
+      tip: '트램으로 15분, 이탈리아풍 거리의 비스트로 테라스에서 점심이나 저녁을 먹습니다.|Fifteen minutes by tram for lunch or dinner on the bistro terraces of its Italianate streets.',
     },
   ],
   bern: [
@@ -1805,6 +1817,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'freiburg',
       tip: '기차로 약 40분. 고딕 대성당과 베힐레 물길, 대성당 광장 시장을 봅니다.|About 40 min by train: the Gothic minster, the Bächle channels and the minster market.',
+    },
+    {
+      to: 'dornach',
+      tip: 'S반으로 10분, 루돌프 슈타이너의 콘크리트 건물 괴테아눔을 봅니다.|Ten minutes on the S-Bahn to Rudolf Steiner’s concrete Goetheanum.',
     },
   ],
   heidelberg: [

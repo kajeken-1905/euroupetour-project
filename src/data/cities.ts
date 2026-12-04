@@ -15980,6 +15980,85 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "winterthur",
+    countryId: "ch",
+    lat: 47.499,
+    lng: 8.7287,
+    signatureImage: "/cities/winterthur.jpg",
+    name: { ko: "빈터투어", en: "Winterthur" },
+    nativeName: "Winterthur",
+    blurb: {
+      ko: "취리히에서 기차로 20분, 스위스에서 여섯째로 큰 도시. 수집가 오스카 라인하르트의 인상파 컬렉션 덕분에 '미술관 도시'로 불립니다.",
+      en: "Switzerland’s sixth-largest city, 20 minutes by train from Zurich, known as a museum town thanks to collector Oskar Reinhart’s Impressionist paintings.",
+    },
+    highlights: [
+      {
+        id: "winterthur-h1",
+        name: { ko: "구시가", en: "Old town" },
+        description: { ko: "차 없는 골목에 옛 상점과 카페가 이어지는 구시가로, 국가 중요 문화재로 지정돼 있습니다.", en: "Car-free lanes of old shops and cafés, protected as a cultural property of national importance." },
+        image: "/highlights/winterthur-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Marktgasse%20Winterthur",
+      },
+      {
+        id: "winterthur-h2",
+        name: { ko: "오스카 라인하르트 컬렉션 「암 뢰머홀츠」", en: "Oskar Reinhart Collection “Am Römerholz”" },
+        description: { ko: "수집가 오스카 라인하르트가 살던 언덕 위 저택으로, 브뤼헐·크라나흐부터 고야, 르누아르, 세잔까지 200점 넘는 작품을 연방 문화청이 운영합니다.", en: "Collector Oskar Reinhart’s villa on the hill, run by the Federal Office of Culture, with over 200 works from Bruegel and Cranach to Goya, Renoir and Cézanne." },
+        image: "/highlights/winterthur-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sammlung%20Oskar%20Reinhart%20am%20R%C3%B6merholz",
+      },
+      {
+        id: "winterthur-h3",
+        name: { ko: "빈터투어 미술관", en: "Kunst Museum Winterthur" },
+        description: { ko: "세 개의 관(시청 옆·시립 공원·빌라 플로라)으로 나뉜 미술관으로, 모네·시슬레·세잔·고흐 같은 인상파와 후기 인상파, 레제의 작품이 있습니다.", en: "A museum in three houses (by the Stadthaus, on the Stadtgarten and the Villa Flora), with Impressionists and Post-Impressionists such as Monet, Sisley, Cézanne and van Gogh, and major works by Léger." },
+        image: "/highlights/winterthur-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kunst%20Museum%20Winterthur%20Beim%20Stadthaus",
+      },
+      {
+        id: "winterthur-h4",
+        name: { ko: "테크노라마", en: "Swiss Science Center Technorama" },
+        description: { ko: "빛·물·자석 같은 과학 원리를 직접 만지고 실험해 보는 체험형 과학관으로, 아이와 함께 가기 좋습니다.", en: "A hands-on science centre where you play with light, water, magnets and more—good with children." },
+        image: "/highlights/winterthur-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Swiss%20Science%20Center%20Technorama",
+      },
+      {
+        id: "winterthur-h5",
+        name: { ko: "빈터투어 사진 미술관", en: "Fotomuseum Winterthur" },
+        description: { ko: "1993년 조지 라인하르트가 세운 사진 전문 미술관으로, 현대 사진전이 자주 바뀝니다.", en: "A photography museum founded in 1993 by George Reinhart, with changing exhibitions of contemporary photography." },
+        image: "/highlights/winterthur-5.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fotomuseum%20Winterthur",
+      }
+    ],
+  },
+  {
+    id: "eglisau",
+    countryId: "ch",
+    lat: 47.576,
+    lng: 8.524,
+    signatureImage: "/cities/eglisau.jpg",
+    name: { ko: "에글리자우", en: "Eglisau" },
+    nativeName: "Eglisau",
+    blurb: {
+      ko: "라인강 굽이에 기대선 작은 옛 마을. 강가의 옛 집들이 스위스 보존 가치가 높은 마을 목록(ISOS)에 올라 있습니다.",
+      en: "A small old town on a bend of the Rhine, its riverside houses listed in Switzerland’s inventory of heritage townscapes (ISOS).",
+    },
+    highlights: [
+      {
+        id: "eglisau-h1",
+        name: { ko: "라인 강변 옛 마을", en: "Rhine-side old town" },
+        description: { ko: "강가 경사지에 빼곡한 옛 집과 골목을 걷고, 강변 산책로에서 마을과 라인강을 함께 봅니다.", en: "Wander the lanes of old houses stacked up the riverbank, then take the riverside path for a view of the town and the Rhine." },
+        image: "/highlights/eglisau-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Eglisau%20Altstadt",
+      },
+      {
+        id: "eglisau-h2",
+        name: { ko: "에글리자우 개혁교회", en: "Reformed Church of Eglisau" },
+        description: { ko: "고딕 성가대석에 1716~17년 바로크 본당을 더한 교회로, 국가 중요 문화재입니다. 라인강 위 언덕에 서 있습니다.", en: "A church with a Gothic choir and a baroque nave of 1716–17, a cultural property of national importance above the Rhine." },
+        image: "/highlights/eglisau-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Reformierte%20Kirche%20Eglisau",
+      }
+    ],
+  },
+  {
     id: "geneva",
     countryId: "ch",
     lat: 46.2044,
@@ -16080,6 +16159,28 @@ export const cities: City[] = [
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=CERN%20Science%20Gateway",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
+    ],
+  },
+  {
+    id: "carouge",
+    countryId: "ch",
+    lat: 46.1817,
+    lng: 6.1404,
+    signatureImage: "/cities/carouge.jpg",
+    name: { ko: "카루주", en: "Carouge" },
+    nativeName: "Carouge",
+    blurb: {
+      ko: "제네바 남쪽 아르브강 건너의 작은 도시. 1760~70년대 사르데냐 왕이 지은 계획도시라, 제네바와 달리 이탈리아풍 거리가 이어집니다.",
+      en: "A small town across the Arve from Geneva, laid out in the 1760s–70s by the King of Sardinia—hence its Italianate streets, so unlike Geneva’s.",
+    },
+    highlights: [
+      {
+        id: "carouge-h1",
+        name: { ko: "카루주 구시가", en: "Old Carouge" },
+        description: { ko: "사르데냐 왕 비토리오 아메데오 3세가 계획한 낮은 집과 안뜰이 이어지는 거리로, 비스트로 테라스와 공방이 많습니다.", en: "Low houses and courtyards laid out under Victor Amadeus III of Sardinia, full of bistro terraces and craft workshops." },
+        image: "/highlights/carouge-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Place%20du%20March%C3%A9%20Carouge",
+      }
     ],
   },
   {
@@ -16215,6 +16316,79 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "sarnen",
+    countryId: "ch",
+    lat: 46.8961,
+    lng: 8.2456,
+    signatureImage: "/cities/sarnen.jpg",
+    name: { ko: "자르넨", en: "Sarnen" },
+    nativeName: "Sarnen",
+    blurb: {
+      ko: "루체른 남쪽 20km, 자르넨 호숫가에 자리한 옵발덴주의 주도. 텔 이야기가 처음 적힌 「자르넨 백서」가 이곳 문서고에 있습니다.",
+      en: "Obwalden’s capital on Lake Sarnen, 20 km south of Lucerne, whose archive holds the White Book of Sarnen—the earliest written Tell story.",
+    },
+    highlights: [
+      {
+        id: "sarnen-h1",
+        name: { ko: "란덴베르크 언덕", en: "Landenberg" },
+        description: { ko: "옛 성터가 남은 언덕으로, 주민이 모여 투표하던 주민 총회(란츠게마인데)가 열리던 곳입니다. 시내와 호수가 내려다보입니다.", en: "A hill with the remains of a castle, long the meeting place of the open-air cantonal assembly (Landsgemeinde), looking over the town and lake." },
+        image: "/highlights/sarnen-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Landenberg%20Sarnen",
+      },
+      {
+        id: "sarnen-h2",
+        name: { ko: "마녀의 탑", en: "Hexenturm" },
+        description: { ko: "1291년 이전에 지은 탑으로, 1474년 무렵의 「자르넨 백서」를 보관하는 주립 문서고로 쓰입니다. 밖에서 봅니다.", en: "A tower built before 1291, now the cantonal archive keeping the White Book of Sarnen (1474); seen from outside." },
+        image: "/highlights/sarnen-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hexenturm%20Sarnen",
+      },
+      {
+        id: "sarnen-h3",
+        name: { ko: "자르넨 호수", en: "Lake Sarnen" },
+        description: { ko: "길이 5.7km의 호수로, 시내 앞 호숫가를 따라 산책합니다.", en: "A lake 5.7 km long, with a path along the shore in front of town." },
+        image: "/highlights/sarnen-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sarnersee",
+      }
+    ],
+  },
+  {
+    id: "flueeli-ranft",
+    countryId: "ch",
+    lat: 46.8718,
+    lng: 8.2698,
+    signatureImage: "/cities/flueeli-ranft.jpg",
+    name: { ko: "플뤼엘리란프트", en: "Flüeli-Ranft" },
+    nativeName: "Flüeli-Ranft",
+    blurb: {
+      ko: "스위스의 수호성인 니클라우스 폰 플뤼에(성 클라우스 형제, 1417~1487)가 태어나 살고 은둔한 해발 728m의 순례 마을입니다.",
+      en: "A pilgrimage village at 728 m where Switzerland’s patron saint, Niklaus von Flüe (Brother Klaus, 1417–1487), was born, lived and withdrew as a hermit.",
+    },
+    highlights: [
+      {
+        id: "flueeli-ranft-h1",
+        name: { ko: "니클라우스 폰 플뤼에의 생가와 집", en: "Birthplace and house of Niklaus von Flüe" },
+        description: { ko: "성 클라우스 형제가 태어난 집과 가족과 함께 살던 집이 마을 안에 남아 있습니다.", en: "The house where Brother Klaus was born and the house where he lived with his family, both in the village." },
+        image: "/highlights/flueeli-ranft-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Geburtshaus%20Bruder%20Klaus%20Fl%C3%BCeli",
+      },
+      {
+        id: "flueeli-ranft-h2",
+        name: { ko: "란프트 협곡과 은둔처", en: "Ranft gorge and hermit’s cell" },
+        description: { ko: "1467년 그가 가족을 떠나 머문 계곡으로, 위아래 두 예배당과 그가 지낸 작은 방이 있습니다. 마을에서 숲길로 내려갑니다.", en: "The gorge where he withdrew in 1467, with an upper and a lower chapel and his tiny cell, reached by a woodland path down from the village." },
+        image: "/highlights/flueeli-ranft-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ranft%20Fl%C3%BCeli-Ranft",
+      },
+      {
+        id: "flueeli-ranft-h3",
+        name: { ko: "작셀른 순례 교회", en: "Sachseln pilgrimage church" },
+        description: { ko: "1684년 봉헌된 교회로, 성 클라우스 형제의 무덤이 있습니다.", en: "A church consecrated in 1684 that holds Brother Klaus’s grave." },
+        image: "/highlights/flueeli-ranft-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pfarr-%20und%20Wallfahrtskirche%20Sachseln",
+        group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
     id: "solothurn",
     countryId: "ch",
     lat: 47.2088,
@@ -16255,6 +16429,28 @@ export const cities: City[] = [
         image: "/highlights/solothurn-4.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Weissenstein%20Solothurn",
         group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
+    id: "dornach",
+    countryId: "ch",
+    lat: 47.4789,
+    lng: 7.6181,
+    signatureImage: "/cities/dornach.jpg",
+    name: { ko: "도르나흐", en: "Dornach" },
+    nativeName: "Dornach",
+    blurb: {
+      ko: "바젤 남쪽 교외의 마을. 1499년 도르나흐 전투의 무대이자, 루돌프 슈타이너가 설계한 거대한 콘크리트 건물 괴테아눔이 있는 곳입니다.",
+      en: "A village just south of Basel, scene of the Battle of Dornach in 1499 and home of the Goetheanum, Rudolf Steiner’s vast concrete building.",
+    },
+    highlights: [
+      {
+        id: "dornach-h1",
+        name: { ko: "괴테아눔", en: "Goetheanum" },
+        description: { ko: "인지학을 세운 루돌프 슈타이너가 설계해 1928년 완공한 두 번째 괴테아눔으로, 직선을 피한 노출 콘크리트 건물입니다. 안에 큰 무대 극장이 있습니다.", en: "The second Goetheanum, designed by Rudolf Steiner, founder of anthroposophy, and completed in 1928—an exposed-concrete building that avoids right angles, with a large stage inside." },
+        image: "/highlights/dornach-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Goetheanum%20Dornach",
       }
     ],
   },
@@ -16565,6 +16761,78 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "la-chaux-de-fonds",
+    countryId: "ch",
+    lat: 47.0996,
+    lng: 6.8296,
+    signatureImage: "/cities/la-chaux-de-fonds.jpg",
+    name: { ko: "라쇼드퐁", en: "La Chaux-de-Fonds" },
+    nativeName: "La Chaux-de-Fonds",
+    blurb: {
+      ko: "해발 992m 쥐라 산지의 시계 도시. 1794년 큰불 뒤 시계 공방에 맞춰 바둑판처럼 다시 지은 거리가 르로클과 함께 유네스코 세계유산이며, 르코르뷔지에가 태어난 곳입니다.",
+      en: "A watchmaking town at 992 m in the Jura, rebuilt on a grid around its workshops after the fire of 1794—a UNESCO World Heritage site with Le Locle—and Le Corbusier’s birthplace.",
+    },
+    highlights: [
+      {
+        id: "la-chaux-de-fonds-h1",
+        name: { ko: "국제 시계 박물관(MIH)", en: "International Museum of Horology (MIH)" },
+        description: { ko: "해시계부터 기계식 시계, 원자시계까지 시간 측정의 역사를 모은 세계적인 시계 박물관입니다.", en: "A world-class museum of timekeeping, from sundials and mechanical watches to atomic clocks." },
+        image: "/highlights/la-chaux-de-fonds-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20international%20d%E2%80%99horlogerie%20La%20Chaux-de-Fonds",
+      },
+      {
+        id: "la-chaux-de-fonds-h2",
+        name: { ko: "시계 도시 거리(세계유산)", en: "Watchmaking town plan (World Heritage)" },
+        description: { ko: "햇빛이 공방에 잘 들도록 바둑판처럼 줄지어 지은 집과 거리로, 시계 산업이 만든 도시 계획을 그대로 보여 줍니다.", en: "Rows of houses and streets laid out on a grid to give the workshops daylight—a town plan shaped by the watch industry." },
+        image: "/highlights/la-chaux-de-fonds-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=La%20Chaux-de-Fonds%20Avenue%20L%C3%A9opold-Robert",
+      },
+      {
+        id: "la-chaux-de-fonds-h3",
+        name: { ko: "메종 블랑슈", en: "Maison Blanche" },
+        description: { ko: "르코르뷔지에가 1912년 부모님을 위해 지은 그의 첫 작품 집으로, 시내가 내려다보이는 언덕에 있습니다.", en: "Le Corbusier’s first work, built in 1912 for his parents, on a hillside above town." },
+        image: "/highlights/la-chaux-de-fonds-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Maison%20Blanche%20Le%20Corbusier",
+      },
+      {
+        id: "la-chaux-de-fonds-h4",
+        name: { ko: "빌라 튀르크", en: "Villa Turque" },
+        description: { ko: "르코르뷔지에가 1912~1917년 지은 집으로, 지금은 시계 회사 에벨이 소유하고 있습니다.", en: "A house Le Corbusier built in 1912–1917, now owned by the watch company Ebel." },
+        image: "/highlights/la-chaux-de-fonds-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Villa%20Turque%20La%20Chaux-de-Fonds",
+      }
+    ],
+  },
+  {
+    id: "le-locle",
+    countryId: "ch",
+    lat: 47.0532,
+    lng: 6.7482,
+    signatureImage: "/cities/le-locle.jpg",
+    name: { ko: "르로클", en: "Le Locle" },
+    nativeName: "Le Locle",
+    blurb: {
+      ko: "라쇼드퐁과 함께 세계유산에 오른 쥐라의 시계 도시. 바위 속 지하 물레방아와 시계 박물관이 있습니다.",
+      en: "A Jura watchmaking town listed with La Chaux-de-Fonds as a World Heritage site, with underground mills cut into the rock and a watch museum.",
+    },
+    highlights: [
+      {
+        id: "le-locle-h1",
+        name: { ko: "콜데로슈 지하 물레방아", en: "Underground mills of Col-des-Roches" },
+        description: { ko: "1652년부터 바위 동굴 안에 만든 물레방아로, 일 년 내내 7℃를 유지하는 지하에서 옛 제분 장치를 봅니다.", en: "Water mills built inside a rock cave from 1652, kept at a steady 7 °C, with the old milling machinery to see." },
+        image: "/highlights/le-locle-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Moulins%20souterrains%20du%20Col-des-Roches",
+      },
+      {
+        id: "le-locle-h2",
+        name: { ko: "몽 성 시계 박물관", en: "Château des Monts watch museum" },
+        description: { ko: "1785~90년 지은 저택에 꾸민 시계 박물관으로, 르로클 시계 장인들의 작품을 보여 줍니다.", en: "A watch museum in a manor house of 1785–90, showing the work of Le Locle’s watchmakers." },
+        image: "/highlights/le-locle-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20d%E2%80%99horlogerie%20du%20Locle%20Ch%C3%A2teau%20des%20Monts",
+      }
+    ],
+  },
+  {
     id: "vevey",
     countryId: "ch",
     lat: 46.4628,
@@ -16783,6 +17051,67 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "altdorf",
+    countryId: "ch",
+    lat: 46.8818,
+    lng: 8.6439,
+    signatureImage: "/cities/altdorf.jpg",
+    name: { ko: "알트도르프", en: "Altdorf" },
+    nativeName: "Altdorf",
+    blurb: {
+      ko: "우리주의 주도. 전설 속 빌헬름 텔이 아들 머리 위의 사과를 쏜 곳입니다.",
+      en: "The capital of Uri, where in legend William Tell shot the apple from his son’s head.",
+    },
+    highlights: [
+      {
+        id: "altdorf-h1",
+        name: { ko: "텔 기념비", en: "Tell Monument" },
+        description: { ko: "조각가 리하르트 키슬링이 만들어 1895년 8월 28일에 세운 빌헬름 텔과 아들의 동상으로, 시청 광장에 섭니다.", en: "Richard Kissling’s statue of William Tell and his son, unveiled on 28 August 1895 on the town-hall square." },
+        image: "/highlights/altdorf-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Telldenkmal%20Altdorf",
+      },
+      {
+        id: "altdorf-h2",
+        name: { ko: "텔 박물관(뷔르글렌)", en: "Tell Museum, Bürglen" },
+        description: { ko: "텔의 고향으로 전해지는 '텔의 마을' 뷔르글렌의 옛 탑에 1966년부터 들어선 박물관으로, 500년 동안 그려지고 쓰인 텔 이야기를 보여 줍니다.", en: "In the old Wattigwiler tower of Bürglen, the “Tell village” said to be his birthplace, since 1966—five centuries of the Tell story in pictures and objects." },
+        image: "/highlights/altdorf-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tell-Museum%20B%C3%BCrglen",
+        group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
+    id: "flueelen",
+    countryId: "ch",
+    lat: 46.9,
+    lng: 8.6239,
+    signatureImage: "/cities/flueelen.jpg",
+    name: { ko: "플뤼엘렌", en: "Flüelen" },
+    nativeName: "Flüelen",
+    blurb: {
+      ko: "우르너 호수 남쪽 끝의 항구 마을. 옛날 고트하르트 길에서 배와 짐을 옮겨 싣던 곳으로, 텔 예배당과 뤼틀리로 가는 배가 떠납니다.",
+      en: "A port village at the south end of Lake Uri, once where Gotthard traffic switched between boat and road, and the start for boats to Tell’s Chapel and the Rütli.",
+    },
+    highlights: [
+      {
+        id: "flueelen-h1",
+        name: { ko: "텔 예배당", en: "Tell’s Chapel" },
+        description: { ko: "텔이 배에서 뛰어내려 탈출했다고 전하는 호숫가 바위(텔스플라테)에 1879년 지은 예배당으로, 1880~82년 슈튀켈베르크의 벽화가 있습니다.", en: "A chapel of 1879 on the lakeside rock (Tellsplatte) where Tell is said to have leapt from the boat, with frescoes by Stückelberg from 1880–82." },
+        image: "/highlights/flueelen-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tellskapelle%20Sisikon",
+        group: { ko: "근교", en: "Nearby" },
+      },
+      {
+        id: "flueelen-h2",
+        name: { ko: "뤼틀리 초원", en: "Rütli meadow" },
+        description: { ko: "1291년 세 주의 대표가 동맹을 맹세했다고 전하는 호숫가 초원으로, 스위스 건국의 상징입니다.", en: "The lakeside meadow where, by tradition, the three founding cantons swore their alliance in 1291—the symbol of Switzerland’s founding." },
+        image: "/highlights/flueelen-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=R%C3%BCtli",
+        group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
     id: "bern",
     countryId: "ch",
     lat: 46.948,
@@ -16962,6 +17291,85 @@ export const cities: City[] = [
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Titlis",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
+    ],
+  },
+  {
+    id: "vitznau",
+    countryId: "ch",
+    lat: 47.0094,
+    lng: 8.4836,
+    signatureImage: "/cities/vitznau.jpg",
+    name: { ko: "피츠나우", en: "Vitznau" },
+    nativeName: "Vitznau",
+    blurb: {
+      ko: "리기산 아래 루체른 호숫가 마을. 1871년 유럽 최초의 산악 철도가 이곳에서 리기 정상을 향해 출발했습니다.",
+      en: "A Lake Lucerne village at the foot of the Rigi, where Europe’s first mountain railway set off for the summit in 1871.",
+    },
+    highlights: [
+      {
+        id: "vitznau-h1",
+        name: { ko: "피츠나우–리기 산악 철도", en: "Vitznau–Rigi Railway" },
+        description: { ko: "1871년 5월 21일 개통한 유럽 최초의 산악 철도로, 톱니바퀴 열차가 '산의 여왕' 리기의 정상 리기 쿨름(1,797m)까지 오릅니다.", en: "Europe’s first mountain railway, opened on 21 May 1871: a cogwheel train up to Rigi Kulm (1,797 m), the top of the “Queen of the Mountains”." },
+        image: "/highlights/vitznau-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rigi%20Bahnen%20Vitznau",
+      },
+      {
+        id: "vitznau-h2",
+        name: { ko: "루체른 호수 유람선", en: "Lake Lucerne boats" },
+        description: { ko: "루체른과 피츠나우 사이를 증기선과 유람선이 오가며, 배에서 호숫가 마을과 산을 봅니다.", en: "Paddle steamers and motor vessels link Lucerne and Vitznau, with lakeside villages and mountains all the way." },
+        image: "/highlights/vitznau-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Schiffstation%20Vitznau",
+      },
+      {
+        id: "vitznau-h3",
+        name: { ko: "피츠나우 호숫가", en: "Vitznau lakefront" },
+        description: { ko: "선착장과 산악 철도역이 마주 보는 호숫가로, 기후가 온화해 산책하며 쉬어 가기 좋습니다.", en: "The lakefront where the boat pier faces the railway station; the mild climate makes it a pleasant place for a stroll." },
+        image: "/highlights/vitznau-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vitznau%20Seestrasse",
+      }
+    ],
+  },
+  {
+    id: "sursee",
+    countryId: "ch",
+    lat: 47.1744,
+    lng: 8.1083,
+    signatureImage: "/cities/sursee.jpg",
+    name: { ko: "주어제", en: "Sursee" },
+    nativeName: "Sursee",
+    blurb: {
+      ko: "젬파흐 호수 북쪽 끝의 작은 중세 도시. 후기 고딕 시청이 서 있는 옛 시가지가 잘 남아 있습니다.",
+      en: "A small medieval town at the north end of Lake Sempach, with a well-kept old town around its late-Gothic town hall.",
+    },
+    highlights: [
+      {
+        id: "sursee-h1",
+        name: { ko: "구시가와 시청", en: "Old town and Rathaus" },
+        description: { ko: "중세 말 모습이 남은 구시가로, 계단 모양 박공을 얹은 후기 고딕 시청이 한가운데 섭니다.", en: "A late-medieval old town centred on its famous late-Gothic town hall." },
+        image: "/highlights/sursee-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rathaus%20Sursee",
+      },
+      {
+        id: "sursee-h2",
+        name: { ko: "장크트 우르반호프 박물관", en: "Museum Sankturbanhof" },
+        description: { ko: "옛 수도원 저택을 쓰는 시립 박물관으로, 지역의 역사와 미술을 전시합니다.", en: "The town museum in a former monastery manor, showing the area’s history and art." },
+        image: "/highlights/sursee-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Museum%20Sankturbanhof%20Sursee",
+      },
+      {
+        id: "sursee-h3",
+        name: { ko: "마리아첼 예배당", en: "Mariazell Chapel" },
+        description: { ko: "젬파흐 호수가 내려다보이는 언덕 위 순례 예배당입니다.", en: "A pilgrimage chapel on a rise overlooking Lake Sempach." },
+        image: "/highlights/sursee-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Wallfahrtskapelle%20Mariazell%20Sursee",
+      },
+      {
+        id: "sursee-h4",
+        name: { ko: "젬파흐 호숫가", en: "Lake Sempach shore" },
+        description: { ko: "넓이 14.5㎢의 잔잔한 호수로, 구시가에서 호숫가까지 걸어가 산책합니다.", en: "A calm lake of 14.5 km², a walk from the old town to the shore." },
+        image: "/highlights/sursee-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sempachersee%20Sursee",
+      }
     ],
   },
   {
@@ -32729,6 +33137,125 @@ export const cities: City[] = [
         description: { ko: "동부 스위스 최고봉(2,502m)으로 케이블카를 타면 6개국 산이 보입니다.", en: "Eastern Switzerland’s highest peak (2,502 m), where the cable car opens views into six countries." },
         image: "/highlights/st-gallen-7.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=S%C3%A4ntis%20Schwebebahn",
+        group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
+    id: "rapperswil-jona",
+    countryId: "ch",
+    lat: 47.2267,
+    lng: 8.8183,
+    signatureImage: "/cities/rapperswil-jona.jpg",
+    name: { ko: "라퍼스빌요나", en: "Rapperswil-Jona" },
+    nativeName: "Rapperswil-Jona",
+    blurb: {
+      ko: "취리히 호숫가의 '장미의 도시'. 13세기 성이 내려다보는 구시가와 호수를 가로지르는 841m 나무다리가 있습니다.",
+      en: "The “town of roses” on Lake Zurich, with an old town under a 13th-century castle and an 841 m wooden footbridge across the lake.",
+    },
+    highlights: [
+      {
+        id: "rapperswil-jona-h1",
+        name: { ko: "라퍼스빌 성과 폴란드 박물관", en: "Rapperswil Castle and Polish Museum" },
+        description: { ko: "13세기 초에 지은 성으로, 1870년부터 폴란드 망명자들이 세운 폴란드 박물관이 자리해 왔습니다. 성 언덕에서 호수가 내려다보입니다.", en: "An early-13th-century castle that has housed the Polish Museum, founded by Polish exiles, since 1870; the castle hill looks out over the lake." },
+        image: "/highlights/rapperswil-jona-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Schloss%20Rapperswil",
+      },
+      {
+        id: "rapperswil-jona-h2",
+        name: { ko: "구시가", en: "Old town" },
+        description: { ko: "성 아래 호숫가로 내려가는 구시가 골목으로, 광장마다 카페가 있습니다.", en: "Old-town lanes running down from the castle to the lakefront, with cafés on the squares." },
+        image: "/highlights/rapperswil-jona-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hauptplatz%20Rapperswil",
+      },
+      {
+        id: "rapperswil-jona-h3",
+        name: { ko: "장미 정원", en: "Rose gardens" },
+        description: { ko: "구시가 곳곳에 있는 장미 정원으로, 이곳이 '장미의 도시'라 불리는 이유입니다. 6~7월에 가장 화려합니다.", en: "Rose gardens dotted around the old town, the reason it is called the town of roses; at their best in June and July." },
+        image: "/highlights/rapperswil-jona-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rosengarten%20Rapperswil",
+      },
+      {
+        id: "rapperswil-jona-h4",
+        name: { ko: "라퍼스빌–후르덴 나무다리", en: "Rapperswil–Hurden wooden footbridge" },
+        description: { ko: "2001년 4월 6일 놓인 길이 841m의 스위스에서 가장 긴 나무다리로, 산티아고 순례길이 지납니다. 호수 위를 걸어 맞은편 후르덴까지 갑니다.", en: "At 841 m, Switzerland’s longest wooden bridge, opened on 6 April 2001 and part of the Way of St James—a walk across the lake to Hurden." },
+        image: "/highlights/rapperswil-jona-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Holzbr%C3%BCcke%20Rapperswil-Hurden",
+      },
+      {
+        id: "rapperswil-jona-h5",
+        name: { ko: "크니 어린이 동물원", en: "Knies Kinderzoo" },
+        description: { ko: "서커스 가문 크니가 운영하는 어린이 동물원으로, 동물을 가까이에서 보고 먹이를 줄 수 있습니다.", en: "A children’s zoo run by the Knie circus family, where you can get close to and feed the animals." },
+        image: "/highlights/rapperswil-jona-5.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Knies%20Kinderzoo%20Rapperswil",
+      }
+    ],
+  },
+  {
+    id: "bad-ragaz",
+    countryId: "ch",
+    lat: 47.0021,
+    lng: 9.5005,
+    signatureImage: "/cities/bad-ragaz.jpg",
+    name: { ko: "바트라가츠", en: "Bad Ragaz" },
+    nativeName: "Bad Ragaz",
+    blurb: {
+      ko: "타미나 협곡의 온천수로 이름난 온천 휴양 도시. 『하이디』의 무대 마이엔펠트가 바로 옆입니다.",
+      en: "A spa town famed for the thermal water of the Tamina Gorge, right next to Maienfeld, the setting of Heidi.",
+    },
+    highlights: [
+      {
+        id: "bad-ragaz-h1",
+        name: { ko: "타미나 협곡과 옛 온천장 페퍼스", en: "Tamina Gorge and Altes Bad Pfäfers" },
+        description: { ko: "길이 750m, 깊이 70m의 좁은 협곡 안으로 들어가 온천수가 솟는 샘까지 걷습니다. 입구의 옛 온천장 건물에 식당과 박물관이 있습니다.", en: "Walk into a narrow gorge 750 m long and 70 m deep to the spring where the thermal water rises; the old spa building at the entrance has a restaurant and a museum." },
+        image: "/highlights/bad-ragaz-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Altes%20Bad%20Pf%C3%A4fers",
+        group: { ko: "근교", en: "Nearby" },
+      },
+      {
+        id: "bad-ragaz-h2",
+        name: { ko: "하이디 마을(마이엔펠트)", en: "Heidi Village, Maienfeld" },
+        description: { ko: "요한나 슈피리의 소설 『하이디』의 무대가 된 마이엔펠트의 산마을로, 하이디의 집을 꾸며 놓았습니다.", en: "The hillside hamlet above Maienfeld where Johanna Spyri set Heidi, with Heidi’s house furnished as in the story." },
+        image: "/highlights/bad-ragaz-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Heididorf%20Maienfeld",
+        group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
+    id: "walenstadt",
+    countryId: "ch",
+    lat: 47.1234,
+    lng: 9.315,
+    signatureImage: "/cities/walenstadt.jpg",
+    name: { ko: "발렌슈타트", en: "Walenstadt" },
+    nativeName: "Walenstadt",
+    blurb: {
+      ko: "추르피르스텐 절벽 아래 발렌 호수 동쪽 끝의 마을. 차 없는 호숫가 마을 크빈텐과 절벽 위 평화 기념물 팍스말로 가는 출발점입니다.",
+      en: "A village at the east end of the Walensee under the Churfirsten cliffs, the start for car-free Quinten and the Paxmal peace monument above.",
+    },
+    highlights: [
+      {
+        id: "walenstadt-h1",
+        name: { ko: "발렌 호수", en: "Walensee" },
+        description: { ko: "깎아지른 추르피르스텐 봉우리가 호수로 떨어지는 풍경 때문에 '스위스의 피오르'로 불리는 호수입니다.", en: "A lake where the sheer Churfirsten peaks drop straight into the water, often called the Swiss fjord." },
+        image: "/highlights/walenstadt-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Walensee%20Walenstadt",
+      },
+      {
+        id: "walenstadt-h2",
+        name: { ko: "크빈텐", en: "Quinten" },
+        description: { ko: "차가 들어가지 못하는 호숫가 포도밭 마을로, 배나 걸어서만 갈 수 있습니다.", en: "A car-free lakeside village among vineyards, reached only by boat or on foot." },
+        image: "/highlights/walenstadt-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Quinten",
+        group: { ko: "근교", en: "Nearby" },
+      },
+      {
+        id: "walenstadt-h3",
+        name: { ko: "팍스말", en: "Paxmal" },
+        description: { ko: "화가 카를 비켈이 발렌슈타트베르크 언덕에 세운 평화 기념물로, 모자이크 벽과 계단 너머로 호수가 내려다보입니다.", en: "Karl Bickel’s peace monument on the slopes of Walenstadtberg, with mosaic walls and terraces looking down on the lake." },
+        image: "/highlights/walenstadt-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Paxmal%20Walenstadtberg",
         group: { ko: "근교", en: "Nearby" },
       }
     ],

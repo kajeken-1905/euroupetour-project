@@ -21545,5 +21545,105 @@
     31.587352,
     -5.591495,
     "OSM Nominatim (Wikidata Q3111026 209m)"
+  ],
+  "winterthur-h2": [
+    47.51139,
+    8.73163,
+    "OSM Nominatim (Wikidata Q682406 31m)"
+  ],
+  "winterthur-h3": [
+    47.50162,
+    8.73039,
+    "OSM Nominatim (Wikidata Q119816375 27m)"
+  ],
+  "winterthur-h4": [
+    47.51394,
+    8.76441,
+    "OSM Nominatim (Wikidata Q1501500 50m)"
+  ],
+  "winterthur-h5": [
+    47.49625,
+    8.73894,
+    "OSM Nominatim (Wikidata Q1350100 26m)"
+  ],
+  "eglisau-h2": [
+    47.57516,
+    8.5259,
+    "OSM Nominatim (Wikidata Q18630077 4m)"
+  ],
+  "altdorf-h1": [
+    46.88177,
+    8.64396,
+    "OSM Nominatim (Wikidata Q2402286 20m)"
+  ],
+  "flueelen-h1": [
+    46.93265,
+    8.61183,
+    "OSM Nominatim (Wikidata Q1765686 2m)"
+  ],
+  "flueelen-h2": [
+    46.96944,
+    8.59235,
+    "OSM Nominatim (Wikidata Q688537 29m)"
+  ],
+  "sarnen-h1": [
+    46.89672,
+    8.24396,
+    "OSM Nominatim (Wikidata Q28969839 7m)"
+  ],
+  "sarnen-h2": [
+    46.89581,
+    8.24365,
+    "OSM Nominatim (Wikidata Q1616849 14m)"
+  ],
+  "flueeli-ranft-h3": [
+    46.86763,
+    8.23998,
+    "OSM Nominatim (Wikidata Q2082382 7m)"
+  ],
+  "dornach-h1": [
+    47.48604,
+    7.62034,
+    "OSM Nominatim (Wikidata Q659654 9m)"
+  ],
+  "rapperswil-jona-h1": [
+    47.22732,
+    8.81578,
+    "OSM Nominatim (Wikidata Q1354897 206m)"
+  ],
+  "rapperswil-jona-h3": [
+    47.22668,
+    8.8133,
+    "OSM Nominatim (Wikidata Q14541552 43m)"
+  ],
+  "bad-ragaz-h2": [
+    47.01324,
+    9.54511,
+    "OSM Nominatim (Wikidata Q105554636 25m)"
+  ],
+  "walenstadt-h2": [
+    47.13002,
+    9.21622,
+    "OSM Nominatim (Wikidata Q3695176 100m)"
+  ],
+  "la-chaux-de-fonds-h3": [
+    47.10623,
+    6.81567,
+    "OSM Nominatim (Wikidata Q3277871 18m)"
+  ],
+  "la-chaux-de-fonds-h4": [
+    47.09958,
+    6.81705,
+    "OSM Nominatim (Wikidata Q7930495 3m)"
+  ],
+  "le-locle-h1": [
+    47.0491,
+    6.7213,
+    "OSM Nominatim (Wikidata Q174740 12m)"
+  ],
+  "le-locle-h2": [
+    47.06362,
+    6.7499,
+    "OSM Nominatim (Wikidata Q6943587 2m)"
   ]
 }

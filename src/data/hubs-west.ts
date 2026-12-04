@@ -1107,6 +1107,70 @@ export const hubsWest: Record<string, RawCityHubs> = {
     air: [ZRH('기차로 약 2시간|About 2 hr by train')],
     rail: [['Andermatt', '안데르마트역', '빙하특급 정차|Glacier Express stop']],
   },
+  winterthur: {
+    air: [['Zürich Flughafen (ZRH)', '취리히 공항 (ZRH)', '기차로 약 15분|About 15 min by train']],
+    rail: [['Winterthur', '빈터투어역']],
+  },
+  eglisau: {
+    air: [['Zürich Flughafen (ZRH)', '취리히 공항 (ZRH)', '기차로 약 30분|About 30 min by train']],
+    rail: [['Eglisau', '에글리자우역']],
+  },
+  vitznau: {
+    air: [['Zürich Flughafen (ZRH)', '취리히 공항 (ZRH)', '기차·버스로 약 1시간 45분|About 1 hr 45 by train and bus']],
+    bus: [['Vitznau, Station', '피츠나우 정류장', '퀴스나흐트행 버스|buses to Küssnacht']],
+    port: [['Vitznau', '피츠나우 선착장', '루체른 호수 유람선|Lake Lucerne boats']],
+  },
+  sursee: {
+    air: [['Zürich Flughafen (ZRH)', '취리히 공항 (ZRH)', '기차로 약 1시간 20분|About 1 hr 20 by train']],
+    rail: [['Sursee', '주어제역']],
+  },
+  altdorf: {
+    air: [['Zürich Flughafen (ZRH)', '취리히 공항 (ZRH)', '기차로 약 1시간 20분|About 1 hr 20 by train']],
+    rail: [['Altdorf', '알트도르프역']],
+  },
+  flueelen: {
+    air: [['Zürich Flughafen (ZRH)', '취리히 공항 (ZRH)', '기차로 약 1시간 25분|About 1 hr 25 by train']],
+    rail: [['Flüelen', '플뤼엘렌역']],
+    port: [['Flüelen', '플뤼엘렌 선착장', '뤼틀리·루체른행 호수 배|lake boats to the Rütli and Lucerne']],
+  },
+  sarnen: {
+    air: [['Zürich Flughafen (ZRH)', '취리히 공항 (ZRH)', '기차로 약 1시간 35분|About 1 hr 35 by train']],
+    rail: [['Sarnen', '자르넨역']],
+  },
+  'flueeli-ranft': {
+    air: [['Zürich Flughafen (ZRH)', '취리히 공항 (ZRH)', '기차·버스로 약 2시간|About 2 hr by train and bus']],
+    bus: [['Flüeli-Ranft, Dorf', '플뤼엘리란프트 마을 정류장', '자르넨·작셀른행 버스|buses to Sarnen and Sachseln']],
+  },
+  dornach: {
+    air: [['EuroAirport Basel-Mulhouse-Freiburg (BSL)', '바젤 유로에어포트 (BSL)', '바젤|Basel']],
+    rail: [['Dornach-Arlesheim', '도르나흐아를레스하임역']],
+  },
+  'rapperswil-jona': {
+    air: [['Zürich Flughafen (ZRH)', '취리히 공항 (ZRH)', '기차로 약 50분|About 50 min by train']],
+    rail: [['Rapperswil SG', '라퍼스빌역']],
+    port: [['Rapperswil SG', '라퍼스빌 선착장', '취리히 호수 유람선|Lake Zurich boats']],
+  },
+  'bad-ragaz': {
+    air: [['Zürich Flughafen (ZRH)', '취리히 공항 (ZRH)', '기차로 약 1시간 25분|About 1 hr 25 by train']],
+    rail: [['Bad Ragaz', '바트라가츠역']],
+  },
+  walenstadt: {
+    air: [['Zürich Flughafen (ZRH)', '취리히 공항 (ZRH)', '기차로 약 1시간 20분|About 1 hr 20 by train']],
+    rail: [['Walenstadt', '발렌슈타트역']],
+    port: [['Walenstadt', '발렌슈타트 선착장', '발렌 호수 유람선(여름)|Walensee boats (summer)']],
+  },
+  'la-chaux-de-fonds': {
+    air: [['Genève Aéroport (GVA)', '제네바 공항 (GVA)']],
+    rail: [['La Chaux-de-Fonds', '라쇼드퐁역']],
+  },
+  'le-locle': {
+    air: [['Genève Aéroport (GVA)', '제네바 공항 (GVA)']],
+    rail: [['Le Locle', '르로클역']],
+  },
+  carouge: {
+    air: [['Genève Aéroport (GVA)', '제네바 공항 (GVA)', '기차·트램으로 약 30분|About 30 min by train and tram']],
+    rail: [['Genève', '제네바 코르나뱅역', '트램 약 15분|about 15 min by tram']],
+  },
   vaduz: {
     air: [ZRH('스위스 취리히|Zurich, Switzerland')],
     rail: [

@@ -7728,3 +7728,68 @@ highlights/casablanca-6.jpg | https://commons.wikimedia.org/wiki/File:Casablanca
 highlights/casablanca-7.jpg | https://commons.wikimedia.org/wiki/File:Jewelry,_once_belonged_to_a_Jewish_family._Moroccan_Jewish_Museum,_Casablanca.jpg | CC BY-SA 4.0 | Osama Shukir Muhammed Amin FRCP(Glasg)
 gateways/gw-aga.jpg | https://commons.wikimedia.org/wiki/File:Aeroport_d%27Agadir.jpg | CC BY-SA 4.0 | Francesc Fort
 gateways/gw-ahu.jpg | https://commons.wikimedia.org/wiki/File:Alhoceima_airport.jpg | CC0 | Risallah01
+cities/winterthur.jpg | https://commons.wikimedia.org/wiki/File:Winterthur_1964_Altstadt.JPG | CC BY-SA 4.0 | Anidaat
+highlights/winterthur-1.jpg | https://commons.wikimedia.org/wiki/File:Blick_auf_die_Winterthurer_Altstadt.jpg | CC BY-SA 4.0 | JoachimKohler-HB
+highlights/winterthur-2.jpg | https://commons.wikimedia.org/wiki/File:Sammlung_Oskar_Reinhart_am_R%C3%B6merholz.JPG | CC BY 3.0 | eigen
+highlights/winterthur-3.jpg | https://commons.wikimedia.org/wiki/File:Kunstmuseum_Winterthur_58.JPG | CC BY-SA 4.0 | Anidaat
+highlights/winterthur-4.jpg | https://commons.wikimedia.org/wiki/File:Technorama_Winterthur_(Ank_kumar,_INFOSYS_Limited)_08.jpg | CC BY-SA 4.0 | Ank kumar
+highlights/winterthur-5.jpg | https://commons.wikimedia.org/wiki/File:FotoMuseum_Winterthur_(2014).jpg | CC BY-SA 4.0 | JoachimKohler-HB
+cities/eglisau.jpg | https://commons.wikimedia.org/wiki/File:Eisenbahnbruecke_Eglisau_02_10.jpg | CC BY-SA 3.0 | Хрюша
+highlights/eglisau-1.jpg | https://commons.wikimedia.org/wiki/File:Eglisau_-_Rhein_2011-09-21_12-15-56.jpg | CC BY-SA 3.0 | Roland zh
+highlights/eglisau-2.jpg | https://commons.wikimedia.org/wiki/File:Hochrheinfahrt-eglisau-kirche-b.JPG | CC BY-SA 3.0 | Mboesch
+cities/vitznau.jpg | https://commons.wikimedia.org/wiki/File:00_3691_Vitznau_-_Switzerland.jpg | CC BY-SA 4.0 | W. Bulach
+highlights/vitznau-1.jpg | https://commons.wikimedia.org/wiki/File:CH.LU.Viznau_Freibergen_Vitznau%E2%80%93Rigi-Railway_2021-05-23_Lok-7_02_16x9-R_15360x8640.jpg | CC BY-SA 4.0 | Roy Egloff
+
+      
+
+
+
+
+
+NOTE: This image is a panorama  cons
+highlights/vitznau-2.jpg | https://commons.wikimedia.org/wiki/File:DS_URI_001.jpg | CC BY-SA 3.0 | Cramin
+highlights/vitznau-3.jpg | https://commons.wikimedia.org/wiki/File:00_3691_Vitznau_-_Switzerland.jpg | CC BY-SA 4.0 | W. Bulach
+cities/sursee.jpg | https://commons.wikimedia.org/wiki/File:20100819_Sursee_016.jpg | CC BY 2.5 ch | Nienetwiler
+highlights/sursee-1.jpg | https://commons.wikimedia.org/wiki/File:Rathaus_Sursee_IMG_4535.jpg | CC BY-SA 3.0 | WES1947
+highlights/sursee-2.jpg | https://commons.wikimedia.org/wiki/File:Sankturbanhof.jpg | CC BY-SA 4.0 | Sibatri
+highlights/sursee-3.jpg | https://commons.wikimedia.org/wiki/File:Wallfahrtskirche_Mariazell_IMG_4519.jpg | CC BY-SA 3.0 | WES1947
+highlights/sursee-4.jpg | https://commons.wikimedia.org/wiki/File:Sempachersee_Pilatus_Titlis_DSC04751.jpg | CC BY-SA 3.0 | Krol:k
+cities/altdorf.jpg | https://commons.wikimedia.org/wiki/File:Altdorf,_Uri,_Switzerland-LCCN2002696205.jpg | Public domain | Photochrom Print Collection
+highlights/altdorf-1.jpg | https://commons.wikimedia.org/wiki/File:2019_Tell_Monument_Statue_(Telldenkmal)_Altdorf_Uri_Switzerland_Ank_Kumar_Infosys_Limited_06.jpg | CC BY-SA 4.0 | Ank Kumar
+highlights/altdorf-2.jpg | https://commons.wikimedia.org/wiki/File:B-Buerglen-UR-Wattigwilerturm.jpg | CC BY 3.0 | Roland Zumbuehl
+cities/flueelen.jpg | https://commons.wikimedia.org/wiki/File:Fl%C3%BCelen_1093.JPG | CC BY 3.0 | Badener
+highlights/flueelen-1.jpg | https://www.rijksmuseum.nl/en/collection/RP-F-F01156-DL | CC0 1.0 | Photochrom Zürich
+highlights/flueelen-2.jpg | https://commons.wikimedia.org/wiki/File:Bundesfeier_2018_Weg_zum_R%C3%BCtli_04.jpg | CC BY-SA 4.0 | Anidaat
+cities/sarnen.jpg | https://commons.wikimedia.org/wiki/File:Grossgasse_in_Sarnen_OW_(2017).jpg | CC BY-SA 4.0 | JoachimKohler-HB
+highlights/sarnen-1.jpg | https://commons.wikimedia.org/wiki/File:Landenberg_specials_0007.jpg | CC BY-SA 3.0 | Landenberg
+highlights/sarnen-2.jpg | https://commons.wikimedia.org/wiki/File:Hexenturm_J%C3%BClich-DSC_0004w.jpg | CC BY-SA 3.0 | Peter Haas
+highlights/sarnen-3.jpg | https://www.flickr.com/photos/190801039@N02/50536484598 | CC BY 2.0 | dobi.pe
+cities/flueeli-ranft.jpg | https://commons.wikimedia.org/wiki/File:Dorf_Fl%C3%BCeli-Ranft_OW.jpg | CC BY-SA 4.0 | Beneaththeroses
+highlights/flueeli-ranft-1.jpg | https://commons.wikimedia.org/wiki/File:600_Jahre_Bruder_Klaus_in_Fl%C3%BCeli-Ranft_02.jpg | CC BY-SA 4.0 | Pakeha
+highlights/flueeli-ranft-2.jpg | https://commons.wikimedia.org/wiki/File:Fl%C3%BCeli-Ranft.jpg | CC BY-SA 4.0 | Pakeha
+highlights/flueeli-ranft-3.jpg | https://commons.wikimedia.org/wiki/File:2014-Sachseln-Pfarrkirche.jpg | CC BY-SA 4.0 | Roland Zumbuehl
+cities/dornach.jpg | https://www.flickr.com/photos/69460501@N04/7567562512 | CC BY-SA 2.0 | Polybert49
+highlights/dornach-1.jpg | https://www.flickr.com/photos/57899800@N00/3646583241 | CC BY 2.0 | yellow book
+cities/rapperswil-jona.jpg | https://commons.wikimedia.org/wiki/File:Lake_Zurich_at_Rapperswil,_20250330_0825_7818.jpg | CC BY 4.0 | Jakub Hałun
+highlights/rapperswil-jona-1.jpg | https://commons.wikimedia.org/wiki/File:View_of_Schloss_Rapperswil_and_St._Johann,_Rapperswil,_20250330_0854_7849.jpg | CC BY 4.0 | Jakub Hałun
+highlights/rapperswil-jona-2.jpg | https://commons.wikimedia.org/wiki/File:Rapperswil_-_Hafen_IMG_0963.JPG | CC BY-SA 3.0 | Roland zh
+highlights/rapperswil-jona-3.jpg | https://commons.wikimedia.org/wiki/File:Rapperswil_-_Hafen_-_Panta_Rhei_-_Einsiedlerhaus-Roseng%C3%A4rten_-_Lindenhof_2011-06-19_15-16-24_ShiftN.jpg | CC BY-SA 3.0 | Roland zh
+highlights/rapperswil-jona-4.jpg | https://commons.wikimedia.org/wiki/File:Rapperswil_-_Obersee_-_Holzbr%C3%BCcke_IMG_2846.JPG | CC BY-SA 3.0 | Roland zh
+highlights/rapperswil-jona-5.jpg | https://commons.wikimedia.org/wiki/File:50_Jahre_Knies_Kinderzoo_Rapperswil_%E2%80%93_Giraffa_camelopardalis_%26_Equus_quagga_2012-10-03_15-02-34.jpg | CC BY-SA 3.0 | Roland zh
+cities/bad-ragaz.jpg | https://www.flickr.com/photos/70981241@N00/6310415454 | CC BY 2.0 | Kecko
+highlights/bad-ragaz-1.jpg | https://commons.wikimedia.org/wiki/File:Taminaschlucht_Mai13.JPG | CC BY-SA 3.0 | Lumendelumine
+highlights/bad-ragaz-2.jpg | https://www.flickr.com/photos/70981241@N00/48660034277 | CC BY 2.0 | Kecko
+cities/walenstadt.jpg | https://www.flickr.com/photos/70981241@N00/44833628592 | CC BY 2.0 | Kecko
+highlights/walenstadt-1.jpg | https://commons.wikimedia.org/wiki/File:Walensee_Churfirsten_Panorama.jpg | CC BY-SA 2.5 | böhringer friedrich
+highlights/walenstadt-2.jpg | https://commons.wikimedia.org/wiki/File:Quinten_in_Autumn.jpg | Public domain | Nanoktom at English Wikipedia
+highlights/walenstadt-3.jpg | https://commons.wikimedia.org/wiki/File:Autumn_Paxmal_N.jpg | CC BY-SA 4.0 | Caumasee
+cities/la-chaux-de-fonds.jpg | https://commons.wikimedia.org/wiki/File:La_Chaux-de-Fonds_-_Rue_de_la_Fusion_et_Rue_du_Parc.jpg | CC BY-SA 4.0 | JoachimKohler-HB
+highlights/la-chaux-de-fonds-1.jpg | https://commons.wikimedia.org/wiki/File:LaChauxDeFondsMuseeDHorlogerieCH1.jpg | CC0 | Tomleighmartin
+highlights/la-chaux-de-fonds-2.jpg | https://commons.wikimedia.org/wiki/File:La_Chaux_de_Fonds_Neuch%C3%A2tel.jpg | CC BY-SA 4.0 | Dominic62
+highlights/la-chaux-de-fonds-3.jpg | https://commons.wikimedia.org/wiki/File:La_Chaux-de-Fonds,_maison_Blanche_Le_Corbusier.jpg | CC BY-SA 3.0 | Cédric Amey
+highlights/la-chaux-de-fonds-4.jpg | https://commons.wikimedia.org/wiki/File:Cdfschwob.jpg | CC BY-SA 3.0 | Archipat
+cities/le-locle.jpg | https://commons.wikimedia.org/wiki/File:Le_Locle_Loge_ma%C3%A7onnique_Temple.jpg | CC0 | Depachris
+highlights/le-locle-1.jpg | https://commons.wikimedia.org/wiki/File:Moulins_souterrains_du_Col-des-Roches.jpg | CC BY-SA 4.0 | Nfriedli
+highlights/le-locle-2.jpg | https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_des_Monts_1.JPG | CC BY-SA 3.0 | Elleka
+cities/carouge.jpg | https://commons.wikimedia.org/wiki/File:Carouge_Place_du_Temple1.jpg | CC BY 3.0 | HJPD
+highlights/carouge-1.jpg | https://commons.wikimedia.org/wiki/File:Carouge_Place_du_March%C3%A9.jpg | CC BY 3.0 | HJPD

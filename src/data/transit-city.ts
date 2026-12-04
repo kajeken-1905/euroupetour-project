@@ -2220,6 +2220,156 @@ export const cityTransitById: Record<string, CityTransit> = {
       ta('sbb'),
     ],
   },
+  winterthur: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '구시가와 시내 미술관은 걸어서 다닙니다. 뢰머홀츠는 역에서 버스를 타거나 언덕길을 걸어 오르고, 테크노라마는 S반이나 버스로 갑니다.',
+      en: 'Walk the old town and central museums; take a bus or walk up the hill to the Römerholz, and the S-Bahn or a bus to the Technorama.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  eglisau: {
+    modes: ['walk', 'train'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 역에서 강가 옛 마을까지 걸어서 약 10분입니다.',
+      en: 'Walk everywhere; the old riverside town is about 10 min on foot from the station.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  vitznau: {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 선착장 바로 앞에서 리기 산악 철도가 출발합니다.',
+      en: 'Walk the village; the Rigi railway leaves right opposite the boat pier.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  sursee: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '구시가는 역에서 걸어서 약 10분이고, 호숫가까지도 걸어서 갑니다.',
+      en: 'The old town is about 10 min on foot from the station, and the lakeshore is a walk from there.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  altdorf: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다. 뷔르글렌과 플뤼엘렌은 버스로 몇 분 거리입니다.',
+      en: 'Walk the town; Bürglen and Flüelen are a few minutes by bus.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  flueelen: {
+    modes: ['walk', 'bus', 'train', 'ferry'],
+    howTo: {
+      ko: '역과 선착장이 붙어 있습니다. 알트도르프까지는 버스로 약 6분이고, 뤼틀리와 텔 예배당은 배나 호숫가 길로 갑니다.',
+      en: 'Station and pier sit side by side; Altdorf is about 6 min by bus, and the Rütli and Tell’s Chapel are reached by boat or the lakeside path.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  sarnen: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다. 플뤼엘리란프트는 역 앞에서 버스로 약 25분입니다.',
+      en: 'Walk the town; Flüeli-Ranft is about 25 min by bus from the station.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  'flueeli-ranft': {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을과 란프트 협곡은 걸어서 다닙니다. 자르넨·작셀른까지는 버스로 갑니다.',
+      en: 'Walk the village and down to the Ranft; take the bus to Sarnen or Sachseln.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  dornach: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '도르나흐아를레스하임역에서 괴테아눔까지 언덕길을 걸어서 약 20분이고, 버스도 다닙니다.',
+      en: 'From Dornach-Arlesheim station it is about 20 min uphill on foot to the Goetheanum; buses also run.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  'rapperswil-jona': {
+    modes: ['walk', 'bus', 'train', 'ferry'],
+    howTo: {
+      ko: '구시가와 나무다리, 동물원은 역에서 걸어서 갑니다. 여름엔 취리히까지 배로 오갈 수도 있습니다.',
+      en: 'The old town, the footbridge and the zoo are all a walk from the station; in summer you can also go to Zurich by boat.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  'bad-ragaz': {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다. 타미나 협곡은 여름철 버스를 타거나 걸어서 가고, 마이엔펠트는 기차로 한 정거장입니다.',
+      en: 'Walk the town; reach the Tamina Gorge by the summer bus or on foot, and Maienfeld is one stop by train.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  walenstadt: {
+    modes: ['walk', 'bus', 'train', 'ferry'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 팍스말은 발렌슈타트베르크까지 버스를 타고 걸어 오르며, 크빈텐은 배나 호숫가 길로 갑니다.',
+      en: 'Walk the village; take the bus to Walenstadtberg and walk up for the Paxmal, and go to Quinten by boat or the lakeside path.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  'la-chaux-de-fonds': {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '역 주변과 박물관은 걸어서 다니고, 언덕 위 메종 블랑슈는 버스를 타거나 걸어 오릅니다. 르로클까지는 기차로 약 7분입니다.',
+      en: 'Walk around the station and museum; take a bus or walk up to Maison Blanche. Le Locle is about 7 min by train.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  'le-locle': {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내와 몽 성은 걸어서 갑니다. 콜데로슈 물레방아는 역에서 버스로 갑니다.',
+      en: 'Walk to the town centre and the Château des Monts; take the bus from the station to the Col-des-Roches mills.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
+  carouge: {
+    modes: ['walk', 'tram'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다. 제네바 시내와는 트램 12·18번으로 오갑니다.',
+      en: 'Walk the old town; trams 12 and 18 link it with central Geneva.',
+    },
+    apps: [
+      ta('sbb'),
+    ],
+  },
   vienna: {
     modes: ['metro', 'tram', 'bus', 'train', 'rideshare', 'taxi', 'bike', 'walk'],
     airportToCity: {

@@ -361,4 +361,33 @@ export const placesCHExtra: Place[] = [
   place('andermatt-fine_dining-5', 'andermatt', 'fine_dining', 'Toutoune', 'Gotthardstrasse 91, Andermatt, Switzerland', '스위스 요리 레스토랑. 구글 지도 평점 4.5(리뷰 839개).', 'Swiss restaurant. Rated 4.5 on Google Maps (839 reviews).'),
   place('andermatt-bakery-1', 'andermatt', 'bakery', 'Restaurant Biselli', 'Piazza Gottardo, Andermatt, Switzerland', '빵집. 구글 지도 평점 4.4(리뷰 296개).', 'Bakery. Rated 4.4 on Google Maps (296 reviews).'),
   place('andermatt-cafe-1', 'andermatt', 'cafe', 'Mundart Café', 'Gotthardstrasse 109, Andermatt, Switzerland', '카페. 구글 지도 평점 5.0(리뷰 81개).', 'Café. Rated 5.0 on Google Maps (81 reviews).'),
+
+  // —— winterthur ——
+  place('winterthur-fine_dining-1', 'winterthur', 'fine_dining', 'Menoir', 'Römerstrasse 159, 8404 Winterthur', '제철 재료로 요리하는 레스토랑. 미쉐린 가이드 선정.', 'Seasonal cooking. In the MICHELIN Guide.'),
+  place('winterthur-fine_dining-2', 'winterthur', 'fine_dining', 'Rosa Pulver', 'Steinberggasse 52, 8400 Winterthur', '구시가의 모던 요리 레스토랑. 미쉐린 가이드 선정.', 'Modern cooking in the old town. In the MICHELIN Guide.'),
+
+  // —— vitznau ——
+  place('vitznau-fine_dining-1', 'vitznau', 'fine_dining', 'focus ATELIER', 'Seestrasse 18, 6354 Vitznau', '호숫가 호텔의 창의적인 프랑스 요리. 미쉐린 2스타.', 'Creative French cooking at a lakeside hotel. Two Michelin stars.', { michelin: 'star2' }),
+  place('vitznau-fine_dining-2', 'vitznau', 'fine_dining', 'PRISMA Expérience', 'Seestrasse 18, 6354 Vitznau', '아시아와 서양 요리를 섞은 호숫가 레스토랑. 미쉐린 가이드 선정.', 'Asian and Western cooking by the lake. In the MICHELIN Guide.'),
+
+  // —— sursee ——
+  place('sursee-fine_dining-1', 'sursee', 'fine_dining', 'Chez Be', 'Mühleplatz 11, 6210 Sursee', '구시가의 지중해 요리 레스토랑. 미쉐린 가이드 선정.', 'Mediterranean cooking in the old town. In the MICHELIN Guide.'),
+
+  // —— bad-ragaz ——
+  place('bad-ragaz-fine_dining-1', 'bad-ragaz', 'fine_dining', 'Sven Wassmer Memories', 'Bernhard-Simon-Strasse 2, 7310 Bad Ragaz', '스벤 바스머 셰프의 창의 요리. 미쉐린 3스타.', 'Sven Wassmer’s creative cooking. Three Michelin stars.', { michelin: 'star3' }),
+  place('bad-ragaz-fine_dining-2', 'bad-ragaz', 'fine_dining', 'verve by sven', 'Bernhard-Simon-Strasse 2, 7310 Bad Ragaz', '같은 호텔의 모던 요리 레스토랑. 미쉐린 1스타.', 'Modern cooking in the same resort. One Michelin star.', { michelin: 'star1' }),
+  place('bad-ragaz-fine_dining-3', 'bad-ragaz', 'fine_dining', 'Rössli', 'Freihofweg 3, 7310 Bad Ragaz', '인터내셔널 요리 레스토랑. 미쉐린 가이드 선정.', 'International cooking. In the MICHELIN Guide.'),
+
+  // —— walenstadt ——
+  place('walenstadt-fine_dining-1', 'walenstadt', 'fine_dining', 'Löwen', 'Seestrasse 20, 8880 Walenstadt', '지역 요리 레스토랑. 미쉐린 가이드 선정.', 'Regional cooking. In the MICHELIN Guide.'),
+
+  // —— la-chaux-de-fonds ——
+  place('la-chaux-de-fonds-fine_dining-1', 'la-chaux-de-fonds', 'fine_dining', 'Luciole Restaurant', 'Rue Daniel-Jeanrichard 19, 2300 La Chaux-de-Fonds', '지역 재료로 요리하는 레스토랑. 미쉐린 가이드 선정.', 'Regional cooking. In the MICHELIN Guide.'),
+
+  // —— le-locle ——
+  place('le-locle-fine_dining-1', 'le-locle', 'fine_dining', 'Auberge du Prévoux', 'Le Prévoux 10, 2400 Le Locle', '시골 여관의 클래식 프랑스 요리. 미쉐린 가이드 선정.', 'Classic French cooking at a country inn. In the MICHELIN Guide.'),
+
+  // —— carouge ——
+  place('carouge-fine_dining-1', 'carouge', 'fine_dining', 'Bistrot du Lion d’Or', 'Rue Ancienne 53, 1227 Carouge', '클래식 프랑스 비스트로. 미쉐린 빕 구르망.', 'Classic French bistro. Michelin Bib Gourmand.', { michelin: 'bib' }),
+  place('carouge-fine_dining-2', 'carouge', 'fine_dining', 'L’Artichaut', 'Quai du Cheval-Blanc 9, 1227 Carouge', '모던 프랑스 요리 레스토랑. 미쉐린 가이드 선정.', 'Modern French cooking. In the MICHELIN Guide.'),
 ]
