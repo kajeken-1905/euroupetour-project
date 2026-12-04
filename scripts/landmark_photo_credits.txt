@@ -7726,3 +7726,5 @@ der
 highlights/taroudant-2.jpg | https://www.flickr.com/photos/87546301@N00/8566112440 | CC BY 2.0 | Wingingit
 highlights/casablanca-6.jpg | https://commons.wikimedia.org/wiki/File:Casablanca_(5281127436).jpg | CC BY-SA 2.0 | Antony Stanley from Gloucester, UK
 highlights/casablanca-7.jpg | https://commons.wikimedia.org/wiki/File:Jewelry,_once_belonged_to_a_Jewish_family._Moroccan_Jewish_Museum,_Casablanca.jpg | CC BY-SA 4.0 | Osama Shukir Muhammed Amin FRCP(Glasg)
+gateways/gw-aga.jpg | https://commons.wikimedia.org/wiki/File:Aeroport_d%27Agadir.jpg | CC BY-SA 4.0 | Francesc Fort
+gateways/gw-ahu.jpg | https://commons.wikimedia.org/wiki/File:Alhoceima_airport.jpg | CC0 | Risallah01
