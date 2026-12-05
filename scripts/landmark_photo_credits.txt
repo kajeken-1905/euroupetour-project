@@ -7886,3 +7886,73 @@ highlights/villefranche-sur-mer-1.jpg | https://commons.wikimedia.org/wiki/File:
 highlights/villefranche-sur-mer-2.jpg | https://commons.wikimedia.org/wiki/File:Villefranche-sur-Mer_(06)_Rue_Obscure_936.jpg | CC BY-SA 4.0 | GFreihalter
 highlights/villefranche-sur-mer-3.jpg | https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_citadelle_Villefranche_sur_Mer_(2).jpg | CC BY-SA 4.0 | 
 highlights/villefranche-sur-mer-4.jpg | https://commons.wikimedia.org/wiki/File:Villefranche-sur-Mer,_anse_des_Marini%C3%A8res.JPG | CC BY-SA 3.0 | Broenberr
+cities/orleans.jpg | https://commons.wikimedia.org/wiki/File:Orl%C3%A9ans,_l%27automne_est_l%C3%A0_!.jpg | CC BY-SA 4.0 | Anthony Bourgouin
+highlights/orleans-1.jpg | https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Sainte-Croix_d%27Orl%C3%A9ans.jpg | CC BY-SA 3.0 | Jonathanthébault
+highlights/orleans-2.jpg | https://commons.wikimedia.org/wiki/File:Orl%C3%A9ans_-_h%C3%B4tel_Groslot_(15).jpg | CC BY-SA 4.0 | Fab5669
+highlights/orleans-3.jpg | https://commons.wikimedia.org/wiki/File:Maison_Jeanne_Arc_-_Orl%C3%A9ans_(FR45)_-_2022-07-16_-_1.jpg | CC BY-SA 4.0 | Chabe01
+highlights/orleans-4.jpg | https://commons.wikimedia.org/wiki/File:Place_du_Martroi_with_statue_of_Jeanne_d%27Arc_in_Orl%C3%A9ans_France.jpg | CC BY 3.0 | Tim Adams
+highlights/orleans-5.jpg | https://www.flickr.com/photos/43646190@N08/53495664384 | CC BY-SA 2.0 | tongeron91
+cities/angers.jpg | https://www.flickr.com/photos/146832554@N06/52309982734 | CC BY-SA 2.0 | pom'.
+highlights/angers-1.jpg | https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_d%27Angers-2015b.JPG | CC BY-SA 4.0 | Nataloche
+highlights/angers-2.jpg | https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Saint-Maurice_d%27Angers_vue_depuis_le_pont_de_Verdun.JPG | CC BY-SA 3.0 | Xfigpower
+highlights/angers-3.jpg | https://commons.wikimedia.org/wiki/File:Maison_d%27Adam_-_Angers_-_20080815.jpg | Public domain | Abxbay
+highlights/angers-4.jpg | https://commons.wikimedia.org/wiki/File:La_salle_des_malades_de_l%27ancien_h%C3%B4pital_Saint_Jean_(Angers)_(15118745946).jpg | CC BY 2.0 | Jean-Pierre Dalbéra from Paris, France
+cities/saumur.jpg | https://commons.wikimedia.org/wiki/File:Panorama_of_Saumur.JPG | CC BY-SA 3.0 | Martin Falbisoner
+highlights/saumur-1.jpg | https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Saumur_vue_de_Mongolfi%C3%A8re.jpg | CC BY-SA 4.0 | Sarahdibou
+highlights/saumur-2.jpg | https://commons.wikimedia.org/wiki/File:Cadre_noir_-_reprise_de_manege_1.jpg | CC BY-SA 3.0 | Alain Laurioux (User:CDDENE)
+highlights/saumur-3.jpg | https://commons.wikimedia.org/wiki/File:ZSU-23-4_Shilka_at_Mus%C3%A9e_des_Blind%C3%A9s,_Saumur,_France.jpg | CC BY-SA 2.0 | Alan Wilson
+highlights/saumur-4.jpg | https://commons.wikimedia.org/wiki/File:Fontevraud-110-2008-gje.jpg | CC BY-SA 4.0 | Gerd Eichmann
+cities/verdun.jpg | https://commons.wikimedia.org/wiki/File:Verdun_4juni2006_033.jpg | CC BY-SA 3.0 | M.Minderhoud
+highlights/verdun-1.jpg | https://commons.wikimedia.org/wiki/File:Verdun_-_citadelle_souterraine.JPG | CC BY-SA 3.0 | Fab5669
+highlights/verdun-2.jpg | https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Notre_Dame,_Paris_30_September_2015.jpg | CC BY-SA 4.0 | Antonin Subtil
+highlights/verdun-3.jpg | https://commons.wikimedia.org/wiki/File:M%C3%A9morial_de_Verdun_nouveau.jpg | CC BY-SA 3.0 | Jean-Marie Mangeot
+highlights/verdun-4.jpg | https://commons.wikimedia.org/wiki/File:Ossuaire_de_Douaumont_-_Verdun_(France)_(17074336958).jpg | CC BY 2.0 | vasse nicolas,antoine from Tarbes, FRANCE
+highlights/verdun-5.jpg | https://commons.wikimedia.org/wiki/File:Fort_de_Douaumont_-_Vue_g%C3%A9n%C3%A9rale.JPG | CC BY-SA 3.0 | historicair 11:41, 15 October 2006 (UTC)
+cities/besancon.jpg | https://commons.wikimedia.org/wiki/File:View_of_industrial_area_of_Les_Pr%C3%A9s-de-Vaux_from_Citadelle_de_Besan%C3%A7on,_Besan%C3%A7on,_2026.jpg | CC0 | DimiTalen
+highlights/besancon-1.jpg | https://commons.wikimedia.org/wiki/File:2011-06-12_15-55-00-vue-citadelle.jpg | CC BY 3.0 | Thomas Bresson
+highlights/besancon-2.jpg | https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Saint-Jean_Besan%C3%A7on.jpg | CC BY-SA 3.0 | moi-même / myself
+highlights/besancon-3.jpg | https://commons.wikimedia.org/wiki/File:Maison_Natale_Victor_Hugo_-_Besan%C3%A7on_(FR25)_-_2022-04-17_-_3.jpg | CC BY-SA 4.0 | Chabe01
+highlights/besancon-4.jpg | https://commons.wikimedia.org/wiki/File:Besan%C3%A7on,_le_mus%C3%A9e_des_Beaux-Arts_et_d%27Arch%C3%A9ologie_(2).jpg | CC BY-SA 4.0 | Wikipedro
+highlights/besancon-5.jpg | https://commons.wikimedia.org/wiki/File:Saline_royale_d%27Arc-et-Senans_maison_du_directeur_2.jpg | CC BY-SA 3.0 | This Photo was taken by Wolfgang Moroder.  
+
+Feel free to us
+cities/poitiers.jpg | https://www.flickr.com/photos/146832554@N06/46681982814 | CC BY-SA 2.0 | pom'.
+highlights/poitiers-1.jpg | https://www.flickr.com/photos/147755034@N05/40940615764 | CC PDM 1.0 | angelobrathot
+highlights/poitiers-2.jpg | https://commons.wikimedia.org/wiki/File:Baptist%C3%A8re_Saint-Jean_de_Poitiers,_2017.jpg | CC BY-SA 4.0 | Pascal Radigue
+highlights/poitiers-3.jpg | https://www.flickr.com/photos/12969681@N04/24394106257 | CC BY 2.0 | Giancarlo - Foto 4U
+highlights/poitiers-4.jpg | https://commons.wikimedia.org/wiki/File:Saint_Hilaire_Poitiers_2.jpg | CC BY 3.0 | 
+highlights/poitiers-5.jpg | https://commons.wikimedia.org/wiki/File:Le_parc_du_futuroscope.JPG | CC BY-SA 3.0 | Koakoo
+cities/vannes.jpg | https://commons.wikimedia.org/wiki/File:Port_de_Vannes_quai_Eric_Tabarly.jpg | CC BY-SA 3.0 | Myrabella
+highlights/vannes-1.jpg | https://commons.wikimedia.org/wiki/File:Bretagne_les_remparts_de_Vannes.jpg | CC BY-SA 3.0 | Myrabella
+highlights/vannes-2.jpg | https://commons.wikimedia.org/wiki/File:Maillezais_-_Cathedrale_Saint-Pierre_01.jpg | CC BY-SA 3.0 | Selbymay
+highlights/vannes-3.jpg | https://www.flickr.com/photos/22991060@N04/47023795944 | CC BY 2.0 | Sjaak Kempe
+highlights/vannes-4.jpg | https://commons.wikimedia.org/wiki/File:%C3%8Ele_aux_Moines_4,_Morbihan,_France.jpg | CC0 | Jebulon
+cities/deauville.jpg | https://commons.wikimedia.org/wiki/File:Deauville_2008_PD_32.JPG | CC BY-SA 3.0 | Kamel15
+highlights/deauville-1.jpg | https://www.flickr.com/photos/9538836@N08/50029977897 | CC BY 2.0 | Gilles Messian
+highlights/deauville-2.jpg | https://commons.wikimedia.org/wiki/File:Trouville_at_low_water_-_fishing_fleet_unloads_at_the_fish_market_-_panoramio.jpg | CC BY 3.0 | David Broad
+cities/le-havre.jpg | https://commons.wikimedia.org/wiki/File:Panorama_of_Le_Havre,_September_2019.jpg | CC BY-SA 4.0 | Martin Falbisoner
+highlights/le-havre-1.jpg | https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Joseph_du_Havre_(49832991847).jpg | CC BY-SA 2.0 | Alexandre Prevot from Nancy, France
+highlights/le-havre-2.jpg | https://commons.wikimedia.org/wiki/File:Le_Mus%C3%A9e_Andr%C3%A9_Malraux,_un_b%C3%A2timent_embl%C3%A9matique_de_l%27apr%C3%A8s-guerre.jpg | CC BY-SA 4.0 | Ville du Havre
+highlights/le-havre-3.jpg | https://www.flickr.com/photos/72746018@N00/51507596384 | CC BY 2.0 | dalbera
+highlights/le-havre-4.jpg | https://commons.wikimedia.org/wiki/File:Le_Havre_Place_H%C3%B4tel_de_Ville_R01.jpg | CC BY-SA 4.0 | Marc Ryckaert
+highlights/le-havre-5.jpg | https://commons.wikimedia.org/wiki/File:Le_Volcan_-_Sc%C3%A8ne_nationale_du_Havre_(52431797833).jpg | CC BY-SA 2.0 | Alexandre Prevot from Nancy, France
+cities/lens.jpg | https://commons.wikimedia.org/wiki/File:Village_de_Lens.jpg | CC BY-SA 4.0 | Christian David
+highlights/lens-1.jpg | https://www.flickr.com/photos/44343967@N00/10780909035 | CC BY 2.0 | 準建築人手札網站 Forgemind ArchiMedia
+highlights/lens-2.jpg | https://commons.wikimedia.org/wiki/File:Lens_-_Gare_de_Lens_(13).JPG | CC BY-SA 3.0 | Jérémy-Günther-Heinz Jähnick
+highlights/lens-3.jpg | https://commons.wikimedia.org/wiki/File:Stade_Bollaert_Delelis.JPG | CC BY-SA 4.0 | Liondartois
+highlights/lens-4.jpg | https://commons.wikimedia.org/wiki/File:N%C3%A9cropole_nationale_de_Notre-Dame-de-Lorette.jpg | CC BY-SA 4.0 | JackyM59
+highlights/lens-5.jpg | https://commons.wikimedia.org/wiki/File:Loos_en_Gohelle-Terrils_des_fosses_11_et_19_(en_2018)_(2).jpg | CC BY-SA 4.0 | Pierre André Leclercq
+cities/saint-cirq-lapopie.jpg | https://www.flickr.com/photos/28781447@N04/11773385154 | CC BY 2.0 | patdebaz
+highlights/saint-cirq-lapopie-1.jpg | https://commons.wikimedia.org/wiki/File:Saint-Cirq-Lapopie_-_View_from_castle_-_1.jpg | CC BY-SA 4.0 | Benjamin Smith
+highlights/saint-cirq-lapopie-2.jpg | https://commons.wikimedia.org/wiki/File:Bouzi%C3%A8s_-_Chemin_de_halage_de_Ganil_-_03.jpg | CC BY-SA 4.0 | Benjamin Smith
+highlights/saint-cirq-lapopie-3.jpg | https://commons.wikimedia.org/wiki/File:Pech_Merle_cave,_painting.JPG | Public domain | HTO
+cities/conques.jpg | https://commons.wikimedia.org/wiki/File:Panoramic_sunset_in_Conques_02.jpg | CC BY-SA 4.0 | Krzysztof Golik
+highlights/conques-1.jpg | https://commons.wikimedia.org/wiki/File:Saint_Faith_Abbey_Church_of_Conques_22.jpg | CC BY-SA 4.0 | Krzysztof Golik
+highlights/conques-2.jpg | https://commons.wikimedia.org/wiki/File:Statue_reliquaire_de_sainte_Foy_de_Conques.jpg | CC BY-SA 3.0 | 自由馴鹿 (ZiYouXunLu)
+highlights/conques-3.jpg | https://commons.wikimedia.org/wiki/File:Pont_romain_sur_le_Dourdou_02.jpg | CC BY-SA 4.0 | Krzysztof Golik
+cities/evian-les-bains.jpg | https://www.flickr.com/photos/79653482@N00/7664462696 | CC BY 2.0 | bortescristian
+highlights/evian-les-bains-1.jpg | https://commons.wikimedia.org/wiki/File:Evian_-_Batiment_de_la_Source_Cachat_-_panoramio.jpg | CC BY-SA 3.0 | Patrick Nouhailler's…
+highlights/evian-les-bains-2.jpg | https://commons.wikimedia.org/wiki/File:%C3%89vian-les-Bains_-_Quai_Charles-Albert_Besson_-_Palais_Lumi%C3%A8re.jpg | CC0 | Romainbehar
+highlights/evian-les-bains-3.jpg | https://commons.wikimedia.org/wiki/File:Petite_port_d%27%C3%89vian-les-Bains_au_matin_(juin_2019).JPG | CC BY-SA 4.0 | Florian Pépellin
+highlights/evian-les-bains-4.jpg | https://commons.wikimedia.org/wiki/File:06._Funiculaire_d%27%C3%89vian-les-Bains.JPG | CC BY-SA 3.0 | Otourly
+highlights/evian-les-bains-5.jpg | https://commons.wikimedia.org/wiki/File:Yvoire_-_Vu_du_L%C3%A9man.jpg | CC BY-SA 4.0 | Jean-Christophe BENOIST

@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """France sights whose Google Maps link opened a result list (checked in Chrome, 2026-12-04).
 P: place id of the right result (words kept); G: use the geo.ts pin; Q: new search words.
-Generic activities (wine tastings, boat trips, guided bay walks) stay as lists on purpose."""
+Generic activities (wine tastings, boat trips, guided bay walks) stay as lists on purpose.
+Batch 2 (2026-12-05, already applied in cities.ts): place ids for lens-h2, poitiers-h5, saint-cirq-lapopie-h2/h3,
+besancon-h5; OSM pier coordinates 46.4016,6.59477 for evian-les-bains-h3."""
 import base64, re, struct, urllib.parse
 P = {'versailles-h3': '0x47e67d94d7b14c75:0xffa5d5599afcd3cb', 'villefranche-sur-mer-h3': '0x12cddb0d2bfb9337:0xb28aa48b7010f13c',
      'mulhouse-h1': '0x47919b643d0117ed:0x9a2189f61444c593', 'saint-remy-de-provence-h1': '0x12b5e5190b49c08d:0x96b3fbe31b33b5cf',

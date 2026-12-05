@@ -83,6 +83,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'chantilly',
       tip: '샹티이 성과 콩데 미술관, 대마구간을 봅니다. 성은 화요일 휴관입니다.|The château, the Musée Condé and the Great Stables; closed on Tuesdays.',
     },
+    {
+      to: 'orleans',
+      tip: '잔 다르크의 도시에서 대성당과 마르트루아 광장, 잔 다르크의 집을 봅니다.|See the cathedral, Place du Martroi and the Joan of Arc house in the Maid’s own city.',
+    },
   ],
   lyon: [
     {
@@ -1196,6 +1200,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'carouge',
       tip: '트램으로 15분, 이탈리아풍 거리의 비스트로 테라스에서 점심이나 저녁을 먹습니다.|Fifteen minutes by tram for lunch or dinner on the bistro terraces of its Italianate streets.',
     },
+    {
+      to: 'evian-les-bains',
+      tip: '레만호 남쪽 온천 도시의 카샤 샘과 팔레 뤼미에르를 봅니다.|See the Source Cachat and Palais Lumière in the spa town on the south shore.',
+    },
   ],
   bern: [
     {
@@ -1271,6 +1279,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'montreux',
       tip: '기차로 20분. 시용 성과 호숫가 산책로를 걷습니다.|20 min by train: Chillon Castle and the lakeside promenade.',
+    },
+    {
+      to: 'evian-les-bains',
+      tip: '배로 호수를 건너 카샤 샘과 호숫가 시내를 봅니다.|Cross the lake by boat to the Source Cachat and the lakeside town.',
     },
   ],
   berlin: [
@@ -2167,6 +2179,73 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'beaune',
       tip: '오스피스 드 본과 와인 저장고 시음을 묶습니다.|The Hospices de Beaune plus a cellar tasting.',
+    },
+    {
+      to: 'besancon',
+      tip: '보방의 성채와 천문시계, 빅토르 위고 생가를 봅니다.|See Vauban’s citadel, the astronomical clock and Victor Hugo’s birthplace.',
+    },
+  ],
+  nantes: [
+    {
+      to: 'angers',
+      tip: '앙제 성의 묵시록 태피스트리와 대성당, 아담의 집을 봅니다.|See the Apocalypse Tapestry in Angers castle, the cathedral and the Maison d’Adam.',
+    },
+  ],
+  tours: [
+    {
+      to: 'saumur',
+      tip: '루아르 강가의 소뮈르 성과 카드르 누아르 승마학교를 봅니다.|See Saumur castle above the Loire and the Cadre Noir riding school.',
+    },
+    {
+      to: 'poitiers',
+      tip: '로마네스크 성당이 모인 구시가와 근교 퓌튀로스코프를 봅니다.|See the Romanesque churches of the old town and nearby Futuroscope.',
+    },
+  ],
+  angers: [
+    {
+      to: 'saumur',
+      tip: '소뮈르 성과 기갑 박물관, 근교 퐁트브로 수도원을 봅니다.|See Saumur castle, the tank museum and nearby Fontevraud Abbey.',
+    },
+  ],
+  metz: [
+    {
+      to: 'verdun',
+      tip: '지하 요새와 두오몽 납골당 등 1916년 베르됭 전투의 현장을 봅니다.|See the underground citadel, Douaumont Ossuary and other places of the 1916 battle.',
+    },
+  ],
+  carnac: [
+    {
+      to: 'vannes',
+      tip: '성벽 도시 반의 구시가와 모르비앙만 항구를 봅니다.|See the walled old town of Vannes and its harbour on the Gulf of Morbihan.',
+    },
+  ],
+  honfleur: [
+    {
+      to: 'deauville',
+      tip: '나무 산책로 레 플랑슈를 걷고 강 건너 트루빌 어시장에 들릅니다.|Walk Les Planches and cross the river to the Trouville fish market.',
+    },
+    {
+      to: 'le-havre',
+      tip: '노르망디 다리를 건너 생조제프 성당과 MuMa 미술관을 봅니다.|Cross the Pont de Normandie to Saint-Joseph and the MuMa museum.',
+    },
+  ],
+  rouen: [
+    {
+      to: 'le-havre',
+      tip: '페레가 다시 세운 세계유산 도심과 인상파 미술관 MuMa를 봅니다.|See Perret’s World Heritage rebuilt centre and the Impressionists at MuMa.',
+    },
+  ],
+  lille: [
+    {
+      to: 'lens',
+      tip: '루브르랑스의 시간의 갤러리와 탄광 지대 유산을 봅니다.|See the Galerie du temps at Louvre-Lens and the mining heritage around it.',
+    },
+  ],
+  rocamadour: [
+    {
+      to: 'saint-cirq-lapopie',
+      tip: '로트강 절벽 위 마을의 골목과 예인로를 걷습니다.|Walk the lanes of the cliff-top village and the towpath along the Lot.',
+      how: '차로 약 1시간 10분|About 1 hr 10 min by car',
     },
   ],
 }

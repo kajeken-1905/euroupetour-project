@@ -21690,5 +21690,170 @@
     43.70438,
     7.31262,
     "OSM Nominatim (Wikidata Q3449335 40m)"
+  ],
+  "orleans-h1": [
+    47.90189,
+    1.91038,
+    "OSM Nominatim (Wikidata Q1366553 3m)"
+  ],
+  "orleans-h2": [
+    47.90266,
+    1.9083,
+    "OSM Nominatim (Wikidata Q3145516 16m)"
+  ],
+  "orleans-h5": [
+    47.90251,
+    1.90952,
+    "OSM Nominatim (Wikidata Q3330194 6m)"
+  ],
+  "angers-h1": [
+    47.47007,
+    -0.56007,
+    "OSM Nominatim (Wikidata Q1048155 10m)"
+  ],
+  "angers-h2": [
+    47.47058,
+    -0.55487,
+    "OSM Nominatim (Wikidata Q1191209 10m)"
+  ],
+  "angers-h3": [
+    47.47038,
+    -0.55408,
+    "OSM Nominatim (Wikidata Q3279136 9m)"
+  ],
+  "angers-h4": [
+    47.4781,
+    -0.55787,
+    "OSM Nominatim (Wikidata Q1423719 8m)"
+  ],
+  "saumur-h1": [
+    47.25702,
+    -0.07206,
+    "OSM Nominatim (Wikidata Q1150222 107m)"
+  ],
+  "saumur-h3": [
+    47.24251,
+    -0.07144,
+    "OSM Nominatim (Wikidata Q429513 136m)"
+  ],
+  "verdun-h1": [
+    49.15742,
+    5.37363,
+    "OSM Nominatim (Wikidata Q2974403 203m)"
+  ],
+  "verdun-h2": [
+    49.15949,
+    5.38235,
+    "OSM Nominatim (Wikidata Q2942293 3m)"
+  ],
+  "verdun-h3": [
+    49.19483,
+    5.43328,
+    "OSM Nominatim (Wikidata Q3333143 39m)"
+  ],
+  "verdun-h4": [
+    49.20825,
+    5.42369,
+    "OSM Nominatim (Wikidata Q705054 1m)"
+  ],
+  "verdun-h5": [
+    49.21682,
+    5.43882,
+    "OSM Nominatim (Wikidata Q186536 18m)"
+  ],
+  "besancon-h1": [
+    47.22973,
+    6.03436,
+    "OSM Nominatim (Wikidata Q1329976 232m)"
+  ],
+  "besancon-h2": [
+    47.23365,
+    6.03042,
+    "OSM Nominatim (Wikidata Q1586486 11m)"
+  ],
+  "besancon-h3": [
+    47.23473,
+    6.02928,
+    "OSM Nominatim (Wikidata Q3280244 11m)"
+  ],
+  "besancon-h4": [
+    47.24021,
+    6.02317,
+    "OSM Nominatim (Wikidata Q1324926 11m)"
+  ],
+  "besancon-h5": [
+    47.03398,
+    5.77733,
+    "OSM Nominatim (Wikidata Q649055 138m)"
+  ],
+  "poitiers-h2": [
+    46.57948,
+    0.34858,
+    "OSM Nominatim (Wikidata Q993659 5m)"
+  ],
+  "poitiers-h3": [
+    46.58036,
+    0.34917,
+    "OSM Nominatim (Wikidata Q1481233 19m)"
+  ],
+  "poitiers-h4": [
+    46.5773,
+    0.33273,
+    "OSM Nominatim (Wikidata Q2212483 10m)"
+  ],
+  "poitiers-h5": [
+    46.67037,
+    0.3701,
+    "OSM Nominatim (Wikidata Q1475660 163m)"
+  ],
+  "vannes-h2": [
+    47.65789,
+    -2.75679,
+    "OSM Nominatim (Wikidata Q919028 17m)"
+  ],
+  "le-havre-h1": [
+    49.49095,
+    0.10123,
+    "OSM Nominatim (Wikidata Q588555 9m)"
+  ],
+  "le-havre-h2": [
+    49.48503,
+    0.10264,
+    "OSM Nominatim (Wikidata Q3329541 2m)"
+  ],
+  "le-havre-h4": [
+    49.49337,
+    0.10828,
+    "OSM Nominatim (Wikidata Q3146216 38m)"
+  ],
+  "lens-h1": [
+    50.43052,
+    2.8063,
+    "OSM Nominatim (Wikidata Q405543 210m)"
+  ],
+  "lens-h3": [
+    50.43282,
+    2.81499,
+    "OSM Nominatim (Wikidata Q854122 10m)"
+  ],
+  "lens-h4": [
+    50.40098,
+    2.71872,
+    "OSM Nominatim (Wikidata Q2972644 19m)"
+  ],
+  "saint-cirq-lapopie-h3": [
+    44.50751,
+    1.64434,
+    "OSM Nominatim (Wikidata Q1758359 62m)"
+  ],
+  "conques-h1": [
+    44.59921,
+    2.39807,
+    "OSM Nominatim (Wikidata Q670092 20m)"
+  ],
+  "evian-les-bains-h2": [
+    46.40123,
+    6.59161,
+    "OSM Nominatim (Wikidata Q20751541 3m)"
   ]
 }

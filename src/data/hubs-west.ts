@@ -495,6 +495,58 @@ export const hubsWest: Record<string, RawCityHubs> = {
     air: [['Nice Côte d\'Azur (NCE)', '니스 코트다쥐르 공항 (NCE)', '차로 약 25분|about 25 min by car']],
     rail: [['Gare de Villefranche-sur-Mer', '빌프랑슈쉬르메르역', '니스·모나코행 지역 열차|regional trains to Nice and Monaco']],
   },
+  orleans: {
+    air: [['Paris-Orly (ORY)', '파리 오를리 공항 (ORY)', '차로 약 1시간 15분|about 1 hr 15 min by car']],
+    rail: [['Gare d\'Orléans', '오를레앙역', '파리 오스테를리츠발 지역 열차 약 1시간 5분|regional trains from Paris Austerlitz, about 1 hr 5 min']],
+  },
+  angers: {
+    air: [['Nantes Atlantique (NTE)', '낭트 아틀랑티크 공항 (NTE)', '차로 약 1시간|about 1 hr by car']],
+    rail: [['Gare d\'Angers-Saint-Laud', '앙제 생로역', '낭트·파리 방면 TGV와 지역 열차|TGV and regional trains towards Nantes and Paris']],
+  },
+  saumur: {
+    air: [['Nantes Atlantique (NTE)', '낭트 아틀랑티크 공항 (NTE)', '차로 약 1시간 30분|about 1 hr 30 min by car']],
+    rail: [['Gare de Saumur', '소뮈르역', '앙제·투르 방면 지역 열차|regional trains towards Angers and Tours']],
+  },
+  verdun: {
+    air: [['Metz-Nancy-Lorraine (ETZ)', '메스낭시로렌 공항 (ETZ)', '차로 약 1시간|about 1 hr by car']],
+    rail: [['Gare de Verdun', '베르됭역', '메스발 지역 열차, 뫼즈 TGV역 연결 버스 약 30분|regional trains from Metz; bus to Meuse TGV station, about 30 min']],
+  },
+  besancon: {
+    air: [['EuroAirport Basel-Mulhouse-Freiburg (BSL)', '유로에어포트 바젤 (BSL)', '차로 약 1시간 40분|about 1 hr 40 min by car']],
+    rail: [['Gare de Besançon-Viotte', '브장송 비오트역', '디종발 지역 열차·TGV|regional trains and TGV from Dijon'], ['Gare de Besançon Franche-Comté TGV', '브장송 프랑슈콩테 TGV역', '시내까지 지역 열차 약 15분|about 15 min to the centre by regional train']],
+  },
+  poitiers: {
+    air: [['Poitiers-Biard (PIS)', '푸아티에 비아르 공항 (PIS)', '시내에서 차로 약 10분|about 10 min by car from the centre']],
+    rail: [['Gare de Poitiers', '푸아티에역', '파리 몽파르나스발 TGV 약 1시간 25분|TGV from Paris Montparnasse, about 1 hr 25 min']],
+  },
+  vannes: {
+    air: [['Nantes Atlantique (NTE)', '낭트 아틀랑티크 공항 (NTE)', '차로 약 1시간 20분|about 1 hr 20 min by car']],
+    rail: [['Gare de Vannes', '반역', '렌·낭트·캥페르 방면 TGV와 지역 열차|TGV and regional trains towards Rennes, Nantes and Quimper']],
+  },
+  deauville: {
+    air: [['Deauville-Normandie (DOL)', '도빌 노르망디 공항 (DOL)', '차로 약 15분|about 15 min by car']],
+    rail: [['Gare de Trouville-Deauville', '트루빌-도빌역', '파리 생라자르발 열차 약 2시간 15분|trains from Paris Saint-Lazare, about 2 hr 15 min']],
+  },
+  'le-havre': {
+    air: [['Paris-Charles de Gaulle (CDG)', '파리 샤를드골 공항 (CDG)', '차로 약 2시간 30분|about 2 hr 30 min by car']],
+    rail: [['Gare du Havre', '르아브르역', '파리 생라자르발 열차 약 2시간 10분|trains from Paris Saint-Lazare, about 2 hr 10 min']],
+  },
+  lens: {
+    air: [['Lille-Lesquin (LIL)', '릴 레스캥 공항 (LIL)', '차로 약 30분|about 30 min by car']],
+    rail: [['Gare de Lens', '랑스역', '릴·아라스 방면 지역 열차|regional trains towards Lille and Arras']],
+  },
+  'saint-cirq-lapopie': {
+    air: [['Toulouse-Blagnac (TLS)', '툴루즈 블라냐크 공항 (TLS)', '차로 약 1시간 40분|about 1 hr 40 min by car']],
+    rail: [['Gare de Cahors', '카오르역', '마을까지 차로 약 40분|about 40 min to the village by car']],
+  },
+  conques: {
+    air: [['Rodez-Aveyron (RDZ)', '로데즈 아베롱 공항 (RDZ)', '차로 약 45분|about 45 min by car']],
+    rail: [['Gare de Rodez', '로데즈역', '콩크까지 223번 버스로 약 50분|bus 223 to Conques, about 50 min']],
+  },
+  'evian-les-bains': {
+    air: [['Genève (GVA)', '제네바 공항 (GVA)', '차로 약 50분|about 50 min by car']],
+    rail: [['Gare d\'Évian-les-Bains', '에비앙레뱅역', '제네바 방면 레만 익스프레스|Léman Express towards Geneva']],
+  },
   // —— mc ——
   monaco: {
     air: [NCE('프랑스 니스|Nice, France')],

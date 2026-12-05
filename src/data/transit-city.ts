@@ -1367,6 +1367,136 @@ export const cityTransitById: Record<string, CityTransit> = {
       ta('sncf'),
     ],
   },
+  orleans: {
+    modes: ['walk', 'tram', 'bus', 'train'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다. 트램 A·B선이 역과 시내를 잇습니다.',
+      en: 'Walk the old town; tram lines A and B link the station and the centre.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  angers: {
+    modes: ['walk', 'tram', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다. 역과 시내 사이에 트램이 다닙니다.',
+      en: 'Walk the centre; trams run between the station and the centre.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  saumur: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '역은 강 북쪽에 있어 다리를 건너 시내로 걸어갑니다. 승마학교·퐁트브로는 버스나 차로 갑니다.',
+      en: 'The station is north of the river—walk across the bridge into town; take a bus or car to the riding school and Fontevraud.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  verdun: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다. 시 북쪽 7~10km의 전장 유적은 차·택시·투어로 다닙니다.',
+      en: 'Walk the town; the battlefield sites 7–10 km north are reached by car, taxi or tour.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  besancon: {
+    modes: ['walk', 'tram', 'bus', 'train'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다. 트램이 역과 시내를 잇고, 성채는 걸어 오르거나 버스로 갑니다.',
+      en: 'Walk the old town; trams link the station and the centre, and you walk or take a bus up to the citadel.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  poitiers: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다. 퓌튀로스코프는 역 앞에서 버스로 갑니다.',
+      en: 'Walk the old town; buses for Futuroscope leave from the station.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  vannes: {
+    modes: ['walk', 'bus', 'train', 'ferry'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다. 만의 섬은 근처 선착장에서 배로 갑니다.',
+      en: 'Walk the old town; reach the gulf islands by boat from the nearby piers.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  deauville: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내와 해변은 걸어서 다닙니다. 트루빌은 역 옆 다리만 건너면 됩니다.',
+      en: 'Walk the town and beach; Trouville is just across the bridge by the station.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  'le-havre': {
+    modes: ['walk', 'tram', 'bus', 'train'],
+    howTo: {
+      ko: '재건 도심은 걸어서 다닙니다. 역과 해변 사이에 트램이 다닙니다.',
+      en: 'Walk the rebuilt centre; trams run between the station and the beach.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  lens: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '역에서 루브르랑스까지 걸어서 약 20분이거나 무료 셔틀을 탑니다. 근교 묘지와 탄광은 버스나 차로 갑니다.',
+      en: 'From the station it is about 20 min on foot to Louvre-Lens; reach the cemetery and pit sites by bus or car.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  'saint-cirq-lapopie': {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '마을 안은 걸어서 다닙니다. 대중교통이 드물어 근교는 차로 다닙니다.',
+      en: 'Walk the village; with little public transport, explore the area by car.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  conques: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을 안은 비탈길을 걸어서 다닙니다.',
+      en: 'Walk the steep village lanes.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  'evian-les-bains': {
+    modes: ['walk', 'bus', 'train', 'ferry'],
+    howTo: {
+      ko: '호숫가 시내는 걸어서 다닙니다. 로잔은 배로, 제네바는 기차로 갑니다.',
+      en: 'Walk the lakeside town; go to Lausanne by boat and to Geneva by train.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
   monaco: {
     modes: ['ferry', 'bus', 'taxi', 'rideshare', 'walk'],
     howTo: {

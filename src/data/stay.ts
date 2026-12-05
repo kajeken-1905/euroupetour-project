@@ -4277,6 +4277,50 @@ export const STAY: Record<string, StayArea[]> = {
     a('마을에서 묵기', 'In the town', 'Villefranche-sur-Mer', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
     a('니스에서 다녀오기', 'Base in Nice', 'Nice', '거점에서 다녀오기|Day trip from a base', '니스에서 기차로 약 10분입니다.|About 10 min by train from Nice.'),
   ],
+  orleans: [
+    a('구시가와 마르트루아 광장', 'Old town and Place du Martroi', 'Place du Martroi Orléans', '처음 가는 여행에 추천|Best for a first visit', '대성당과 강변, 역이 모두 걸어서 갈 수 있는 거리입니다.|Cathedral, riverside and station all within walking distance.'),
+  ],
+  angers: [
+    a('성과 대성당 주변 시내', 'Centre by the castle and cathedral', 'Château d\'Angers', '처음 가는 여행에 추천|Best for a first visit', '성과 대성당, 미술관이 걸어서 가깝고 역까지 트램이 다닙니다.|Castle, cathedral and museums within walking distance, with a tram to the station.'),
+  ],
+  saumur: [
+    a('소뮈르 시내에서 묵기', 'In Saumur', 'Saumur', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('투르에서 다녀오기', 'Base in Tours', 'Tours', '거점에서 다녀오기|Day trip from a base', '투르에서 기차로 약 35분, 앙제에서 약 30분입니다.|About 35 min by train from Tours or 30 min from Angers.'),
+  ],
+  verdun: [
+    a('구시가와 뫼즈 강변', 'Old town and the Meuse quays', 'Quai de Londres Verdun', '처음 가는 여행에 추천|Best for a first visit', '역과 지하 요새, 대성당이 걸어서 가깝습니다. 전장은 차나 투어로 갑니다.|Station, citadel and cathedral within walking distance; the battlefield is reached by car or tour.'),
+  ],
+  besancon: [
+    a('두강이 감싼 구시가', 'Old town inside the Doubs loop', 'Grande Rue Besançon', '처음 가는 여행에 추천|Best for a first visit', '대성당과 박물관, 성채 오르는 길이 걸어서 가깝습니다.|Cathedral, museums and the path up to the citadel within walking distance.'),
+  ],
+  poitiers: [
+    a('구시가 언덕', 'Old town on the hill', 'Notre-Dame-la-Grande Poitiers', '처음 가는 여행에 추천|Best for a first visit', '성당들이 걸어서 가깝습니다. 역은 언덕 아래에 있어 오르막을 걷거나 버스를 탑니다.|The churches are all close; the station is below the hill, so walk up or take a bus.'),
+  ],
+  vannes: [
+    a('성벽 안 구시가와 항구', 'Old town and the port', 'Port de Vannes', '처음 가는 여행에 추천|Best for a first visit', '구시가와 항구가 붙어 있고 역까지 걸어서 약 20분입니다.|Old town and port side by side, about 20 min walk from the station.'),
+  ],
+  deauville: [
+    a('도빌에서 묵기', 'In Deauville', 'Deauville', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('옹플뢰르에서 다녀오기', 'Base in Honfleur', 'Honfleur', '거점에서 다녀오기|Day trip from a base', '옹플뢰르에서 버스로 약 40분입니다.|About 40 min by bus from Honfleur.'),
+  ],
+  'le-havre': [
+    a('재건 도심', 'Rebuilt centre', 'Hôtel de Ville du Havre', '처음 가는 여행에 추천|Best for a first visit', '시청과 생조제프 성당, 미술관이 걸어서 가깝고 역에서 트램이 다닙니다.|Town hall, Saint-Joseph and the museum within walking distance, with trams from the station.'),
+  ],
+  lens: [
+    a('랑스역 주변에서 묵기', 'In the station area', 'Lens', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('릴에서 다녀오기', 'Base in Lille', 'Lille', '거점에서 다녀오기|Day trip from a base', '릴에서 기차로 약 40분입니다.|About 40 min by train from Lille.'),
+  ],
+  'saint-cirq-lapopie': [
+    a('마을에서 묵기', 'In the town', 'Saint-Cirq-Lapopie', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('카오르에서 다녀오기', 'Base in Cahors', 'Cahors', '거점에서 다녀오기|Day trip from a base', '카오르에서 차로 약 40분입니다.|About 40 min by car from Cahors.'),
+  ],
+  conques: [
+    a('마을에서 묵기', 'In the town', 'Conques', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('로데즈에서 다녀오기', 'Base in Rodez', 'Rodez', '거점에서 다녀오기|Day trip from a base', '로데즈에서 223번 버스로 약 50분입니다.|About 50 min on bus 223 from Rodez.'),
+  ],
+  'evian-les-bains': [
+    a('호숫가 시내', 'Lakeside centre', 'Évian-les-Bains', '처음 가는 여행에 추천|Best for a first visit', '샘과 전시장, 선착장이 모두 호숫가에 모여 있습니다.|Spring, exhibition hall and pier all lie along the lakefront.'),
+  ],
   monaco: [
     a('몬테카를로', 'Monte Carlo', 'Monte Carlo', '카지노·식당 걸어서|Casino and dining on foot', '가장 화려하고 아주 비쌉니다. 낮에는 단체 관광객으로 붐빕니다.|The glamorous core and very expensive; crowded with tour groups by day.'),
     a('퐁비에유', 'Fontvieille', 'Fontvieille, Monaco', '조용함·바다 전망|Quiet, sea views', '더 새롭고 조용한 동네입니다. 몬테카를로까지 걸어서 25분쯤입니다.|A newer, quieter area, about 25 minutes’ walk from Monte Carlo.'),
