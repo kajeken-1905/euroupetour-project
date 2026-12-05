@@ -3099,6 +3099,363 @@
   ]
  },
  {
+  "league": "de-bl",
+  "qid": "Q15755",
+  "title": "FC Augsburg",
+  "en": "FC Augsburg",
+  "ko": "FC 아우크스부르크",
+  "kowiki": "FC 아우크스부르크",
+  "inception": "1907",
+  "site": "https://fcaugsburg.de/",
+  "wdVenues": [
+   "Q167418"
+  ],
+  "wpVenues": [
+   "Augsburg Arena"
+  ],
+  "loc": "Augsburg",
+  "cap": "30,660",
+  "venueQ": "Q167418",
+  "venueAgree": true,
+  "venue": {
+   "en": "WWK Arena",
+   "ko": "WWK 아레나",
+   "kowiki": "WWK 아레나",
+   "cap": 30660,
+   "coord": [
+    48.3233205,
+    10.8859261
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    5.3,
+    "augsburg"
+   ],
+   [
+    55.6,
+    "munich"
+   ]
+  ],
+  "city": "augsburg",
+  "dist": 5.3,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.fcaugsburg.de/",
+  "tour": [
+   "tour",
+   "https://www.fcaugsburg.de/page/arenatouren-76"
+  ]
+ },
+ {
+  "league": "de-bl",
+  "qid": "Q51976",
+  "title": "SV Werder Bremen",
+  "en": "SV Werder Bremen",
+  "ko": "SV 베르더 브레멘",
+  "kowiki": "SV 베르더 브레멘",
+  "inception": "1899",
+  "site": "https://www.werder.de/",
+  "wdVenues": [
+   "Q154475"
+  ],
+  "wpVenues": [
+   "Weserstadion"
+  ],
+  "loc": "Bremen",
+  "cap": "42,100",
+  "venueQ": "Q154475",
+  "venueAgree": true,
+  "venue": {
+   "en": "Weserstadion",
+   "ko": "베저슈타디온",
+   "kowiki": "베저슈타디온",
+   "cap": 42500,
+   "coord": [
+    53.066389,
+    8.8375
+   ],
+   "site": "https://www.weserstadion.de/"
+  },
+  "near": [
+   [
+    2.3,
+    "bremen"
+   ],
+   [
+    55.6,
+    "bremerhaven"
+   ]
+  ],
+  "city": "bremen",
+  "dist": 2.3,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.werder.de/",
+  "tour": [
+   "tour",
+   "https://www.werder.de/stadionerlebnis/angebote/stadionfuehrungen/"
+  ]
+ },
+ {
+  "league": "de-bl",
+  "qid": "Q41420",
+  "title": "Borussia Dortmund",
+  "en": "Borussia Dortmund",
+  "ko": "보루시아 도르트문트",
+  "kowiki": "보루시아 도르트문트",
+  "inception": "1909",
+  "site": "https://www.bvb.de/",
+  "wdVenues": [
+   "Q150928"
+  ],
+  "wpVenues": [
+   "Westfalenstadion"
+  ],
+  "loc": "Dortmund",
+  "cap": "81,365",
+  "venueQ": "Q150928",
+  "venueAgree": true,
+  "venue": {
+   "en": "Westfalenstadion",
+   "ko": "지그날 이두나 파크",
+   "kowiki": "지그날 이두나 파르크",
+   "cap": 81359,
+   "coord": [
+    51.4925,
+    7.451667
+   ],
+   "site": "https://www.signal-iduna-park.de/"
+  },
+  "near": [
+   [
+    2.5,
+    "dortmund"
+   ],
+   [
+    30.8,
+    "essen"
+   ]
+  ],
+  "city": "dortmund",
+  "dist": 2.5,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.bvb.de/",
+  "tour": [
+   "tour",
+   "https://www.bvb.de/de/en/signal-iduna-park/stadium-tours.html"
+  ]
+ },
+ {
+  "league": "de-bl",
+  "qid": "Q692691",
+  "title": "SV Elversberg",
+  "en": "SV Elversberg",
+  "ko": "SV 엘페르스베르크",
+  "kowiki": "SV 엘페르스베르크",
+  "inception": "1907",
+  "site": "https://sv07elversberg.de/",
+  "wdVenues": [
+   "Q474858"
+  ],
+  "wpVenues": [
+   "Waldstadion an der Kaiserlinde"
+  ],
+  "loc": "Spiesen-Elversberg",
+  "cap": "10,000",
+  "venueQ": "Q474858",
+  "venueAgree": true,
+  "venue": {
+   "en": "Waldstadion an der Kaiserlinde",
+   "ko": null,
+   "kowiki": null,
+   "cap": 10000,
+   "coord": [
+    49.3186,
+    7.12167
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    13.1,
+    "saarbrucken"
+   ],
+   [
+    59.7,
+    "trier"
+   ]
+  ],
+  "city": "saarbrucken",
+  "dist": 13.1,
+  "suburb": true,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://sv07elversberg.de/"
+ },
+ {
+  "league": "de-bl",
+  "qid": "Q106394",
+  "title": "SC Freiburg",
+  "en": "SC Freiburg",
+  "ko": "SC 프라이부르크",
+  "kowiki": "SC 프라이부르크",
+  "inception": "1904",
+  "site": "https://www.scfreiburg.com/",
+  "wdVenues": [
+   "Q311458",
+   "Q64586775"
+  ],
+  "wpVenues": [
+   "Europa-Park Stadion"
+  ],
+  "loc": "Freiburg im Breisgau",
+  "cap": "34,700",
+  "venueQ": "Q64586775",
+  "venueAgree": true,
+  "venue": {
+   "en": "Europa-Park-Stadion",
+   "ko": "유로파파크 슈타디온",
+   "kowiki": "유로파파크 슈타디온",
+   "cap": 34700,
+   "coord": [
+    48.021536,
+    7.830006
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    3.3,
+    "freiburg"
+   ],
+   [
+    27.6,
+    "titisee"
+   ]
+  ],
+  "city": "freiburg",
+  "dist": 3.3,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.scfreiburg.com/"
+ },
+ {
+  "league": "de-bl",
+  "qid": "Q105254",
+  "title": "1. FSV Mainz 05",
+  "en": "1. FSV Mainz 05",
+  "ko": "1. FSV 마인츠 05",
+  "kowiki": "1. FSV 마인츠 05",
+  "inception": "1905",
+  "site": "https://www.mainz05.de/",
+  "wdVenues": [
+   "Q392494"
+  ],
+  "wpVenues": [
+   "Mewa Arena"
+  ],
+  "loc": "Mainz",
+  "cap": "33,305",
+  "venueQ": "Q392494",
+  "venueAgree": true,
+  "venue": {
+   "en": "Mewa Arena",
+   "ko": "메바 아레나",
+   "kowiki": "메바 아레나",
+   "cap": 34034,
+   "coord": [
+    49.984167,
+    8.224167
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    1.9,
+    "mainz"
+   ],
+   [
+    21.5,
+    "rudesheim"
+   ]
+  ],
+  "city": "mainz",
+  "dist": 1.9,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.mainz05.de/",
+  "tour": [
+   "tour",
+   "https://www.mainz05.de/arena-touren"
+  ]
+ },
+ {
+  "league": "de-bl",
+  "qid": "Q32494",
+  "title": "FC Schalke 04",
+  "en": "Schalke 04",
+  "ko": "FC 샬케 04",
+  "kowiki": "FC 샬케 04",
+  "inception": "1904",
+  "site": "https://schalke04.de/",
+  "wdVenues": [
+   "Q150961"
+  ],
+  "wpVenues": [
+   "Arena AufSchalke"
+  ],
+  "loc": "Gelsenkirchen",
+  "cap": "62,271",
+  "venueQ": "Q150961",
+  "venueAgree": true,
+  "venue": {
+   "en": "Arena AufSchalke",
+   "ko": "펠틴스 아레나",
+   "kowiki": "펠틴스 아레나",
+   "cap": 62271,
+   "coord": [
+    51.554502777778,
+    7.0675888888889
+   ],
+   "site": "https://veltins-arena.de/"
+  },
+  "near": [
+   [
+    11.7,
+    "essen"
+   ],
+   [
+    27.9,
+    "dortmund"
+   ]
+  ],
+  "city": "essen",
+  "dist": 11.7,
+  "suburb": true,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://schalke04.de/",
+  "tour": [
+   "tour",
+   "https://en.veltins-arena.de/veltins-arena/stadionfuehrungen/"
+  ]
+ },
+ {
   "league": "be-jpl",
   "qid": "Q187528",
   "title": "RSC Anderlecht",

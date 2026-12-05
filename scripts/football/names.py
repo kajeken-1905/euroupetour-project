@@ -65,3 +65,7 @@ VENUE_KO.update({'VEB Arena':'VEB 아레나','VTB Arena':'VTB 아레나','RZD Ar
 SUBURB.update({'FC Rodina Moscow':('힘키','Khimki'),'Argja Bóltfelag':('아르기르','Argir'),'07 Vestur':('쇠르보우구르','Sørvágur'),'NSÍ Runavík':('루나비크','Runavík'),
  'Víkingur Gøta':('노르드라예타','Norðragøta'),'Skála ÍF':('스콸리','Skáli'),'B68 Toftir':('토프티르','Toftir')})
 NO_STADIUM |= {'07 Vestur'}
+# Germany 2026-27 additions (2026-12-05): sponsor names from the club sites
+VENUE_EN.update({'Westfalenstadion':'Signal Iduna Park','Arena AufSchalke':'Veltins-Arena','Waldstadion an der Kaiserlinde':'URSAPHARM-Arena an der Kaiserlinde'})
+VENUE_KO.update({'Waldstadion an der Kaiserlinde':'우르자팜 아레나 안 데어 카이저린데'})
+SUBURB.update({'Schalke 04':('겔젠키르헨','Gelsenkirchen'),'SV Elversberg':('슈피젠엘페르스베르크','Spiesen-Elversberg')})
