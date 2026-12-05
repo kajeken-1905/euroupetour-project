@@ -131,7 +131,7 @@ def cmd_apply(s: str) -> None:
     for pid, k in picks.items():
         x = sel[k]
         city, kind = split(pid)
-        b = curl(full_url(x)) or curl(x["img"])
+        b = open(os.path.join(ROOT, x["local"]), "rb").read() if x.get("local") else (curl(full_url(x)) or curl(x["img"]))
         if not b:
             print("FAILED", pid, k)
             continue

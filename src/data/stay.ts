@@ -4181,6 +4181,102 @@ export const STAY: Record<string, StayArea[]> = {
     a('성벽 안 구시가', 'Inside the old walls', 'Ravenna centro storico', '모자이크 걸어서|Mosaics on foot', '세계유산 모자이크 건물 대부분이 몇 블록 안에 모여 있습니다. 숙소가 적어 일찍 예약하세요.|Most of the World Heritage mosaic monuments lie a few blocks apart; few hotels, so book early.'),
     a('기차역 주변', 'Near the station', 'Ravenna stazione', '가성비·기차|Value, trains', '구시가 안보다 싸고 구시가까지 걸어서 5~10분입니다.|Cheaper than inside the walls and a 5–10-minute walk from the centre.'),
   ],
+  versailles: [
+    a('궁전 앞 시내에서 묵기', 'In the town by the palace', 'Versailles', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('파리에서 다녀오기', 'Base in Paris', 'Paris', '거점에서 다녀오기|Day trip from a base', '파리에서 RER C로 약 40분입니다.|About 40 min from Paris on the RER C.'),
+  ],
+  chantilly: [
+    a('샹티이에서 묵기', 'In Chantilly', 'Chantilly', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('파리에서 다녀오기', 'Base in Paris', 'Paris', '거점에서 다녀오기|Day trip from a base', '파리 북역에서 기차로 약 25분입니다.|About 25 min by train from Paris Gare du Nord.'),
+  ],
+  perouges: [
+    a('마을에서 묵기', 'In the town', 'Pérouges', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('리옹에서 다녀오기', 'Base in Lyon', 'Lyon', '거점에서 다녀오기|Day trip from a base', '리옹에서 기차로 약 35분 뒤 걸어서 약 20분입니다.|About 35 min by train from Lyon, then a 20-minute walk.'),
+  ],
+  epernay: [
+    a('에페르네에서 묵기', 'In Épernay', 'Épernay', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('랭스에서 다녀오기', 'Base in Reims', 'Reims', '거점에서 다녀오기|Day trip from a base', '랭스에서 기차로 약 35분입니다.|About 35 min by train from Reims.'),
+  ],
+  eguisheim: [
+    a('마을에서 묵기', 'In the town', 'Eguisheim', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('콜마르에서 다녀오기', 'Base in Colmar', 'Colmar', '거점에서 다녀오기|Day trip from a base', '콜마르에서 버스로 약 20분입니다.|About 20 min by bus from Colmar.'),
+  ],
+  kaysersberg: [
+    a('마을에서 묵기', 'In the town', 'Kaysersberg', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('콜마르에서 다녀오기', 'Base in Colmar', 'Colmar', '거점에서 다녀오기|Day trip from a base', '콜마르에서 버스로 약 30분입니다.|About 30 min by bus from Colmar.'),
+  ],
+  mulhouse: [
+    a('뮐루즈역과 시내', 'Station and centre', 'Mulhouse centre', '처음 가는 여행에 추천|Best for a first visit', '역과 레위니옹 광장이 걸어서 가깝고 박물관행 트램이 다닙니다.|Station and Place de la Réunion within walking distance, with trams to the museums.'),
+    a('콜마르에서 다녀오기', 'Base in Colmar', 'Colmar', '거점에서 다녀오기|Day trip from a base', '콜마르에서 기차로 약 20분입니다.|About 20 min by train from Colmar.'),
+  ],
+  dinan: [
+    a('성벽 안 구시가에서 묵기', 'In the walled old town', 'Dinan', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('생말로에서 다녀오기', 'Base in Saint-Malo', 'Saint-Malo', '거점에서 다녀오기|Day trip from a base', '생말로에서 버스로 약 50분입니다.|About 50 min by bus from Saint-Malo.'),
+  ],
+  cancale: [
+    a('캉칼에서 묵기', 'In Cancale', 'Cancale', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('생말로에서 다녀오기', 'Base in Saint-Malo', 'Saint-Malo', '거점에서 다녀오기|Day trip from a base', '생말로에서 버스로 약 30분입니다.|About 30 min by bus from Saint-Malo.'),
+  ],
+  concarneau: [
+    a('콩카르노에서 묵기', 'In Concarneau', 'Concarneau', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('캥페르에서 다녀오기', 'Base in Quimper', 'Quimper', '거점에서 다녀오기|Day trip from a base', '캥페르에서 버스로 약 45분입니다.|About 45 min by bus from Quimper.'),
+  ],
+  'pont-aven': [
+    a('마을에서 묵기', 'In the town', 'Pont-Aven', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('캥페르에서 다녀오기', 'Base in Quimper', 'Quimper', '거점에서 다녀오기|Day trip from a base', '캥페르에서 버스로 약 1시간 30분입니다.|About 1 hr 30 by bus from Quimper.'),
+  ],
+  'ile-de-re': [
+    a('생마르탱드레에서 묵기', 'In Saint-Martin-de-Ré', 'Île de Ré', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('라로셸에서 다녀오기', 'Base in La Rochelle', 'La Rochelle', '거점에서 다녀오기|Day trip from a base', '라로셸에서 버스로 약 1시간입니다.|About 1 hr by bus from La Rochelle.'),
+  ],
+  cognac: [
+    a('코냑 시내에서 묵기', 'In Cognac', 'Cognac', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('라로셸에서 다녀오기', 'Base in La Rochelle', 'La Rochelle', '거점에서 다녀오기|Day trip from a base', '라로셸에서 기차로 약 1시간 40분(생트 환승)입니다.|About 1 hr 40 by train from La Rochelle, changing at Saintes.'),
+  ],
+  'saint-jean-de-luz': [
+    a('생장드뤼즈에서 묵기', 'In Saint-Jean-de-Luz', 'Saint-Jean-de-Luz', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('비아리츠에서 다녀오기', 'Base in Biarritz', 'Biarritz', '거점에서 다녀오기|Day trip from a base', '비아리츠에서 기차나 버스로 약 30분입니다.|About 30 min from Biarritz by train or bus.'),
+  ],
+  espelette: [
+    a('마을에서 묵기', 'In the town', 'Ezpeleta', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('바욘에서 다녀오기', 'Base in Bayonne', 'Bayonne', '거점에서 다녀오기|Day trip from a base', '바욘에서 버스로 약 50분입니다.|About 50 min by bus from Bayonne.'),
+  ],
+  'cordes-sur-ciel': [
+    a('마을에서 묵기', 'In the town', 'Cordes-sur-Ciel', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('알비에서 다녀오기', 'Base in Albi', 'Albi', '거점에서 다녀오기|Day trip from a base', '알비에서 버스로 약 50분입니다.|About 50 min by bus from Albi.'),
+  ],
+  beaune: [
+    a('성벽 안 구시가에서 묵기', 'In the walled old town', 'Beaune', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('디종에서 다녀오기', 'Base in Dijon', 'Dijon', '거점에서 다녀오기|Day trip from a base', '디종에서 기차로 약 25분입니다.|About 25 min by train from Dijon.'),
+  ],
+  chablis: [
+    a('마을에서 묵기', 'In the town', 'Chablis', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('베즐레에서 다녀오기', 'Base in Vézelay', 'Vézelay', '거점에서 다녀오기|Day trip from a base', '베즐레에서 차로 약 50분입니다.|About 50 min by car from Vézelay.'),
+  ],
+  'saint-remy-de-provence': [
+    a('마을에서 묵기', 'In the town', 'Saint-Rémy-de-Provence', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('아비뇽에서 다녀오기', 'Base in Avignon', 'Avignon', '거점에서 다녀오기|Day trip from a base', '아비뇽에서 버스로 약 50분입니다.|About 50 min by bus from Avignon.'),
+  ],
+  roussillon: [
+    a('마을에서 묵기', 'In the town', 'Roussillon', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('고르드에서 다녀오기', 'Base in Gordes', 'Gordes', '거점에서 다녀오기|Day trip from a base', '고르드에서 차로 약 15분입니다.|About 15 min by car from Gordes.'),
+  ],
+  'fontaine-de-vaucluse': [
+    a('마을에서 묵기', 'In the town', 'Fontaine-de-Vaucluse', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('릴쉬르라소르그에서 다녀오기', 'Base in L’Isle-sur-la-Sorgue', 'L\'Isle-sur-la-Sorgue', '거점에서 다녀오기|Day trip from a base', '릴쉬르라소르그에서 버스로 약 10분입니다.|About 10 min by bus from L’Isle-sur-la-Sorgue.'),
+  ],
+  'vaison-la-romaine': [
+    a('마을에서 묵기', 'In the town', 'Vaison-la-Romaine', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('오랑주에서 다녀오기', 'Base in Orange', 'Orange', '거점에서 다녀오기|Day trip from a base', '오랑주에서 버스로 약 50분입니다.|About 50 min by bus from Orange.'),
+  ],
+  'chateauneuf-du-pape': [
+    a('마을에서 묵기', 'In the town', 'Châteauneuf-du-Pape', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('아비뇽에서 다녀오기', 'Base in Avignon', 'Avignon', '거점에서 다녀오기|Day trip from a base', '아비뇽에서 차로 약 25분입니다.|About 25 min by car from Avignon.'),
+  ],
+  'villefranche-sur-mer': [
+    a('마을에서 묵기', 'In the town', 'Villefranche-sur-Mer', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('니스에서 다녀오기', 'Base in Nice', 'Nice', '거점에서 다녀오기|Day trip from a base', '니스에서 기차로 약 10분입니다.|About 10 min by train from Nice.'),
+  ],
   monaco: [
     a('몬테카를로', 'Monte Carlo', 'Monte Carlo', '카지노·식당 걸어서|Casino and dining on foot', '가장 화려하고 아주 비쌉니다. 낮에는 단체 관광객으로 붐빕니다.|The glamorous core and very expensive; crowded with tour groups by day.'),
     a('퐁비에유', 'Fontvieille', 'Fontvieille, Monaco', '조용함·바다 전망|Quiet, sea views', '더 새롭고 조용한 동네입니다. 몬테카를로까지 걸어서 25분쯤입니다.|A newer, quieter area, about 25 minutes’ walk from Monte Carlo.'),

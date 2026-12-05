@@ -1127,6 +1127,246 @@ export const cityTransitById: Record<string, CityTransit> = {
     ],
   },
   // —— mc ——
+  versailles: {
+    modes: ['walk', 'train', 'bus'],
+    howTo: {
+      ko: '역에서 궁전까지 걸어갑니다. 정원과 트리아농은 넓어서 꼬마 열차나 자전거를 빌리면 편합니다.',
+      en: 'Walk from the station to the palace; the gardens and Trianon are big, so the little train or a hired bike helps.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  chantilly: {
+    modes: ['walk', 'train', 'bus'],
+    howTo: {
+      ko: '역에서 성까지 경마장 옆길로 걸어서 약 25분입니다.',
+      en: 'From the station it is about a 25-minute walk to the château past the racecourse.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  perouges: {
+    modes: ['walk', 'train'],
+    howTo: {
+      ko: '마을 안은 걸어서 다닙니다. 역에서 언덕길을 걸어 오릅니다.',
+      en: 'Walk the village; from the station it is an uphill walk.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  epernay: {
+    modes: ['walk', 'train'],
+    howTo: {
+      ko: '역에서 샹파뉴 거리까지 걸어서 약 10분입니다.',
+      en: 'The Avenue de Champagne is about a 10-minute walk from the station.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  eguisheim: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 콜마르까지 버스가 다닙니다.',
+      en: 'Walk the village; buses run to Colmar.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  kaysersberg: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 콜마르까지 버스가 다닙니다.',
+      en: 'Walk the village; buses run to Colmar.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  mulhouse: {
+    modes: ['walk', 'tram', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다. 자동차 박물관과 철도 박물관은 트램·버스로 갑니다.',
+      en: 'Walk the centre; take the tram or bus to the car and railway museums.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  dinan: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '성벽 안은 걸어서 다닙니다. 항구까지는 가파른 내리막입니다.',
+      en: 'Walk inside the walls; the street down to the port is steep.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  cancale: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '항구와 마을은 걸어서 다닙니다. 그루앵 곶은 해안 길로 걸어갈 수 있습니다.',
+      en: 'Walk the harbour and town; the coastal path leads to the Pointe du Grouin.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  concarneau: {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '빌 클로즈와 항구는 걸어서 다닙니다. 항구 건너편으로 작은 배가 다닙니다.',
+      en: 'Walk the Ville Close and harbour; a small boat crosses the harbour.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  'pont-aven': {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 트레말로 예배당은 마을에서 걸어서 약 15분입니다.',
+      en: 'Walk the village; the Trémalo chapel is about 15 minutes on foot.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  'ile-de-re': {
+    modes: ['bike', 'bus', 'walk'],
+    howTo: {
+      ko: '섬에는 자전거 길이 잘 나 있어 자전거를 빌려 다니는 사람이 많습니다. 마을 사이로 버스도 다닙니다.',
+      en: 'The island has good cycle paths and most visitors hire a bike; buses also link the villages.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  cognac: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '코냑 하우스와 성은 시내 강변에 모여 있어 걸어서 다닙니다.',
+      en: 'The cognac houses and castle are close together by the river, so walk.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  'saint-jean-de-luz': {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '항구와 구시가는 걸어서 다닙니다.',
+      en: 'Walk the harbour and old town.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  espelette: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 바욘행 버스는 편수가 적습니다.',
+      en: 'Walk the village; buses to Bayonne are infrequent.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  'cordes-sur-ciel': {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을 안은 가파른 오르막길을 걸어서 다닙니다.',
+      en: 'Walk the village’s steep streets.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  beaune: {
+    modes: ['walk', 'train'],
+    howTo: {
+      ko: '성벽 안 구시가는 걸어서 다닙니다. 역에서 오스피스까지 걸어서 약 15분입니다.',
+      en: 'Walk the walled old town; the Hospices are about 15 minutes on foot from the station.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  chablis: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 오세르까지 버스가 다니지만 편수가 적습니다.',
+      en: 'Walk the village; buses to Auxerre are infrequent.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  'saint-remy-de-provence': {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다. 생폴드모졸과 글라눔은 시내에서 남쪽으로 걸어서 약 20분입니다.',
+      en: 'Walk the old town; Saint-Paul-de-Mausole and Glanum are about 20 minutes south on foot.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  roussillon: {
+    modes: ['walk', 'taxi'],
+    howTo: {
+      ko: '마을 안은 걸어서 다닙니다. 대중교통이 거의 없어 차나 투어로 갑니다.',
+      en: 'Walk the village; there is almost no public transport, so come by car or tour.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  'fontaine-de-vaucluse': {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을에서 샘까지 강변을 따라 걸어서 약 15분입니다.',
+      en: 'The spring is about 15 minutes’ walk up the river from the village.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  'vaison-la-romaine': {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '유적과 윗마을은 걸어서 다닙니다. 윗마을은 오르막입니다.',
+      en: 'Walk between the ruins and the upper town; the upper town is uphill.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  'chateauneuf-du-pape': {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 버스 편수가 적어 차로 오는 사람이 많습니다.',
+      en: 'Walk the village; buses are infrequent, so most visitors drive.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
+  'villefranche-sur-mer': {
+    modes: ['walk', 'train', 'bus'],
+    howTo: {
+      ko: '역에서 항구와 구시가까지 걸어서 내려갑니다.',
+      en: 'Walk down from the station to the harbour and old town.',
+    },
+    apps: [
+      ta('sncf'),
+    ],
+  },
   monaco: {
     modes: ['ferry', 'bus', 'taxi', 'rideshare', 'walk'],
     howTo: {

@@ -7793,3 +7793,96 @@ highlights/le-locle-1.jpg | https://commons.wikimedia.org/wiki/File:Moulins_sout
 highlights/le-locle-2.jpg | https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_des_Monts_1.JPG | CC BY-SA 3.0 | Elleka
 cities/carouge.jpg | https://commons.wikimedia.org/wiki/File:Carouge_Place_du_Temple1.jpg | CC BY 3.0 | HJPD
 highlights/carouge-1.jpg | https://commons.wikimedia.org/wiki/File:Carouge_Place_du_March%C3%A9.jpg | CC BY 3.0 | HJPD
+cities/versailles.jpg | https://commons.wikimedia.org/wiki/File:Water_reflection_of_the_Orangerie_garden_and_Palace_of_Versailles_with_blue_sky_in_France.jpg | CC BY-SA 4.0 | Basile Morin
+highlights/versailles-1.jpg | https://www.flickr.com/photos/22490717@N02/14641496829 | CC BY-SA 2.0 | archer10 (Dennis)
+highlights/versailles-2.jpg | https://commons.wikimedia.org/wiki/File:Versailles_view_from_the_Parterre_d%27eau.jpg | CC BY-SA 3.0 | Paolo Costa Baldi
+highlights/versailles-3.jpg | https://www.flickr.com/photos/72746018@N00/37282011381 | CC BY 2.0 | dalbera
+highlights/versailles-4.jpg | https://commons.wikimedia.org/wiki/File:Versailles-Potager_du_Roi.jpg | CC BY-SA 4.0 | Ji-Elle
+highlights/versailles-5.jpg | https://commons.wikimedia.org/wiki/File:Cathedrale_saint_louis_versailles_quart.jpg | CC BY-SA 2.5 | 
+cities/chantilly.jpg | https://commons.wikimedia.org/wiki/File:Side_view_of_the_Ch%C3%A2teau_de_Chantilly_with_water_reflection_and_blue_sky_Oise_France.jpg | CC BY-SA 4.0 | Basile Morin
+highlights/chantilly-1.jpg | https://commons.wikimedia.org/wiki/File:Front_view_of_the_Ch%C3%A2teau_de_Chantilly_under_blue_sky_Oise_France.jpg | CC BY-SA 4.0 | Basile Morin
+highlights/chantilly-2.jpg | https://commons.wikimedia.org/wiki/File:Chantilly_(60),_Grandes_%C3%A9curies.jpg | CC BY-SA 2.0 fr | P.poschadel
+highlights/chantilly-3.jpg | https://commons.wikimedia.org/wiki/File:Chantilly_(60)_Hippodrome_464.jpg | CC BY-SA 4.0 | GFreihalter
+cities/perouges.jpg | https://commons.wikimedia.org/wiki/File:Vue_drone_de_la_cit%C3%A9_m%C3%A9di%C3%A9vale_de_P%C3%A9rouges_(avril_2021)_au_premier_plan_Porte-d%27en-Bas.JPG | CC0 | Benoît Prieur
+highlights/perouges-1.jpg | https://commons.wikimedia.org/wiki/File:Cit%C3%A9_m%C3%A9di%C3%A9vale_de_P%C3%A9rouges_porte.jpg | CC BY-SA 4.0 | Rémih
+highlights/perouges-2.jpg | https://commons.wikimedia.org/wiki/File:P%C3%A9rouges,_place_de_la_Halle_dite_du_Tilleul,_2022a.jpg | CC BY-SA 4.0 | Cayambe
+highlights/perouges-3.jpg | https://commons.wikimedia.org/wiki/File:Ain,_P%C3%A9rouges_-_%C3%89glise_Sainte-Marie-Madeleine_2.jpg | CC BY-SA 4.0 | Aniacra
+cities/epernay.jpg | https://commons.wikimedia.org/wiki/File:%C3%89pernay_chemin_de_ceinture.jpg | Public domain | sand
+highlights/epernay-1.jpg | https://commons.wikimedia.org/wiki/File:Avenue_de_Champagne,_%C3%89pernay_(8132669246).jpg | CC BY 2.0 | Michal Osmenda from Brussels, Belgium
+highlights/epernay-2.jpg | https://commons.wikimedia.org/wiki/File:Epernay-moet-orangerie(1).jpg | CC BY-SA 4.0 | Palauenc05
+highlights/epernay-3.jpg | https://commons.wikimedia.org/wiki/File:%C3%89pernay_-_ch%C3%A2teau_Perrier_(02).JPG | CC BY-SA 3.0 | Fab5669
+cities/eguisheim.jpg | https://www.flickr.com/photos/91111169@N00/44598955344 | CC BY 2.0 | Pierre_Bn
+highlights/eguisheim-1.jpg | https://www.flickr.com/photos/15979571@N00/2529362609 | CC BY 2.0 | RussBowling
+highlights/eguisheim-2.jpg | https://commons.wikimedia.org/wiki/File:Eguisheim_(Haut-Rhin)_-_Ch%C3%A2teau,_chapelle_et_fontaine_Saint-L%C3%A9on_-_51101113825.jpg | CC BY-SA 2.0 | Patrick
+cities/kaysersberg.jpg | https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_du_Schlossberg_(Kaysersberg)_(1)_edited_(1).jpg | CC BY-SA 4.0 | Gzen92
+highlights/kaysersberg-1.jpg | https://commons.wikimedia.org/wiki/File:0_Kaysersberg_-_Pont_fortifi%C3%A9_et_Schlossberg.JPG | CC BY 4.0 | Jean-Pol GRANDMONT
+highlights/kaysersberg-2.jpg | https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_du_Schlossberg_(Kaysersberg)_(1)_edited_(1).jpg | CC BY-SA 4.0 | Gzen92
+cities/mulhouse.jpg | https://commons.wikimedia.org/wiki/File:Mulhouse,_Alsace,_Rue_du_Sauvage_(32701038458).jpg | CC BY 2.0 | Jorge Franganillo from Barcelona, Spain
+highlights/mulhouse-1.jpg | https://commons.wikimedia.org/wiki/File:Cit%C3%A9_de_l%27automobile_de_Mulhouse.jpg | CC0 | Arnaud 25
+highlights/mulhouse-2.jpg | https://commons.wikimedia.org/wiki/File:Cit%C3%A9_du_train_-_inside_(2026-08-01)-2.jpg | CC BY-SA 4.0 | Sneeuwvlakte
+highlights/mulhouse-3.jpg | https://commons.wikimedia.org/wiki/File:Mulhouse_-_Town_hall.jpg | CC BY-SA 3.0 de | Wladyslaw
+highlights/mulhouse-4.jpg | https://commons.wikimedia.org/wiki/File:Le_Temple_Saint_%C3%89tienne_De_Mulhouse_(230742245).jpeg | CC BY-SA 3.0 | Mahé Petit Garçon Curieux
+cities/dinan.jpg | https://commons.wikimedia.org/wiki/File:Dinan_desde_las_murallas.jpg | CC BY-SA 4.0 | Vestemocoso
+highlights/dinan-1.jpg | https://commons.wikimedia.org/wiki/File:Fete_des_remparts_de_Dinan_2018_12.jpg | CC BY 4.0 | Abujoy
+highlights/dinan-2.jpg | https://www.flickr.com/photos/26082117@N07/35716724906 | CC BY 2.0 | sybarite48
+highlights/dinan-3.jpg | https://commons.wikimedia.org/wiki/File:Dinan_(22)_Basilique_Saint-Sauveur_-_Chevet_-_01.jpg | CC BY-SA 3.0 | GO69
+highlights/dinan-4.jpg | https://commons.wikimedia.org/wiki/File:Schloss_Dinan_mit_Blick_auf_den_sp%C3%A4tmittelalterlichen_Herzogsturm_07.jpg | CC BY-SA 4.0 | JensKunstfreund
+cities/cancale.jpg | https://commons.wikimedia.org/wiki/File:0_0499_Cancale_-_Frankreich.jpg | CC BY-SA 4.0 | W. Bulach
+highlights/cancale-1.jpg | https://commons.wikimedia.org/wiki/File:Cancale_-_March%C3%A9_aux_hu%C3%AEtres_juin_2023D.jpg | CC0 | Renhour48
+highlights/cancale-2.jpg | https://commons.wikimedia.org/wiki/File:Cancale_-_Le_port_de_la_Houle_26.jpg | CC0 | Renhour48
+highlights/cancale-3.jpg | https://commons.wikimedia.org/wiki/File:Cancale,_Pointe_du_Grouin.jpg | CC BY-SA 4.0 | Wayne77
+cities/concarneau.jpg | https://commons.wikimedia.org/wiki/File:Concarneau_overfly.jpg | CC BY 3.0 | Ronan Voltz
+highlights/concarneau-1.jpg | https://commons.wikimedia.org/wiki/File:Ville_close_de_Concarneau_(1).jpg | CC BY-SA 4.0 | Julien1978
+highlights/concarneau-2.jpg | https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_P%C3%AAche_Concarneau02.jpg | CC BY-SA 3.0 | Raphodon
+cities/pont-aven.jpg | https://commons.wikimedia.org/wiki/File:Pont-Aven_rivi%C3%A8re_Aven_013.JPG | CC BY-SA 3.0 | Moonik
+highlights/pont-aven-1.jpg | https://commons.wikimedia.org/wiki/File:287_Anonyme_Le_port_de_Pont-Aven.jpg | Public domain | Anonyme (vers 1880)
+highlights/pont-aven-2.jpg | https://commons.wikimedia.org/wiki/File:Le_bois_d%27amour_%C3%A0_Pont-Aven,_Marie_Luplau.jpg | CC0 | Marie Luplau
+highlights/pont-aven-3.jpg | https://commons.wikimedia.org/wiki/File:Christ_jaune_de_la_Chapelle_Notre-Dame_de_Tr%C3%A9malo,_Pont-Aven.jpg | CC BY 4.0 | Pierre André Leclercq
+cities/ile-de-re.jpg | https://commons.wikimedia.org/wiki/File:Lighthouse,_harbor_Saint-Martin-de-R%C3%A9,_R%C3%A9_island,_Charente-Maritime,_France.jpg | CC0 | Jebulon
+highlights/ile-de-re-1.jpg | https://commons.wikimedia.org/wiki/File:La_citadelle_de_Saint_Martin_de_R%C3%A9_03.jpg | CC BY-SA 4.0 | Celeda
+highlights/ile-de-re-2.jpg | https://commons.wikimedia.org/wiki/File:Saint-Martin-de-R%C3%A9,_port,_close-up,_R%C3%A9_island,_Charente-Maritime.jpg | CC0 | Jebulon
+highlights/ile-de-re-3.jpg | https://commons.wikimedia.org/wiki/File:Ars-en-Re-chenal-avant-port-byRundvald.jpg | CC BY-SA 4.0 | Rundvald
+highlights/ile-de-re-4.jpg | https://commons.wikimedia.org/wiki/File:Saint-Cl%C3%A9ment-des-Baleines_phare_des_Baleines_2021_9483.jpg | CC BY-SA 4.0 | Franck-fnba
+cities/cognac.jpg | https://commons.wikimedia.org/wiki/File:Cognac_16_Quai_M.-Hennessy_depuis_Pont-Neuf-2014.jpg | CC BY-SA 3.0 | JLPC
+highlights/cognac-1.jpg | https://commons.wikimedia.org/wiki/File:Cognac_16_Embl%C3%A8me_cognac_Hennesy_2014.jpg | CC BY-SA 3.0 | JLPC
+highlights/cognac-2.jpg | https://commons.wikimedia.org/wiki/File:Cognac_16-Fontaine_F-1er%26tourelle_sud.JPG | CC BY-SA 3.0 | JLPC
+highlights/cognac-3.jpg | https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_des_savoir-faire_du_cognac-01.jpg | CC BY-SA 4.0 | François de Dijon
+cities/saint-jean-de-luz.jpg | https://commons.wikimedia.org/wiki/File:Puerto,_San_Juan_de_Luz,_Francia,_2023-01-05,_DD_01-03_HDR.jpg | CC BY-SA 4.0 | Diego Delso
+highlights/saint-jean-de-luz-1.jpg | https://commons.wikimedia.org/wiki/File:Saint-Jean-de-Luz_2018_%C3%89glise_Saint-Jean-Baptiste_01.jpg | CC BY-SA 4.0 | François de Dijon
+highlights/saint-jean-de-luz-2.jpg | https://commons.wikimedia.org/wiki/File:Saint_Jean_de_Luz-Maison_Louis_XIV_N.jpg | CC BY-SA 3.0 | Daniel VILLAFRUELA.
+highlights/saint-jean-de-luz-3.jpg | https://commons.wikimedia.org/wiki/File:Donibane_Lohizuneko_hondartza_handia_-_Grande_plage_de_Saint-Jean-de-Luz_-_Tagzania_-_1791650947359.jpg | CC BY-SA 4.0 | jokinzuru (Tagzania user ID: 778)
+cities/espelette.jpg | https://commons.wikimedia.org/wiki/File:Espelette_-_Ravito.jpg | CC BY-SA 4.0 | A1AA1A
+highlights/espelette-1.jpg | https://commons.wikimedia.org/wiki/File:Espelette_Village.jpg | CC BY 2.5 | No machine-readable author provided. Harrieta171 assumed (ba
+highlights/espelette-2.jpg | https://commons.wikimedia.org/wiki/File:Espelette_2018_Chateau_02.jpg | CC BY-SA 4.0 | François de Dijon
+cities/cordes-sur-ciel.jpg | https://commons.wikimedia.org/wiki/File:Aerial_image_of_Cordes-sur-Ciel_(view_from_the_southwest).jpg | CC BY-SA 4.0 | Carsten Steger
+highlights/cordes-sur-ciel-1.jpg | https://commons.wikimedia.org/wiki/File:Cordes_sur_ciel_vue_du_Grain_de_Sel.jpg | CC BY-SA 1.0 | Adrien Béron
+highlights/cordes-sur-ciel-2.jpg | https://commons.wikimedia.org/wiki/File:Cordes-sur-Ciel_-_2014_-_Porte_des_Ormeaux_01.jpg | CC BY-SA 3.0 | Aristoi
+cities/beaune.jpg | https://commons.wikimedia.org/wiki/File:Beaune_H%C3%B4tel-Dieu_Tenture_d%27Isaac_et_Jacob.jpg | CC BY-SA 4.0 | Pierre André Leclercq
+highlights/beaune-1.jpg | https://www.flickr.com/photos/51417107@N03/4727076665 | CC BY 2.0 | LaurPhil
+highlights/beaune-2.jpg | https://commons.wikimedia.org/wiki/File:Basilique_Notre-Dame_de_Beaune_-_Impasse_Notre_Dame,_Beaune_(35505707951).jpg | CC BY-SA 2.0 | Elliott Brown from Birmingham, United Kingdom
+highlights/beaune-3.jpg | https://commons.wikimedia.org/wiki/File:Patriarche_Beaune_-_Rue_du_Coll%C3%A8ge-Rue_Paul_Chanson,_Beaune_-_Pub_QC_Lounge_(35676695715).jpg | CC BY-SA 2.0 | Elliott Brown from Birmingham, United Kingdom
+cities/chablis.jpg | https://commons.wikimedia.org/wiki/File:Chablis_tower_port.jpg | CC BY-SA 4.0 | Elgaard
+highlights/chablis-1.jpg | https://commons.wikimedia.org/wiki/File:Grapevines_in_Chablis.jpg | CC BY 2.0 | Peter
+highlights/chablis-2.jpg | https://www.flickr.com/photos/62243473@N05/14511951255 | CC BY 2.0 | Fareham Wine
+cities/saint-remy-de-provence.jpg | https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Landscape_from_Saint-R%C3%A9my_-_Google_Art_Project.jpg | Public domain | Vincent van Gogh
+highlights/saint-remy-de-provence-1.jpg | https://commons.wikimedia.org/wiki/File:Chevet_de_Saint-Paul_de_Mausole.JPG | CC BY-SA 3.0 | EmDee
+highlights/saint-remy-de-provence-2.jpg | https://commons.wikimedia.org/wiki/File:Glanum-triomphal_arch-arc_de_triomphe.jpg | Public domain | Greudin
+cities/roussillon.jpg | https://commons.wikimedia.org/wiki/File:Roussillon_(Vaucluse).JPG | CC BY-SA 2.0 de | Hawobo at German Wikipedia
+highlights/roussillon-1.jpg | https://commons.wikimedia.org/wiki/File:Roussillon_chemin_des_ocres.jpg | CC BY-SA 4.0 | Velvet
+highlights/roussillon-2.jpg | https://commons.wikimedia.org/wiki/File:Roussillon_(Vaucluse).JPG | CC BY-SA 2.0 de | Hawobo at German Wikipedia
+cities/fontaine-de-vaucluse.jpg | https://commons.wikimedia.org/wiki/File:Fontaine-de-Vaucluse_(7).jpg | CC BY-SA 4.0 | Mathieu BROSSAIS
+highlights/fontaine-de-vaucluse-1.jpg | https://commons.wikimedia.org/wiki/File:Fontaine-de-Vaucluse_(09).jpg | CC BY-SA 4.0 | Mathieu BROSSAIS
+highlights/fontaine-de-vaucluse-2.jpg | https://commons.wikimedia.org/wiki/File:Village_Fontaine_de_Vaucluse.JPG | CC BY-SA 3.0 | Vi..Cult...
+cities/vaison-la-romaine.jpg | https://www.flickr.com/photos/41523983@N08/14805612263 | CC BY-SA 2.0 | Following Hadrian
+highlights/vaison-la-romaine-1.jpg | https://commons.wikimedia.org/wiki/File:Vestiges_gallo-romains_%C3%A0_Vaison-la-Romaine_2.JPG | CC BY-SA 3.0 | Vi..Cult...
+highlights/vaison-la-romaine-2.jpg | https://commons.wikimedia.org/wiki/File:Pont_Vaison_la_Romaine.jpg | CC BY-SA 3.0 | Ludovic Péron
+highlights/vaison-la-romaine-3.jpg | https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Castle_Haute-Ville_Vaison-la-Romaine_Provence_France.jpg | CC0 | Calatrava801
+highlights/vaison-la-romaine-4.jpg | https://commons.wikimedia.org/wiki/File:02_Cath%C3%A9drale_Notre-Dame-de-Nazareth_de_Vaison-la-Romaine_Cloister.png | CC BY 4.0 | NateBergin
+cities/chateauneuf-du-pape.jpg | https://commons.wikimedia.org/wiki/File:Vue_d%27ensemble_du_vieux_village_Ch%C3%A2teauneuf-du-Pape.JPG | CC BY-SA 3.0 | Vi..Cult...
+highlights/chateauneuf-du-pape-1.jpg | https://commons.wikimedia.org/wiki/File:Chateau_de_Chateauneuf_du_Pape.JPG | Public domain | Véronique PAGNIER
+highlights/chateauneuf-du-pape-2.jpg | https://commons.wikimedia.org/wiki/File:Ch%C3%A2teauneuf-du-Pape_Cave_du_ch%C3%A2teau_La_Nerthe.jpg | CC BY 2.0 | Patrick Gaudin
+cities/villefranche-sur-mer.jpg | https://commons.wikimedia.org/wiki/File:Villefranche-sur-Mer.jpg | CC BY-SA 2.0 uk | Tom Corser
+highlights/villefranche-sur-mer-1.jpg | https://commons.wikimedia.org/wiki/File:Villefranche_-_Chapelle_Saint_Pierre.JPG | CC BY-SA 3.0 | Remi Jouan
+highlights/villefranche-sur-mer-2.jpg | https://commons.wikimedia.org/wiki/File:Villefranche-sur-Mer_(06)_Rue_Obscure_936.jpg | CC BY-SA 4.0 | GFreihalter
+highlights/villefranche-sur-mer-3.jpg | https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_citadelle_Villefranche_sur_Mer_(2).jpg | CC BY-SA 4.0 | 
+highlights/villefranche-sur-mer-4.jpg | https://commons.wikimedia.org/wiki/File:Villefranche-sur-Mer,_anse_des_Marini%C3%A8res.JPG | CC BY-SA 3.0 | Broenberr

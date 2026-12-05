@@ -71,6 +71,18 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'amiens',
       tip: '기차로 약 1시간 10분. 프랑스 최대 고딕 대성당과 수상 정원을 봅니다.|About 1 hr 10 by train: France’s largest Gothic cathedral and the floating gardens.',
     },
+    {
+      to: 'epernay',
+      tip: '샹파뉴 거리의 샴페인 하우스 저장고를 견학합니다. 견학은 예약해야 합니다.|Cellar tours at the champagne houses on the Avenue de Champagne; tours must be booked.',
+    },
+    {
+      to: 'versailles',
+      tip: '궁전과 정원, 트리아농까지 보면 하루가 걸립니다. 궁전은 월요일 휴관이고 시간 지정 예약이 필요합니다.|The palace, gardens and Trianon fill a day; the palace is closed on Mondays and needs a timed booking.',
+    },
+    {
+      to: 'chantilly',
+      tip: '샹티이 성과 콩데 미술관, 대마구간을 봅니다. 성은 화요일 휴관입니다.|The château, the Musée Condé and the Great Stables; closed on Tuesdays.',
+    },
   ],
   lyon: [
     {
@@ -80,6 +92,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'grenoble',
       tip: '기차로 약 1시간 20분. 구슬 케이블카로 바스티유 요새에 오릅니다.|About 1 hr 20 by train: ride the bubble cable car to the Bastille.',
+    },
+    {
+      to: 'perouges',
+      tip: '언덕 위 성벽 마을의 자갈길을 걷고, 티예이 광장에서 갈레트 드 페루주를 맛봅니다.|Walk the cobbled lanes of the walled hill town and try galette de Pérouges on Place du Tilleul.',
     },
   ],
   marseille: [
@@ -139,6 +155,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'grasse',
       tip: '향수 공장 견학과 국제 향수 박물관을 봅니다.|Perfume-factory tours and the International Perfume Museum.',
+    },
+    {
+      to: 'villefranche-sur-mer',
+      tip: '콕토 예배당과 오브스퀴르 거리를 보고 만의 해변에서 쉽니다.|The Cocteau Chapel, the Rue Obscure and the beach on the bay.',
     },
   ],
   cannes: [
@@ -251,6 +271,15 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'orange',
       tip: '기차로 약 15분. 무대 벽이 남은 로마 극장과 개선문을 봅니다.|About 15 min by train: the Roman theatre with its stage wall and the triumphal arch.',
+    },
+    {
+      to: 'saint-remy-de-provence',
+      tip: '반 고흐가 머문 생폴드모졸과 글라눔 유적을 보고 구시가를 걷습니다.|Van Gogh’s Saint-Paul-de-Mausole, the Glanum ruins and the old town.',
+    },
+    {
+      to: 'chateauneuf-du-pape',
+      tip: '교황의 성터에서 론강 계곡을 내려다보고 와인 저장고에서 시음합니다.|The popes’ castle ruins over the Rhône valley and a cellar tasting.',
+      how: '차로 약 25분 · 버스는 드뭅니다|About 25 min by car; buses are infrequent',
     },
   ],
   rome: [
@@ -1822,6 +1851,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'dornach',
       tip: 'S반으로 10분, 루돌프 슈타이너의 콘크리트 건물 괴테아눔을 봅니다.|Ten minutes on the S-Bahn to Rudolf Steiner’s concrete Goetheanum.',
     },
+    {
+      to: 'mulhouse',
+      tip: '국경을 넘어 국립 자동차 박물관과 철도 박물관을 봅니다.|Across the border for the national car museum and the railway museum.',
+    },
   ],
   heidelberg: [
     {
@@ -2009,6 +2042,131 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'ordino',
       tip: '돌집 마을과 산길 산책을 즐깁니다.|The stone village and mountain walks.',
+    },
+  ],
+  reims: [
+    {
+      to: 'epernay',
+      tip: '샹파뉴 거리를 걷고 샴페인 하우스 저장고를 견학합니다. 견학은 예약해야 합니다.|Walk the Avenue de Champagne and tour a champagne house’s cellars; tours must be booked.',
+    },
+  ],
+  colmar: [
+    {
+      to: 'eguisheim',
+      tip: '성을 중심으로 둥글게 감긴 골목을 걷고 와인 저장고에서 시음합니다.|Walk the lanes that ring the castle and taste at a wine cellar.',
+    },
+    {
+      to: 'kaysersberg',
+      tip: '요새 다리 옆 골목을 걷고 성터에 올라 포도밭을 내려다봅니다.|Walk the lanes by the fortified bridge and climb to the castle ruins above the vineyards.',
+    },
+    {
+      to: 'mulhouse',
+      tip: '국립 자동차 박물관과 철도 박물관(시테 뒤 트랭)을 묶어 하루를 보냅니다.|A day at the national car museum and the Cité du Train railway museum.',
+    },
+  ],
+  concarneau: [
+    {
+      to: 'pont-aven',
+      tip: '고갱의 마을에서 미술관을 보고 강변 숲길을 걷습니다. 미술관은 월요일에 쉽니다.|Gauguin’s village: the museum and the riverside woods; the museum closes on Mondays.',
+    },
+  ],
+  vezelay: [
+    {
+      to: 'chablis',
+      tip: '샤블리 와인 마을에서 시음합니다. 대중교통이 불편해 차로 갑니다.|Wine tasting in Chablis; public transport is awkward, so drive.',
+      how: '차로 약 50분|About 50 min by car',
+    },
+  ],
+  gordes: [
+    {
+      to: 'roussillon',
+      tip: '황토 절벽 사이 길을 걷고 황토빛 마을을 둘러봅니다.|Walk among the ochre cliffs and around the ochre village.',
+      how: '차로 약 15분|About 15 min by car',
+    },
+  ],
+  'isle-sur-la-sorgue': [
+    {
+      to: 'fontaine-de-vaucluse',
+      tip: '소르그강이 솟아나는 샘까지 강변을 걷습니다.|Walk up the river to the spring where the Sorgue rises.',
+    },
+  ],
+  orange: [
+    {
+      to: 'vaison-la-romaine',
+      tip: '로마 유적과 로마 다리를 보고 중세 윗마을에 오릅니다.|The Roman ruins and bridge, then up to the medieval upper town.',
+    },
+  ],
+  'les-baux-de-provence': [
+    {
+      to: 'saint-remy-de-provence',
+      tip: '반 고흐가 머문 생폴드모졸과 글라눔 유적, 구시가를 봅니다.|Van Gogh’s Saint-Paul-de-Mausole, the Glanum ruins and the old town.',
+      how: '버스로 약 15분 · 하루 몇 편뿐|About 15 min by bus, only a few a day',
+    },
+  ],
+  'saint-malo': [
+    {
+      to: 'dinan',
+      tip: '중세 성벽과 제르쥐알 거리를 걷고 랑스 강변 항구로 내려갑니다.|Walk the medieval ramparts and the Rue du Jerzual down to the port on the Rance.',
+    },
+    {
+      to: 'cancale',
+      tip: '항구 굴 시장에서 굴을 맛보고 그루앵 곶까지 해안을 걷습니다.|Oysters at the harbour market, then the coastal path to the Pointe du Grouin.',
+    },
+  ],
+  quimper: [
+    {
+      to: 'concarneau',
+      tip: '성벽 섬 빌 클로즈를 걷고 어업 박물관을 봅니다.|Walk the walled Ville Close and visit the fishing museum.',
+    },
+    {
+      to: 'pont-aven',
+      tip: '고갱의 마을에서 미술관을 보고 강변 숲길을 걷습니다. 미술관은 월요일에 쉽니다.|Gauguin’s village: the museum and the riverside woods; the museum closes on Mondays.',
+      how: '버스로 약 1시간 30분(콩카르노 환승)|About 1 hr 30 by bus, changing at Concarneau',
+    },
+  ],
+  biarritz: [
+    {
+      to: 'saint-jean-de-luz',
+      tip: '루이 14세가 결혼한 성당과 항구, 해변을 봅니다.|The church where Louis XIV married, the harbour and the beach.',
+    },
+  ],
+  bayonne: [
+    {
+      to: 'saint-jean-de-luz',
+      tip: '루이 14세가 결혼한 성당과 항구, 해변을 봅니다.|The church where Louis XIV married, the harbour and the beach.',
+    },
+    {
+      to: 'espelette',
+      tip: '고추 다발을 말리는 하얀 집 마을을 걷고 고추 가게에 들릅니다.|Walk the white village hung with drying peppers and stop at the pepper shops.',
+    },
+  ],
+  'la-rochelle': [
+    {
+      to: 'ile-de-re',
+      tip: '다리 건너 섬에서 자전거를 빌려 생마르탱드레 요새와 마을을 돕니다.|Over the bridge to hire a bike and ride to Saint-Martin-de-Ré’s fortifications and villages.',
+    },
+    {
+      to: 'cognac',
+      tip: '코냑 하우스 저장고를 견학하고 시음합니다. 견학은 예약하는 편이 좋습니다.|Tour and taste at a cognac house; booking is advisable.',
+    },
+  ],
+  albi: [
+    {
+      to: 'cordes-sur-ciel',
+      tip: '언덕 위 요새 마을의 가파른 길을 걸어 꼭대기 시장 광장까지 오릅니다.|Climb the steep streets of the hilltop fortified town to the market square.',
+    },
+  ],
+  riquewihr: [
+    {
+      to: 'kaysersberg',
+      tip: '요새 다리 옆 골목을 걷고 성터에 올라 포도밭을 내려다봅니다.|Walk the lanes by the fortified bridge and climb to the castle ruins above the vineyards.',
+      how: '차로 약 10분 · 버스는 갈아타야 합니다|About 10 min by car; buses need a change',
+    },
+  ],
+  dijon: [
+    {
+      to: 'beaune',
+      tip: '오스피스 드 본과 와인 저장고 시음을 묶습니다.|The Hospices de Beaune plus a cellar tasting.',
     },
   ],
 }

@@ -399,6 +399,102 @@ export const hubsWest: Record<string, RawCityHubs> = {
     air: [['EuroAirport Basel-Mulhouse-Freiburg (BSL)', '유로에어포트 바젤 (BSL)', '바젤·뮐루즈|Basel / Mulhouse']],
     rail: [['Gare de Colmar', '콜마르역', '106번 버스로 약 25분|about 25 min by bus 106']],
   },
+  versailles: {
+    air: [['Paris-Orly (ORY)', '파리 오를리 공항 (ORY)', '차로 약 30분|about 30 min by car'], ['Paris-Charles de Gaulle (CDG)', '파리 샤를드골 공항 (CDG)', '대중교통으로 약 1시간 30분|about 1 hr 30 min by public transport']],
+    rail: [['Versailles Château Rive Gauche', '베르사유 샤토 리브고슈역', 'RER C · 궁전까지 걸어서 약 10분|RER C · about 10 min walk to the palace'], ['Versailles-Chantiers', '베르사유 샹티에역', '몽파르나스발 열차|trains from Montparnasse']],
+  },
+  chantilly: {
+    air: [['Paris-Charles de Gaulle (CDG)', '파리 샤를드골 공항 (CDG)', '차로 약 30분|about 30 min by car']],
+    rail: [['Gare de Chantilly-Gouvieux', '샹티이-구비외역', '파리 북역발 지역 열차|regional trains from Paris Gare du Nord']],
+  },
+  perouges: {
+    air: [['Lyon-Saint Exupéry (LYS)', '리옹 생텍쥐페리 공항 (LYS)', '차로 약 25분|about 25 min by car']],
+    rail: [['Gare de Meximieux-Pérouges', '멕시미외-페루주역', '마을까지 걸어서 약 20분|about 20 min walk to the village']],
+  },
+  epernay: {
+    air: [['Paris-Charles de Gaulle (CDG)', '파리 샤를드골 공항 (CDG)', '차로 약 1시간 40분|about 1 hr 40 min by car']],
+    rail: [['Gare d\'Épernay', '에페르네역', '파리 동역·랭스발 열차|trains from Paris Est and Reims']],
+  },
+  eguisheim: {
+    air: [['EuroAirport Basel-Mulhouse-Freiburg (BSL)', '유로에어포트 바젤 (BSL)', '바젤·뮐루즈|Basel / Mulhouse']],
+    rail: [['Gare de Colmar', '콜마르역', '버스로 약 20분|about 20 min by bus']],
+  },
+  kaysersberg: {
+    air: [['EuroAirport Basel-Mulhouse-Freiburg (BSL)', '유로에어포트 바젤 (BSL)', '바젤·뮐루즈|Basel / Mulhouse']],
+    rail: [['Gare de Colmar', '콜마르역', '버스로 약 30분|about 30 min by bus']],
+  },
+  mulhouse: {
+    air: [['EuroAirport Basel-Mulhouse-Freiburg (BSL)', '유로에어포트 바젤 (BSL)', '버스로 약 30분|about 30 min by bus']],
+    rail: [['Gare de Mulhouse-Ville', '뮐루즈역', 'TGV·지역 열차|TGV and regional trains']],
+  },
+  dinan: {
+    air: [['Rennes–Saint-Jacques (RNS)', '렌 생자크 공항 (RNS)', '렌|Rennes']],
+    rail: [['Gare de Dinan', '디낭역', '렌·생말로 방면 지역 열차|regional trains towards Rennes and Saint-Malo']],
+  },
+  cancale: {
+    air: [['Rennes–Saint-Jacques (RNS)', '렌 생자크 공항 (RNS)', '렌|Rennes']],
+    rail: [['Gare de Saint-Malo', '생말로역', '버스로 약 30분|about 30 min by bus']],
+  },
+  concarneau: {
+    air: [['Quimper Bretagne (UIP)', '캥페르 공항 (UIP)', '캥페르|Quimper']],
+    rail: [['Gare de Quimper', '캥페르역', '버스로 약 45분|about 45 min by bus']],
+  },
+  'pont-aven': {
+    air: [['Quimper Bretagne (UIP)', '캥페르 공항 (UIP)', '캥페르|Quimper']],
+    rail: [['Gare de Quimperlé', '캥페를레역', '버스로 약 30분|about 30 min by bus']],
+  },
+  'ile-de-re': {
+    air: [['La Rochelle–Île de Ré (LRH)', '라로셸 공항 (LRH)', '다리 건너 약 20분|about 20 min over the bridge']],
+    rail: [['Gare de La Rochelle', '라로셸역', '버스로 약 1시간|about 1 hr by bus']],
+  },
+  cognac: {
+    air: [['Bordeaux-Mérignac (BOD)', '보르도 메리냐크 공항 (BOD)', '차로 약 1시간 40분|about 1 hr 40 min by car']],
+    rail: [['Gare de Cognac', '코냑역', '앙굴렘·생트행 지역 열차|regional trains to Angoulême and Saintes']],
+  },
+  'saint-jean-de-luz': {
+    air: [['Biarritz Pays Basque (BIQ)', '비아리츠 공항 (BIQ)', '차로 약 20분|about 20 min by car']],
+    rail: [['Gare de Saint-Jean-de-Luz–Ciboure', '생장드뤼즈-시부르역', '바욘·앙다이행 열차|trains to Bayonne and Hendaye']],
+  },
+  espelette: {
+    air: [['Biarritz Pays Basque (BIQ)', '비아리츠 공항 (BIQ)', '차로 약 30분|about 30 min by car']],
+    rail: [['Gare de Bayonne', '바욘역', '버스로 약 50분|about 50 min by bus']],
+  },
+  'cordes-sur-ciel': {
+    air: [['Toulouse-Blagnac (TLS)', '툴루즈 블라냐크 공항 (TLS)', '차로 약 1시간 10분|about 1 hr 10 min by car']],
+    rail: [['Gare de Cordes-Vindrac', '코르드-뱅드락역', '마을까지 약 5km · 버스|about 5 km to the village · bus']],
+  },
+  beaune: {
+    air: [['Lyon-Saint Exupéry (LYS)', '리옹 생텍쥐페리 공항 (LYS)', '차로 약 1시간 50분|about 1 hr 50 min by car']],
+    rail: [['Gare de Beaune', '본역', '디종·리옹행 열차|trains to Dijon and Lyon']],
+  },
+  chablis: {
+    air: [['Paris-Orly (ORY)', '파리 오를리 공항 (ORY)', '차로 약 2시간|about 2 hr by car']],
+    rail: [['Gare d\'Auxerre-Saint-Gervais', '오세르역', '버스로 약 30분|about 30 min by bus']],
+  },
+  'saint-remy-de-provence': {
+    air: [['Marseille Provence (MRS)', '마르세유 프로방스 공항 (MRS)', '차로 약 50분|about 50 min by car']],
+    rail: [['Gare d\'Avignon Centre', '아비뇽 상트르역', '버스로 약 50분|about 50 min by bus']],
+  },
+  roussillon: {
+    air: [['Marseille Provence (MRS)', '마르세유 프로방스 공항 (MRS)', '차로 약 1시간 10분|about 1 hr 10 min by car']],
+    rail: [['Gare d\'Avignon TGV', '아비뇽 TGV역', '약 45km · 차나 투어|about 45 km · car or tour']],
+  },
+  'fontaine-de-vaucluse': {
+    air: [['Marseille Provence (MRS)', '마르세유 프로방스 공항 (MRS)', '차로 약 1시간|about 1 hr by car']],
+    rail: [['Gare de L\'Isle - Fontaine-de-Vaucluse', '릴-퐁텐드보클뤼즈역', '버스로 약 10분|about 10 min by bus']],
+  },
+  'vaison-la-romaine': {
+    air: [['Marseille Provence (MRS)', '마르세유 프로방스 공항 (MRS)', '차로 약 1시간 40분|about 1 hr 40 min by car']],
+    rail: [['Gare d\'Orange', '오랑주역', '버스로 약 50분|about 50 min by bus']],
+  },
+  'chateauneuf-du-pape': {
+    air: [['Marseille Provence (MRS)', '마르세유 프로방스 공항 (MRS)', '차로 약 1시간 10분|about 1 hr 10 min by car']],
+    rail: [['Gare d\'Orange', '오랑주역', '버스로 약 30분|about 30 min by bus']],
+  },
+  'villefranche-sur-mer': {
+    air: [['Nice Côte d\'Azur (NCE)', '니스 코트다쥐르 공항 (NCE)', '차로 약 25분|about 25 min by car']],
+    rail: [['Gare de Villefranche-sur-Mer', '빌프랑슈쉬르메르역', '니스·모나코행 지역 열차|regional trains to Nice and Monaco']],
+  },
   // —— mc ——
   monaco: {
     air: [NCE('프랑스 니스|Nice, France')],
