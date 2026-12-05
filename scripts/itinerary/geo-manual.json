@@ -846,11 +846,6 @@
     21.2666151,
     "OSM Nominatim \"Múzeum ľudovej architektúry - Skanzen Bardejov\""
   ],
-  "berlin-h8": [
-    52.4323936,
-    10.7931667,
-    "OSM Nominatim \"Autostadt, Wolfsburg\""
-  ],
   "bologna-h7": [
     44.6591378,
     11.1258279,
@@ -3231,11 +3226,6 @@
     13.75982,
     "OSM Nominatim: Pfunds Molkerei, 79, Bautzner Straße, Äußere Neustadt, Neust"
   ],
-  "dresden-h10": [
-    50.96174,
-    14.073,
-    "OSM Nominatim: Basteibrücke, Lohmen, Lohmen/Stadt Wehlen, Sächsische Schwei (Wikipedia 125m)"
-  ],
   "dresden-h11": [
     51.15709,
     13.46613,
@@ -3285,11 +3275,6 @@
     48.78021,
     9.18711,
     "OSM Nominatim: Staatsgalerie, 30 - 32, Konrad-Adenauer-Straße, Oberer Schlo (Wikipedia 17m)"
-  ],
-  "stuttgart-h7": [
-    48.90016,
-    9.19655,
-    "OSM Nominatim: Schloss Ludwigsburg, 30, Schlossstraße, Ludwigsburg - Mitte, (Wikipedia 55m)"
   ],
   "rothenburg-h3": [
     49.37942,
@@ -3705,11 +3690,6 @@
     47.99505,
     7.862,
     "OSM Nominatim: Schlossbergturm, Salzbüchsletreppe, Neuburg, Freiburg im Bre (Wikipedia 213m)"
-  ],
-  "freiburg-h6": [
-    47.89321,
-    8.14624,
-    "OSM Nominatim: Titisee, Titisee-Neustadt, VVG der Stadt Titisee-Neustadt, L (Wikipedia 806m)"
   ],
   "freiburg-h7": [
     48.12636,
@@ -14056,16 +14036,6 @@
     11.02637,
     "OSM Nominatim: Hexentanzplatz, Thale, Landkreis Harz, Sachsen-Anhalt, 06502 (Wikipedia 381m)"
   ],
-  "quedlinburg-h5": [
-    51.83044,
-    10.79457,
-    "OSM Nominatim: Schloss Wernigerode, Am Schloß, Nöschenrode, Wernigerode, La (Wikipedia 35m)"
-  ],
-  "quedlinburg-h6": [
-    51.79913,
-    10.61564,
-    "OSM Nominatim: Brocken, Wernigerode, Landkreis Harz, Sachsen-Anhalt, 38879, (Wikipedia 193m)"
-  ],
   "schwerin-h1": [
     53.62447,
     11.41817,
@@ -15566,16 +15536,6 @@
     12.33878,
     "OSM Nominatim: Kampenwandbahn, Am Schwaigerfeld, Brückl, Hohenaschau, Ascha (Wikipedia 10m)"
   ],
-  "garmisch-partenkirchen-h6": [
-    47.57165,
-    10.96076,
-    "OSM Nominatim: Schloss Linderhof, 232/E4, Ettaler Forst, Landkreis Garmisch (Wikipedia 6m)"
-  ],
-  "garmisch-partenkirchen-h7": [
-    47.56966,
-    11.09501,
-    "OSM Nominatim: Kloster Ettal, Klosterstraße, Ettal, Unterammergau (VGem), L"
-  ],
   "hamburg-h12": [
     53.54834,
     10.00185,
@@ -15636,16 +15596,6 @@
     9.35841,
     "OSM Nominatim: Museum Hameln, 9, Osterstraße, Altstadt, Kernstadt, Hameln, "
   ],
-  "hameln-h5": [
-    52.15285,
-    9.94331,
-    "OSM Nominatim: St. Michaelis, 1, Michaelisplatz, Michaelisviertel, Altstadt"
-  ],
-  "hameln-h6": [
-    52.15287,
-    9.95116,
-    "OSM Nominatim: Knochenhaueramtshaus, 7, Markt, Jakobiviertel, Stadtmitte, S"
-  ],
   "goslar-h1": [
     51.90598,
     10.42902,
@@ -15685,16 +15635,6 @@
     53.24411,
     10.40158,
     "OSM Nominatim: Deutsches Salzmuseum, 1, Sülfmeisterstraße, Mittelfeld, Lüne (Wikipedia 86m)"
-  ],
-  "luneburg-h5": [
-    52.6219,
-    10.0867,
-    "OSM Nominatim: Blumlage/Altstadt, Celle, Landkreis Celle, Niedersachsen, 29"
-  ],
-  "luneburg-h6": [
-    52.62383,
-    10.07786,
-    "OSM Nominatim: Schloss Celle, 1, Schlossplatz, Blumlage/Altstadt, Celle, La (Wikipedia 25m)"
   ],
   "wismar-h1": [
     53.89116,
@@ -15760,21 +15700,6 @@
     54.31668,
     13.09828,
     "OSM Nominatim: Gorch Fock I, An der Fährbrücke, Hafeninsel, Altstadt, Stral"
-  ],
-  "stralsund-h5": [
-    54.57314,
-    13.65971,
-    "OSM Nominatim: Nationalpark-Zentrum Königsstuhl, 2, Stubbenkammer, Sassnitz"
-  ],
-  "stralsund-h6": [
-    54.40309,
-    13.61716,
-    "OSM Nominatim: Seebrücke Binz, 16, Binz, Vorpommern-Rügen, Mecklenburg-Vorp"
-  ],
-  "bremen-h7": [
-    53.54321,
-    8.57446,
-    "OSM Nominatim: Klimahaus Bremerhaven, 8, Am Längengrad, Mitte-Süd, Mitte, S (Wikipedia 956m)"
   ],
   "bonn-h1": [
     50.7369,
@@ -15971,16 +15896,6 @@
     8.27351,
     "OSM Nominatim: Kirschgarten, Ignazviertel, Südliche Altstadt, Altstadt, Mai"
   ],
-  "mainz-h5": [
-    49.31719,
-    8.4424,
-    "OSM Nominatim: Dom zu Speyer, 1a, Domplatz, Kernstadt-Süd, Speyer, Rheinlan (Wikipedia 1m)"
-  ],
-  "mainz-h6": [
-    49.31143,
-    8.4474,
-    "OSM Nominatim: Technik Museum Speyer, 1, Am Technik Museum, Kernstadt-Süd,  (Wikipedia 140m)"
-  ],
   "frankfurt-h10": [
     50.11605,
     8.67199,
@@ -16020,11 +15935,6 @@
     50.13929,
     7.72869,
     "OSM Nominatim: Loreley, Bornich, Loreley, Rhein-Lahn-Kreis, Rheinland-Pfalz (Wikipedia 22m)"
-  ],
-  "rudesheim-h7": [
-    50.05979,
-    7.7684,
-    "OSM Nominatim: Bacharach, Rhein-Nahe, Landkreis Mainz-Bingen, Rheinland-Pfa (Wikipedia 774m)"
   ],
   "marburg-h1": [
     50.81492,
@@ -16231,11 +16141,6 @@
     9.99236,
     "OSM Nominatim: Stadtmauer, Donauschwabenufer, Fischerviertel, Mitte, Ulm, B"
   ],
-  "ulm-h5": [
-    48.51933,
-    9.05568,
-    "OSM Nominatim: Hölderlinturm, 6, Bursagasse, Altstadt, Zentrum, Tübingen, L"
-  ],
   "saarbrucken-h1": [
     49.23262,
     6.98649,
@@ -16332,19 +16237,13 @@
     "OSM Nominatim: Schlosskirche Wittenberg, Schlossplatz, Altstadt, Wittenberg"
   ],
   "wittenberg-h3": [
-    51.79736,
-    12.40652,
-    "OSM Nominatim: Stadtkirche, Kirchstraße, Goltewitz, Oranienbaum, Oranienbau"
+    51.86657,
+    12.64491
   ],
   "wittenberg-h4": [
     51.86601,
     12.64353,
     "OSM Nominatim: Cranachhof, 4, Markt, Altstadt, Wittenberg, Sachsen-Anhalt, "
-  ],
-  "wittenberg-h5": [
-    51.83931,
-    12.22736,
-    "OSM Nominatim: Bauhaus, 38, Gropiusallee, Siedlung, Dessau, Dessau-Roßlau, "
   ],
   "wittenberg-h6": [
     51.84797,
@@ -16365,21 +16264,6 @@
     51.21634,
     11.76759,
     "OSM Nominatim: Rotkäppchen Sektkellerei Freyburg, Nißmitz, Freyburg (Unstru (Wikipedia 423m)"
-  ],
-  "naumburg-h4": [
-    51.48418,
-    11.96711,
-    "OSM Nominatim: Händel-Haus, 5, Große Nikolaistraße, Altstadt, Halle (Saale)"
-  ],
-  "naumburg-h5": [
-    51.48288,
-    11.96932,
-    "OSM Nominatim: Roter Turm, Marktplatz, Altstadt, Halle (Saale), Sachsen-Anh"
-  ],
-  "naumburg-h6": [
-    51.49827,
-    11.96234,
-    "OSM Nominatim: Landesmuseum für Vorgeschichte, 9, Richard-Wagner-Straße, Mü"
   ],
   "erfurt-h1": [
     50.97916,
@@ -16420,11 +16304,6 @@
     48.85399,
     10.48687,
     "OSM Nominatim: Rieskratermuseum, 1, Eugene-Shoemaker-Platz, Baldingen, Nörd"
-  ],
-  "nordlingen-h4": [
-    49.06946,
-    10.31993,
-    "OSM Nominatim: Münster St. Georg, 1, Marktplatz, Rain, Dinkelsbühl, Landkre"
   ],
   "london-h31": [
     51.49112,
@@ -21855,5 +21734,261 @@
     46.40123,
     6.59161,
     "OSM Nominatim (Wikidata Q20751541 3m)"
+  ],
+  "wolfsburg-h1": [
+    52.4323936,
+    10.7931667
+  ],
+  "ingolstadt-h1": [
+    48.78279,
+    11.41396
+  ],
+  "hildesheim-h1": [
+    52.15285,
+    9.94331
+  ],
+  "hildesheim-h3": [
+    52.15287,
+    9.95116
+  ],
+  "celle-h1": [
+    52.6219,
+    10.0867
+  ],
+  "celle-h2": [
+    52.62383,
+    10.07786
+  ],
+  "bremerhaven-h1": [
+    53.54321,
+    8.57446
+  ],
+  "binz-h1": [
+    54.40309,
+    13.61716
+  ],
+  "binz-h5": [
+    54.57314,
+    13.65971
+  ],
+  "speyer-h1": [
+    49.31719,
+    8.4424
+  ],
+  "speyer-h4": [
+    49.31143,
+    8.4474
+  ],
+  "bacharach-h1": [
+    50.05979,
+    7.7684
+  ],
+  "tubingen-h1": [
+    48.51933,
+    9.05568
+  ],
+  "ludwigsburg-h1": [
+    48.90016,
+    9.19655
+  ],
+  "wernigerode-h1": [
+    51.83044,
+    10.79457
+  ],
+  "wernigerode-h3": [
+    51.79913,
+    10.61564
+  ],
+  "halle-h1": [
+    51.48288,
+    11.96932
+  ],
+  "halle-h2": [
+    51.48418,
+    11.96711
+  ],
+  "halle-h3": [
+    51.49827,
+    11.96234
+  ],
+  "dessau-h1": [
+    51.83931,
+    12.22736
+  ],
+  "dinkelsbuhl-h1": [
+    49.06946,
+    10.31993
+  ],
+  "bad-schandau-h4": [
+    50.96174,
+    14.073
+  ],
+  "titisee-h1": [
+    47.89321,
+    8.14624
+  ],
+  "oberammergau-h4": [
+    47.57165,
+    10.96076
+  ],
+  "oberammergau-h3": [
+    47.56966,
+    11.09501
+  ],
+  "wolfsburg-h2": [
+    52.42885,
+    10.79044
+  ],
+  "wolfsburg-h3": [
+    52.43916,
+    10.79968
+  ],
+  "wolfsburg-h4": [
+    52.41855,
+    10.78527
+  ],
+  "hildesheim-h4": [
+    52.14933,
+    9.94415
+  ],
+  "celle-h3": [
+    52.62437,
+    10.08092
+  ],
+  "celle-h4": [
+    52.62414,
+    10.07962
+  ],
+  "bremerhaven-h2": [
+    53.54533,
+    8.57403
+  ],
+  "bremerhaven-h3": [
+    53.54024,
+    8.57705
+  ],
+  "bremerhaven-h4": [
+    53.54478,
+    8.57016
+  ],
+  "binz-h2": [
+    54.38059,
+    13.62727
+  ],
+  "speyer-h2": [
+    49.31622,
+    8.43955
+  ],
+  "speyer-h3": [
+    49.31747,
+    8.43231
+  ],
+  "speyer-h5": [
+    49.31548,
+    8.44143
+  ],
+  "bacharach-h2": [
+    50.05959,
+    7.76718
+  ],
+  "bacharach-h3": [
+    50.05838,
+    7.76583
+  ],
+  "bacharach-h4": [
+    50.05985,
+    7.76779
+  ],
+  "ludwigsburg-h2": [
+    48.89932,
+    9.19605
+  ],
+  "ludwigsburg-h3": [
+    48.90448,
+    9.19569
+  ],
+  "ludwigsburg-h4": [
+    48.91969,
+    9.16943
+  ],
+  "tubingen-h2": [
+    48.51949,
+    9.04981
+  ],
+  "tubingen-h3": [
+    48.52011,
+    9.05603
+  ],
+  "tubingen-h4": [
+    48.52035,
+    9.0531
+  ],
+  "tubingen-h5": [
+    48.5614,
+    9.06001
+  ],
+  "ingolstadt-h2": [
+    48.76474,
+    11.4312
+  ],
+  "ingolstadt-h4": [
+    48.76421,
+    11.4179
+  ],
+  "ingolstadt-h5": [
+    48.76433,
+    11.42045
+  ],
+  "dinkelsbuhl-h2": [
+    49.06946,
+    10.31993
+  ],
+  "dinkelsbuhl-h3": [
+    49.06949,
+    10.3188
+  ],
+  "bad-schandau-h2": [
+    50.91658,
+    14.16023
+  ],
+  "bad-schandau-h5": [
+    50.91917,
+    14.05802
+  ],
+  "wernigerode-h2": [
+    51.83294,
+    10.78458
+  ],
+  "halle-h4": [
+    51.48641,
+    11.96321
+  ],
+  "halle-h5": [
+    51.47642,
+    11.97296
+  ],
+  "dessau-h2": [
+    51.84303,
+    12.22151
+  ],
+  "dessau-h3": [
+    51.83456,
+    12.24215
+  ],
+  "dessau-h4": [
+    51.84423,
+    12.23039
+  ],
+  "oberammergau-h1": [
+    47.6,
+    11.06148
+  ],
+  "titisee-h3": [
+    47.90686,
+    8.15997
+  ],
+  "ingolstadt-h3": [
+    48.76607,
+    11.42032
   ]
 }

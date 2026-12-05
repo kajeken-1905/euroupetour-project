@@ -398,7 +398,7 @@ export const placesDEExtra: Place[] = [
   place('rostock-cafe-4', 'rostock', 'cafe', 'Cafe Marientreff', 'Bei der Marienkirche 1b, Rostock, Germany', '카페. 구글 지도 평점 4.8(리뷰 170개).', 'Café. Rated 4.8 on Google Maps (170 reviews).'),
 
   // —— stralsund: restaurants, bakeries and cafés (2026-11-25) ——
-  place('stralsund-fine_dining-1', 'stralsund', 'fine_dining', 'freustil', 'Zeppelinstraße 8, 18609 Binz, Germany', '빈츠에 있는 창작 요리 레스토랑. 미쉐린 1스타.', 'Creative restaurant in Binz. One MICHELIN star.', { michelin: 'star1' }),
+  place('binz-fine_dining-1', 'binz', 'fine_dining', 'freustil', 'Zeppelinstraße 8, 18609 Binz, Germany', '빈츠에 있는 창작 요리 레스토랑. 미쉐린 1스타.', 'Creative restaurant in Binz. One MICHELIN star.', { michelin: 'star1' }),
   place('stralsund-fine_dining-2', 'stralsund', 'fine_dining', 'La mia Lilli', 'Mühlenstraße 1, Stralsund, Germany', '레스토랑. 구글 지도 평점 4.9(리뷰 2615개).', 'Restaurant. Rated 4.9 on Google Maps (2615 reviews).'),
   place('stralsund-fine_dining-3', 'stralsund', 'fine_dining', 'Don Camillo & Peppone', 'Seestraße 14, Stralsund, Germany', '레스토랑. 구글 지도 평점 4.8(리뷰 661개).', 'Restaurant. Rated 4.8 on Google Maps (661 reviews).'),
   place('stralsund-fine_dining-4', 'stralsund', 'fine_dining', 'Tines Nudelküche', 'Heilgeiststraße 74, Stralsund, Germany', '레스토랑. 구글 지도 평점 4.8(리뷰 774개).', 'Restaurant. Rated 4.8 on Google Maps (774 reviews).'),
@@ -659,7 +659,7 @@ export const placesDEExtra: Place[] = [
 
   // —— nordlingen: restaurants, bakeries and cafés (2026-11-25) ——
   place('nordlingen-fine_dining-1', 'nordlingen', 'fine_dining', 'Meyers Keller', 'Marienhöhe 8, 86720 Nördlingen, Germany', '레스토랑. 미쉐린 1스타.', 'Restaurant. One MICHELIN star.', { michelin: 'star1' }),
-  place('nordlingen-fine_dining-2', 'nordlingen', 'fine_dining', 'Ehemalige Sparkasse', 'Schrannengasse 1, 91550 Dinkelsbühl, Germany', '딩켈스뷜에 있는 지역 요리 레스토랑. 미쉐린 빕 구르망.', 'Regional cooking restaurant in Dinkelsbühl. MICHELIN Bib Gourmand.', { michelin: 'bib' }),
+  place('dinkelsbuhl-fine_dining-1', 'dinkelsbuhl', 'fine_dining', 'Ehemalige Sparkasse', 'Schrannengasse 1, 91550 Dinkelsbühl, Germany', '딩켈스뷜에 있는 지역 요리 레스토랑. 미쉐린 빕 구르망.', 'Regional cooking restaurant in Dinkelsbühl. MICHELIN Bib Gourmand.', { michelin: 'bib' }),
   place('nordlingen-fine_dining-3', 'nordlingen', 'fine_dining', 'Restaurant Riesling', 'Deininger Straße 17, Nördlingen, Germany', '레스토랑. 구글 지도 평점 4.8(리뷰 331개).', 'Restaurant. Rated 4.8 on Google Maps (331 reviews).'),
   place('nordlingen-fine_dining-4', 'nordlingen', 'fine_dining', 'BaTu', 'Baldinger Straße 5, Nördlingen, Germany', '레스토랑. 구글 지도 평점 4.8(리뷰 998개).', 'Restaurant. Rated 4.8 on Google Maps (998 reviews).'),
   place('nordlingen-fine_dining-5', 'nordlingen', 'fine_dining', 'Kleibls Restaurant am Daniel', 'Hallgasse 15, Nördlingen, Germany', '레스토랑. 구글 지도 평점 4.7(리뷰 714개).', 'Restaurant. Rated 4.7 on Google Maps (714 reviews).'),
@@ -716,7 +716,7 @@ export const placesDEExtra: Place[] = [
   place('wittenberg-cafe-2', 'wittenberg', 'cafe', 'Café Klatschmohn', 'Kirchplatz 9, Lutherstadt Wittenberg, Germany', '카페. 구글 지도 평점 4.6(리뷰 238개).', 'Café. Rated 4.6 on Google Maps (238 reviews).'),
 
   // —— naumburg: restaurants, bakeries and cafés (2026-11-25) ——
-  place('naumburg-fine_dining-1', 'naumburg', 'fine_dining', 'Speiseberg', 'Kröllwitzer Straße 45, 06120 Halle (Saale), Germany', '할레에 있는 레스토랑. 미쉐린 1스타.', 'Restaurant in Halle (Saale). One MICHELIN star.', { michelin: 'star1' }),
+  place('halle-fine_dining-1', 'halle', 'fine_dining', 'Speiseberg', 'Kröllwitzer Straße 45, 06120 Halle (Saale), Germany', '할레에 있는 레스토랑. 미쉐린 1스타.', 'Restaurant in Halle (Saale). One MICHELIN star.', { michelin: 'star1' }),
   place('naumburg-fine_dining-2', 'naumburg', 'fine_dining', 'Plataneneck', 'Holzmarkt 11, Naumburg, Germany', '레스토랑. 구글 지도 평점 4.8(리뷰 152개).', 'Restaurant. Rated 4.8 on Google Maps (152 reviews).'),
   place('naumburg-fine_dining-3', 'naumburg', 'fine_dining', 'Ratskeller Naumburg', 'Markt 1, Naumburg, Germany', '레스토랑. 구글 지도 평점 4.6(리뷰 292개).', 'Restaurant. Rated 4.6 on Google Maps (292 reviews).'),
   place('naumburg-fine_dining-4', 'naumburg', 'fine_dining', 'Restaurant Café Kanzlei', 'Markt 9-10, Naumburg, Germany', '레스토랑. 구글 지도 평점 4.6(리뷰 1085개).', 'Restaurant. Rated 4.6 on Google Maps (1085 reviews).'),

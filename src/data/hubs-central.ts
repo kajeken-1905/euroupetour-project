@@ -324,6 +324,74 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     rail: [['Füssen', '퓌센역']],
   },
 
+  wolfsburg: {
+    air: [['Hannover (HAJ)', '하노버 공항 (HAJ)', '기차로 약 1시간 10분|about 1 hr 10 by train'], BER('기차로 약 2시간|about 2 hr by train')],
+    rail: [['Wolfsburg Hbf', '볼프스부르크 중앙역', '아우토슈타트 바로 앞|right by the Autostadt']],
+  },
+  hildesheim: {
+    air: [['Hannover (HAJ)', '하노버 공항 (HAJ)', '기차로 약 40분|about 40 min by train']],
+    rail: [['Hildesheim Hbf', '힐데스하임 중앙역']],
+  },
+  celle: {
+    air: [['Hannover (HAJ)', '하노버 공항 (HAJ)', '기차로 약 40분|about 40 min by train']],
+    rail: [['Celle', '첼레역']],
+  },
+  bremerhaven: {
+    air: [['Bremen (BRE)', '브레멘 공항 (BRE)', '기차로 약 1시간|about 1 hr by train']],
+    rail: [['Bremerhaven Hbf', '브레머하펜 중앙역', '항구 박물관까지 걸어서 약 20분|about 20 min walk to the harbour museums']],
+  },
+  binz: {
+    air: [['Rostock-Laage (RLG)', '로스토크 공항 (RLG)', '운항편 적음|few flights'], BER('기차로 약 4시간|about 4 hr by train')],
+    rail: [['Ostseebad Binz', '빈츠역', '슈트랄준트에서 지역 열차|regional trains from Stralsund'], ['Binz LB', '빈츠 협궤 열차역', '협궤 증기 열차|narrow-gauge steam trains']],
+  },
+  speyer: {
+    air: [FRA('기차로 약 1시간 20분|about 1 hr 20 by train')],
+    rail: [['Speyer Hbf', '슈파이어 중앙역']],
+  },
+  bacharach: {
+    air: [FRA('기차로 약 1시간 20분|about 1 hr 20 by train')],
+    rail: [['Bacharach', '바하라흐역', '마인츠·코블렌츠행 지역 열차|regional trains to Mainz and Koblenz']],
+  },
+  ludwigsburg: {
+    air: [['Stuttgart (STR)', '슈투트가르트 공항 (STR)', 'S반으로 약 40분|about 40 min on the S-Bahn']],
+    rail: [['Ludwigsburg', '루트비히스부르크역', '슈투트가르트행 S반·지역 열차|S-Bahn and regional trains to Stuttgart']],
+  },
+  tubingen: {
+    air: [['Stuttgart (STR)', '슈투트가르트 공항 (STR)', '버스·기차로 약 45분|about 45 min by bus or train']],
+    rail: [['Tübingen Hbf', '튀빙겐 중앙역']],
+  },
+  titisee: {
+    air: [['EuroAirport Basel-Mulhouse-Freiburg (BSL)', '유로에어포트 (BSL)', '스위스 바젤|Basel, Switzerland'], FRA('기차로 약 3시간|about 3 hr by train')],
+    rail: [['Titisee', '티티제역', '프라이부르크행 S반|S-Bahn to Freiburg']],
+  },
+  ingolstadt: {
+    air: [MUC('차로 약 45분|about 45 min by car')],
+    rail: [['Ingolstadt Hbf', '잉골슈타트 중앙역', '구시가까지 버스로 약 10분|about 10 min by bus to the old town']],
+  },
+  dinkelsbuhl: {
+    air: [['Nürnberg (NUE)', '뉘른베르크 공항 (NUE)', '차로 약 1시간 10분|about 1 hr 10 by car']],
+    bus: [['Dinkelsbühl ZOB (Schwedenwiese)', '딩켈스뷜 버스 터미널', '기차역이 없어 버스로 옵니다|no train station; come by bus']],
+  },
+  oberammergau: {
+    air: [MUC('기차로 약 2시간 30분|about 2 hr 30 by train')],
+    rail: [['Oberammergau', '오버아머가우역', '무르나우에서 환승|change at Murnau']],
+  },
+  'bad-schandau': {
+    air: [['Dresden (DRS)', '드레스덴 공항 (DRS)', '기차로 약 1시간 20분|about 1 hr 20 by train']],
+    rail: [['Bad Schandau', '바트샨다우 국립공원역', '엘베강 건너편 · 마을까지 배|across the Elbe; ferry to the town']],
+  },
+  wernigerode: {
+    air: [['Hannover (HAJ)', '하노버 공항 (HAJ)', '기차로 약 2시간|about 2 hr by train'], ['Leipzig/Halle (LEJ)', '라이프치히/할레 공항 (LEJ)', '기차로 약 2시간|about 2 hr by train']],
+    rail: [['Wernigerode Hbf', '베르니게로데 중앙역', '브로켄행 협궤 열차 출발|narrow-gauge trains to the Brocken']],
+  },
+  dessau: {
+    air: [['Leipzig/Halle (LEJ)', '라이프치히/할레 공항 (LEJ)', '기차로 약 1시간|about 1 hr by train'], BER('기차로 약 2시간|about 2 hr by train')],
+    rail: [['Dessau Hbf', '데사우 중앙역', '바우하우스까지 걸어서 약 10분|about 10 min walk to the Bauhaus']],
+  },
+  halle: {
+    air: [['Leipzig/Halle (LEJ)', '라이프치히/할레 공항 (LEJ)', '기차로 약 15분|about 15 min by train']],
+    rail: [['Halle (Saale) Hbf', '할레 중앙역']],
+  },
   // —— be ——
   brussels: {
     air: [

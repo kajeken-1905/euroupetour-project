@@ -1302,6 +1302,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'wittenberg',
       tip: '종교 개혁의 도시에서 루터 하우스와 논제의 문이 있는 성 교회를 봅니다.|Luther House and the Castle Church with the Theses Door, in the town of the Reformation.',
     },
+    {
+      to: 'wolfsburg',
+      tip: '아우토슈타트 전시관과 카 타워를 보고 파에노 과학관에 들릅니다. 직통 ICE 시간에 맞춰 가세요.|The Autostadt pavilions and Car Towers, then phaeno; time it for a direct ICE.',
+    },
   ],
   munich: [
     {
@@ -1340,6 +1344,14 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'chiemsee',
       tip: '배로 헤렌킴제 궁전과 프라우엔 섬을 둘러봅니다.|By boat to Herrenchiemsee Palace and the Fraueninsel.',
     },
+    {
+      to: 'ingolstadt',
+      tip: '아우디 무제움 모빌레와 구시가의 아잠 성당, 신 궁전을 묶습니다.|The Audi museum mobile plus the old town’s Asam Church and New Castle.',
+    },
+    {
+      to: 'oberammergau',
+      tip: '벽화 마을과 린더호프 궁전을 묶습니다. 아침 일찍 출발하세요.|The painted village plus Linderhof Palace; leave early.',
+    },
   ],
   frankfurt: [
     {
@@ -1377,6 +1389,14 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'ulm',
       tip: '세계에서 가장 높은 대성당 첨탑에 오르고 어부 지구를 걷습니다.|Climb the world’s tallest church steeple and stroll the Fishermen’s Quarter.',
     },
+    {
+      to: 'ludwigsburg',
+      tip: '궁전 가이드 투어와 블뤼엔데스 바로크 정원을 묶습니다. 정원은 겨울에 쉽니다.|A palace tour plus the Blühendes Barock gardens; the gardens close in winter.',
+    },
+    {
+      to: 'tubingen',
+      tip: '네카어 강변과 횔덜린 탑, 구시가 광장을 걷고 호엔튀빙겐 성에 오릅니다.|The Neckar front and Hölderlin Tower, the old-town squares and Hohentübingen Castle.',
+    },
   ],
   nuremberg: [
     {
@@ -1398,6 +1418,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'bayreuth',
       tip: '바로크 변경백 오페라 극장과 바그너의 집을 봅니다.|The Baroque Margravial Opera House and Wagner’s home.',
+    },
+    {
+      to: 'ingolstadt',
+      tip: '아우디 박물관과 구시가를 봅니다.|The Audi museum and the old town.',
     },
   ],
   hamburg: [
@@ -1430,6 +1454,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'meissen',
       tip: '언덕 위 알브레히츠부르크와 대성당, 도자기 공방을 봅니다. 여름엔 엘베강 배로도 갑니다.|The hilltop Albrechtsburg, cathedral and porcelain manufactory; in summer you can go by Elbe steamer.',
+    },
+    {
+      to: 'bad-schandau',
+      tip: 'S반으로 라텐역에 내려 바스타이 다리를 걷고, 바트샨다우로 옮겨 키르니치 계곡 전차를 탑니다.|S-Bahn to Rathen for the Bastei Bridge, then on to Bad Schandau for the Kirnitzschtal tram.',
     },
   ],
   athens: [
@@ -1873,6 +1901,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'stuttgart',
       tip: '메르세데스-벤츠와 포르쉐 박물관을 봅니다.|The Mercedes-Benz and Porsche museums.',
     },
+    {
+      to: 'speyer',
+      tip: '대성당과 유대인 마당, 기술 박물관을 봅니다.|The cathedral, the Judenhof and the Technik Museum.',
+    },
   ],
   cologne: [
     {
@@ -2246,6 +2278,126 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'saint-cirq-lapopie',
       tip: '로트강 절벽 위 마을의 골목과 예인로를 걷습니다.|Walk the lanes of the cliff-top village and the towpath along the Lot.',
       how: '차로 약 1시간 10분|About 1 hr 10 min by car',
+    },
+  ],
+  hannover: [
+    {
+      to: 'wolfsburg',
+      tip: '아우토슈타트와 파에노 과학관을 묶습니다. 파에노는 월요일에 쉽니다.|The Autostadt plus phaeno; phaeno is closed on Mondays.',
+    },
+    {
+      to: 'hildesheim',
+      tip: '세계유산인 성 미하엘 교회와 대성당, 마르크트 광장의 목조 회관을 봅니다.|The World Heritage St Michael’s and cathedral, and the timber guild hall on the Market Square.',
+    },
+    {
+      to: 'celle',
+      tip: '목조 가옥 구시가를 걷고 첼레 성의 바로크 극장을 봅니다. 성은 월요일에 쉽니다.|Walk the half-timbered old town and see the castle’s Baroque theatre; the castle is closed on Mondays.',
+    },
+  ],
+  hameln: [
+    {
+      to: 'hildesheim',
+      tip: '세계유산인 성 미하엘 교회와 대성당, 마르크트 광장을 봅니다.|The World Heritage St Michael’s and cathedral, and the Market Square.',
+    },
+  ],
+  luneburg: [
+    {
+      to: 'celle',
+      tip: '목조 가옥 구시가와 첼레 성을 봅니다. 성은 월요일에 쉽니다.|The half-timbered old town and the castle; the castle is closed on Mondays.',
+    },
+  ],
+  bremen: [
+    {
+      to: 'bremerhaven',
+      tip: '기후의 집과 이민 박물관을 묶으면 하루가 꽉 찹니다.|The Klimahaus plus the Emigration Center fill a day.',
+    },
+  ],
+  stralsund: [
+    {
+      to: 'binz',
+      tip: '휴양지 건축이 늘어선 해변과 잔교를 걷고, 시간이 되면 버스로 야스문트 백악 절벽에 갑니다.|The resort-villa seafront and pier, and the Jasmund chalk cliffs by bus if there is time.',
+    },
+  ],
+  mainz: [
+    {
+      to: 'speyer',
+      tip: '황제들이 묻힌 대성당과 유대인 마당을 보고, 기술 박물관이나 팔츠 역사 박물관 가운데 하나를 고릅니다.|The cathedral of emperors and the Judenhof, then either the Technik Museum or the Historical Museum.',
+    },
+    {
+      to: 'bacharach',
+      tip: '목조 가옥 골목과 성벽 길을 걷고 베르너 예배당을 지나 슈타레크 성에 오릅니다.|The half-timbered lanes and wall walk, then up past the Werner Chapel to Stahleck Castle.',
+    },
+  ],
+  rudesheim: [
+    {
+      to: 'bacharach',
+      tip: '봄~가을엔 라인강 유람선으로 내려가고, 강변 기차로 돌아옵니다.|In spring to autumn, take a Rhine boat downstream and the riverside train back.',
+      how: '봄~가을 유람선 · 기차는 마인츠나 코블렌츠 환승으로 약 2시간 15분|Boats in spring to autumn; by train about 2 hr 15, changing at Mainz or Koblenz',
+    },
+  ],
+  ulm: [
+    {
+      to: 'tubingen',
+      tip: '네카어 강변과 구시가, 호엔튀빙겐 성을 봅니다.|The Neckar front, the old town and Hohentübingen Castle.',
+    },
+  ],
+  freiburg: [
+    {
+      to: 'titisee',
+      tip: '호숫가를 걷거나 배를 타고, 시간이 되면 버스로 펠트베르크에 오릅니다.|A lakeside walk or boat ride, and the Feldberg by bus if there is time.',
+    },
+  ],
+  nordlingen: [
+    {
+      to: 'dinkelsbuhl',
+      tip: '성벽과 탑이 온전한 구시가와 성 게오르크 대성당을 걷습니다.|Walk the intact walls, towers and St George’s Minster.',
+    },
+  ],
+  rothenburg: [
+    {
+      to: 'dinkelsbuhl',
+      tip: '로맨틱 가도의 또 다른 성벽 도시를 걷습니다.|Walk another walled town on the Romantic Road.',
+      how: '버스로 약 1시간 30분(돔뷜 환승)|About 1 hr 30 by bus, changing at Dombühl',
+    },
+  ],
+  'garmisch-partenkirchen': [
+    {
+      to: 'oberammergau',
+      tip: '벽화 마을과 수난극 극장을 보고 에탈 수도원, 린더호프 궁전에 들릅니다.|The painted village and the Passion Play Theatre, then Ettal Abbey and Linderhof Palace.',
+    },
+  ],
+  quedlinburg: [
+    {
+      to: 'wernigerode',
+      tip: '목조 가옥 구시가와 성을 보고, 시간이 되면 협궤 열차로 브로켄에 오릅니다.|The timber-framed old town and the castle, and the narrow-gauge train up the Brocken if there is time.',
+    },
+  ],
+  goslar: [
+    {
+      to: 'wernigerode',
+      tip: '목조 가옥 구시가와 성, 브로켄행 협궤 열차를 묶습니다.|The timber-framed old town, the castle and the narrow-gauge railway to the Brocken.',
+    },
+  ],
+  wittenberg: [
+    {
+      to: 'dessau',
+      tip: '바우하우스 건물과 마이스터하우스, 바우하우스 박물관을 봅니다.|The Bauhaus Building, the Masters’ Houses and the Bauhaus Museum.',
+    },
+  ],
+  leipzig: [
+    {
+      to: 'dessau',
+      tip: '바우하우스 건물과 마이스터하우스, 바우하우스 박물관을 봅니다.|The Bauhaus Building, the Masters’ Houses and the Bauhaus Museum.',
+    },
+    {
+      to: 'halle',
+      tip: '마르크트 광장과 헨델 하우스, 네브라 하늘 원반을 봅니다. 박물관은 월요일에 쉽니다.|The Market Square, the Handel House and the Nebra sky disc; the museums are closed on Mondays.',
+    },
+  ],
+  naumburg: [
+    {
+      to: 'halle',
+      tip: '마르크트 광장과 헨델 하우스, 네브라 하늘 원반을 봅니다. 박물관은 월요일에 쉽니다.|The Market Square, the Handel House and the Nebra sky disc; the museums are closed on Mondays.',
     },
   ],
 }

@@ -1825,8 +1825,6 @@ highlights/nitra-3.jpg | https://commons.wikimedia.org/wiki/File:Nitra_-_Sv%C3%A
 highlights/nitra-4.jpg | https://commons.wikimedia.org/wiki/File:Inside_Synagogue_in_Nitra.jpg | CC BY-SA 4.0 | Filo
 highlights/nitra-5.jpg | https://commons.wikimedia.org/wiki/File:Zobor_-_pohled_z_hradu.JPG | CC BY-SA 3.0 | Pudelek (Marcin Szala)
 highlights/munich-8.jpg | https://commons.wikimedia.org/wiki/File:BMW_Welt,_M%C3%BAnich,_Alemania,_2013-04-22,_DD_19.jpg | CC BY-SA 3.0 | Diego Delso
-highlights/munich-9.jpg | https://commons.wikimedia.org/wiki/File:Museum_mobile_Ingolstadt.jpg | CC BY-SA 3.0 | Sebastian Terfloth User:Sese_Ingolstadt
-highlights/berlin-8.jpg | https://commons.wikimedia.org/wiki/File:Autostadt_Mittellandkanal.jpg | CC BY-SA 3.0 | Richard Bartz
 highlights/dresden-6.jpg | https://commons.wikimedia.org/wiki/File:Gl%C3%A4serne_Manufaktur_Dresden_2024_Luftbild_Toni_Klemm_2500px.jpg | CC BY-SA 4.0 | Toniklemm
 highlights/modena-6.jpg | https://commons.wikimedia.org/wiki/File:Ferrari-Museum_Maranello_1.JPG | CC BY-SA 3.0 | Wistula
 highlights/bologna-6.jpg | https://commons.wikimedia.org/wiki/File:Ducati_Museum_(6079498269).jpg | CC BY 2.0 | jimmyweee
@@ -2317,7 +2315,6 @@ highlights/leipzig-8.jpg | https://commons.wikimedia.org/wiki/File:Zeitgeschicht
 highlights/dresden-7.jpg | https://commons.wikimedia.org/wiki/File:Dresden_Germany_Exterior-of-Semperoper-01a.jpg | CC BY-SA 3.0 | CEphoto, Uwe Aranas
 highlights/dresden-8.jpg | https://commons.wikimedia.org/wiki/File:Dresden_F%C3%BCrstenzug_03.JPG | CC BY-SA 4.0 | Ad Meskens
 highlights/dresden-9.jpg | https://commons.wikimedia.org/wiki/File:20070114615DR_Dresden-Neustadt_Pfunds_Molkerei.jpg | CC BY-SA 4.0 | Jörg Blobelt
-highlights/dresden-10.jpg | https://commons.wikimedia.org/wiki/File:Basteibr%C3%BCcke_morgens.jpg | CC BY-SA 3.0 de | Thomas Wolf, www.foto-tw.de
 highlights/dresden-11.jpg | https://commons.wikimedia.org/wiki/File:32568-Mei%C3%9Fen-2002-Porzellan-Manufaktur-Br%C3%BCck_%26_Sohn_Kunstverlag.jpg | CC BY-SA 4.0 | Klaus Tänzer
 highlights/munich-10.jpg | https://commons.wikimedia.org/wiki/File:M%C3%BCnchen,_Viktualienmarkt,_Ladenzeile_--_2011_--_1.jpg | CC BY-SA 4.0 | Dietmar Rabich
 highlights/munich-11.jpg | https://commons.wikimedia.org/wiki/File:Frauenkirche_Munich_view_from_Peterskirche_Tower.jpg | CC BY 4.0 | AuHaidhausen
@@ -2329,7 +2326,6 @@ highlights/heidelberg-6.jpg | https://commons.wikimedia.org/wiki/File:Baden-W%C3
 highlights/heidelberg-7.jpg | https://commons.wikimedia.org/wiki/File:K%C3%B6nigstuhl,_Heidelberg,_U-17.jpg | CC BY-SA 4.0 | Jörg Braukmann
 highlights/stuttgart-5.jpg | https://commons.wikimedia.org/wiki/File:Grabkapelle_auf_dem_W%C3%BCrttemberg_Stuttgart_Rotenberg_2015_03.jpg | CC BY 4.0 | Julian Herzog (Website)
 highlights/stuttgart-6.jpg | https://commons.wikimedia.org/wiki/File:Alte_Staatsgalerie_Stuttgart_2013_02.jpg | CC BY 4.0 | Julian Herzog (Website)
-highlights/stuttgart-7.jpg | https://commons.wikimedia.org/wiki/File:Residenzschloss_Ludwigsburg_2019-04-22b_(cropped).jpg | CC BY-SA 4.0 | Maulaff
 highlights/rothenburg-6.jpg | https://commons.wikimedia.org/wiki/File:K%C3%A4the_Wohlfahrt_Weihnachtsdorf_in_Rothenburg_ob_der_Tauber.JPG | CC BY-SA 4.0 | Avi1111 dr. avishai teicher
 highlights/rothenburg-7.jpg | https://commons.wikimedia.org/wiki/File:St._Jakob_Rothenburg_Umgebung_2014.jpg | CC BY-SA 3.0 | Tuxyso
 highlights/nuremberg-6.jpg | https://commons.wikimedia.org/wiki/File:Albrecht-D%C3%BCrer-Haus_(N%C3%BCrnberg-St._Sebald).Umgebung.fw13.ajb.jpg | CC BY-SA 3.0 de | Ajepbah
@@ -2387,7 +2383,6 @@ highlights/freiburg-2.jpg | https://commons.wikimedia.org/wiki/File:Plant_market
 highlights/freiburg-3.jpg | https://commons.wikimedia.org/wiki/File:Kaiser-Joseph-Strasse_mit_Martinstor_in_Freiburg_im_Breisgau_(2025).jpg | CC BY-SA 4.0 | JoachimKohler-HB
 highlights/freiburg-4.jpg | https://commons.wikimedia.org/wiki/File:Augustinermuseum_Freiburg_-_DSC06509.JPG | CC0 | Daderot
 highlights/freiburg-5.jpg | https://commons.wikimedia.org/wiki/File:Am_Schlossberg_view_Freiburg_im_Breisgau_Neuburg.jpg | CC BY 4.0 | Datsofelija
-highlights/freiburg-6.jpg | https://commons.wikimedia.org/wiki/File:Double_rainbow_over_Titisee_Lake_seen_from_Campingplatz_Weiherhof.jpg | CC BY 4.0 | XdTAGCLAN
 highlights/freiburg-7.jpg | https://commons.wikimedia.org/wiki/File:Triberg_Wasserfalle.jpg | CC0 | Hecmon
 cities/lindau.jpg | https://commons.wikimedia.org/wiki/File:Lindau_Lake_Constance_002.jpg | CC BY-SA 2.5 | Markus Bernet
 highlights/lindau-1.jpg | https://commons.wikimedia.org/wiki/File:Lindau,_Hafeneinfahrt_--_2026_--_2362.jpg | CC BY-SA 4.0 | Dietmar Rabich
@@ -5148,8 +5143,6 @@ highlights/quedlinburg-1.jpg | https://commons.wikimedia.org/wiki/File:Quedlinbu
 highlights/quedlinburg-2.jpg | https://commons.wikimedia.org/wiki/File:Marktplatz_Quedlinburg_2017.jpg | CC BY-SA 4.0 | Tobias Paul
 highlights/quedlinburg-3.jpg | https://commons.wikimedia.org/wiki/File:KST_Lyonel_Feininger_Galerie_Jann.jpg | CC BY-SA 3.0 | © Kulturstiftung Sachsen-Anhalt, Christoph Jann
 highlights/quedlinburg-4.jpg | https://commons.wikimedia.org/wiki/File:Bodetal_Harz_Bode_Gorge.jpg | CC BY-SA 4.0 | Philipp Guttmann
-highlights/quedlinburg-5.jpg | https://commons.wikimedia.org/wiki/File:Schloss_Wernigerode_20211225_4.jpg | CC BY-SA 4.0 | Jasnaah
-highlights/quedlinburg-6.jpg | https://commons.wikimedia.org/wiki/File:Dampfzug_am_Brocken_in_Winterlandschaft_(2).jpg | CC BY-SA 2.0 | Markus Trienke
 highlights/schwerin-1.jpg | https://commons.wikimedia.org/wiki/File:2018_-_Schweriner_Schloss_-_1.jpg | CC BY-SA 4.0 | Moahim
 highlights/schwerin-2.jpg | https://commons.wikimedia.org/wiki/File:Henry_the_Lion_Monument_in_front_of_the_Dom._Schwerin,_Germany.jpg | CC BY-SA 3.0 | Ввласенко
 highlights/schwerin-3.jpg | https://commons.wikimedia.org/wiki/File:Staatliches_Museum_Schwerin_nach_Neuer%C3%B6ffnung_2025.jpg | CC BY 4.0 | KulturkompassMV
@@ -5485,9 +5478,6 @@ cities/hameln.jpg | https://commons.wikimedia.org/wiki/File:Hameln_Papenstra%C3%
 highlights/hameln-1.jpg | https://commons.wikimedia.org/wiki/File:The_Pied_Piper%27s_House_(Rattenf%C3%A4ngerhaus)_in_Hameln.JPG | CC BY-SA 4.0 | Bush6984
 highlights/hameln-2.jpg | https://commons.wikimedia.org/wiki/File:Glockenspiel_Hochzeitshaus_Hameln_Germany_-_panoramio.jpg | CC BY 3.0 | Hiroki Ogawa
 highlights/hameln-3.jpg | https://commons.wikimedia.org/wiki/File:Die_Museumsgeb%C3%A4ude_der_Stadt_Hameln.jpeg | Public domain | The original uploader was MuseumHameln at German Wikipedia.
-highlights/hameln-4.jpg | https://commons.wikimedia.org/wiki/File:Hildesheimer_Dom_2015.JPG | CC BY-SA 4.0 | Roland Struwe
-highlights/hameln-5.jpg | https://commons.wikimedia.org/wiki/File:St_Michael_church_in_Hildesheim_(1).jpg | CC BY-SA 4.0 | Tournasol7
-highlights/hameln-6.jpg | https://commons.wikimedia.org/wiki/File:Marktplatz_Hildesheim_01.jpg | CC BY-SA 4.0 | Jedesto
 cities/goslar.jpg | https://commons.wikimedia.org/wiki/File:Goslar_Schuhhof.jpg | CC BY-SA 4.0 | Je-str
 highlights/goslar-1.jpg | https://commons.wikimedia.org/wiki/File:Goslar_Marktplatz.jpg | CC BY-SA 4.0 | Valeri Koshelev
 highlights/goslar-2.jpg | https://commons.wikimedia.org/wiki/File:Goslar,_Kaiserpfalz_--_2008_--_0354.jpg | CC BY-SA 4.0 | Dietmar Rabich
@@ -5498,8 +5488,6 @@ highlights/luneburg-1.jpg | https://commons.wikimedia.org/wiki/File:L%C3%BCnebur
 highlights/luneburg-2.jpg | https://commons.wikimedia.org/wiki/File:Das_Rathaus_in_L%C3%BCneburg_(2017).jpg | CC BY-SA 4.0 | JoachimKohler-HB
 highlights/luneburg-3.jpg | https://commons.wikimedia.org/wiki/File:Alter_Kran_-_L%C3%BCneburg.jpg | CC BY-SA 3.0 | Oxfordian Kissuth
 highlights/luneburg-4.jpg | https://commons.wikimedia.org/wiki/File:Salzmuseum_L%C3%BCneburg_Eingang.jpg | CC BY 3.0 | Hajotthu
-highlights/luneburg-5.jpg | https://commons.wikimedia.org/wiki/File:Celle_Altstadt_Schuhstra%C3%9Fe.jpg | CC BY-SA 3.0 | Ingo2802
-highlights/luneburg-6.jpg | https://commons.wikimedia.org/wiki/File:Celler_Schloss_April_2010.jpg | CC BY-SA 3.0 | Hajotthu 09:29, 20. Apr. 2010 (CEST)
 cities/wismar.jpg | https://commons.wikimedia.org/wiki/File:11_Wismar_Altstadt_069.jpg | CC BY-SA 3.0 | Tilman2007
 highlights/wismar-1.jpg | https://commons.wikimedia.org/wiki/File:Wasserkunst_in_Wismar_(1).jpg | CC BY-SA 4.0 | Krzysztof Golik
 highlights/wismar-2.jpg | https://commons.wikimedia.org/wiki/File:20180921_Wismar-56.tif | CC BY-SA 4.0 | chrisaliv
@@ -5516,8 +5504,6 @@ highlights/stralsund-1.jpg | https://commons.wikimedia.org/wiki/File:Stralsunder
 highlights/stralsund-2.jpg | https://commons.wikimedia.org/wiki/File:Ozeaneum_Stralsund_01.jpg | CC BY-SA 4.0 | Derbrauni
 highlights/stralsund-3.jpg | https://commons.wikimedia.org/wiki/File:Marienkirche_Stralsund_2021_03.jpg | CC BY 4.0 | Unukorno
 highlights/stralsund-4.jpg | https://commons.wikimedia.org/wiki/File:Gorch_Fock,_Stralsund_(OW1A0003).jpg | CC BY-SA 4.0 | Matti Blume
-highlights/stralsund-5.jpg | https://commons.wikimedia.org/wiki/File:Nationalpark-Jasmund_K%C3%B6nigsstuhl-Skywalk_20240905_135226.jpg | CC BY-SA 4.0 | Rigorius
-highlights/stralsund-6.jpg | https://commons.wikimedia.org/wiki/File:Seebr%C3%BCcke_Binz.jpg | CC BY-SA 4.0 | Lukas Beck
 cities/bonn.jpg | https://commons.wikimedia.org/wiki/File:Bonn,_Beethoven-Denkmal_--_2020_--_6513.jpg | CC BY-SA 4.0 | Dietmar Rabich
 highlights/bonn-1.jpg | https://commons.wikimedia.org/wiki/File:Bonn_Beethoven-Haus_(51800415225).jpg | CC BY 2.0 | Jorge Franganillo
 highlights/bonn-2.jpg | https://commons.wikimedia.org/wiki/File:Bonner_M%C3%BCnster.jpg | CC BY-SA 3.0 de | Thomas Wolf, www.foto-tw.de
@@ -5581,8 +5567,6 @@ highlights/mainz-1.jpg | https://commons.wikimedia.org/wiki/File:Mainzer_Dom,_Le
 highlights/mainz-2.jpg | https://commons.wikimedia.org/wiki/File:Gutenberg%27s_printing_press_in_the_Gutenberg_Museum,_Mainz,_Germany_(48988292696).jpg | CC BY 2.0 | dronepicr
 highlights/mainz-3.jpg | https://commons.wikimedia.org/wiki/File:20180825_St._Stephan_Mainz_05.jpg | CC BY 4.0 | Flocci Nivis
 highlights/mainz-4.jpg | https://commons.wikimedia.org/wiki/File:Altstadt_Mainz_Kirschgarten_Doctor_Flotte_Nacht.jpg | CC BY-SA 3.0 | Stadtlichtpunkte
-highlights/mainz-5.jpg | https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Speyer_Cathedral_(view_from_the_southwest).jpg | CC BY-SA 4.0 | Carsten Steger
-highlights/mainz-6.jpg | https://commons.wikimedia.org/wiki/File:Technikmuseum_Speyer_Panorama_2024-07-24.jpg | CC0 | R. J. Mathar
 cities/saarbrucken.jpg | https://commons.wikimedia.org/wiki/File:20201019_Alte_Br%C3%BCcke_Saarbr%C3%BCcken.jpg | CC BY 4.0 | Flocci Nivis
 highlights/saarbrucken-1.jpg | https://commons.wikimedia.org/wiki/File:Ludwigskirche_Saarbr%C3%BCcken_-_01.jpg | CC BY-SA 4.0 | NorbertNagel
 highlights/saarbrucken-2.jpg | https://commons.wikimedia.org/wiki/File:Saarbr%C3%BCcken,_Haus_St._Johanner_Markt_32_(Restaurant_%22die_Kartoffel%22).jpg | CC BY 4.0 | Dguendel
@@ -5604,7 +5588,6 @@ highlights/ulm-1.jpg | https://commons.wikimedia.org/wiki/File:2013_Ulm_L%C3%B6w
 highlights/ulm-2.jpg | https://commons.wikimedia.org/wiki/File:I09_269_%C2%BBschiefes_Haus%C2%AB.jpg | CC BY-SA 4.0 | Falk2
 highlights/ulm-3.jpg | https://commons.wikimedia.org/wiki/File:UlmRathaus07162008.jpg | CC BY-SA 4.0 | User:Drombalan
 highlights/ulm-4.jpg | https://commons.wikimedia.org/wiki/File:Ulm_-_Stadtmauer_Ulm_(49203630223).jpg | CC BY 2.0 | Fred Romero from Paris, France
-highlights/ulm-5.jpg | https://commons.wikimedia.org/wiki/File:T%C3%BCbingen_-_Altstadt_-_Neckarfront_-_H%C3%B6lderlinturm,_Alte_Aula,_Anlegestelle,_Stiftskirche_von_Neckarinsel_(1).jpg | CC BY-SA 4.0 | Roman Eisele
 cities/augsburg.jpg | https://commons.wikimedia.org/wiki/File:Augsburg_F%C3%BCrstbisch%C3%B6fliche_Residenz_Wappen.jpg | CC BY-SA 4.0 | Neitram
 highlights/augsburg-1.jpg | https://commons.wikimedia.org/wiki/File:Gasse_in_der_Fuggerei,_Augsburg.JPG | CC BY 3.0 de | High Contrast
 highlights/augsburg-2.jpg | https://commons.wikimedia.org/wiki/File:Augsburg_-_Goldener_Saal.jpg | CC BY 2.0 | Fred Romero from Paris, France
@@ -5630,7 +5613,6 @@ cities/nordlingen.jpg | https://commons.wikimedia.org/wiki/File:N%C3%B6rdlingen,
 highlights/nordlingen-1.jpg | https://commons.wikimedia.org/wiki/File:Stadtmauer_von_N%C3%B6rdlingen_-_panoramio.jpg | CC BY 3.0 | qwesy qwesy
 highlights/nordlingen-2.jpg | https://commons.wikimedia.org/wiki/File:N%C3%B6rdlingen_Daniel_499.jpg | CC BY-SA 3.0 | GFreihalter
 highlights/nordlingen-3.jpg | https://commons.wikimedia.org/wiki/File:Rieskrater-Museum_(1).jpg | CC BY-SA 4.0 | Marie Čcheidzeová
-highlights/nordlingen-4.jpg | https://commons.wikimedia.org/wiki/File:Dinkelsb%C3%BChl_s%C3%BCd%C3%B6stliche_Altstadt-002-2.jpg | CC BY 3.0 | Tilman2007
 cities/passau.jpg | https://commons.wikimedia.org/wiki/File:Aerial_image_of_Passau.jpg | CC BY-SA 4.0 | Carsten Steger
 highlights/passau-1.jpg | https://commons.wikimedia.org/wiki/File:Passau,_Dom_St._Stephan_(Au%C3%9Fenansicht)_(2).jpg | CC BY-SA 4.0 | Cmcmcm1
 highlights/passau-2.jpg | https://commons.wikimedia.org/wiki/File:Dreifl%C3%BCsseeck-Passau-Aerial_(P1140080E).jpg | CC0 | Hgmichna
@@ -5651,15 +5633,11 @@ highlights/wittenberg-1.jpg | https://commons.wikimedia.org/wiki/File:J41_341_Wi
 highlights/wittenberg-2.jpg | https://commons.wikimedia.org/wiki/File:Wittenberg,_Schlosskirche_(Juni_2026)_1.jpg | CC0 | Romzig
 highlights/wittenberg-3.jpg | https://commons.wikimedia.org/wiki/File:Lutherstadt_Wittenberg,Kirchplatz,Stadtpfarrkirche_St._Marien.jpg | CC BY-SA 4.0 | M_H.DE
 highlights/wittenberg-4.jpg | https://commons.wikimedia.org/wiki/File:CranachHof-Markt3-4_2.JPG | CC BY-SA 3.0 | Catatine
-highlights/wittenberg-5.jpg | https://commons.wikimedia.org/wiki/File:Bauhausgeb%C3%A4ude_Dessau_-_Atelierhaus.jpg | CC BY-SA 4.0 | Michael Deutsch
 highlights/wittenberg-6.jpg | https://commons.wikimedia.org/wiki/File:W%C3%B6rlitzer_Park,_Hohe_Br%C3%BCcke_(September_2023).jpg | CC0 | Romzig
 cities/naumburg.jpg | https://commons.wikimedia.org/wiki/File:Marktplatz_in_Naumburg_07.jpg | CC BY-SA 4.0 | Krzysztof Golik
 highlights/naumburg-1.jpg | https://commons.wikimedia.org/wiki/File:Naumburg_Dom_80479.JPG | CC BY-SA 4.0 | Jacquesverlaeken
 highlights/naumburg-2.jpg | https://commons.wikimedia.org/wiki/File:Stadtkirche_St._Wenzel_Naumburg_Vorderseite.jpg | CC BY-SA 4.0 | RealPixelStreet
 highlights/naumburg-3.jpg | https://commons.wikimedia.org/wiki/File:Rotk%C3%A4ppchen_Sektkellerei,_Freyburg_(04).jpg | CC BY-SA 4.0 | © 1971markus
-highlights/naumburg-4.jpg | https://commons.wikimedia.org/wiki/File:2014_04_H%C3%A4ndelhaus.jpg | CC BY-SA 4.0 | DerHallenser
-highlights/naumburg-5.jpg | https://commons.wikimedia.org/wiki/File:2026-04-Halle-(Saale)-Roter-Turm-auf-Marktplatz.jpg | CC BY-SA 4.0 | Oliver Kloss
-highlights/naumburg-6.jpg | https://commons.wikimedia.org/wiki/File:Landesamt_f%C3%BCr_Denkmalpflege_und_Arch%C3%A4ologie_Landesmuseum_f%C3%BCr_Vorgeschichte,_Giebichenstein_Halle_(Saale)_-_panoramio.jpg | CC BY 3.0 | paul muster
 cities/erfurt.jpg | https://commons.wikimedia.org/wiki/File:Erfurt_-_Kr%C3%A4merbr%C3%BCcke_2_-_8.jpg | CC BY-SA 3.0 | H. Zell
 highlights/erfurt-1.jpg | https://commons.wikimedia.org/wiki/File:Erfurt_-_Kr%C3%A4merbr%C3%BCcke_2_-_8.jpg | CC BY-SA 3.0 | H. Zell
 highlights/erfurt-2.jpg | https://commons.wikimedia.org/wiki/File:ErfurterDom.png | CC BY-SA 4.0 | Varvara Kalinouskaya
@@ -5671,7 +5649,6 @@ highlights/bamberg-6.jpg | https://commons.wikimedia.org/wiki/File:Bamberg_Alten
 highlights/berlin-20.jpg | https://commons.wikimedia.org/wiki/File:Gem%C3%A4ldegalerie_room_XVIII_-_2022-01.jpg | Public domain | Oursana
 highlights/berlin-19.jpg | https://commons.wikimedia.org/wiki/File:Humboldt_Forum_and_Berlin_Cathedral_June_2023_01.jpg | CC BY-SA 4.0 | ArildV
 highlights/berlin-21.jpg | https://commons.wikimedia.org/wiki/File:Hackesche_H%C3%B6fe_Berlin1.JPG | Public domain | Schlaier
-highlights/bremen-7.jpg | https://commons.wikimedia.org/wiki/File:Havenwelten_-_Bremerhaven_02.jpg | CC BY-SA 3.0 | H. Zell
 highlights/cochem-6.jpg | https://commons.wikimedia.org/wiki/File:Beilstein_(Mosel),_2012-08_CN-01.jpg | CC BY-SA 3.0 de | kaʁstn Disk/Cat
 highlights/dresden-12.jpg | https://commons.wikimedia.org/wiki/File:Dresden_Albertinum_013.JPG | CC BY 3.0 | JoJan
 highlights/dresden-13.jpg | https://commons.wikimedia.org/wiki/File:Pillnitz-Wasseransicht.jpg | CC BY-SA 3.0 | User:Kolossos
@@ -5679,8 +5656,6 @@ highlights/dresden-14.jpg | https://commons.wikimedia.org/wiki/File:Schloss_Mori
 highlights/frankfurt-10.jpg | https://commons.wikimedia.org/wiki/File:Alte_Oper_Frankfurt_2019.jpg | CC BY-SA 3.0 de | Thomas Wolf, www.foto-tw.de
 highlights/frankfurt-11.jpg | https://commons.wikimedia.org/wiki/File:Frankfurt,_Senckenberg_Naturmuseum,_Atrium.jpg | CC BY-SA 4.0 | Dr. Thomas Liptak
 highlights/fussen-7.jpg | https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_High_Castle_of_F%C3%BCssen_(view_from_the_southwest).jpg | CC BY-SA 4.0 | Carsten Steger
-highlights/garmisch-partenkirchen-6.jpg | https://commons.wikimedia.org/wiki/File:Linderhof_Palace,_August_2017.jpg | CC BY-SA 4.0 | Martin Falbisoner
-highlights/garmisch-partenkirchen-7.jpg | https://commons.wikimedia.org/wiki/File:Kloster_Ettal_Blick_vom_Osten.jpg | CC BY-SA 4.0 | Mölchlein
 highlights/hamburg-12.jpg | https://commons.wikimedia.org/wiki/File:Hamburg,_Kontorhausviertel,_Chilehaus_--_2016_--_3397.jpg | CC BY-SA 4.0 | Dietmar Rabich
 highlights/hamburg-13.jpg | https://commons.wikimedia.org/wiki/File:Ericush%C3%B6ft_(Hamburg-HafenCity).14.12471.ajb.jpg | CC BY-SA 3.0 de | Ajepbah
 highlights/hamburg-14.jpg | https://commons.wikimedia.org/wiki/File:Zentraler_Blick_durch_den_Alten_Elbtunnel.jpg | CC BY-SA 4.0 | GZagatta
@@ -5694,7 +5669,6 @@ highlights/munich-19.jpg | https://commons.wikimedia.org/wiki/File:Allianz-Arena
 highlights/nuremberg-9.jpg | https://commons.wikimedia.org/wiki/File:Handwerkerhof_N%C3%BCrnberg_003.jpg | CC BY-SA 4.0 | DALIBRI
 highlights/regensburg-7.jpg | https://commons.wikimedia.org/wiki/File:Kloster_Weltenburg_Luftbild.jpg | CC BY-SA 4.0 | SimonWaldherr
 highlights/rudesheim-6.jpg | https://commons.wikimedia.org/wiki/File:Loreley_2025.jpg | CC BY-SA 4.0 | Jörg Braukmann
-highlights/rudesheim-7.jpg | https://commons.wikimedia.org/wiki/File:Bacharach_2025.jpg | CC BY-SA 4.0 | Jörg Braukmann
 highlights/stuttgart-8.jpg | https://commons.wikimedia.org/wiki/File:Burg_Hohenzollern_ak.jpg | CC BY-SA 3.0 | A. Kniesel (= User:-donald-), Lauffen
 highlights/karlsruhe-3.jpg | https://commons.wikimedia.org/wiki/File:Marktplatz_Karlsruhe_-_Pyramide_-_Rathaus_20220705_101753.jpg | CC BY-SA 3.0 de | Sitacuisses
 highlights/augsburg-5.jpg | https://www.flickr.com/photos/28577026@N02/47153743661 | BY 2.0 | Allie_Caulfield
@@ -7956,3 +7930,92 @@ highlights/evian-les-bains-2.jpg | https://commons.wikimedia.org/wiki/File:%C3%8
 highlights/evian-les-bains-3.jpg | https://commons.wikimedia.org/wiki/File:Petite_port_d%27%C3%89vian-les-Bains_au_matin_(juin_2019).JPG | CC BY-SA 4.0 | Florian Pépellin
 highlights/evian-les-bains-4.jpg | https://commons.wikimedia.org/wiki/File:06._Funiculaire_d%27%C3%89vian-les-Bains.JPG | CC BY-SA 3.0 | Otourly
 highlights/evian-les-bains-5.jpg | https://commons.wikimedia.org/wiki/File:Yvoire_-_Vu_du_L%C3%A9man.jpg | CC BY-SA 4.0 | Jean-Christophe BENOIST
+cities/wolfsburg.jpg | https://www.flickr.com/photos/24736216@N07/2988982283 | CC BY-SA 2.0 | roger4336
+highlights/wolfsburg-1.jpg | https://commons.wikimedia.org/wiki/File:Autostadt_Mittellandkanal.jpg | CC BY-SA 3.0 | Richard Bartz
+highlights/wolfsburg-2.jpg | https://commons.wikimedia.org/wiki/File:Phaeno_Suedseite_RB.jpg | CC BY-SA 3.0 | Richard Bartz
+highlights/wolfsburg-3.jpg | https://commons.wikimedia.org/wiki/File:Schloss_Wolfsburg_Sued-West.JPG | Public domain | de:Benutzer:Axel Hindemith
+highlights/wolfsburg-4.jpg | https://commons.wikimedia.org/wiki/File:Kunstmuseum_Wolfsburg_Hollerplatz_A.JPG | CC BY-SA 3.0 | Kintaiyo
+cities/hildesheim.jpg | https://commons.wikimedia.org/wiki/File:Hildesheim_-_Blick_vom_Bergh%C3%B6zchen.jpg | CC BY-SA 3.0 | Luchs3333
+highlights/hildesheim-1.jpg | https://commons.wikimedia.org/wiki/File:St_Michael_church_in_Hildesheim_(1).jpg | CC BY-SA 4.0 | Tournasol7
+highlights/hildesheim-2.jpg | https://commons.wikimedia.org/wiki/File:Hildesheimer_Dom_2015.JPG | CC BY-SA 4.0 | Roland Struwe
+highlights/hildesheim-3.jpg | https://commons.wikimedia.org/wiki/File:Marktplatz_Hildesheim_01.jpg | CC BY-SA 4.0 | Jedesto
+highlights/hildesheim-4.jpg | https://commons.wikimedia.org/wiki/File:Hildesheim_Roemer.Pelizaeus.Museum.JPG | Public domain | Longbow4u
+cities/celle.jpg | https://commons.wikimedia.org/wiki/File:Hengst_Wohlklang_in_der_Freiheitsdressur_-_Celle_-_Germany_-_01.jpg | CC BY-SA 3.0 | Norbert Nagel
+highlights/celle-1.jpg | https://commons.wikimedia.org/wiki/File:Celle_Altstadt_Schuhstra%C3%9Fe.jpg | CC BY-SA 3.0 | Ingo2802
+highlights/celle-2.jpg | https://commons.wikimedia.org/wiki/File:Celler_Schloss_April_2010.jpg | CC BY-SA 3.0 | Hajotthu 09:29, 20. Apr. 2010 (CEST)
+highlights/celle-3.jpg | https://commons.wikimedia.org/wiki/File:Celle_St._Marien_interior_1.jpg | CC BY-SA 4.0 | Ymblanter
+highlights/celle-4.jpg | https://commons.wikimedia.org/wiki/File:Celle_Bomann-Museum-01.jpg | CC BY-SA 4.0 | Radler59 (talk)
+cities/bremerhaven.jpg | https://commons.wikimedia.org/wiki/File:Havenwelten_%C3%9Cberblick_Bremerhaven_2013.jpg | CC BY-SA 3.0 | Tuxyso
+highlights/bremerhaven-1.jpg | https://commons.wikimedia.org/wiki/File:Havenwelten_-_Bremerhaven_02.jpg | CC BY-SA 3.0 | H. Zell
+highlights/bremerhaven-2.jpg | https://commons.wikimedia.org/wiki/File:Bremerhaven,_Deutsches_Auswandererhaus_--_2024_--_2240.jpg | CC BY-SA 4.0 | Dietmar Rabich
+highlights/bremerhaven-3.jpg | https://commons.wikimedia.org/wiki/File:Bremerhaven,_Schifffahrtsmuseum_--_2024_--_2334.jpg | CC BY-SA 4.0 | Dietmar Rabich
+highlights/bremerhaven-4.jpg | https://www.flickr.com/photos/51035698302@N01/8178565 | CC BY-SA 2.0 | fihu
+cities/binz.jpg | https://www.flickr.com/photos/41835602@N05/8911114105 | CC BY-SA 2.0 | Dennis Schäffer
+highlights/binz-1.jpg | https://commons.wikimedia.org/wiki/File:Binz_Seebr%C3%BCcke.jpg | CC BY-SA 4.0 | Lukas Beck
+highlights/binz-2.jpg | https://commons.wikimedia.org/wiki/File:Jagdschloss_Granitz_5.jpg | CC BY-SA 4.0 | 5R-MFT
+highlights/binz-3.jpg | https://commons.wikimedia.org/wiki/File:20-07-06-Prora-RalfR-DJI_0120.jpg | CC BY-SA 1.0 fi | Ralf Roletschek
+highlights/binz-4.jpg | https://commons.wikimedia.org/wiki/File:%22Rasender_Roland%22_verl%C3%A4sst_Binz-IMG_2156.jpg | CC BY-SA 4.0 | JoachimKohler-HB
+highlights/binz-5.jpg | https://commons.wikimedia.org/wiki/File:Nationalpark-Jasmund_K%C3%B6nigsstuhl-Skywalk_20240905_135207.jpg | CC BY-SA 4.0 | Rigorius
+cities/speyer.jpg | https://commons.wikimedia.org/wiki/File:Speyer_-_Altstadt_-_Altp%C3%B6rtel_-_Blick_auf_Ged%C3%A4chtniskirche_und_St._Joseph_mit_Sonnenuntergang.jpg | CC BY-SA 4.0 | Roman Eisele
+highlights/speyer-1.jpg | https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Speyer_Cathedral_(view_from_the_southwest).jpg | CC BY-SA 4.0 | Carsten Steger
+highlights/speyer-2.jpg | https://commons.wikimedia.org/wiki/File:Judenhof_Speyer_6.JPG | CC BY-SA 4.0 | Manuae
+highlights/speyer-3.jpg | https://commons.wikimedia.org/wiki/File:Speyer,_view_to_the_tower_%22Altp%C3%B6rtel%22.jpg | CC BY 3.0 | Dguendel
+highlights/speyer-4.jpg | https://commons.wikimedia.org/wiki/File:Technikmuseum_Speyer_Panorama_2024-07-24.jpg | CC0 | R. J. Mathar
+highlights/speyer-5.jpg | https://commons.wikimedia.org/wiki/File:Historisches_Museum_der_Pfalz_(Speyer)_02.jpg | CC0 | Immanuel Giel
+cities/bacharach.jpg | https://commons.wikimedia.org/wiki/File:Bacharach_2025.jpg | CC BY-SA 4.0 | Jörg Braukmann
+highlights/bacharach-1.jpg | https://commons.wikimedia.org/wiki/File:Bacharach_2025.jpg | CC BY-SA 4.0 | Jörg Braukmann
+highlights/bacharach-2.jpg | https://www.flickr.com/photos/26480501@N06/3597730649 | CC BY 2.0 | dierk schaefer
+highlights/bacharach-3.jpg | https://commons.wikimedia.org/wiki/File:Burg_Stahleck_Bacharach_Luftbild_01.jpg | CC BY-SA 3.0 | MFSG
+highlights/bacharach-4.jpg | https://commons.wikimedia.org/wiki/File:St_Peter_Bacharach_mit_Weinbergen_September_2025.jpg | CC BY-SA 4.0 | Luna Moonshine
+cities/ludwigsburg.jpg | https://commons.wikimedia.org/wiki/File:Ludwigsburg_Palace_05.jpg | CC BY-SA 3.0 | Llez
+highlights/ludwigsburg-1.jpg | https://commons.wikimedia.org/wiki/File:Residenzschloss_Ludwigsburg_2019-04-22b_(cropped).jpg | CC BY-SA 4.0 | Maulaff
+highlights/ludwigsburg-2.jpg | https://commons.wikimedia.org/wiki/File:Bl%C3%BChendes_Barock_-_Eingang_02.jpg | CC BY-SA 3.0 | Llez
+highlights/ludwigsburg-3.jpg | https://commons.wikimedia.org/wiki/File:Schloss_Favorite_Ludwigsburg_2017_01.jpg | CC BY 4.0 | Julian Herzog (Website)
+highlights/ludwigsburg-4.jpg | https://commons.wikimedia.org/wiki/File:Seeschloss_Monrepos_Ludwigsburg.jpg | CC BY-SA 4.0 | Bildtechnik Braendle
+highlights/ludwigsburg-5.jpg | https://commons.wikimedia.org/wiki/File:2009-07-13_Marktplatz_Ludwigsburg.jpg | CC BY-SA 3.0 | Hansueli Krapf
+cities/tubingen.jpg | https://commons.wikimedia.org/wiki/File:T%C3%BCbingen_-_Altstadt_-_Stiftskirche_-_Chorraum_-_Chorscheitelfenster_unten.jpg | CC BY-SA 4.0 | Roman Eisele
+highlights/tubingen-1.jpg | https://commons.wikimedia.org/wiki/File:T%C3%BCbingen_-_Altstadt_-_Neckarfront_-_H%C3%B6lderlinturm,_Alte_Aula,_Anlegestelle,_Stiftskirche_von_Neckarinsel_(1).jpg | CC BY-SA 4.0 | Roman Eisele
+highlights/tubingen-2.jpg | https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Schloss_Hohent%C3%BCbingen_(view_from_the_east).jpg | CC BY-SA 4.0 | Carsten Steger
+highlights/tubingen-3.jpg | https://commons.wikimedia.org/wiki/File:T%C3%BCbingen_-_Altstadt_-_Stiftskirche_-_Chorraum_-_Chorscheitelfenster_unten.jpg | CC BY-SA 4.0 | Roman Eisele
+highlights/tubingen-4.jpg | https://commons.wikimedia.org/wiki/File:Rathaus_T%C3%BCbingen_Mai_2020.jpg | CC BY 3.0 | Felix König
+highlights/tubingen-5.jpg | https://commons.wikimedia.org/wiki/File:T%C3%BCbingen_-_Bebenhausen_-_Kloster_Bebenhausen_-_Ansicht_von_NW_(1).jpg | CC BY-SA 4.0 | Roman Eisele
+cities/titisee.jpg | https://commons.wikimedia.org/wiki/File:Treschers_Schwarzwaldhotel_-_Titisee-Neustadt_01.jpg | CC BY-SA 3.0 | H. Zell
+highlights/titisee-1.jpg | https://commons.wikimedia.org/wiki/File:Titisee_im_Hochschwarzwald_-_panoramio_(12).jpg | CC BY 3.0 | Baden de
+highlights/titisee-2.jpg | https://commons.wikimedia.org/wiki/File:Auf_dem_Feldberg_001_(5417191440).jpg | CC BY 2.0 | gravitat-OFF from Germany
+highlights/titisee-3.jpg | https://commons.wikimedia.org/wiki/File:Badeparadies_Schwarzwald-Au%C3%9Fenansicht_2024.jpg | CC0 | Cherzo136
+cities/ingolstadt.jpg | https://commons.wikimedia.org/wiki/File:Panorama_von_Ingolstadt.jpg | CC BY-SA 4.0 | Thomas Kniess
+highlights/ingolstadt-1.jpg | https://commons.wikimedia.org/wiki/File:Museum_mobile_Ingolstadt.jpg | CC BY-SA 3.0 | Sebastian Terfloth User:Sese_Ingolstadt
+highlights/ingolstadt-2.jpg | https://commons.wikimedia.org/wiki/File:Neues_Schloss_Bensberg,_June_2021.jpg | CC BY-SA 4.0 | Martin Falbisoner
+highlights/ingolstadt-3.jpg | https://commons.wikimedia.org/wiki/File:Innenraum_m_Altar_Asamkirche_Maria_de_Victoria_Ingolstadt_20230721.JPG | CC BY-SA 3.0 | Hajotthu
+highlights/ingolstadt-4.jpg | https://commons.wikimedia.org/wiki/File:Ingolstadt_Kreuztor_2.JPG | CC BY-SA 4.0 | Zairon
+highlights/ingolstadt-5.jpg | https://commons.wikimedia.org/wiki/File:GER_Ingolstadt_Liebfrauenm%C3%BCnster_023.jpg | CC BY-SA 4.0 | -wuppertaler
+cities/dinkelsbuhl.jpg | https://commons.wikimedia.org/wiki/File:Dinkelsb%C3%BChl_Zwingergarten-002.jpg | CC BY 3.0 | Tilman2007
+highlights/dinkelsbuhl-1.jpg | https://commons.wikimedia.org/wiki/File:Dinkelsb%C3%BChl_s%C3%BCd%C3%B6stliche_Altstadt-002-2.jpg | CC BY 3.0 | Tilman2007
+highlights/dinkelsbuhl-2.jpg | https://commons.wikimedia.org/wiki/File:Dinkelsb%C3%BChl_-_Altstadt_-_M%C3%BCnster_St._Georg_-_Ansicht_mit_Kleiner_Bastei_%C3%BCber_die_W%C3%B6rnitzinsel.jpg | CC BY-SA 4.0 | Roman Eisele
+highlights/dinkelsbuhl-3.jpg | https://commons.wikimedia.org/wiki/File:Dinkelsb%C3%BChl_-_Altstadt_-_Weinmarkt_3_(Deutsches_Haus)_im_Gegenlicht.jpg | CC BY-SA 4.0 | Roman Eisele
+cities/oberammergau.jpg | https://commons.wikimedia.org/wiki/File:Oberammergau_Hotel_Alte_Post.jpg | CC BY-SA 4.0 | Pierre André Leclercq
+highlights/oberammergau-1.jpg | https://commons.wikimedia.org/wiki/File:Oberammergau_Passionstheater_2010_2.jpg | CC BY-SA 3.0 | Photo: Andreas Praefcke
+highlights/oberammergau-2.jpg | https://commons.wikimedia.org/wiki/File:Oberammergau_Pilatushaus_2010.jpg | CC BY-SA 3.0 | Photo: Andreas Praefcke
+highlights/oberammergau-3.jpg | https://commons.wikimedia.org/wiki/File:Kloster_Ettal_und_Basilika.jpg | CC BY-SA 4.0 | Cayambe
+highlights/oberammergau-4.jpg | https://commons.wikimedia.org/wiki/File:Linderhof_Palace,_August_2017.jpg | CC BY-SA 4.0 | Martin Falbisoner
+cities/bad-schandau.jpg | https://commons.wikimedia.org/wiki/File:Pedestrian_and_cycle_path_on_the_Elbe_in_Bad_Schandau_in_2024.jpg | CC BY-SA 4.0 | Lupus in Saxonia
+highlights/bad-schandau-1.jpg | https://commons.wikimedia.org/wiki/File:Kirnitzschtalbahn_-_Bad_Schandau_Stadtpark_(01-2).jpg | CC BY-SA 3.0 | Norbert Kaiser
+highlights/bad-schandau-2.jpg | https://commons.wikimedia.org/wiki/File:20151103015DR_Bad_Schandau_Katholische_Kirche_%2B_Ostrauer_Aufzug.jpg | CC BY-SA 4.0 | Jörg Blobelt
+highlights/bad-schandau-3.jpg | https://www.flickr.com/photos/44032042@N00/8015317354 | CC BY-SA 2.0 | yashima
+highlights/bad-schandau-4.jpg | https://commons.wikimedia.org/wiki/File:Basteibr%C3%BCcke_morgens.jpg | CC BY-SA 3.0 de | Thomas Wolf, www.foto-tw.de
+highlights/bad-schandau-5.jpg | https://commons.wikimedia.org/wiki/File:Festung_K%C3%B6nigstein_-_Georgenburg.jpg | CC BY-SA 4.0 | Pudelek
+cities/wernigerode.jpg | https://commons.wikimedia.org/wiki/File:Schloss_Wernigerode_nach_Sonnenuntergang.jpg | CC BY-SA 4.0 | GZagatta
+highlights/wernigerode-1.jpg | https://commons.wikimedia.org/wiki/File:Schloss_Wernigerode_20211225_4.jpg | CC BY-SA 4.0 | Jasnaah
+highlights/wernigerode-2.jpg | https://commons.wikimedia.org/wiki/File:Wernigerode,_das_Rathaus_Dm_IMG_5252_2018-07-07_10.06.jpg | CC BY-SA 4.0 | Michielverbeek
+highlights/wernigerode-3.jpg | https://commons.wikimedia.org/wiki/File:Dampfzug_am_Brocken_in_Winterlandschaft_(2).jpg | CC BY-SA 2.0 | Markus Trienke
+cities/dessau.jpg | https://commons.wikimedia.org/wiki/File:Dessau-Ro%C3%9Flau,_Zentralfriedhof,_Plastik_trauernde_Frau,_Inschrift.jpg | CC BY-SA 4.0 | M_H.DE
+highlights/dessau-1.jpg | https://commons.wikimedia.org/wiki/File:Seitenansicht_der_erleuchteten_Fassadenseite_und_des_Schriftzugs_am_Bauhausgeb%C3%A4ude_in_Dessau,_2019.jpg | CC BY-SA 4.0 | Leojng
+highlights/dessau-2.jpg | https://www.flickr.com/photos/28238346@N00/2672428406 | CC BY 2.0 | IK's World Trip
+highlights/dessau-3.jpg | https://commons.wikimedia.org/wiki/File:Dessau,_Bauhaus_Museum,_Er%C3%B6ffnung_mit_Kanzlerin_Angela_Merkel.jpg | CC BY-SA 4.0 | M_H.DE
+highlights/dessau-4.jpg | https://commons.wikimedia.org/wiki/File:19871001421NR_Dessau_Park_Georgium_Ionischer_Tempel.jpg | CC BY-SA 4.0 | Jörg Blobelt
+cities/halle.jpg | https://commons.wikimedia.org/wiki/File:Halle_(Saale),_Richard-Robert-Rive-Denkmal_(Oktober_2025)_6.jpg | CC0 | Romzig
+highlights/halle-1.jpg | https://commons.wikimedia.org/wiki/File:Roter_Turm_(Halle)_08.jpg | CC BY-SA 4.0 | Thomas Hummel
+highlights/halle-2.jpg | https://commons.wikimedia.org/wiki/File:2014_04_H%C3%A4ndelhaus.jpg | CC BY-SA 4.0 | DerHallenser
+highlights/halle-3.jpg | https://commons.wikimedia.org/wiki/File:Landesamt_f%C3%BCr_Denkmalpflege_und_Arch%C3%A4ologie_Landesmuseum_f%C3%BCr_Vorgeschichte,_Giebichenstein_Halle_(Saale)_-_panoramio.jpg | CC BY 3.0 | paul muster
+highlights/halle-4.jpg | https://commons.wikimedia.org/wiki/File:KST_Moritzburg_Halle_Jann.jpg | CC BY-SA 3.0 | © Kulturstiftung Sachsen-Anhalt, Christoph Jann
+highlights/halle-5.jpg | https://commons.wikimedia.org/wiki/File:Historisches_Waisenhaus_der_Franckeschen_Stiftungen.jpg | CC BY-SA 4.0 | Uwe Gaasch

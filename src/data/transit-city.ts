@@ -1575,6 +1575,176 @@ export const cityTransitById: Record<string, CityTransit> = {
       ta('db'),
     ],
   },
+  wolfsburg: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '역 앞에 아우토슈타트와 파에노가 있고 시내도 걸어서 다닙니다. 성은 버스로 갑니다.',
+      en: 'The Autostadt and phaeno face the station and the centre is walkable; take a bus to the castle.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  hildesheim: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '역에서 마르크트 광장까지 걸어서 약 15분이고, 명소는 모두 걸어서 닿습니다.',
+      en: 'About 15 min on foot from the station to the Market Square; all sights are walkable.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  celle: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '역에서 구시가까지 걸어서 약 15분이거나 시내버스를 탑니다.',
+      en: 'About 15 min on foot or a short bus ride from the station to the old town.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  bremerhaven: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '중앙역에서 항구 지구까지 걸어서 약 20분이거나 버스를 탑니다. 박물관끼리는 걸어서 다닙니다.',
+      en: 'About 20 min on foot or a bus from the main station to the harbour; walk between the museums.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  binz: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '해변과 마을은 걸어서 다닙니다. 그라니츠와 해변 휴양지는 협궤 열차로, 야스문트는 버스로 갑니다.',
+      en: 'Walk the beach and village; take the narrow-gauge railway to the Granitz and other resorts and a bus to Jasmund.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  speyer: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '역에서 알트푀르텔까지 걸어서 약 15분이고, 대성당과 박물관은 막시밀리안 거리를 따라 걸어갑니다.',
+      en: 'About 15 min on foot from the station to the Altpörtel; walk Maximilianstraße to the cathedral and museums.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  bacharach: {
+    modes: ['walk', 'train', 'ferry'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 성까지는 베르너 예배당을 지나 걸어 오릅니다. 봄~가을엔 라인강 유람선이 섭니다.',
+      en: 'Walk the town and climb past the Werner Chapel to the castle; Rhine boats call in spring to autumn.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  ludwigsburg: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '역에서 궁전까지 걸어서 약 15분이고, 파보리테와 모렙포는 공원 길로 걸어갑니다.',
+      en: 'About 15 min on foot from the station to the palace; walk the park paths to Favorite and Monrepos.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  tubingen: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다. 역에서 네카어 다리까지 걸어서 약 10분이고, 베벤하우젠은 버스로 갑니다.',
+      en: 'Walk the old town; the Neckar bridge is about 10 min from the station, and buses go to Bebenhausen.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  titisee: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '역에서 호숫가까지 걸어서 약 5분입니다. 펠트베르크는 역 앞에서 버스로 갑니다.',
+      en: 'The lakeside is about 5 min on foot from the station; buses from the station go to the Feldberg.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  ingolstadt: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '중앙역은 구시가에서 남쪽으로 떨어져 있어 버스로 갑니다. 아우디 포럼도 버스로 갑니다.',
+      en: 'The main station is south of the old town, so take a bus; buses also go to the Audi Forum.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  dinkelsbuhl: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '기차역이 없어 버스로 오고, 구시가는 걸어서 다닙니다.',
+      en: 'There is no train station, so arrive by bus; walk the old town.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  oberammergau: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 에탈 수도원과 린더호프 궁전은 버스로 갑니다.',
+      en: 'Walk the village; buses go to Ettal Abbey and Linderhof Palace.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  'bad-schandau': {
+    modes: ['walk', 'ferry', 'tram', 'bus', 'train'],
+    howTo: {
+      ko: '역에서 배로 엘베강을 건너 마을로 갑니다. 리히텐하인 폭포는 키르니치 계곡 전차로, 바스타이와 쾨니히슈타인은 S반으로 갑니다.',
+      en: 'Take the ferry from the station across the Elbe to the town; the Kirnitzschtal tram goes to the Lichtenhain Waterfall, and the S-Bahn to the Bastei and Königstein.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  wernigerode: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다. 성은 걸어서 오르거나 꼬마 열차를 타고, 브로켄은 중앙역 옆에서 협궤 열차를 탑니다.',
+      en: 'Walk the old town; climb to the castle or take the little road train, and catch the narrow-gauge train to the Brocken beside the main station.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  dessau: {
+    modes: ['walk', 'tram', 'bus', 'train'],
+    howTo: {
+      ko: '역 서쪽으로 바우하우스와 마이스터하우스가 걸어서 닿습니다. 박물관과 게오르기움도 걷거나 전차를 탑니다.',
+      en: 'The Bauhaus and Masters’ Houses are a walk west of the station; walk or take the tram to the museum and the Georgium.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  halle: {
+    modes: ['walk', 'tram', 'bus', 'train'],
+    howTo: {
+      ko: '중앙역에서 구시가까지 전차로 약 10분이고, 구시가 안은 걸어서 다닙니다.',
+      en: 'About 10 min by tram from the main station to the old town, which is walkable.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
   hannover: {
     modes: ['walk', 'tram', 'bus', 'train'],
     howTo: {

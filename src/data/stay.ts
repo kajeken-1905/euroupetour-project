@@ -320,6 +320,71 @@ export const STAY: Record<string, StayArea[]> = {
   eisenach: [
     a('구시가 (마르크트 광장 주변)', 'Old town (around the Market Square)', 'Markt Eisenach', '처음이라면|First visit', '박물관과 식당이 모여 있고, 바르트부르크행 버스가 다닙니다.|Museums and restaurants close by, with buses up to the Wartburg.'),
   ],
+  wolfsburg: [
+    a('중앙역 주변', 'Around the main station', 'Wolfsburg Hauptbahnhof', '처음 가는 여행에 추천|Best for a first visit', '아우토슈타트와 파에노, 시내가 모두 걸어서 닿습니다.|The Autostadt, phaeno and the centre are all on foot.'),
+  ],
+  hildesheim: [
+    a('구시가에서 묵기', 'In the old town', 'Hildesheim', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('하노버에서 다녀오기', 'Base in Hanover', 'Hannover', '거점에서 다녀오기|Day trip from a base', '하노버에서 기차로 약 30분입니다.|About 30 min by train from Hanover.'),
+  ],
+  celle: [
+    a('구시가에서 묵기', 'In the old town', 'Celle', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('하노버에서 다녀오기', 'Base in Hanover', 'Hannover', '거점에서 다녀오기|Day trip from a base', '하노버에서 기차로 약 20~30분입니다.|About 20–30 min by train from Hanover.'),
+  ],
+  bremerhaven: [
+    a('항구 지구(하펜벨텐)', 'The harbour quarter (Havenwelten)', 'Havenwelten Bremerhaven', '처음 가는 여행에 추천|Best for a first visit', '박물관과 동물원이 모두 걸어서 닿습니다.|The museums and zoo are all on foot.'),
+  ],
+  binz: [
+    a('빈츠에서 묵기', 'In Binz', 'Ostseebad Binz', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('슈트랄준트에서 다녀오기', 'Base in Stralsund', 'Stralsund', '거점에서 다녀오기|Day trip from a base', '슈트랄준트에서 기차로 약 1시간입니다.|About an hour by train from Stralsund.'),
+  ],
+  speyer: [
+    a('구시가에서 묵기', 'In the old town', 'Speyer', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('하이델베르크에서 다녀오기', 'Base in Heidelberg', 'Heidelberg', '거점에서 다녀오기|Day trip from a base', '하이델베르크에서 S반으로 약 45분입니다.|About 45 min on the S-Bahn from Heidelberg.'),
+  ],
+  bacharach: [
+    a('마을에서 묵기', 'In the town', 'Bacharach', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('마인츠에서 다녀오기', 'Base in Mainz', 'Mainz', '거점에서 다녀오기|Day trip from a base', '마인츠에서 지역 열차로 약 30~50분입니다.|About 30–50 min by regional train from Mainz.'),
+  ],
+  ludwigsburg: [
+    a('궁전 주변에서 묵기', 'In the palace area', 'Ludwigsburg', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('슈투트가르트에서 다녀오기', 'Base in Stuttgart', 'Stuttgart', '거점에서 다녀오기|Day trip from a base', '슈투트가르트에서 기차로 약 15분입니다.|About 15 min by train from Stuttgart.'),
+  ],
+  tubingen: [
+    a('구시가에서 묵기', 'In the old town', 'Tübingen', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('슈투트가르트에서 다녀오기', 'Base in Stuttgart', 'Stuttgart', '거점에서 다녀오기|Day trip from a base', '슈투트가르트에서 기차로 약 50분입니다.|About 50 min by train from Stuttgart.'),
+  ],
+  titisee: [
+    a('호숫가에서 묵기', 'In the lakeside', 'Titisee-Neustadt', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('프라이부르크에서 다녀오기', 'Base in Freiburg', 'Freiburg im Breisgau', '거점에서 다녀오기|Day trip from a base', '프라이부르크에서 S반으로 약 40분입니다.|About 40 min on the S-Bahn from Freiburg.'),
+  ],
+  ingolstadt: [
+    a('구시가에서 묵기', 'In the old town', 'Ingolstadt', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('뮌헨에서 다녀오기', 'Base in Munich', 'Munich', '거점에서 다녀오기|Day trip from a base', '뮌헨에서 ICE로 약 40분입니다.|About 40 min by ICE from Munich.'),
+  ],
+  dinkelsbuhl: [
+    a('구시가에서 묵기', 'In the old town', 'Dinkelsbühl', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('뇌르틀링겐에서 다녀오기', 'Base in Nördlingen', 'Nördlingen', '거점에서 다녀오기|Day trip from a base', '뇌르틀링겐에서 버스로 약 30~50분입니다.|About 30–50 min by bus from Nördlingen.'),
+  ],
+  oberammergau: [
+    a('마을에서 묵기', 'In the town', 'Oberammergau', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('가르미슈파르텐키르헨에서 다녀오기', 'Base in Garmisch-Partenkirchen', 'Garmisch-Partenkirchen', '거점에서 다녀오기|Day trip from a base', '가르미슈파르텐키르헨에서 기차로 약 1시간 10분(무르나우 환승)입니다.|About 1 hr 10 by train from Garmisch-Partenkirchen, changing at Murnau.'),
+  ],
+  'bad-schandau': [
+    a('바트샨다우에서 묵기', 'In Bad Schandau', 'Bad Schandau', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('드레스덴에서 다녀오기', 'Base in Dresden', 'Dresden', '거점에서 다녀오기|Day trip from a base', '드레스덴에서 S반으로 약 45분입니다.|About 45 min on the S-Bahn from Dresden.'),
+  ],
+  wernigerode: [
+    a('구시가에서 묵기', 'In the old town', 'Wernigerode', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('크베들린부르크에서 다녀오기', 'Base in Quedlinburg', 'Quedlinburg', '거점에서 다녀오기|Day trip from a base', '크베들린부르크에서 기차로 약 1시간(할버슈타트 환승)입니다.|About an hour by train from Quedlinburg, changing at Halberstadt.'),
+  ],
+  dessau: [
+    a('데사우에서 묵기', 'In Dessau', 'Dessau-Roßlau', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('라이프치히에서 다녀오기', 'Base in Leipzig', 'Leipzig', '거점에서 다녀오기|Day trip from a base', '라이프치히에서 기차로 약 40분입니다.|About 40 min by train from Leipzig.'),
+  ],
+  halle: [
+    a('구시가', 'The old town', 'Halle Altstadt', '처음 가는 여행에 추천|Best for a first visit', '마르크트 광장 주변으로 박물관이 모두 걸어서 닿습니다.|The museums are all on foot around the Market Square.'),
+  ],
   hannover: [
     a('중앙역과 크뢰프케 주변', 'Around the main station & Kröpcke', 'Kröpcke Hannover', '처음이라면|First visit', '역과 쇼핑가, 구시가가 걸어서 닿고 트램이 모입니다.|The station, shopping streets and old town on foot, with the trams meeting here.'),
   ],
