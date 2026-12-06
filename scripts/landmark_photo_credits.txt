@@ -8143,3 +8143,48 @@ highlights/valenca-1.jpg | https://commons.wikimedia.org/wiki/File:Fortaleza_de_
 highlights/valenca-2.jpg | https://commons.wikimedia.org/wiki/File:Ponte_Internacional_de_Tui_-_Valen%C3%A7a_do_Minho_03-2016-a_01.jpg | CC BY-SA 4.0 | Pedro Seoane Prado
 highlights/valenca-3.jpg | https://www.flickr.com/photos/10209472@N03/5561878975 | CC BY-SA 2.0 | Amio Cajander.
 highlights/valenca-4.jpg | https://commons.wikimedia.org/wiki/File:Ecopista_do_Rio_Minho_-_Cais_da_Mota_-_Portugal_%F0%9F%87%B5%F0%9F%87%B9_(54000793683).jpg | CC BY-SA 2.0 | Vitor Oliveira from Torres Vedras, PORTUGAL
+cities/groningen.jpg | https://commons.wikimedia.org/wiki/File:20100523_Grote_Markt_en_Martinitoren_Groningen_NL.jpg | CC BY-SA 3.0 | Wutsje
+highlights/groningen-1.jpg | https://commons.wikimedia.org/wiki/File:Groningen,_Hooghoudt_(destilleerderij)_naast_de_Martinitoren_RM18553_IMG_0074_2018-01-07_14.29.jpg | CC BY-SA 4.0 | Michielverbeek
+highlights/groningen-2.jpg | https://commons.wikimedia.org/wiki/File:Groningen,_het_Groninger_museum_positie1_foto8_2015-03-22_10.20.jpg | CC BY-SA 4.0 | Michielverbeek
+highlights/groningen-3.jpg | https://commons.wikimedia.org/wiki/File:Prinsentuin_Prinsenhof_Groningen.jpg | CC BY 4.0 | Roger Veringmeier
+highlights/groningen-4.jpg | https://commons.wikimedia.org/wiki/File:Bourtange_(43954).jpg | CC BY-SA 4.0 | Optilete
+cities/leeuwarden.jpg | https://commons.wikimedia.org/wiki/File:(Haus)Boote_am_Oosterstadsgrachtwal_in_Leeuwarden_(2023).jpg | CC BY-SA 4.0 | JoachimKohler-HB
+highlights/leeuwarden-1.jpg | https://commons.wikimedia.org/wiki/File:Leeuwarden,_de_Oldehove_RM24331_in_straatzicht_IMG_3748_2018-05-23_15.02.jpg | CC BY-SA 4.0 | Michielverbeek
+highlights/leeuwarden-2.jpg | https://commons.wikimedia.org/wiki/File:20140531_Fries_Museum_Leeuwarden_Fr_NL.jpg | CC BY-SA 3.0 | Wutsje / Wikimedia Commons / CC-BY-SA 3.0
+highlights/leeuwarden-3.jpg | https://commons.wikimedia.org/wiki/File:Leeuwarden_-_Keramiekmuseum_Princessehof.jpg | CC BY-SA 3.0 nl | Bouwe Brouwer
+cities/zwolle.jpg | https://commons.wikimedia.org/wiki/File:Zicht_op_Zwolle_Centrum.jpg | CC BY-SA 3.0 | Nummer 12
+highlights/zwolle-1.jpg | https://commons.wikimedia.org/wiki/File:Zwolle,_de_Sassenpoort_RM41788_foto5_2016-06-05_10.11.jpg | CC BY-SA 4.0 | Michielverbeek
+highlights/zwolle-2.jpg | https://commons.wikimedia.org/wiki/File:Zwolle_Peperbus_Vlag.JPG | CC BY-SA 2.5 nl | Onderwijsgek
+highlights/zwolle-3.jpg | https://commons.wikimedia.org/wiki/File:2016_Museum_de_Fundatie_Zwolle.jpg | CC BY 2.0 | -Ebelien-
+cities/deventer.jpg | https://commons.wikimedia.org/wiki/File:Deventer_Riverfront.jpg | CC BY 4.0 | acediscovery
+highlights/deventer-1.jpg | https://www.flickr.com/photos/38891071@N00/49734786116 | CC BY 2.0 | FaceMePLS
+highlights/deventer-2.jpg | https://commons.wikimedia.org/wiki/File:2013-05_waag_deventer_10.JPG | CC BY-SA 3.0 | Corleone5
+highlights/deventer-3.jpg | https://commons.wikimedia.org/wiki/File:Bergkerk_Deventer_vanuit_Bergstraat.jpg | Public domain | Martie Ressing, User :Ressing
+cities/arnhem.jpg | https://commons.wikimedia.org/wiki/File:West_of_Arnhem,_Nelson_Mandelabrug,_Nederrijn-9309.jpg | CC BY-SA 4.0 | Raimond Spekking
+highlights/arnhem-1.jpg | https://commons.wikimedia.org/wiki/File:Ingang_kantoorgebouw_Nederlands_Openluchtmuseum_in_Arnhem.jpg | CC BY-SA 4.0 | Bas A. Visscher
+highlights/arnhem-2.jpg | https://commons.wikimedia.org/wiki/File:Arnhem,_de_John_Frostbrug_RM529907_vanaf_Arnhem_Zuid_IMG_8947_2019-03-31_20.13.jpg | CC BY-SA 4.0 | Michielverbeek
+highlights/arnhem-3.jpg | https://www.flickr.com/photos/89966082@N07/9156834497 | CC BY 2.0 | BurgersZoo
+highlights/arnhem-4.jpg | https://commons.wikimedia.org/wiki/File:Airborne_Museum_Hartenstein_Oosterbeek_23-04-2019.jpg | CC BY-SA 4.0 | Paul Hermans
+highlights/arnhem-5.jpg | https://commons.wikimedia.org/wiki/File:2019-02-24_Kr%C3%B6ller-M%C3%BCller_Museum_05.jpg | CC BY-SA 4.0 | Ziko van Dijk
+cities/nijmegen.jpg | https://commons.wikimedia.org/wiki/File:Nijmegen,_stadszicht_vanaf_de_spoorbrug_foto5_2016-03-26_17.47.jpg | CC BY-SA 4.0 | Michielverbeek
+highlights/nijmegen-1.jpg | https://commons.wikimedia.org/wiki/File:Nijmegen,_de_Grote_Markt_(RM31130%2B1%2B2_en_31134%2B5)_met_de_toren_van_de_Sint_Stevenskerk_RM31182_IMG_3983_2020-04-05_09.20.jpg | CC BY-SA 4.0 | Michielverbeek
+highlights/nijmegen-2.jpg | https://commons.wikimedia.org/wiki/File:20071118_Museum_Het_Valkhof.jpg | CC BY-SA 4.0 | Ellywa
+highlights/nijmegen-3.jpg | https://commons.wikimedia.org/wiki/File:Nijmegen_Waalbrug_R03.jpg | CC BY-SA 3.0 nl | Marc Ryckaert (MJJR)
+cities/middelburg.jpg | https://commons.wikimedia.org/wiki/File:Middelburg_Markt_R01.jpg | CC BY 4.0 | Marc Ryckaert
+highlights/middelburg-1.jpg | https://commons.wikimedia.org/wiki/File:Middelburg_Abdij_R03.jpg | CC BY 3.0 | 
+highlights/middelburg-2.jpg | https://commons.wikimedia.org/wiki/File:Middelburg,_Zeeuws_Museum.jpg | CC BY-SA 3.0 | Norbert Schnitzler
+highlights/middelburg-3.jpg | https://commons.wikimedia.org/wiki/File:Middelburg,_het_stadhuis_RM29284_IMG_0349_2022-02-27_11.39.jpg | CC BY-SA 4.0 | Michielverbeek
+highlights/middelburg-4.jpg | https://commons.wikimedia.org/wiki/File:Vrouwenpolder_(NL),_Oosterscheldekering_--_2022_--_5023.jpg | CC BY-SA 4.0 | Dietmar Rabich
+cities/den-bosch.jpg | https://commons.wikimedia.org/wiki/File:Markt_%27s-Hertogenbosch_april_2013.jpg | CC BY-SA 4.0 | Klankbeeld
+highlights/den-bosch-1.jpg | https://commons.wikimedia.org/wiki/File:21879_Sint_Janskathedraal_(2).jpg | CC BY-SA 4.0 | Johan Bakker
+highlights/den-bosch-2.jpg | https://www.flickr.com/photos/23286887@N02/52880535061 | CC BY 2.0 | Willem_Zijlstra
+highlights/den-bosch-3.jpg | https://commons.wikimedia.org/wiki/File:Noordbrabants_Museum_Den_Bosch_(5418423882).jpg | CC BY 2.0 | FaceMePLS from The Hague, The Netherlands
+highlights/den-bosch-4.jpg | https://commons.wikimedia.org/wiki/File:Bosch_art_center,_interno_04.jpg | CC BY 3.0 | Sailko
+cities/eindhoven.jpg | https://commons.wikimedia.org/wiki/File:Centrum_Eindhoven.jpg | CC BY 2.0 | Arno van den Tillaart from Eindhoven, Netherlands
+highlights/eindhoven-1.jpg | https://commons.wikimedia.org/wiki/File:Eindhoven,_het_Van_Abbemuseum_IMG_8587_2019-01-20_10.50.jpg | CC BY-SA 4.0 | Michielverbeek
+highlights/eindhoven-2.jpg | https://commons.wikimedia.org/wiki/File:Philips_Museum_werkplaats_(2025)_(1).jpg | CC BY-SA 4.0 | S. Perquin
+highlights/eindhoven-3.jpg | https://commons.wikimedia.org/wiki/File:Nieuwbouw_in_de_Eindhovense_wijk_Strijp-S.jpg | CC BY-SA 4.0 | Choinowski
+cities/valkenburg.jpg | https://commons.wikimedia.org/wiki/File:Zicht_op_Valkenburg_(Limburg)_(1).jpg | CC BY-SA 4.0 | Sneeuwvlakte
+highlights/valkenburg-1.jpg | https://commons.wikimedia.org/wiki/File:Valkenburg-Kasteelru%C3%AFne_(2).jpg | CC0 | Romaine
+highlights/valkenburg-2.jpg | https://commons.wikimedia.org/wiki/File:Valkenburg-Gemeentegrot_(4).jpg | CC0 | Romaine
+highlights/valkenburg-3.jpg | https://commons.wikimedia.org/wiki/File:Valkenburg-Fluweelengrot_(2).jpg | CC0 | Romaine

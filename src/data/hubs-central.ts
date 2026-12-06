@@ -572,6 +572,46 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     air: [['Rotterdam The Hague (RTM)', '로테르담 헤이그 공항 (RTM)', '로테르담|Rotterdam'], AMS('대중교통으로 약 1시간 40분|about 1 hr 40 by public transport')],
     bus: [['Kinderdijk, Molenkade', '킨더다이크 몰렌카더 정류장', '489번 버스|bus 489']],
   },
+  groningen: {
+    air: [['Groningen Airport Eelde (GRQ)', '흐로닝언 엘더 공항 (GRQ)', '운항편 적음|few flights'], AMS('기차로 약 2시간 30분|about 2 hr 30 by train')],
+    rail: [['Groningen', '흐로닝언역']],
+  },
+  leeuwarden: {
+    air: [['Groningen Airport Eelde (GRQ)', '흐로닝언 엘더 공항 (GRQ)', '흐로닝언 근처, 운항편 적음|near Groningen, few flights'], AMS('기차로 약 2시간 30분|about 2 hr 30 by train')],
+    rail: [['Leeuwarden', '레이우아르던역']],
+  },
+  zwolle: {
+    air: [AMS('기차로 약 1시간 30분|about 1 hr 30 by train')],
+    rail: [['Zwolle', '즈볼러역']],
+  },
+  deventer: {
+    air: [AMS('기차로 약 1시간 30분|about 1 hr 30 by train')],
+    rail: [['Deventer', '데벤터르역']],
+  },
+  arnhem: {
+    air: [AMS('기차로 약 1시간 10분|about 1 hr 10 by train')],
+    rail: [['Arnhem Centraal', '아른험 중앙역']],
+  },
+  nijmegen: {
+    air: [AMS('기차로 약 1시간 30분|about 1 hr 30 by train'), ['Eindhoven (EIN)', '에인트호번 공항 (EIN)', '에인트호번|Eindhoven']],
+    rail: [['Nijmegen', '네이메헌역']],
+  },
+  middelburg: {
+    air: [['Rotterdam The Hague (RTM)', '로테르담 헤이그 공항 (RTM)', '로테르담|Rotterdam'], AMS('기차로 약 2시간 30분|about 2 hr 30 by train')],
+    rail: [['Middelburg', '미델뷔르흐역']],
+  },
+  'den-bosch': {
+    air: [['Eindhoven (EIN)', '에인트호번 공항 (EIN)', '에인트호번|Eindhoven'], AMS('기차로 약 1시간 15분|about 1 hr 15 by train')],
+    rail: [["'s-Hertogenbosch", '스헤르토헨보스역']],
+  },
+  eindhoven: {
+    air: [['Eindhoven (EIN)', '에인트호번 공항 (EIN)', '버스로 시내 연결|bus to the centre'], AMS('기차로 약 1시간 30분|about 1 hr 30 by train')],
+    rail: [['Eindhoven Centraal', '에인트호번 중앙역'], ['Eindhoven Strijp-S', '에인트호번 스트레이프 S역', '스트레이프 S|Strijp-S']],
+  },
+  valkenburg: {
+    air: [['Maastricht Aachen (MST)', '마스트리흐트 아헨 공항 (MST)', '운항편 적음|few flights']],
+    rail: [['Valkenburg', '발켄뷔르흐역']],
+  },
   // —— lu ——
   'luxembourg-city': {
     air: [['Luxembourg Findel (LUX)', '룩셈부르크 공항 (LUX)']],

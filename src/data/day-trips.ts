@@ -1834,6 +1834,14 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'gouda',
       tip: '기차로 약 20분. 시청과 계량소, 성 요한 교회를 봅니다. 교회는 일요일에 쉽니다.|About 20 min by train: the city hall, weigh house and Sint-Janskerk (closed on Sundays).',
     },
+    {
+      to: 'arnhem',
+      tip: '기차로 약 35분. 네덜란드 야외 박물관과 아른험 전투의 다리를 봅니다.|About 35 min by train: the Netherlands Open Air Museum and the bridge of the Battle of Arnhem.',
+    },
+    {
+      to: 'den-bosch',
+      tip: '기차로 약 30분. 브라반트 고딕 대성당과 히에로니무스 보스 아트 센터, 빈넨디저 물길을 봅니다.|About 30 min by train: the Brabantine Gothic cathedral, the Jheronimus Bosch Art Center and the Binnendieze.',
+    },
   ],
   ghent: [
     {
@@ -2596,6 +2604,30 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'valenca',
       tip: '기차로 약 35분. 별 모양 요새 안 구시가를 걷고 국제 다리를 건너 스페인 투이 대성당까지 갑니다.|About 35 min by train: the walled old town, then across the international bridge to Tui Cathedral in Spain.',
+    },
+  ],
+  groningen: [
+    {
+      to: 'leeuwarden',
+      tip: '기차로 약 40분. 기울어진 올더호버 탑과 프리스 박물관, 도자기 박물관을 봅니다.|About 40 min by train: the leaning Oldehove, the Fries Museum and the ceramics museum.',
+    },
+  ],
+  zwolle: [
+    {
+      to: 'deventer',
+      tip: '기차로 약 25분. 브링크 광장의 계량소와 큰 교회, 베르흐 구역을 걷습니다.|About 25 min by train: the weigh house on the Brink, the Great Church and the Bergkwartier.',
+    },
+  ],
+  arnhem: [
+    {
+      to: 'nijmegen',
+      tip: '기차로 약 15분. 로마 시대부터 이어진 옛 도시의 교회와 발크호프 박물관, 발 다리를 봅니다.|About 15 min by train: the church, the Valkhof Museum and the Waal bridge in a city going back to Roman times.',
+    },
+  ],
+  maastricht: [
+    {
+      to: 'valkenburg',
+      tip: '기차로 약 10분. 언덕 위 성의 폐허와 이회토 동굴을 봅니다.|About 10 min by train: the hilltop castle ruin and the marl caves.',
     },
   ],
 }

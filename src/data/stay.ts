@@ -2620,6 +2620,36 @@ export const STAY: Record<string, StayArea[]> = {
     a('킨더다이크에서 묵기', 'In Kinderdijk', 'Kinderdijk', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
     a('로테르담에서 다녀오기', 'Base in Rotterdam', 'Rotterdam Centraal', '거점에서 다녀오기|Day trip from a base', '로테르담에서 메트로와 489번 버스로 약 1시간 10분입니다.|About 1 hr 10 by metro and bus 489 from Rotterdam.'),
   ],
+  groningen: [
+    a('그로터 마르크트 주변 구시가', 'Old centre around the Grote Markt', 'Grote Markt Groningen', '처음 가는 여행에 추천|Best for a first visit', '탑과 미술관, 역이 모두 걸어서 닿습니다.|The tower, the museum and the station are all on foot.'),
+  ],
+  leeuwarden: [
+    a('구시가', 'Old centre', 'Oldehove Leeuwarden', '처음 가는 여행에 추천|Best for a first visit', '탑과 박물관 두 곳이 모두 걸어서 닿습니다.|The tower and both museums are on foot.'),
+  ],
+  zwolle: [
+    a('운하로 둘러싼 구시가', 'Inside the canal ring', 'Grote Markt Zwolle', '처음 가는 여행에 추천|Best for a first visit', '성문과 탑, 미술관이 모두 걸어서 닿습니다.|The gate, the tower and the museum are all on foot.'),
+  ],
+  deventer: [
+    a('브링크 광장 주변 구시가', 'Old town around the Brink', 'Brink Deventer', '처음 가는 여행에 추천|Best for a first visit', '교회와 계량소, 베르흐 구역이 모두 걸어서 닿습니다.|The church, the weigh house and the Bergkwartier are all on foot.'),
+  ],
+  arnhem: [
+    a('아른험 중앙역 주변 시내', 'City centre by Arnhem Centraal', 'Arnhem Centraal', '처음 가는 여행에 추천|Best for a first visit', '다리와 시내가 걸어서 닿고, 야외 박물관·국립공원 가는 버스가 역에서 떠납니다.|The bridge and centre are on foot; buses to the open-air museum and the national park leave from the station.'),
+  ],
+  nijmegen: [
+    a('그로터 마르크트 주변 구시가', 'Old town around the Grote Markt', 'Grote Markt Nijmegen', '처음 가는 여행에 추천|Best for a first visit', '교회와 박물관, 강변이 모두 걸어서 닿습니다.|The church, the museum and the riverside are all on foot.'),
+  ],
+  middelburg: [
+    a('구시가', 'Old town', 'Markt Middelburg', '처음 가는 여행에 추천|Best for a first visit', '수도원과 박물관, 시청이 모두 걸어서 닿습니다.|The abbey, the museum and the town hall are all on foot.'),
+  ],
+  'den-bosch': [
+    a('마르크트 광장 주변 구시가', 'Old town around the Markt', 'Markt \'s-Hertogenbosch', '처음 가는 여행에 추천|Best for a first visit', '대성당과 박물관, 물길 배 타는 곳이 모두 걸어서 닿습니다.|The cathedral, the museums and the boat landings are all on foot.'),
+  ],
+  eindhoven: [
+    a('중앙역 남쪽 시내', 'City centre south of the station', 'Eindhoven Centraal', '처음 가는 여행에 추천|Best for a first visit', '필립스 박물관과 미술관이 걸어서 닿고, 스트레이프 S는 기차 한 정거장입니다.|The Philips Museum and the Van Abbemuseum are on foot; Strijp-S is one stop by train.'),
+  ],
+  valkenburg: [
+    a('그로테 거리 주변 시내', 'Town centre', 'Grotestraat Valkenburg', '처음 가는 여행에 추천|Best for a first visit', '성과 동굴이 모두 걸어서 닿습니다.|The castle and the caves are all on foot.'),
+  ],
   leiden: [
     a('운하 안쪽 구시가', 'Inside the canal ring', 'Breestraat, Leiden', '걸어서 다니기|On foot', '박물관과 운하, 식당이 모두 걸어서 10분 안에 있습니다.|Museums, canals and restaurants are all within a ten-minute walk.'),
     a('암스테르담·헤이그에서 다녀오기', 'Base in Amsterdam or The Hague', 'Leiden Centraal', '당일치기|Day trip', '암스테르담에서 약 35분, 헤이그에서 약 11분이라 하루에 다녀오기 쉽습니다.|About 35 min from Amsterdam and 11 from The Hague by train, an easy day out.'),

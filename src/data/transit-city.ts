@@ -1142,6 +1142,116 @@ export const cityTransitById: Record<string, CityTransit> = {
       ta('ns'),
     ],
   },
+  groningen: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '구시가는 걸어서 다니고, 역에서 그로터 마르크트까지 걸어서 약 15분입니다. 자전거 도시라 자전거를 빌려도 좋습니다.',
+      en: 'Walk the old centre, about 15 min from the station to the Grote Markt; it is a cycling city, so a hired bike works well.',
+    },
+    apps: [
+      ta('9292', { ko: '전국 길찾기·표', en: 'Nationwide routes and tickets' }),
+      ta('ns'),
+    ],
+  },
+  leeuwarden: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '역에서 구시가까지 걸어서 약 10분이고, 시내는 걸어서 다닙니다.',
+      en: 'The old centre is about a 10-minute walk from the station; walk everywhere.',
+    },
+    apps: [
+      ta('9292', { ko: '전국 길찾기·표', en: 'Nationwide routes and tickets' }),
+      ta('ns'),
+    ],
+  },
+  zwolle: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '역에서 구시가까지 걸어서 약 10분이고, 시내는 걸어서 다닙니다.',
+      en: 'The old town is about a 10-minute walk from the station; walk everywhere.',
+    },
+    apps: [
+      ta('9292', { ko: '전국 길찾기·표', en: 'Nationwide routes and tickets' }),
+      ta('ns'),
+    ],
+  },
+  deventer: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '역에서 브링크 광장까지 걸어서 약 10분이고, 시내는 걸어서 다닙니다.',
+      en: 'The Brink is about a 10-minute walk from the station; walk everywhere.',
+    },
+    apps: [
+      ta('9292', { ko: '전국 길찾기·표', en: 'Nationwide routes and tickets' }),
+      ta('ns'),
+    ],
+  },
+  arnhem: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내와 다리는 걸어서 다니고, 야외 박물관·동물원·오스테르베이크·국립공원은 역에서 버스로 갑니다.',
+      en: 'Walk the centre and to the bridge; take buses from the station to the open-air museum, the zoo, Oosterbeek and the national park.',
+    },
+    apps: [
+      ta('9292', { ko: '전국 길찾기·표', en: 'Nationwide routes and tickets' }),
+      ta('ns'),
+    ],
+  },
+  nijmegen: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '역에서 구시가까지 걸어서 약 10분이고, 시내는 걸어서 다닙니다.',
+      en: 'The old town is about a 10-minute walk from the station; walk everywhere.',
+    },
+    apps: [
+      ta('9292', { ko: '전국 길찾기·표', en: 'Nationwide routes and tickets' }),
+      ta('ns'),
+    ],
+  },
+  middelburg: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '역에서 구시가까지 걸어서 약 10분이고, 시내는 걸어서 다닙니다. 방조제는 버스로 갑니다.',
+      en: 'The old town is about a 10-minute walk from the station; walk everywhere and take a bus to the barrier.',
+    },
+    apps: [
+      ta('9292', { ko: '전국 길찾기·표', en: 'Nationwide routes and tickets' }),
+      ta('ns'),
+    ],
+  },
+  'den-bosch': {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '역에서 마르크트 광장까지 걸어서 약 10분이고, 시내는 걸어서 다닙니다.',
+      en: 'The Markt is about a 10-minute walk from the station; walk everywhere.',
+    },
+    apps: [
+      ta('9292', { ko: '전국 길찾기·표', en: 'Nationwide routes and tickets' }),
+      ta('ns'),
+    ],
+  },
+  eindhoven: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 스트레이프 S는 기차나 버스로 갑니다.',
+      en: 'Walk the centre; reach Strijp-S by train or bus.',
+    },
+    apps: [
+      ta('9292', { ko: '전국 길찾기·표', en: 'Nationwide routes and tickets' }),
+      ta('ns'),
+    ],
+  },
+  valkenburg: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '작은 도시라 걸어서 다닙니다. 역에서 시내까지 걸어서 약 10분입니다.',
+      en: 'A small town to walk; the centre is about 10 min on foot from the station.',
+    },
+    apps: [
+      ta('9292', { ko: '전국 길찾기·표', en: 'Nationwide routes and tickets' }),
+      ta('ns'),
+    ],
+  },
   leiden: {
     modes: ['walk', 'bus', 'train'],
     howTo: {

@@ -69,3 +69,6 @@ NO_STADIUM |= {'07 Vestur'}
 VENUE_EN.update({'Westfalenstadion':'Signal Iduna Park','Arena AufSchalke':'Veltins-Arena','Waldstadion an der Kaiserlinde':'URSAPHARM-Arena an der Kaiserlinde'})
 VENUE_KO.update({'Waldstadion an der Kaiserlinde':'우르자팜 아레나 안 데어 카이저린데'})
 SUBURB.update({'Schalke 04':('겔젠키르헨','Gelsenkirchen'),'SV Elversberg':('슈피젠엘페르스베르크','Spiesen-Elversberg')})
+# 2026-12-06: Eredivisie clubs in the new Dutch cities (batch 2), AZ and Telstar
+VENUE_KO.update({'Kooi Stadion':'코이 스타디온','Fortuna Sittard Stadion':'포르튀나 시타르트 스타디온','De Adelaarshorst':'더 아델라르스호르스트','Euroborg':'에우로보르흐','Stadion de Goffert':'스타디온 더 호페르트','MAC³PARK stadion':'MAC³PARK 스타디온','BUKO Stadion':'BUKO 스타디온'})
+SUBURB.update({'Fortuna Sittard':('시타르트','Sittard'),'SC Telstar':('벨선자위트','Velsen-Zuid')})

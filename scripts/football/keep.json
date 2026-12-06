@@ -14532,5 +14532,458 @@
   "infoboxGround": [],
   "homepage": "https://b68.fo/",
   "tour": null
+ },
+ {
+  "league": "nl-ere",
+  "qid": "Q191264",
+  "title": "AZ Alkmaar",
+  "en": "AZ Alkmaar",
+  "ko": "AZ 알크마르",
+  "kowiki": "AZ 알크마르",
+  "inception": "1967",
+  "site": "https://www.az.nl/",
+  "wdVenues": [
+   "Q291590"
+  ],
+  "wpVenues": [
+   "AFAS Stadion"
+  ],
+  "loc": "Alkmaar",
+  "cap": "19,478",
+  "venueQ": "Q291590",
+  "venueAgree": true,
+  "venue": {
+   "en": "AFAS Stadion",
+   "ko": "AFAS 스타디온",
+   "kowiki": "AFAS 스타디온",
+   "cap": 17023,
+   "coord": [
+    52.6125,
+    4.741667
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    2.2,
+    "alkmaar"
+   ],
+   [
+    19.9,
+    "zaandam"
+   ]
+  ],
+  "city": "alkmaar",
+  "dist": 2.2,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.az.nl/",
+  "tour": [
+   "tour",
+   "https://www.az.nl/club/afas-stadion/stadiontour"
+  ]
+ },
+ {
+  "league": "nl-ere",
+  "qid": "Q875120",
+  "title": "SC Cambuur",
+  "en": "SC Cambuur",
+  "ko": "SC 캄뷔르",
+  "kowiki": "SC 캄뷔르",
+  "inception": "1964",
+  "site": "https://cambuur.nl/",
+  "wdVenues": [
+   "Q1028392"
+  ],
+  "wpVenues": [
+   "Kooi Stadion"
+  ],
+  "loc": "Leeuwarden",
+  "cap": "15,000",
+  "venueQ": "Q122459692",
+  "venueAgree": true,
+  "venue": {
+   "en": "Kooi Stadion",
+   "ko": null,
+   "kowiki": null,
+   "cap": 15000,
+   "coord": [
+    53.20055555555555,
+    5.7683333333333335
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    2.1,
+    "leeuwarden"
+   ],
+   [
+    53.3,
+    "groningen"
+   ]
+  ],
+  "city": "leeuwarden",
+  "dist": 2.1,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://cambuur.nl/",
+  "tour": null
+ },
+ {
+  "league": "nl-ere",
+  "qid": "Q854167",
+  "title": "Fortuna Sittard",
+  "en": "Fortuna Sittard",
+  "ko": "포르튀나 시타르트",
+  "kowiki": "포르튀나 시타르트",
+  "inception": "1968",
+  "site": "https://www.fortunasittard.nl/",
+  "wdVenues": [
+   "Q1569222"
+  ],
+  "wpVenues": [
+   "Fortuna Sittard Stadion"
+  ],
+  "loc": "Sittard",
+  "cap": "12,000",
+  "venueQ": "Q1569222",
+  "venueAgree": true,
+  "venue": {
+   "en": "Fortuna Sittard Stadion",
+   "ko": null,
+   "kowiki": null,
+   "cap": 12500,
+   "coord": [
+    50.991944,
+    5.843611
+   ],
+   "site": "http://www.fortunasittard.nl/"
+  },
+  "near": [
+   [
+    14.1,
+    "valkenburg"
+   ],
+   [
+    18.9,
+    "maastricht"
+   ]
+  ],
+  "city": "valkenburg",
+  "dist": 14.1,
+  "suburb": true,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://fortunasittard.nl/",
+  "tour": null
+ },
+ {
+  "league": "nl-ere",
+  "qid": "Q749589",
+  "title": "Go Ahead Eagles",
+  "en": "Go Ahead Eagles",
+  "ko": "고 어헤드 이글스",
+  "kowiki": "고 어헤드 이글스",
+  "inception": "1902",
+  "site": "https://www.ga-eagles.nl/",
+  "wdVenues": [
+   "Q777926"
+  ],
+  "wpVenues": [
+   "De Adelaarshorst"
+  ],
+  "loc": "Deventer",
+  "cap": "10,000",
+  "venueQ": "Q777926",
+  "venueAgree": true,
+  "venue": {
+   "en": "De Adelaarshorst",
+   "ko": null,
+   "kowiki": null,
+   "cap": 6700,
+   "coord": [
+    52.260278,
+    6.1725
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    1.3,
+    "deventer"
+   ],
+   [
+    28.5,
+    "zwolle"
+   ]
+  ],
+  "city": "deventer",
+  "dist": 1.3,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.ga-eagles.nl/",
+  "tour": [
+   "tour",
+   "https://www.ga-eagles.nl/stadiontour/"
+  ]
+ },
+ {
+  "league": "nl-ere",
+  "qid": "Q24711",
+  "title": "FC Groningen",
+  "en": "FC Groningen",
+  "ko": "FC 흐로닝언",
+  "kowiki": "FC 흐로닝언",
+  "inception": "1971",
+  "site": "https://www.fcgroningen.nl/",
+  "wdVenues": [
+   "Q1374804"
+  ],
+  "wpVenues": [
+   "Euroborg"
+  ],
+  "loc": "Groningen",
+  "cap": "22,550",
+  "venueQ": "Q1374804",
+  "venueAgree": true,
+  "venue": {
+   "en": "Euroborg",
+   "ko": null,
+   "kowiki": null,
+   "cap": 22550,
+   "coord": [
+    53.206111111111,
+    6.5913888888889
+   ],
+   "site": "http://www.euroborg.nl/"
+  },
+  "near": [
+   [
+    2.1,
+    "groningen"
+   ],
+   [
+    52.7,
+    "leeuwarden"
+   ]
+  ],
+  "city": "groningen",
+  "dist": 2.1,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.fcgroningen.nl/",
+  "tour": [
+   "tour",
+   "https://www.fcgroningen.nl/supporters/beleef-fc-groningen/rondleidingen/"
+  ]
+ },
+ {
+  "league": "nl-ere",
+  "qid": "Q318348",
+  "title": "NEC Nijmegen",
+  "en": "N.E.C.",
+  "ko": "NEC 네이메헌",
+  "kowiki": "NEC 네이메헌",
+  "inception": "1900",
+  "site": "https://www.nec-nijmegen.nl/",
+  "wdVenues": [
+   "Q720983"
+  ],
+  "wpVenues": [
+   "Goffertstadion"
+  ],
+  "loc": "Nijmegen",
+  "cap": "12,650",
+  "venueQ": "Q720983",
+  "venueAgree": true,
+  "venue": {
+   "en": "Stadion de Goffert",
+   "ko": null,
+   "kowiki": null,
+   "cap": 12500,
+   "coord": [
+    51.8225,
+    5.836667
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    3.1,
+    "nijmegen"
+   ],
+   [
+    18.2,
+    "arnhem"
+   ]
+  ],
+  "city": "nijmegen",
+  "dist": 3.1,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.nec-nijmegen.nl/",
+  "tour": null
+ },
+ {
+  "league": "nl-ere",
+  "qid": "Q269151",
+  "title": "PEC Zwolle",
+  "en": "PEC Zwolle",
+  "ko": "PEC 즈볼러",
+  "kowiki": "PEC 즈볼러",
+  "inception": "1910",
+  "site": "https://peczwolle.nl/",
+  "wdVenues": [
+   "Q1141104"
+  ],
+  "wpVenues": [
+   "MAC³PARK stadion"
+  ],
+  "loc": "Zwolle",
+  "cap": "14,000",
+  "venueQ": "Q1141104",
+  "venueAgree": false,
+  "venue": {
+   "en": "MAC³PARK stadion",
+   "ko": null,
+   "kowiki": null,
+   "cap": 12500,
+   "coord": [
+    52.517292,
+    6.121911
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    1.9,
+    "zwolle"
+   ],
+   [
+    25.0,
+    "giethoorn"
+   ]
+  ],
+  "city": "zwolle",
+  "dist": 1.9,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://peczwolle.nl/",
+  "tour": null
+ },
+ {
+  "league": "nl-ere",
+  "qid": "Q11938",
+  "title": "PSV Eindhoven",
+  "en": "PSV Eindhoven",
+  "ko": "PSV 에인트호번",
+  "kowiki": "PSV 에인트호번",
+  "inception": "1913",
+  "site": "https://www.psv.nl/",
+  "wdVenues": [
+   "Q500972"
+  ],
+  "wpVenues": [
+   "Philips Stadion"
+  ],
+  "loc": "Eindhoven",
+  "cap": "35,000",
+  "venueQ": "Q500972",
+  "venueAgree": true,
+  "venue": {
+   "en": "Philips Stadion",
+   "ko": "필립스 스타디온",
+   "kowiki": "필립스 스타디온",
+   "cap": 36500,
+   "coord": [
+    51.4417,
+    5.4674
+   ],
+   "site": "https://www.philipsstadion.nl"
+  },
+  "near": [
+   [
+    0.7,
+    "eindhoven"
+   ],
+   [
+    29.7,
+    "den-bosch"
+   ]
+  ],
+  "city": "eindhoven",
+  "dist": 0.7,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.psv.nl/",
+  "tour": [
+   "tour",
+   "https://www.psv.nl/museum-tours/detail/psv-stadiontour-1"
+  ]
+ },
+ {
+  "league": "nl-ere",
+  "qid": "Q1071713",
+  "title": "SC Telstar",
+  "en": "SC Telstar",
+  "ko": "텔스타",
+  "kowiki": "SC 텔스타",
+  "inception": "1963",
+  "site": "https://sctelstar.nl/",
+  "wdVenues": [
+   "Q1851894"
+  ],
+  "wpVenues": [
+   "Sportpark Schoonenberg"
+  ],
+  "loc": "Velsen",
+  "cap": "5,338",
+  "venueQ": "Q1851894",
+  "venueAgree": true,
+  "venue": {
+   "en": "BUKO Stadion",
+   "ko": null,
+   "kowiki": null,
+   "cap": 5200,
+   "coord": [
+    52.455,
+    4.635
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    7.6,
+    "haarlem"
+   ],
+   [
+    12.3,
+    "zaandam"
+   ]
+  ],
+  "city": "haarlem",
+  "dist": 7.6,
+  "suburb": true,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://sctelstar.nl/",
+  "tour": null
  }
 ]
