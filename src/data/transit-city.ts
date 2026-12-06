@@ -6667,6 +6667,17 @@ export const cityTransitById: Record<string, CityTransit> = {
     apps: [
     ],
   },
+  valenca: {
+    modes: ['walk', 'train', 'bus'],
+    howTo: {
+      ko: '요새와 다리, 투이 구시가까지 모두 걸어서 다닙니다. 역은 요새 아래에 있습니다.',
+      en: 'Walk everywhere: the fortress, the bridge and Tui’s old town; the station is below the fortress.',
+    },
+    apps: [
+      ta('cp'),
+      ta('flixbus'),
+    ],
+  },
   'ponte-de-lima': {
     modes: ['walk', 'bus'],
     howTo: {

@@ -28,6 +28,7 @@ export const SEASON_NOTES: Record<string, { r?: string; n?: string }> = {
   grasse: { n: '5월 장미 축제(엑스포 로즈)와 8월 재스민 축제 때 가장 향기롭습니다.|Best smelt during the May rose show (Expo Rose) and the August jasmine festival.' },
   'saint-tropez': { n: '7~8월은 매우 붐비고 숙박비가 비쌉니다. 기차역이 없어 생라파엘에서 버스나 배로 갑니다.|July and August are very crowded and pricey; there is no station, so come by bus or boat from Saint-Raphaël.' },
   'aix-en-provence': { n: '7월 엑상프로방스 오페라 축제 때 숙소가 빨리 찹니다. 세잔 아틀리에는 예약이 필요합니다.|Rooms go fast during the July opera festival; Cézanne’s studio needs booking.' },
+  valenca: { n: '요새 안 구시가는 일 년 내내 걷기 좋습니다. 다리 건너 스페인은 시간이 1시간 빠르니 식당·성당 시간을 확인하세요.|The walled old town is good all year; Spain across the bridge is an hour ahead, so check opening times there.' },
   kinderdijk: { n: '겨울엔 문 여는 시간이 짧고, 2027년 1월 4~21일엔 닫습니다.|Shorter hours in winter; closed from 4 to 21 January 2027.' },
   dordrecht: { n: '옛 항구 주변 구시가는 실내 박물관이 많아 계절을 덜 탑니다.|The old town has plenty of indoor museums, so any season works.' },
   gouda: { n: '성 요한 교회는 일요일에 쉽니다. 구시가가 작아 하루면 충분합니다.|The Sint-Janskerk is closed on Sundays; the compact centre fits in a day.' },

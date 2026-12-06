@@ -1197,6 +1197,9 @@ export const STAY: Record<string, StayArea[]> = {
   'angra-do-heroismo': [
     a('구시가', 'Old town', 'Angra do Heroísmo', '처음 가는 여행에 추천|Best for a first visit', '구시가와 항구가 걸어서 닿고 공항까지 차로 약 25분입니다.|The old town and harbour on foot, about 25 min by car from the airport.'),
   ],
+  valenca: [
+    a('요새 안 구시가', 'Inside the fortress', 'Fortaleza de Valença', '처음 가는 여행에 추천|Best for a first visit', '성벽과 다리, 투이가 모두 걸어서 닿습니다.|The ramparts, the bridge and Tui are all on foot.'),
+  ],
   'ponte-de-lima': [
     a('구시가', 'Old town', 'Largo de Camões Ponte de Lima', '처음이라면|First visit', '다리와 광장이 걸어서 닿습니다.|The bridge and square on foot.'),
   ],

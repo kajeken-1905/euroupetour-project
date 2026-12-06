@@ -22311,5 +22311,15 @@
     51.81959,
     4.67028,
     "OSM Nominatim + Wikidata P625 (1m)"
+  ],
+  "valenca-h2": [
+    42.03561,
+    -8.64594,
+    "OSM Nominatim + Wikidata P625 (121m)"
+  ],
+  "valenca-h3": [
+    42.04592,
+    -8.64437,
+    "OSM Nominatim + Wikidata P625 (28m)"
   ]
 }

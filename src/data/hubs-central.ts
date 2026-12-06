@@ -1379,6 +1379,10 @@ export const hubsCentral: Record<string, RawCityHubs> = {
   'angra-do-heroismo': {
     air: [['Terceira Lajes (TER)', '테르세이라 공항 (TER)']],
   },
+  valenca: {
+    air: [OPO('버스로 약 1시간 45분|about 1 hr 45 by bus')],
+    rail: [['Valença', '발렌사역', '비아나두카스텔루·비고행|to Viana do Castelo and Vigo']],
+  },
   'ponte-de-lima': {
     air: [['Porto Francisco Sá Carneiro (OPO)', '포르투 공항 (OPO)', '포르투|Porto']],
     bus: [['Ponte de Lima bus station', '폰테 드 리마 버스 터미널', '포르투·브라가행|to Porto, Braga']],

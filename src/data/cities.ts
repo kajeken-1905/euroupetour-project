@@ -49477,6 +49477,50 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "valenca",
+    countryId: "pt",
+    lat: 42.0273,
+    lng: -8.644,
+    signatureImage: "/cities/valenca.jpg",
+    name: { ko: "발렌사", en: "Valença" },
+    nativeName: "Valença",
+    blurb: {
+      ko: "미뉴강을 사이에 두고 스페인 갈리시아의 투이와 마주한 국경 도시. 17~18세기에 쌓은 별 모양 요새 안에 구시가가 그대로 남아 있습니다.",
+      en: "A border town on the river Minho facing Tui in Spanish Galicia, its old town still enclosed by star-shaped ramparts of the 17th and 18th centuries.",
+    },
+    highlights: [
+      {
+        id: "valenca-h1",
+        name: { ko: "발렌사 요새", en: "Valença Fortress" },
+        description: { ko: "12~13세기 성벽을 왕정복고 전쟁 때 프랑스 기술자의 설계로 고쳐 쌓아 1661~1713년에 완성한 요새로, 성벽 안에 구시가가 있습니다. 1928년 국가 기념물이 됐습니다.", en: "Walls first raised around 1200 and rebuilt to a French engineer’s design during the Restoration War, completed in 1661–1713, with the old town inside; a National Monument since 1928." },
+        image: "/highlights/valenca-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fortaleza%20de%20Valen%C3%A7a",
+      },
+      {
+        id: "valenca-h2",
+        name: { ko: "발렌사 국제 다리", en: "Valença International Bridge" },
+        description: { ko: "1886년 개통한 길이 318m의 철교로, 위층은 철도, 아래층은 차와 사람이 건넙니다. 스페인 기술자 펠라요 만세보가 설계했습니다.", en: "A 318 m iron bridge opened in 1886, trains on the upper deck and cars and pedestrians below, designed by the Spanish engineer Pelayo Mancebo." },
+        image: "/highlights/valenca-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ponte%20Internacional%20Valen%C3%A7a%20Tui",
+      },
+      {
+        id: "valenca-h3",
+        name: { ko: "투이 대성당", en: "Tui Cathedral" },
+        description: { ko: "다리 건너 스페인 투이 구시가 한가운데의 대성당으로, 후기 로마네스크와 고딕 양식이 섞여 있습니다.", en: "Across the bridge in the middle of Tui’s old town, a cathedral in late Romanesque and Gothic styles." },
+        image: "/highlights/valenca-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Catedral%20de%20Tui",
+        group: { ko: "근교", en: "Nearby" },
+      },
+      {
+        id: "valenca-h4",
+        name: { ko: "미뉴강 에코피스타", en: "Ecopista do Rio Minho" },
+        description: { ko: "없어진 몬상선 철길을 따라 미뉴강 가로 발렌사와 몬상 사이 약 15km를 잇는 산책·자전거 길로, 2004년 첫 구간이 열렸습니다.", en: "A walking and cycling path of about 15 km between Valença and Monção along the river Minho, on the old Monção railway line; the first stretch opened in 2004." },
+        image: "/highlights/valenca-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ecopista%20do%20Rio%20Minho%20Valen%C3%A7a",
+      }
+    ],
+  },
+  {
     id: "geres",
     countryId: "pt",
     lat: 41.728,

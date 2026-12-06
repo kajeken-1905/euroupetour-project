@@ -233,6 +233,7 @@ export const itineraryIberia: Record<string, RawItinerary> = {
   elvas: [1, 3, 4, 2],
   'ponta-delgada': { days: [['', 1, 2]], trips: [['세트 시다드스|Sete Cidades', 3], ['푸르나스와 고헤아나|Furnas & Gorreana', 4, 5], ['로그아 두 포구|Lagoa do Fogo', 6]] },
   'angra-do-heroismo': { days: [['', 1, 2]], trips: [['알가르 두 카르방|Algar do Carvão', 3], ['비스코이투스|Biscoitos', 4], ['프라이아 다 비토리아|Praia da Vitória', 5]] },
+  valenca: { days: [['', 1, 2, 3]], trips: [['에코피스타|Ecopista', 4]] },
   'ponte-de-lima': [1, 2, 4, 3],
   geres: {"days": [["", 1, 2]], "trips": [["피통이스|Pitões", 3], ["소아주|Soajo", 4]]},
   braganca: {"days": [["", 1, 2, 3]], "trips": [["몬테지뉴|Montesinho", 4]]},

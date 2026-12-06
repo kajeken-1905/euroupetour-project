@@ -611,6 +611,8 @@ export const routesCentral: RawRoute[] = [
   r('braga', 'geres', 'bus', 90),
   r('braga', 'ponte-de-lima', 'bus', 45),
   r('porto', 'ponte-de-lima', 'bus', 85),
+  r('porto', 'valenca', 'bus', 110, { n: 'FlixBus' }),
+  r('viana-do-castelo', 'valenca', 'train', 36),
   r('ponta-delgada', 'angra-do-heroismo', 'flight', 40),
   r('lisbon', 'angra-do-heroismo', 'flight', 150),
   r('porto', 'ponta-delgada', 'flight', 145),

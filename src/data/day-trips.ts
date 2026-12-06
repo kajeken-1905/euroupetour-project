@@ -1151,6 +1151,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'ponte-de-lima',
       tip: '중세 다리와 강가 광장을 걷고, 여름엔 정원 축제를 봅니다.|Walk the medieval bridge and riverside square; see the garden festival in summer.',
     },
+    {
+      to: 'valenca',
+      tip: '버스로 약 1시간 50분. 국경 요새 도시를 걷고 다리 건너 스페인 투이에 다녀옵니다.|About 1 hr 50 by bus: the border fortress town and a walk across to Tui in Spain.',
+    },
   ],
   coimbra: [
     {
@@ -2586,6 +2590,12 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'enkhuizen',
       tip: '기차로 약 25분. 조이데르해 박물관과 드로메다리스 성문을 봅니다.|About 25 min by train: the Zuiderzee Museum and the Drommedaris gateway.',
+    },
+  ],
+  'viana-do-castelo': [
+    {
+      to: 'valenca',
+      tip: '기차로 약 35분. 별 모양 요새 안 구시가를 걷고 국제 다리를 건너 스페인 투이 대성당까지 갑니다.|About 35 min by train: the walled old town, then across the international bridge to Tui Cathedral in Spain.',
     },
   ],
 }

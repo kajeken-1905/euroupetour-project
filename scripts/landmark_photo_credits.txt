@@ -1990,7 +1990,6 @@ highlights/dingle-3.jpg | https://commons.wikimedia.org/wiki/File:The_Dingle_Whi
 highlights/dingle-4.jpg | https://commons.wikimedia.org/wiki/File:Statue_of_Tomas_O%27Criomhthain_at_the_Blasket_Centre_-_geograph.org.uk_-_5948488.jpg | CC BY-SA 2.0 | Humphrey Bolton
 highlights/dingle-5.jpg | https://commons.wikimedia.org/wiki/File:Gallarus_Oratory_Rainbow_20070916.jpg | CC BY-SA 3.0 | K. Jähne
 highlights/dingle-6.jpg | https://commons.wikimedia.org/wiki/File:Conor_Pass_-_geograph.org.uk_-_6096420.jpg | CC BY-SA 2.0 | Matthew Chadwick
-cities/doolin.jpg | https://commons.wikimedia.org/wiki/File:Doolin_-_Fisher_Street_-_Village_Area_-_Colourful_Buildings_at_East_End_of_Street_-_geograph.org.uk_-_3131002.jpg | CC BY-SA 2.0 | Suzanne Mischyshyn
 highlights/doolin-1.jpg | https://commons.wikimedia.org/wiki/File:Ireland_Cliffs_of_Moher_BW_2025-09-11_14-27-07.jpg | CC BY-SA 4.0 | Berthold Werner
 highlights/doolin-2.jpg | https://commons.wikimedia.org/wiki/File:Doolin_Cave,_Rd_R479_(506324)_(26325624154).jpg | CC BY 2.0 | Robert Linsdell from St. Andrews, Canada
 highlights/doolin-3.jpg | https://commons.wikimedia.org/wiki/File:Doonagore_Castle_County_Clare_2.jpg | CC BY-SA 4.0 | Michael Deligan
@@ -5779,7 +5778,6 @@ highlights/orkney-2.jpg | https://commons.wikimedia.org/wiki/File:Ring_of_Brodga
 highlights/orkney-3.jpg | https://commons.wikimedia.org/wiki/File:Maeshowe_Chambered_Cairn_-_geograph.org.uk_-_3221595.jpg | CC BY-SA 2.0 | Russel Wills
 highlights/orkney-4.jpg | https://commons.wikimedia.org/wiki/File:Orkney_Islands_-_St_Magnus_Cathedral_-_20210815165300.jpg | CC BY-SA 4.0 | Virtual-Pano
 highlights/orkney-5.jpg | https://commons.wikimedia.org/wiki/File:Italian_Chapel_(exterior),_Orkney-PS-Edit_final.jpg | CC BY-SA 4.0 | MichaelMaggs
-cities/swansea.jpg | https://commons.wikimedia.org/wiki/File:Entering_Swansea_sign.jpg | CC0 | Kenneth C. Zirkel
 highlights/swansea-1.jpg | https://commons.wikimedia.org/wiki/File:Mumbles_Head_-_geograph.org.uk_-_5453773.jpg | CC BY-SA 2.0 | don cload
 highlights/swansea-2.jpg | https://commons.wikimedia.org/wiki/File:Rhossili_Bay_-_geograph.org.uk_-_4166902.jpg | CC BY-SA 2.0 | Gordon Hatton
 highlights/swansea-3.jpg | https://commons.wikimedia.org/wiki/File:Beautiful_Three_Cliffs_Bay,_Gower_Peninsula_Wales.jpg | CC BY-SA 4.0 | Keith Lawson 11
@@ -5789,7 +5787,6 @@ cities/brecon-beacons.jpg | https://commons.wikimedia.org/wiki/File:Bannau_Brych
 highlights/brecon-beacons-2.jpg | https://commons.wikimedia.org/wiki/File:Sgwd_Clun-gwyn_in_the_Majestic_Waterfall_Country_of_Wales.jpg | CC BY-SA 4.0 | Keith Lawson 11
 highlights/brecon-beacons-3.jpg | https://commons.wikimedia.org/wiki/File:Brecon_Cathedral_(5726564531).jpg | CC BY 2.0 | David Merrett from Daventry, England
 highlights/brecon-beacons-4.jpg | https://commons.wikimedia.org/wiki/File:Big_Pit_National_Coal_Museum_-_geograph.org.uk_-_7333735.jpg | CC BY-SA 2.0 | Dave Croker
-cities/hay-on-wye.jpg | https://commons.wikimedia.org/wiki/File:Hay-on-Wye_-_town_of_books.jpg | CC BY-SA 4.0 | Immanuel Giel
 highlights/hay-on-wye-1.jpg | https://commons.wikimedia.org/wiki/File:Bookwyrm_bookshop.jpg | CC BY-SA 4.0 | Lajmmoore
 highlights/hay-on-wye-2.jpg | https://commons.wikimedia.org/wiki/File:Hay_Castle,_Hay_on_Wye_(geograph_2576049).jpg | CC BY-SA 2.0 | Paul Buckingham
 highlights/hay-on-wye-3.jpg | https://commons.wikimedia.org/wiki/File:River_Wye_in_Hereford.jpg | CC0 | Els Pam Pels
@@ -8138,3 +8135,11 @@ highlights/dordrecht-5.jpg | https://commons.wikimedia.org/wiki/File:1-PC260072_
 cities/kinderdijk.jpg | https://www.flickr.com/photos/22490717@N02/12320889493 | CC BY-SA 2.0 | archer10 (Dennis)
 highlights/kinderdijk-1.jpg | https://commons.wikimedia.org/wiki/File:KinderdijkMolens02.jpg | CC BY-SA 3.0 | Lucas Hirschegger
 highlights/kinderdijk-2.jpg | https://commons.wikimedia.org/wiki/File:Interieur_molen_Kinderdijk_-_AMR_Molenfoto_-_20538743_-_RCE.jpg | CC BY-SA 4.0 | Frank Terpstra
+cities/swansea.jpg | https://commons.wikimedia.org/wiki/File:P.3._Swansea_City_Centre_2012.jpg | CC BY-SA 4.0 | Numero007
+cities/hay-on-wye.jpg | https://www.flickr.com/photos/55898913@N04/7330796086 | CC BY 2.0 | interbeat
+cities/doolin.jpg | https://commons.wikimedia.org/wiki/File:Doolin_-_Fisher_Street_-_Village_Area_-_O%27Brien%27s_Knitwear_%5E_Crafts_-_geograph.org.uk_-_3130858.jpg | CC BY-SA 2.0 | Suzanne Mischyshyn
+cities/valenca.jpg | https://commons.wikimedia.org/wiki/File:Ponte_de_Valen%C3%A7a_3.jpg | CC BY 4.0 | Joseolgon
+highlights/valenca-1.jpg | https://commons.wikimedia.org/wiki/File:Fortaleza_de_Valen%C3%A7a_(3870125123).jpg | CC BY-SA 2.0 | Contando Estrelas from Vigo, España / Spain
+highlights/valenca-2.jpg | https://commons.wikimedia.org/wiki/File:Ponte_Internacional_de_Tui_-_Valen%C3%A7a_do_Minho_03-2016-a_01.jpg | CC BY-SA 4.0 | Pedro Seoane Prado
+highlights/valenca-3.jpg | https://www.flickr.com/photos/10209472@N03/5561878975 | CC BY-SA 2.0 | Amio Cajander.
+highlights/valenca-4.jpg | https://commons.wikimedia.org/wiki/File:Ecopista_do_Rio_Minho_-_Cais_da_Mota_-_Portugal_%F0%9F%87%B5%F0%9F%87%B9_(54000793683).jpg | CC BY-SA 2.0 | Vitor Oliveira from Torres Vedras, PORTUGAL

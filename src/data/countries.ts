@@ -675,10 +675,10 @@ export const countries: Country[] = [
       background: '#E8F5E8',
       text: '#0A2A0A',
     },
-    cityIds: ['lisbon', 'sintra', 'cascais', 'ericeira', 'porto', 'braga', 'guimaraes', 'viana-do-castelo', 'ponte-de-lima', 'geres', 'amarante', 'peso-da-regua', 'lamego', 'braganca', 'vila-real', 'coimbra', 'aveiro', 'viseu', 'piodao', 'bucaco', 'manteigas', 'monsanto', 'almeida', 'obidos', 'nazare', 'alcobaca', 'fatima', 'tomar', 'setubal', 'sesimbra', 'evora', 'marvao', 'elvas', 'mertola', 'vila-nova-de-milfontes', 'faro', 'silves', 'albufeira', 'lagos', 'tavira', 'ponta-delgada', 'angra-do-heroismo', 'horta', 'pico', 'funchal', 'porto-moniz'],
+    cityIds: ['lisbon', 'sintra', 'cascais', 'ericeira', 'porto', 'braga', 'guimaraes', 'viana-do-castelo', 'ponte-de-lima', 'valenca', 'geres', 'amarante', 'peso-da-regua', 'lamego', 'braganca', 'vila-real', 'coimbra', 'aveiro', 'viseu', 'piodao', 'bucaco', 'manteigas', 'monsanto', 'almeida', 'obidos', 'nazare', 'alcobaca', 'fatima', 'tomar', 'setubal', 'sesimbra', 'evora', 'marvao', 'elvas', 'mertola', 'vila-nova-de-milfontes', 'faro', 'silves', 'albufeira', 'lagos', 'tavira', 'ponta-delgada', 'angra-do-heroismo', 'horta', 'pico', 'funchal', 'porto-moniz'],
     cityGroups: [
       { title: { ko: '그란드 리스보아', en: 'Grande Lisboa' }, cityIds: ['lisbon', 'sintra', 'cascais', 'ericeira'] },
-      { title: { ko: '노르트', en: 'Norte' }, cityIds: ['porto', 'braga', 'guimaraes', 'viana-do-castelo', 'ponte-de-lima', 'geres', 'amarante', 'peso-da-regua', 'lamego', 'braganca', 'vila-real'] },
+      { title: { ko: '노르트', en: 'Norte' }, cityIds: ['porto', 'braga', 'guimaraes', 'viana-do-castelo', 'ponte-de-lima', 'valenca', 'geres', 'amarante', 'peso-da-regua', 'lamego', 'braganca', 'vila-real'] },
       { title: { ko: '센트루', en: 'Centro' }, cityIds: ['coimbra', 'aveiro', 'viseu', 'piodao', 'bucaco', 'manteigas', 'monsanto', 'almeida'] },
       { title: { ko: '오에스트 이 발레 두 테주', en: 'Oeste e Vale do Tejo' }, cityIds: ['obidos', 'nazare', 'alcobaca', 'fatima', 'tomar'] },
       { title: { ko: '세투발 반도', en: 'Península de Setúbal' }, cityIds: ['setubal', 'sesimbra'] },
