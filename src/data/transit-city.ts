@@ -1043,6 +1043,105 @@ export const cityTransitById: Record<string, CityTransit> = {
       ta('ns'),
     ],
   },
+  zaandam: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '잔담역 주변은 걸어서 다니고, 잔세스칸스는 코흐잔데이크역에서 걷거나 버스로 갑니다.',
+      en: 'Walk around Zaandam station; reach the Zaanse Schans on foot from Koog-Zaandijk station or by bus.',
+    },
+    apps: [
+      ta('9292', { ko: '전국 길찾기·표', en: 'Nationwide routes and tickets' }),
+      ta('ns'),
+    ],
+  },
+  volendam: {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 마르컨은 배로, 에담은 버스로 갑니다.',
+      en: 'Walk the town; take the boat to Marken and a bus to Edam.',
+    },
+    apps: [
+      ta('9292', { ko: '전국 길찾기·표', en: 'Nationwide routes and tickets' }),
+      ta('ns'),
+    ],
+  },
+  alkmaar: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '역에서 구시가까지 걸어서 약 10분이고, 시내는 걸어서 다닙니다.',
+      en: 'The old town is about a 10-minute walk from the station; walk everywhere.',
+    },
+    apps: [
+      ta('9292', { ko: '전국 길찾기·표', en: 'Nationwide routes and tickets' }),
+      ta('ns'),
+    ],
+  },
+  hoorn: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다. 증기 기관차는 역 옆에서 떠납니다.',
+      en: 'Walk the old town; the steam tram leaves from beside the station.',
+    },
+    apps: [
+      ta('9292', { ko: '전국 길찾기·표', en: 'Nationwide routes and tickets' }),
+      ta('ns'),
+    ],
+  },
+  enkhuizen: {
+    modes: ['walk', 'train', 'ferry'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다. 박물관 야외 마을엔 봄~가을 박물관 배가 다닙니다.',
+      en: 'Walk the town; from spring to autumn the museum ferry runs to the open-air village.',
+    },
+    apps: [
+      ta('9292', { ko: '전국 길찾기·표', en: 'Nationwide routes and tickets' }),
+      ta('ns'),
+    ],
+  },
+  texel: {
+    modes: ['bus', 'ferry', 'walk'],
+    howTo: {
+      ko: '덴헬더르역에서 버스로 TESO 선착장에 가서 페리를 탑니다. 섬 안은 버스로 다닙니다.',
+      en: 'Take a bus from Den Helder station to the TESO ferry; get around the island by bus.',
+    },
+    apps: [
+      ta('9292', { ko: '전국 길찾기·표', en: 'Nationwide routes and tickets' }),
+      ta('ns'),
+    ],
+  },
+  gouda: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '역에서 마르크트 광장까지 걸어서 약 10분이고, 시내는 걸어서 다닙니다.',
+      en: 'The Markt is about a 10-minute walk from the station; walk everywhere.',
+    },
+    apps: [
+      ta('9292', { ko: '전국 길찾기·표', en: 'Nationwide routes and tickets' }),
+      ta('ns'),
+    ],
+  },
+  dordrecht: {
+    modes: ['walk', 'bus', 'train', 'ferry'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 로테르담과는 기차나 워터버스로 오갑니다.',
+      en: 'Walk the centre; travel to Rotterdam by train or waterbus.',
+    },
+    apps: [
+      ta('9292', { ko: '전국 길찾기·표', en: 'Nationwide routes and tickets' }),
+      ta('ns'),
+    ],
+  },
+  kinderdijk: {
+    modes: ['bus', 'walk', 'ferry'],
+    howTo: {
+      ko: '로테르담에서 버스나 워터버스로 오고, 풍차 사이는 걸어서 다닙니다.',
+      en: 'Come from Rotterdam by bus or waterbus and walk between the mills.',
+    },
+    apps: [
+      ta('9292', { ko: '전국 길찾기·표', en: 'Nationwide routes and tickets' }),
+      ta('ns'),
+    ],
+  },
   leiden: {
     modes: ['walk', 'bus', 'train'],
     howTo: {

@@ -2587,6 +2587,36 @@ export const STAY: Record<string, StayArea[]> = {
   delft: [
     a('로테르담·헤이그에서 다녀오기', 'Day trip from Rotterdam or The Hague', 'Rotterdam Centraal', '가까워서 당일치기로 편리|Close enough for a day trip', '로테르담에서 기차로 11분쯤이라 두 도시와 묶어 다녀오기 좋습니다.|About 11 minutes by train from Rotterdam, easy to combine with either city.'),
   ],
+  zaandam: [
+    a('잔담에서 묵기', 'In Zaandam', 'Zaandam', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('암스테르담에서 다녀오기', 'Base in Amsterdam', 'Amsterdam Centraal', '거점에서 다녀오기|Day trip from a base', '암스테르담 중앙역에서 기차로 약 15분입니다.|About 15 min by train from Amsterdam Centraal.'),
+  ],
+  volendam: [
+    a('폴렌담에서 묵기', 'In Volendam', 'Volendam', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('암스테르담에서 다녀오기', 'Base in Amsterdam', 'Amsterdam Centraal', '거점에서 다녀오기|Day trip from a base', '암스테르담 중앙역에서 316번 버스로 약 30분입니다.|About 30 min on bus 316 from Amsterdam Centraal.'),
+  ],
+  alkmaar: [
+    a('운하 안쪽 구시가', 'Inside the canal ring', 'Waagplein Alkmaar', '처음 가는 여행에 추천|Best for a first visit', '치즈 시장과 교회, 박물관이 모두 걸어서 닿습니다.|The cheese market, church and museums are all on foot.'),
+  ],
+  hoorn: [
+    a('항구와 로더 스테인 사이', 'Between the harbour and the Roode Steen', 'Roode Steen Hoorn', '처음 가는 여행에 추천|Best for a first visit', '옛 항구와 광장, 역이 모두 걸어서 닿습니다.|The old harbour, the square and the station are all on foot.'),
+  ],
+  enkhuizen: [
+    a('역과 항구 주변 구시가', 'Old town by the station and harbour', 'Enkhuizen', '처음 가는 여행에 추천|Best for a first visit', '항구와 성문, 박물관이 모두 걸어서 닿습니다.|The harbour, the gateway and the museum are all on foot.'),
+  ],
+  texel: [
+    a('덴부르흐', 'Den Burg', 'Den Burg Texel', '처음 가는 여행에 추천|Best for a first visit', '섬 한가운데 마을이라 섬 어디든 가기 좋습니다.|In the middle of the island, handy for everywhere.'),
+  ],
+  gouda: [
+    a('마르크트 광장 주변', 'Around the Markt', 'Markt Gouda', '처음 가는 여행에 추천|Best for a first visit', '시청과 교회, 계량소가 모두 걸어서 닿습니다.|The city hall, church and weigh house are all on foot.'),
+  ],
+  dordrecht: [
+    a('옛 항구 주변 구시가', 'Old town around the harbours', 'Grote Kerk Dordrecht', '처음 가는 여행에 추천|Best for a first visit', '교회와 박물관, 옛 항구가 모두 걸어서 닿습니다.|The church, museums and old harbours are all on foot.'),
+  ],
+  kinderdijk: [
+    a('킨더다이크에서 묵기', 'In Kinderdijk', 'Kinderdijk', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('로테르담에서 다녀오기', 'Base in Rotterdam', 'Rotterdam Centraal', '거점에서 다녀오기|Day trip from a base', '로테르담에서 메트로와 489번 버스로 약 1시간 10분입니다.|About 1 hr 10 by metro and bus 489 from Rotterdam.'),
+  ],
   leiden: [
     a('운하 안쪽 구시가', 'Inside the canal ring', 'Breestraat, Leiden', '걸어서 다니기|On foot', '박물관과 운하, 식당이 모두 걸어서 10분 안에 있습니다.|Museums, canals and restaurants are all within a ten-minute walk.'),
     a('암스테르담·헤이그에서 다녀오기', 'Base in Amsterdam or The Hague', 'Leiden Centraal', '당일치기|Day trip', '암스테르담에서 약 35분, 헤이그에서 약 11분이라 하루에 다녀오기 쉽습니다.|About 35 min from Amsterdam and 11 from The Hague by train, an easy day out.'),

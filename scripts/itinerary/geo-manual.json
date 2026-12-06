@@ -13371,11 +13371,6 @@
     7.08242,
     "OSM Nominatim: HR Giger Museum, Gruyères (de.wikipedia 12m)"
   ],
-  "amsterdam-h9": [
-    52.49638,
-    5.06827,
-    "OSM Nominatim: Volendam, Edam-Volendam, Noord-Holland, Nederland (Wikipedia 345m)"
-  ],
   "rotterdam-h3": [
     51.92039,
     4.49013,
@@ -22186,5 +22181,135 @@
   "coburg-h1": [
     50.25825,
     10.96463
+  ],
+  "zaandam-h1": [
+    52.47505,
+    4.81798,
+    "moved from amsterdam-h8 (OSM Zaanse Schans + Wikidata)"
+  ],
+  "volendam-h1": [
+    52.49638,
+    5.06827,
+    "OSM Nominatim: Volendam, Edam-Volendam, Noord-Holland, Nederland (Wikipedia 345m)"
+  ],
+  "kinderdijk-h1": [
+    51.8887,
+    4.6357,
+    "moved from rotterdam-h7 (OSM Kinderdijk + Wikidata)"
+  ],
+  "zaandam-h2": [
+    52.47352,
+    4.82238,
+    "OSM Nominatim + Wikidata P625 (24m)"
+  ],
+  "zaandam-h3": [
+    52.43733,
+    4.82342,
+    "OSM Nominatim + Wikidata P625 (1m)"
+  ],
+  "volendam-h2": [
+    52.4949,
+    5.07068,
+    "OSM Nominatim + Wikidata P625 (24m)"
+  ],
+  "volendam-h3": [
+    52.45787,
+    5.10683,
+    "OSM Nominatim + Wikidata P625 (23m)"
+  ],
+  "alkmaar-h1": [
+    52.63136,
+    4.75007,
+    "OSM Nominatim + Wikidata P625 (15m)"
+  ],
+  "alkmaar-h2": [
+    52.63139,
+    4.75013,
+    "OSM Nominatim + Wikidata P625 (10m)"
+  ],
+  "alkmaar-h3": [
+    52.63256,
+    4.74386,
+    "OSM Nominatim + Wikidata P625 (7m)"
+  ],
+  "alkmaar-h4": [
+    52.63344,
+    4.74362,
+    "OSM Nominatim + Wikidata P625 (5m)"
+  ],
+  "hoorn-h1": [
+    52.63941,
+    5.05913,
+    "OSM Nominatim + Wikidata P625 (22m)"
+  ],
+  "hoorn-h2": [
+    52.63704,
+    5.06313,
+    "OSM Nominatim + Wikidata P625 (12m)"
+  ],
+  "enkhuizen-h1": [
+    52.70763,
+    5.3016,
+    "OSM Nominatim + Wikidata P625 (123m)"
+  ],
+  "enkhuizen-h2": [
+    52.70074,
+    5.29299,
+    "OSM Nominatim + Wikidata P625 (11m)"
+  ],
+  "enkhuizen-h3": [
+    52.7034,
+    5.28654,
+    "OSM Nominatim + Wikidata P625 (20m)"
+  ],
+  "texel-h1": [
+    53.07764,
+    4.74487,
+    "OSM Nominatim + Wikidata P625 (31m)"
+  ],
+  "texel-h3": [
+    53.03914,
+    4.84814,
+    "OSM Nominatim + Wikidata P625 (63m)"
+  ],
+  "texel-h4": [
+    53.18213,
+    4.85527,
+    "OSM Nominatim + Wikidata P625 (21m)"
+  ],
+  "texel-h5": [
+    53.05523,
+    4.79674,
+    "OSM Nominatim + Wikidata P625 (76m)"
+  ],
+  "gouda-h1": [
+    52.01166,
+    4.71054,
+    "OSM Nominatim + Wikidata P625 (1m)"
+  ],
+  "gouda-h2": [
+    52.01076,
+    4.71149,
+    "OSM Nominatim + Wikidata P625 (11m)"
+  ],
+  "gouda-h3": [
+    52.01233,
+    4.71088,
+    "OSM Nominatim + Wikidata P625 (19m)"
+  ],
+  "gouda-h4": [
+    52.01009,
+    4.71123,
+    "OSM Nominatim + Wikidata P625 (2m)"
+  ],
+  "dordrecht-h2": [
+    51.81412,
+    4.67215,
+    "OSM Nominatim + Wikidata P625 (29m)"
+  ],
+  "dordrecht-h4": [
+    51.81959,
+    4.67028,
+    "OSM Nominatim + Wikidata P625 (1m)"
   ]
 }

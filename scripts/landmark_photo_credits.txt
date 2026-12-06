@@ -1104,11 +1104,7 @@ highlights/cochem-5.jpg | https://commons.wikimedia.org/wiki/File:Marktplatz-Coc
 highlights/bamberg-3.jpg | https://commons.wikimedia.org/wiki/File:Bamberg-Rosengarten-Panorama.JPG | CC BY-SA 3.0 | Reinhard Kirchner
 highlights/cochem-2.jpg | https://commons.wikimedia.org/wiki/File:Mosel_promenade_Cochem.jpg | CC BY-SA 3.0 | Sjokolade
 highlights/cochem-3.jpg | https://commons.wikimedia.org/wiki/File:GER_Cochem,_Pinnerkreuz,_Aussicht_016.jpg | CC BY 4.0 | -wuppertaler
-highlights/amsterdam-8.jpg | https://commons.wikimedia.org/wiki/File:Zaanse_Schans_(NL),_Windm%C3%BChlen_--_2026_--_0509.jpg | CC BY-SA 4.0 | Dietmar Rabich
-highlights/amsterdam-9.jpg | https://commons.wikimedia.org/wiki/File:Volendam_-_Havendijkje_-_View_WSW_I.jpg | CC BY-SA 4.0 | Txllxt TxllxT
-highlights/amsterdam-10.jpg | https://commons.wikimedia.org/wiki/File:Cheese_market_in_Alkmaar-0419.jpg | CC BY-SA 4.0 | Raimond Spekking
 highlights/amsterdam-11.jpg | https://commons.wikimedia.org/wiki/File:Keukenhof_tulips_(17591078720).jpg | CC BY 2.0 | Willem van Valkenburg from Delft, Netherlands
-highlights/rotterdam-7.jpg | https://commons.wikimedia.org/wiki/File:KinderdijkMolens02.jpg | CC BY-SA 3.0 | Lucas Hirschegger
 highlights/madrid-16.jpg | https://commons.wikimedia.org/wiki/File:Alcal%C3%A1_de_Henares_(RPS_08-08-2015)_Colegio_Mayor_de_San_Ildefonso,_fachada.png | CC BY-SA 4.0 | Raimundo Pastor
 highlights/madrid-17.jpg | https://commons.wikimedia.org/wiki/File:Royal_Palace_in_Aranjuez_Spain.jpg | CC BY-SA 3.0 | Ввласенко
 highlights/barcelona-25.jpg | https://commons.wikimedia.org/wiki/File:Teatre-Museu_Dal%C3%AD_(Figueres)_01.jpg | CC BY-SA 4.0 | Maksim Sokolov (maxergon.com)
@@ -8100,3 +8096,45 @@ highlights/gotha-2.jpg | https://commons.wikimedia.org/wiki/File:Ekhof-Theater_Z
 highlights/gotha-3.jpg | https://commons.wikimedia.org/wiki/File:Gotha-Orangerie-5.jpg | CC BY-SA 4.0 | SchiDD
 highlights/gotha-4.jpg | https://commons.wikimedia.org/wiki/File:Altes_Rathaus_and_Hauptmarkt_Gotha_2026-06-28_07.jpg | CC BY 4.0 | Leonhard Lenz
 highlights/gotha-5.jpg | https://commons.wikimedia.org/wiki/File:Th%C3%BCringerwaldbahn_Gotha_G4-65_tram_no_216_in_Gotha,Th%C3%BCringen._Germany_Aug_1991_(4778279162).jpg | CC BY-SA 2.0 | Sludge G
+cities/zaandam.jpg | https://www.flickr.com/photos/141783395@N02/50258676783 | CC0 1.0 | Pierre Blaché
+highlights/zaandam-1.jpg | https://commons.wikimedia.org/wiki/File:Zaanse_Schans_(NL),_Windm%C3%BChlen_--_2026_--_0509.jpg | CC BY-SA 4.0 | Dietmar Rabich
+highlights/zaandam-2.jpg | https://commons.wikimedia.org/wiki/File:Zaans_Museum_2017.jpg | CC BY-SA 4.0 | Steven Lek
+highlights/zaandam-3.jpg | https://commons.wikimedia.org/wiki/File:Zaandam_-_Krimp_-_View_South_on_Czar_Peter_House_-_%D0%94%D0%BE%D0%BC%D0%B8%D0%BA_%D0%9F%D0%B5%D1%82%D1%80%D0%B0_I.jpg | CC BY-SA 4.0 | Txllxt TxllxT
+cities/volendam.jpg | https://commons.wikimedia.org/wiki/File:Volendam_-_Havendijkje_-_Panorama_View_on_MS._Volendam_(ship,_1990)_Ferry_Volendam_-_Marken_05.jpg | CC BY-SA 4.0 | Txllxt TxllxT
+highlights/volendam-1.jpg | https://commons.wikimedia.org/wiki/File:Volendam_-_Zuideinde_-_View_East_on_Haven.jpg | CC BY-SA 4.0 | Txllxt TxllxT
+highlights/volendam-2.jpg | https://commons.wikimedia.org/wiki/File:Volendammer_Museum.JPG | CC BY-SA 3.0 | Dqfn13
+highlights/volendam-3.jpg | https://commons.wikimedia.org/wiki/File:Marken_Harbour_seen_from_the_southwest.jpg | CC BY-SA 4.0 | Ymblanter
+highlights/volendam-4.jpg | https://commons.wikimedia.org/wiki/File:Edam_-_Kwakelsteeg_-_View_ESE_on_Shipyard.jpg | CC BY-SA 4.0 | Txllxt TxllxT
+cities/alkmaar.jpg | https://commons.wikimedia.org/wiki/File:Alkmaar_klim_naar_de_hemel_04.jpg | CC BY-SA 4.0 | Rene Cortin
+highlights/alkmaar-1.jpg | https://commons.wikimedia.org/wiki/File:Cheese_market_in_Alkmaar-0419.jpg | CC BY-SA 4.0 | Raimond Spekking
+highlights/alkmaar-2.jpg | https://commons.wikimedia.org/wiki/File:Oostgevel_Hollands_Kaasmuseum,_Waagplein_2,_Alkmaar.jpg | CC BY-SA 4.0 | FakirNL
+highlights/alkmaar-3.jpg | https://commons.wikimedia.org/wiki/File:Alkmaar_-_Begijnenstraat_-_View_East_on_Grote_of_Sint_Laurenskerk_-_March_2011.jpg | CC BY-SA 4.0 | Txllxt TxllxT
+highlights/alkmaar-4.jpg | https://commons.wikimedia.org/wiki/File:Bibliotheek_en_Stedelijk_Museum,_Alkmaar.JPG | CC BY-SA 4.0 | Dqfn13
+cities/hoorn.jpg | https://commons.wikimedia.org/wiki/File:Stadtansicht_Hoorn_vom_Markermeer_(cropped).jpg | CC BY-SA 4.0 | Rolfcosar
+highlights/hoorn-1.jpg | https://commons.wikimedia.org/wiki/File:Roode_Steen_Hoorn_met_waaggebouw.jpg | CC0 | Gouwenaar
+highlights/hoorn-2.jpg | https://commons.wikimedia.org/wiki/File:Hoorn_-_Hoofdtoren_-_52961046087.jpg | CC BY 2.0 | Frans Berkelaar
+highlights/hoorn-3.jpg | https://commons.wikimedia.org/wiki/File:Locomotieven_Museumstoomtram_Hoorn_-_Medemblik_02.jpg | CC BY-SA 4.0 | Nxr-at
+cities/enkhuizen.jpg | https://commons.wikimedia.org/wiki/File:Enkhuizen,_Netherlands_-_panoramio_(123).jpg | CC BY-SA 3.0 | Ben Bender
+highlights/enkhuizen-1.jpg | https://commons.wikimedia.org/wiki/File:00_0400_Zuiderzeemuseum_-_Enkhuizen.jpg | CC BY-SA 4.0 | W. Bulach
+highlights/enkhuizen-2.jpg | https://commons.wikimedia.org/wiki/File:00_0493_Drommedaris_-_Enkhuizen.jpg | CC BY-SA 4.0 | W. Bulach
+highlights/enkhuizen-3.jpg | https://commons.wikimedia.org/wiki/File:Westerkerk_Enkhuizen_Zuidkant_20081227.jpg | Public domain | Pbech
+cities/texel.jpg | https://www.flickr.com/photos/141420435@N08/52487939461 | CC BY-SA 2.0 | nandasluijsmans
+highlights/texel-1.jpg | https://commons.wikimedia.org/wiki/File:Texel_-_Bleekersvallei_-_View_NE_on_Ecomare.jpg | CC BY-SA 4.0 | Txllxt TxllxT
+highlights/texel-2.jpg | https://commons.wikimedia.org/wiki/File:Texel_-_National_Park_Duinen_van_Texel_-_Bleekersvallei_-_Panorama_View_360%C2%B0_on_Flowering_Heather,_Calluna_vulgaris_05.jpg | CC BY-SA 4.0 | Txllxt TxllxT
+highlights/texel-3.jpg | https://www.flickr.com/photos/118542024@N05/46412663194 | CC BY 2.0 | wigofoto
+highlights/texel-4.jpg | https://commons.wikimedia.org/wiki/File:De_Cocksdorp,_vuurtoren_Eierland_RM35278_IMG_6024_2020-06-07_11.32.jpg | CC BY-SA 4.0 | Michielverbeek
+highlights/texel-5.jpg | https://www.flickr.com/photos/44206268@N07/14549360308 | CC BY 2.0 | Rene Mensen
+cities/gouda.jpg | https://commons.wikimedia.org/wiki/File:Gouda_vanuit_de_lucht.jpg | CC BY 2.0 | ben.fitzgerald on Flickr
+highlights/gouda-1.jpg | https://commons.wikimedia.org/wiki/File:Stadhuis_van_Gouda_2020.jpg | CC BY-SA 4.0 | Choinowski
+highlights/gouda-2.jpg | https://commons.wikimedia.org/wiki/File:Sint_Janskerk_Gouda_adjusted.PNG | CC BY-SA 3.0 | Afhaalchinees
+highlights/gouda-3.jpg | https://commons.wikimedia.org/wiki/File:De_Goudse_Waag_2024-12-01.jpg | CC0 | Andy Li
+highlights/gouda-4.jpg | https://commons.wikimedia.org/wiki/File:Museum_Gouda,_Gouda_750_jaar.jpg | CC BY-SA 4.0 | Agaath
+cities/dordrecht.jpg | https://commons.wikimedia.org/wiki/File:Dordrecht_View_Kalkhaven_017_9695.jpg | CC BY-SA 4.0 | Ludvig14
+highlights/dordrecht-1.jpg | https://commons.wikimedia.org/wiki/File:Dordrecht_Grote_Kerk_Meerdervoortkapel_1.jpg | CC BY 4.0 | Renée Kools
+highlights/dordrecht-2.jpg | https://commons.wikimedia.org/wiki/File:Dordrecht_-_Dordrechts_Museum.jpg | CC BY-SA 4.0 | Michiel1972
+highlights/dordrecht-3.jpg | https://commons.wikimedia.org/wiki/File:P1070846Huis_Van_Gijn.JPG | CC BY-SA 3.0 | G.Lanting
+highlights/dordrecht-4.jpg | https://commons.wikimedia.org/wiki/File:Dordrecht_Groothoofdspoort_detail.jpg | CC BY-SA 3.0 | Gillis Huppe
+highlights/dordrecht-5.jpg | https://commons.wikimedia.org/wiki/File:1-PC260072_Nationaal_Park_De_Biesbosch.JPG | CC BY-SA 3.0 nl | Nathalie de Winter
+cities/kinderdijk.jpg | https://www.flickr.com/photos/22490717@N02/12320889493 | CC BY-SA 2.0 | archer10 (Dennis)
+highlights/kinderdijk-1.jpg | https://commons.wikimedia.org/wiki/File:KinderdijkMolens02.jpg | CC BY-SA 3.0 | Lucas Hirschegger
+highlights/kinderdijk-2.jpg | https://commons.wikimedia.org/wiki/File:Interieur_molen_Kinderdijk_-_AMR_Molenfoto_-_20538743_-_RCE.jpg | CC BY-SA 4.0 | Frank Terpstra

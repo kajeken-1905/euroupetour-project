@@ -740,6 +740,22 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'leiden',
       tip: '기차로 약 35분. 운하 길을 걷고 국립 고대 유물 박물관과 1590년 식물원을 봅니다.|About 35 min by train: the canals, the National Museum of Antiquities and the botanical garden of 1590.',
     },
+    {
+      to: 'zaandam',
+      tip: '기차로 약 15분. 잔세스칸스 풍차 마을과 잔스 박물관, 표트르 대제가 묵은 오두막을 봅니다.|About 15 min by train: the Zaanse Schans windmills, the Zaans Museum and Peter the Great’s cottage.',
+    },
+    {
+      to: 'volendam',
+      tip: '버스로 약 30분. 폴렌담 제방 거리를 걷고 배로 마르컨에 건너갑니다.|About 30 min by bus: Volendam’s dyke, then the boat across to Marken.',
+    },
+    {
+      to: 'alkmaar',
+      tip: '기차로 약 40분. 3월 말~9월 금요일 오전엔 치즈 시장이 열립니다.|About 40 min by train; the cheese market runs on Friday mornings from late March to September.',
+    },
+    {
+      to: 'hoorn',
+      tip: '기차로 약 35분. 옛 항구와 로더 스테인 광장을 보고, 운행일엔 증기 기관차를 탑니다.|About 35 min by train: the old harbour and the Roode Steen, plus the steam tram on running days.',
+    },
   ],
   rotterdam: [
     {
@@ -749,6 +765,18 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'the-hague',
       tip: '마우리츠하위스와 의회 건물 비넨호프를 봅니다.|The Mauritshuis and the Binnenhof parliament.',
+    },
+    {
+      to: 'gouda',
+      tip: '기차로 약 20분. 마르크트 광장의 시청과 계량소, 스테인드글라스로 유명한 성 요한 교회를 봅니다.|About 20 min by train: the city hall and weigh house on the Markt and the Sint-Janskerk’s stained glass.',
+    },
+    {
+      to: 'dordrecht',
+      tip: '기차로 약 15분. 옛 항구와 대교회, 판 게인의 집을 봅니다.|About 15 min by train: the old harbours, the Grote Kerk and Huis Van Gijn.',
+    },
+    {
+      to: 'kinderdijk',
+      tip: '메트로와 버스로 약 1시간 10분. 세계유산 풍차 19기를 걸어서 둘러봅니다.|About 1 hr 10 by metro and bus: walk among the 19 World Heritage windmills.',
     },
   ],
   brussels: [
@@ -1798,6 +1826,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'maastricht',
       tip: '성 세르바티우스 성당과 서점이 된 도미니크 성당을 봅니다.|St Servatius and the Dominican church turned bookshop.',
     },
+    {
+      to: 'gouda',
+      tip: '기차로 약 20분. 시청과 계량소, 성 요한 교회를 봅니다. 교회는 일요일에 쉽니다.|About 20 min by train: the city hall, weigh house and Sint-Janskerk (closed on Sundays).',
+    },
   ],
   ghent: [
     {
@@ -2548,6 +2580,12 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'gotha',
       tip: '옛 공국 수도의 프리덴슈타인 궁전과 오랑주리를 봅니다.|Friedenstein Palace and the orangery in the old ducal capital.',
+    },
+  ],
+  hoorn: [
+    {
+      to: 'enkhuizen',
+      tip: '기차로 약 25분. 조이데르해 박물관과 드로메다리스 성문을 봅니다.|About 25 min by train: the Zuiderzee Museum and the Drommedaris gateway.',
     },
   ],
 }

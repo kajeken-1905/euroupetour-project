@@ -535,6 +535,43 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     rail: [['Steenwijk', '스테인베이크역', '스테인베이크 · 버스 연결|Steenwijk · bus link']],
   },
 
+  zaandam: {
+    air: [AMS('기차로 약 15분|about 15 min by train')],
+    rail: [['Zaandam', '잔담역'], ['Koog-Zaandijk', '코흐잔데이크역', '잔세스칸스|Zaanse Schans']],
+  },
+  volendam: {
+    air: [AMS('버스로 약 50분|about 50 min by bus')],
+    bus: [['Volendam, Centrum', '폴렌담 센트룸 정류장', '암스테르담 중앙역행 316번 버스|bus 316 to Amsterdam Centraal']],
+  },
+  alkmaar: {
+    air: [AMS('기차로 약 50분|about 50 min by train')],
+    rail: [['Alkmaar', '알크마르역']],
+  },
+  hoorn: {
+    air: [AMS('기차로 약 45분|about 45 min by train')],
+    rail: [['Hoorn', '호른역']],
+  },
+  enkhuizen: {
+    air: [AMS('기차로 약 1시간 20분|about 1 hr 20 by train')],
+    rail: [['Enkhuizen', '엔크하위전역', '항구 바로 앞|by the harbour']],
+  },
+  texel: {
+    air: [AMS('기차와 페리로 약 2시간 30분|about 2 hr 30 by train and ferry')],
+    rail: [['Den Helder', '덴헬더르역', 'TESO 페리 선착장까지 버스|bus to the TESO ferry']],
+    port: [['TESO ferry terminal, ’t Horntje', '트 호른처 TESO 페리 터미널', '덴헬더르행 페리 약 20분|ferry to Den Helder, about 20 min']],
+  },
+  gouda: {
+    air: [['Rotterdam The Hague (RTM)', '로테르담 헤이그 공항 (RTM)', '로테르담|Rotterdam'], AMS('기차로 약 1시간|about 1 hr by train')],
+    rail: [['Gouda', '하우다역']],
+  },
+  dordrecht: {
+    air: [['Rotterdam The Hague (RTM)', '로테르담 헤이그 공항 (RTM)', '로테르담|Rotterdam'], AMS('기차로 약 1시간|about 1 hr by train')],
+    rail: [['Dordrecht', '도르드레흐트역']],
+  },
+  kinderdijk: {
+    air: [['Rotterdam The Hague (RTM)', '로테르담 헤이그 공항 (RTM)', '로테르담|Rotterdam'], AMS('대중교통으로 약 1시간 40분|about 1 hr 40 by public transport')],
+    bus: [['Kinderdijk, Molenkade', '킨더다이크 몰렌카더 정류장', '489번 버스|bus 489']],
+  },
   // —— lu ——
   'luxembourg-city': {
     air: [['Luxembourg Findel (LUX)', '룩셈부르크 공항 (LUX)']],
