@@ -1306,6 +1306,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'wolfsburg',
       tip: '아우토슈타트 전시관과 카 타워를 보고 파에노 과학관에 들릅니다. 직통 ICE 시간에 맞춰 가세요.|The Autostadt pavilions and Car Towers, then phaeno; time it for a direct ICE.',
     },
+    {
+      to: 'lubbenau',
+      tip: '슈프레발트 물길을 거룻배로 따라가 마을 레데에 들릅니다.|A punt along the Spreewald channels to the village of Lehde.',
+    },
   ],
   munich: [
     {
@@ -1379,6 +1383,14 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'mainz',
       tip: '구텐베르크의 도시에서 대성당과 샤갈의 창을 보고 구시가 와인 주점에 들릅니다.|Gutenberg’s city: the cathedral, Chagall’s windows and an old-town wine tavern.',
     },
+    {
+      to: 'wiesbaden',
+      tip: '쿠어하우스와 온천, 네로베르크 산악열차(3월 말~10월)를 봅니다.|The Kurhaus, the springs and the Nerobergbahn (late March to October).',
+    },
+    {
+      to: 'fulda',
+      tip: 'ICE로 1시간 거리의 바로크 도시에서 대성당과 궁전을 봅니다.|The cathedral and palace of the Baroque town, an hour away by ICE.',
+    },
   ],
   stuttgart: [
     {
@@ -1437,6 +1449,15 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'luneburg',
       tip: '소금으로 부를 쌓은 한자 도시의 벽돌 박공 광장과 옛 항구를 걷습니다.|Stroll the brick-gabled squares and old harbour of the salt-rich Hanseatic town.',
     },
+    {
+      to: 'kiel',
+      tip: '킬 피오르의 해안 산책로와 운하 갑문을 봅니다. 6월 하순엔 킬 주간이 열립니다.|The fjord promenade and the canal locks; Kiel Week runs in late June.',
+    },
+    {
+      to: 'schleswig',
+      tip: '옛 공국 수도의 대성당과 바이킹 교역지 하이타부를 봅니다.|The old ducal capital’s cathedral and the Viking town of Hedeby.',
+      how: '기차로 약 1시간 40분|About 1 hr 40 by train',
+    },
   ],
   dresden: [
     {
@@ -1458,6 +1479,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'bad-schandau',
       tip: 'S반으로 라텐역에 내려 바스타이 다리를 걷고, 바트샨다우로 옮겨 키르니치 계곡 전차를 탑니다.|S-Bahn to Rathen for the Bastei Bridge, then on to Bad Schandau for the Kirnitzschtal tram.',
+    },
+    {
+      to: 'bautzen',
+      tip: '소르브 문화의 도시에서 탑과 대성당, 오르텐부르크를 봅니다.|The towers, the cathedral and the Ortenburg in the city of Sorbian culture.',
     },
   ],
   athens: [
@@ -1813,6 +1838,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'kitzbuhel',
       tip: '구시가를 걷고 하넨캄 곤돌라로 슈트라이프 출발점까지 올라갑니다.|The old town, then the Hahnenkamm gondola up to the start of the Streif.',
     },
+    {
+      to: 'mittenwald',
+      tip: '미텐발트선을 타고 국경 너머 바이올린의 마을에 갑니다.|Over the border on the Mittenwald Railway to the violin-making village.',
+    },
   ],
   graz: [
     {
@@ -1905,6 +1934,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'speyer',
       tip: '대성당과 유대인 마당, 기술 박물관을 봅니다.|The cathedral, the Judenhof and the Technik Museum.',
     },
+    {
+      to: 'worms',
+      tip: '라인강 건너 니벨룽겐의 도시에서 대성당과 유대 유산을 봅니다.|The cathedral and Jewish heritage of the city of the Nibelungs across the Rhine.',
+    },
   ],
   cologne: [
     {
@@ -1930,6 +1963,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'wuppertal',
       tip: '매달린 열차 슈베베반을 끝에서 끝까지 타고 동물원과 미술관을 봅니다.|Ride the Schwebebahn end to end and see the zoo and art museum.',
+    },
+    {
+      to: 'koblenz',
+      tip: '두 강이 만나는 도이체스 에크와 에렌브라이트슈타인 요새를 봅니다.|The Deutsches Eck where the rivers meet and the Ehrenbreitstein fortress.',
     },
   ],
   gdansk: [
@@ -2293,6 +2330,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'celle',
       tip: '목조 가옥 구시가를 걷고 첼레 성의 바로크 극장을 봅니다. 성은 월요일에 쉽니다.|Walk the half-timbered old town and see the castle’s Baroque theatre; the castle is closed on Mondays.',
     },
+    {
+      to: 'braunschweig',
+      tip: '사자공 하인리히의 도시에서 대성당과 사자상, 미술관을 봅니다.|The cathedral, the Lion and the art museum in Henry the Lion’s city.',
+    },
   ],
   hameln: [
     {
@@ -2326,6 +2367,18 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'bacharach',
       tip: '목조 가옥 골목과 성벽 길을 걷고 베르너 예배당을 지나 슈타레크 성에 오릅니다.|The half-timbered lanes and wall walk, then up past the Werner Chapel to Stahleck Castle.',
+    },
+    {
+      to: 'wiesbaden',
+      tip: '라인강 건너 온천 도시의 쿠어하우스와 마르크트 교회를 봅니다.|The Kurhaus and Marktkirche of the spa town across the Rhine.',
+    },
+    {
+      to: 'koblenz',
+      tip: '라인강 협곡을 따라 올라가 두 강이 만나는 도시를 봅니다.|Up the Rhine gorge to the city where two rivers meet.',
+    },
+    {
+      to: 'worms',
+      tip: '황제 대성당과 루터 기념비, 세계유산 유대인 묘지를 봅니다.|The imperial cathedral, the Luther Monument and the World Heritage Jewish cemetery.',
     },
   ],
   rudesheim: [
@@ -2365,6 +2418,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'oberammergau',
       tip: '벽화 마을과 수난극 극장을 보고 에탈 수도원, 린더호프 궁전에 들릅니다.|The painted village and the Passion Play Theatre, then Ettal Abbey and Linderhof Palace.',
     },
+    {
+      to: 'mittenwald',
+      tip: '그림 장식 집과 바이올린 제작 박물관을 보고 카르벤델 케이블카를 탑니다.|Painted houses, the violin museum and the Karwendel cable car.',
+    },
   ],
   quedlinburg: [
     {
@@ -2393,11 +2450,104 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'halle',
       tip: '마르크트 광장과 헨델 하우스, 네브라 하늘 원반을 봅니다. 박물관은 월요일에 쉽니다.|The Market Square, the Handel House and the Nebra sky disc; the museums are closed on Mondays.',
     },
+    {
+      to: 'jena',
+      tip: '잘레강 가 대학 도시의 차이스 천문관과 식물원을 봅니다.|The Zeiss Planetarium and botanical garden of the university city on the Saale.',
+    },
   ],
   naumburg: [
     {
       to: 'halle',
       tip: '마르크트 광장과 헨델 하우스, 네브라 하늘 원반을 봅니다. 박물관은 월요일에 쉽니다.|The Market Square, the Handel House and the Nebra sky disc; the museums are closed on Mondays.',
+    },
+  ],
+  lubeck: [
+    {
+      to: 'kiel',
+      tip: '발트해 항구 도시의 해안 산책로와 해양 박물관을 봅니다.|The waterfront and maritime museum of the Baltic port.',
+    },
+  ],
+  kiel: [
+    {
+      to: 'schleswig',
+      tip: '대성당과 홀름 어촌 마을, 바이킹 박물관 하이타부를 봅니다.|The cathedral, the Holm fishing quarter and the Hedeby Viking Museum.',
+    },
+  ],
+  wolfsburg: [
+    {
+      to: 'braunschweig',
+      tip: '기차로 20분 거리의 옛 공국 수도를 걷습니다.|The old ducal capital, 20 min away by train.',
+    },
+  ],
+  kassel: [
+    {
+      to: 'fulda',
+      tip: 'ICE로 30분 거리에서 성 보니파시오의 대성당과 궁전을 봅니다.|St Boniface’s cathedral and the palace, 30 min away by ICE.',
+    },
+  ],
+  bacharach: [
+    {
+      to: 'koblenz',
+      tip: '라인강 협곡 북쪽 끝의 도시에서 요새와 구시가를 봅니다.|The fortress and old town at the northern end of the Rhine gorge.',
+    },
+  ],
+  speyer: [
+    {
+      to: 'worms',
+      tip: '같은 세계유산(SchUM)으로 묶인 보름스의 유대인 묘지와 대성당을 봅니다.|Worms’s Jewish cemetery and cathedral, listed with Speyer in the same World Heritage site.',
+      how: '기차로 약 1시간(만하임·루트비히스하펜 환승)|About 1 hr by train, changing at Ludwigshafen',
+    },
+  ],
+  konstanz: [
+    {
+      to: 'meersburg',
+      tip: '카페리로 호수를 건너 옛 성과 새 궁전, 포도밭 골목을 걷습니다.|Cross the lake by car ferry to the old castle, the New Palace and the vineyard lanes.',
+      how: '카페리로 약 20분|About 20 min by car ferry',
+    },
+  ],
+  lindau: [
+    {
+      to: 'meersburg',
+      tip: '보덴호 북쪽 기슭의 성 마을을 봅니다.|The castle town on the north shore of the lake.',
+      how: '기차와 버스로 약 1시간 20분|About 1 hr 20 by train and bus',
+    },
+  ],
+  bamberg: [
+    {
+      to: 'coburg',
+      tip: '기차로 30분 거리에서 요새와 궁전, 마르크트 광장을 봅니다.|The fortress, the palace and the Market Square, 30 min away by train.',
+    },
+  ],
+  erfurt: [
+    {
+      to: 'coburg',
+      tip: '튀링겐 숲을 넘어 프랑켄의 요새 도시를 봅니다.|Over the Thuringian Forest to the fortress town of Franconia.',
+    },
+    {
+      to: 'jena',
+      tip: '대학 도시의 천문관과 옌타워 전망대를 봅니다.|The planetarium and the JenTower view in the university city.',
+    },
+    {
+      to: 'gotha',
+      tip: '기차로 15분 거리의 프리덴슈타인 궁전과 바로크 극장을 봅니다. 월요일엔 쉽니다.|Friedenstein Palace and its Baroque theatre, 15 min away by train; closed on Mondays.',
+    },
+  ],
+  gorlitz: [
+    {
+      to: 'bautzen',
+      tip: '기차로 30분 거리의 탑의 도시를 봅니다.|The city of towers, 30 min away by train.',
+    },
+  ],
+  weimar: [
+    {
+      to: 'jena',
+      tip: '기차로 15분 거리에서 차이스 천문관과 식물원을 봅니다.|The Zeiss Planetarium and the botanical garden, 15 min away by train.',
+    },
+  ],
+  eisenach: [
+    {
+      to: 'gotha',
+      tip: '옛 공국 수도의 프리덴슈타인 궁전과 오랑주리를 봅니다.|Friedenstein Palace and the orangery in the old ducal capital.',
     },
   ],
 }

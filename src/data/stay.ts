@@ -385,6 +385,51 @@ export const STAY: Record<string, StayArea[]> = {
   halle: [
     a('구시가', 'The old town', 'Halle Altstadt', '처음 가는 여행에 추천|Best for a first visit', '마르크트 광장 주변으로 박물관이 모두 걸어서 닿습니다.|The museums are all on foot around the Market Square.'),
   ],
+  kiel: [
+    a('중앙역과 구시가 사이', 'Between the station and the old town', 'Kiel Hauptbahnhof', '처음 가는 여행에 추천|Best for a first visit', '항구와 해양 박물관, 킬리니에가 모두 걸어서 닿습니다.|The harbour, maritime museum and Kiellinie are all on foot.'),
+  ],
+  schleswig: [
+    a('구시가와 대성당 주변', 'Old town around the cathedral', 'Schleswiger Dom', '처음 가는 여행에 추천|Best for a first visit', '대성당과 홀름, 슐라이 강변이 걸어서 닿습니다.|The cathedral, the Holm and the Schlei waterfront are on foot.'),
+  ],
+  braunschweig: [
+    a('부르크 광장과 구시가', 'Burgplatz and the old town', 'Burgplatz Braunschweig', '처음 가는 여행에 추천|Best for a first visit', '대성당과 사자상, 궁전이 모두 걸어서 닿습니다.|The cathedral, the Lion and the palace are all on foot.'),
+  ],
+  wiesbaden: [
+    a('쿠어하우스와 구시가 사이', 'Between the Kurhaus and the old town', 'Kurhaus Wiesbaden', '처음 가는 여행에 추천|Best for a first visit', '온천과 교회, 박물관이 모두 걸어서 닿습니다.|The springs, church and museum are all on foot.'),
+  ],
+  fulda: [
+    a('바로크 지구', 'Baroque quarter', 'Fuldaer Dom', '처음 가는 여행에 추천|Best for a first visit', '대성당과 궁전, 역이 모두 걸어서 닿습니다.|The cathedral, the palace and the station are all on foot.'),
+  ],
+  koblenz: [
+    a('구시가', 'Old town', 'Altstadt Koblenz', '처음 가는 여행에 추천|Best for a first visit', '도이체스 에크와 케이블카 승강장, 교회들이 걸어서 닿습니다.|The Deutsches Eck, the cable car and the churches are all on foot.'),
+  ],
+  worms: [
+    a('대성당 주변 구시가', 'Old town by the cathedral', 'Wormser Dom', '처음 가는 여행에 추천|Best for a first visit', '대성당과 루터 기념비, 유대인 지구가 걸어서 닿습니다.|The cathedral, the Luther Monument and the Jewish quarter are on foot.'),
+  ],
+  meersburg: [
+    a('구시가에서 묵기', 'In the old town', 'Meersburg', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('콘스탄츠에서 다녀오기', 'Base in Konstanz', 'Konstanz', '거점에서 다녀오기|Day trip from a base', '콘스탄츠에서 카페리로 약 20분입니다.|About 20 min by car ferry from Konstanz.'),
+  ],
+  coburg: [
+    a('마르크트 광장 주변', 'Around the Market Square', 'Marktplatz Coburg', '처음 가는 여행에 추천|Best for a first visit', '광장과 궁전, 역이 걸어서 닿습니다.|The square, the palace and the station are on foot.'),
+  ],
+  mittenwald: [
+    a('마을에서 묵기', 'In the town', 'Mittenwald', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('가르미슈파르텐키르헨에서 다녀오기', 'Base in Garmisch-Partenkirchen', 'Garmisch-Partenkirchen', '거점에서 다녀오기|Day trip from a base', '가르미슈파르텐키르헨에서 기차로 약 20분입니다.|About 20 min by train from Garmisch-Partenkirchen.'),
+  ],
+  lubbenau: [
+    a('마을에서 묵기', 'In the town', 'Lübbenau/Spreewald', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('베를린에서 다녀오기', 'Base in Berlin', 'Berlin Hauptbahnhof', '거점에서 다녀오기|Day trip from a base', '베를린에서 기차로 약 1시간 15분입니다.|About 1 hr 15 by train from Berlin.'),
+  ],
+  bautzen: [
+    a('구시가', 'Old town', 'Hauptmarkt Bautzen', '처음 가는 여행에 추천|Best for a first visit', '대성당과 탑, 오르텐부르크가 모두 걸어서 닿습니다.|The cathedral, the towers and the Ortenburg are all on foot.'),
+  ],
+  jena: [
+    a('구시가', 'Old town', 'Markt Jena', '처음 가는 여행에 추천|Best for a first visit', '천문관과 식물원, 옌타워가 모두 걸어서 닿습니다.|The planetarium, the botanical garden and the JenTower are all on foot.'),
+  ],
+  gotha: [
+    a('하우프트마르크트 주변', 'Around the Hauptmarkt', 'Hauptmarkt Gotha', '처음 가는 여행에 추천|Best for a first visit', '궁전과 오랑주리, 구시가가 걸어서 닿습니다.|The palace, the orangery and the old town are on foot.'),
+  ],
   hannover: [
     a('중앙역과 크뢰프케 주변', 'Around the main station & Kröpcke', 'Kröpcke Hannover', '처음이라면|First visit', '역과 쇼핑가, 구시가가 걸어서 닿고 트램이 모입니다.|The station, shopping streets and old town on foot, with the trams meeting here.'),
   ],

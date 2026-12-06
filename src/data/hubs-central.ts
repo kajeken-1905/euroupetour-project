@@ -392,6 +392,62 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     air: [['Leipzig/Halle (LEJ)', '라이프치히/할레 공항 (LEJ)', '기차로 약 15분|about 15 min by train']],
     rail: [['Halle (Saale) Hbf', '할레 중앙역']],
   },
+  kiel: {
+    air: [['Hamburg (HAM)', '함부르크 공항 (HAM)', '기차로 약 1시간 45분|about 1 hr 45 by train']],
+    rail: [['Kiel Hbf', '킬 중앙역', '항구 바로 앞|right by the harbour']],
+  },
+  schleswig: {
+    air: [['Hamburg (HAM)', '함부르크 공항 (HAM)', '기차로 약 2시간 20분|about 2 hr 20 by train']],
+    rail: [['Schleswig', '슐레스비히역', '구시가까지 버스로 약 5분|about 5 min by bus to the old town']],
+  },
+  braunschweig: {
+    air: [['Hannover (HAJ)', '하노버 공항 (HAJ)', '기차로 약 1시간 15분|about 1 hr 15 by train'], BER('기차로 약 2시간 30분|about 2 hr 30 by train')],
+    rail: [['Braunschweig Hbf', '브라운슈바이크 중앙역', '시내까지 트램으로 약 10분|about 10 min by tram to the centre']],
+  },
+  wiesbaden: {
+    air: [FRA('S반으로 약 40분|about 40 min by S-Bahn')],
+    rail: [['Wiesbaden Hbf', '비스바덴 중앙역', '쿠어하우스까지 버스로 약 10분|about 10 min by bus to the Kurhaus']],
+  },
+  fulda: {
+    air: [FRA('기차로 약 1시간 30분|about 1 hr 30 by train')],
+    rail: [['Fulda', '풀다역', '대성당까지 걸어서 약 15분|about 15 min walk to the cathedral']],
+  },
+  koblenz: {
+    air: [FRA('기차로 약 1시간 30분|about 1 hr 30 by train')],
+    rail: [['Koblenz Hbf', '코블렌츠 중앙역', '구시가까지 버스로 약 10분|about 10 min by bus to the old town']],
+  },
+  worms: {
+    air: [FRA('기차로 약 1시간 15분|about 1 hr 15 by train')],
+    rail: [['Worms Hbf', '보름스 중앙역', '대성당까지 걸어서 약 10분|about 10 min walk to the cathedral']],
+  },
+  meersburg: {
+    air: [['Friedrichshafen (FDH)', '프리드리히스하펜 공항 (FDH)', '버스로 약 1시간 20분|about 1 hr 20 by bus']],
+    bus: [['Meersburg Fähre', '메르스부르크 카페리 선착장', '콘스탄츠행 카페리|car ferry to Konstanz']],
+  },
+  coburg: {
+    air: [['Nürnberg (NUE)', '뉘른베르크 공항 (NUE)', '기차로 약 1시간 40분|about 1 hr 40 by train']],
+    rail: [['Coburg', '코부르크역', '마르크트 광장까지 걸어서 약 10분|about 10 min walk to the Market Square']],
+  },
+  mittenwald: {
+    air: [['Innsbruck (INN)', '인스브루크 공항 (INN)', '기차와 버스로 약 1시간 30분|about 1 hr 30 by train and bus'], MUC('기차로 약 2시간 45분|about 2 hr 45 by train')],
+    rail: [['Mittenwald', '미텐발트역', '오버마르크트까지 걸어서 약 5분|about 5 min walk to the Obermarkt']],
+  },
+  lubbenau: {
+    air: [BER('기차로 약 1시간|about 1 hr by train')],
+    rail: [['Lübbenau (Spreewald)', '뤼베나우역', '항구까지 걸어서 약 15분|about 15 min walk to the harbour']],
+  },
+  bautzen: {
+    air: [['Dresden (DRS)', '드레스덴 공항 (DRS)', '기차로 약 1시간|about 1 hr by train']],
+    rail: [['Bautzen', '바우첸역', '구시가까지 걸어서 약 15분|about 15 min walk to the old town']],
+  },
+  jena: {
+    air: [['Leipzig/Halle (LEJ)', '라이프치히/할레 공항 (LEJ)', '기차로 약 2시간|about 2 hr by train']],
+    rail: [['Jena Paradies', '예나 파라디스역', '라이프치히·뉘른베르크 방면|trains to Leipzig and Nuremberg'], ['Jena West', '예나 서역', '바이마르·에르푸르트 방면|trains to Weimar and Erfurt']],
+  },
+  gotha: {
+    air: [['Leipzig/Halle (LEJ)', '라이프치히/할레 공항 (LEJ)', '기차로 약 2시간|about 2 hr by train']],
+    rail: [['Gotha', '고타역', '궁전까지 걸어서 약 15분|about 15 min walk to the palace']],
+  },
   // —— be ——
   brussels: {
     air: [

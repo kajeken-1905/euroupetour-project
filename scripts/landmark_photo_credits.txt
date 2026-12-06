@@ -5153,7 +5153,6 @@ highlights/konstanz-1.jpg | https://commons.wikimedia.org/wiki/File:M%C3%BCnster
 highlights/konstanz-2.jpg | https://commons.wikimedia.org/wiki/File:Statue_Imperia_9_m_hoch_Konstanz_Hafeneinfahrt_Bodensee_Foto_Wolfgang_Pehlemann_DSCN9085.jpg | CC BY-SA 3.0 de | Wolfgang Pehlemann
 highlights/konstanz-3.jpg | https://commons.wikimedia.org/wiki/File:Petershausen_und_Niederburg,_vom_M%C3%BCnster_Konstanz_20240404_0136.jpg | CC BY-SA 4.0 | Tilman2007
 highlights/konstanz-4.jpg | https://commons.wikimedia.org/wiki/File:InselReichenau_20090709_MartinSteiger_CCBYSA_001.jpg | CC BY-SA 4.0 | Martin Steiger
-highlights/konstanz-5.jpg | https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Burg_Meersburg_(view_from_the_south).jpg | CC BY-SA 4.0 | Carsten Steger
 highlights/eisenach-1.jpg | https://commons.wikimedia.org/wiki/File:Outside_view_of_Wartburg_Castle_(4).jpg | CC BY-SA 4.0 | Krzysztof Golik
 highlights/eisenach-2.jpg | https://commons.wikimedia.org/wiki/File:Bachhaus_Eisenach_-_Flickr_-_tm-md_(19).jpg | CC BY-SA 2.0 | Torsten Maue
 highlights/eisenach-3.jpg | https://commons.wikimedia.org/wiki/File:20040927360DR_Eisenach_Lutherhaus_Lutherplatz_8.jpg | CC BY-SA 4.0 | Jörg Blobelt
@@ -8019,3 +8018,85 @@ highlights/halle-2.jpg | https://commons.wikimedia.org/wiki/File:2014_04_H%C3%A4
 highlights/halle-3.jpg | https://commons.wikimedia.org/wiki/File:Landesamt_f%C3%BCr_Denkmalpflege_und_Arch%C3%A4ologie_Landesmuseum_f%C3%BCr_Vorgeschichte,_Giebichenstein_Halle_(Saale)_-_panoramio.jpg | CC BY 3.0 | paul muster
 highlights/halle-4.jpg | https://commons.wikimedia.org/wiki/File:KST_Moritzburg_Halle_Jann.jpg | CC BY-SA 3.0 | © Kulturstiftung Sachsen-Anhalt, Christoph Jann
 highlights/halle-5.jpg | https://commons.wikimedia.org/wiki/File:Historisches_Waisenhaus_der_Franckeschen_Stiftungen.jpg | CC BY-SA 4.0 | Uwe Gaasch
+cities/kiel.jpg | https://www.flickr.com/photos/59011406@N03/24901427325 | CC BY 2.0 | Uwe Niederberger
+highlights/kiel-1.jpg | https://commons.wikimedia.org/wiki/File:Kiellinie,_Kiel,_Alemania,_2019-09-10,_DD_11.jpg | CC BY-SA 4.0 | Diego Delso
+highlights/kiel-2.jpg | https://commons.wikimedia.org/wiki/File:Schifffahrtsmuseum_Kiel_2014.jpg | CC BY-SA 3.0 | Holger.Ellgaard
+highlights/kiel-3.jpg | https://commons.wikimedia.org/wiki/File:Schleuse_Kiel-Holtenau_(49944566958).jpg | CC BY 2.0 | Federal Waterways Engineering and Research Institute
+highlights/kiel-4.jpg | https://commons.wikimedia.org/wiki/File:Ehrenmal_und_Uboot_Laboe.jpg | CC BY-SA 3.0 | RThiele
+cities/schleswig.jpg | https://commons.wikimedia.org/wiki/File:Schleswig_WT2005.jpg | CC BY-SA 3.0 | No machine-readable author provided. Wikitour assumed (based
+highlights/schleswig-1.jpg | https://commons.wikimedia.org/wiki/File:Schleswiger_Dom,_Turm.jpg | CC BY 4.0 | Christian Alexander Otto
+highlights/schleswig-2.jpg | https://commons.wikimedia.org/wiki/File:Schleswig_Holm_Friedhof_964.jpg | CC BY-SA 4.0 | GFreihalter
+highlights/schleswig-3.jpg | https://commons.wikimedia.org/wiki/File:Aerial_image_of_Gottorf_Castle_(view_from_the_south).jpg | CC BY-SA 4.0 | Carsten Steger
+highlights/schleswig-4.jpg | https://commons.wikimedia.org/wiki/File:Schleswig_-_K%C3%B6nigsallee_-_Neuwerkgarten_-_Terrassengarten_-_Globushaus_-_Globus_02_ies.jpg | CC BY-SA 3.0 | Frank Vincentz
+highlights/schleswig-5.jpg | https://commons.wikimedia.org/wiki/File:Haithabu_Anlage.jpg | CC BY-SA 4.0 | Siegbert Brey
+cities/braunschweig.jpg | https://commons.wikimedia.org/wiki/File:Braunschweig_Kohlmarkt.jpg | CC BY-SA 3.0 | Igge
+highlights/braunschweig-1.jpg | https://www.flickr.com/photos/76254519@N08/52158513631 | CC BY-SA 2.0 | greenoid
+highlights/braunschweig-2.jpg | https://commons.wikimedia.org/wiki/File:Braunschweig_Brunswick_Dom_Suedosten_(2008).JPG | Public domain | Brunswyk
+highlights/braunschweig-3.jpg | https://commons.wikimedia.org/wiki/File:Braunschweig_Herzog_Anton_Ulrich-Museum.jpg | CC BY-SA 4.0 | Ymblanter
+highlights/braunschweig-4.jpg | https://commons.wikimedia.org/wiki/File:Braunschweig_Brunswick_Schloss_Richmond_Frontansicht.jpg | CC BY-SA 3.0 | User:Brunswyk
+highlights/braunschweig-5.jpg | https://commons.wikimedia.org/wiki/File:Braunschweig_-_Happy_RIZZI_house_%26_St._Magni.jpg | CC BY-SA 4.0 | JoachimKohler-HB
+cities/wiesbaden.jpg | https://commons.wikimedia.org/wiki/File:Adolfstra%C3%9Fe_Wiesbaden_003.jpg | CC BY 2.0 | Rutger van der Maar
+highlights/wiesbaden-1.jpg | https://commons.wikimedia.org/wiki/File:Kurhaus_Wiesbaden_blaue_Stunde_290-L4.jpg | CC BY-SA 3.0 | Pedelecs
+highlights/wiesbaden-2.jpg | https://commons.wikimedia.org/wiki/File:Kochbrunnen_(Wiesbaden).jpg | CC0 | Marco Almbauer
+highlights/wiesbaden-3.jpg | https://commons.wikimedia.org/wiki/File:2014_Wiesbaden_Marktkirche.jpg | CC BY-SA 3.0 | Kreuzschnabel
+highlights/wiesbaden-4.jpg | https://commons.wikimedia.org/wiki/File:Museum_Wiesbaden_2019.jpg | CC BY-SA 4.0 | Museumwiesbaden
+highlights/wiesbaden-5.jpg | https://commons.wikimedia.org/wiki/File:Wiesbaden_Nerobergbahn_2010-05-01_17.08.21.jpg | CC BY-SA 4.0 | Alexander Hoernigk
+highlights/wiesbaden-6.jpg | https://commons.wikimedia.org/wiki/File:Russian-orthodox-church-wiesbaden.jpg | CC BY-SA 3.0 de | Wo st 01 
+(There are 682 Pictures in my Category)
+
+See also 
+highlights/wiesbaden-7.jpg | https://commons.wikimedia.org/wiki/File:Schloss_Biebrich,_Nordseite,_Wiesbaden-Biebrich,_150904,_ako.jpg | CC BY 3.0 de | Ansgar Koreng
+cities/fulda.jpg | https://commons.wikimedia.org/wiki/File:Fulda,_Schlossgarten,_2019-10_CN-06.jpg | CC BY-SA 4.0 | Steffen Schmitz (more photos)
+highlights/fulda-1.jpg | https://commons.wikimedia.org/wiki/File:Fuldaer_Dom_Fulda_20240212_0318.jpg | CC BY-SA 4.0 | Tilman2007
+highlights/fulda-2.jpg | https://commons.wikimedia.org/wiki/File:Michaelskirche_Fulda_(Ansicht_von_S%C3%BCdosten).jpg | CC BY-SA 4.0 | Jörg Braukmann
+highlights/fulda-3.jpg | https://commons.wikimedia.org/wiki/File:Fulda,_Schlossgarten,_2019-10_CN-08.jpg | CC BY-SA 4.0 | Steffen Schmitz (more photos)
+highlights/fulda-4.jpg | https://commons.wikimedia.org/wiki/File:Point_Alpha_-_Mahnmal_9640.jpg | CC BY-SA 3.0 de | Sven Teschke
+highlights/fulda-5.jpg | https://commons.wikimedia.org/wiki/File:Wasserkuppe_im_Winter.jpg | Public domain | Rainer Lippert
+cities/koblenz.jpg | https://commons.wikimedia.org/wiki/File:00_2011_6065_Koblenz_-_Blick_auf_die_Altstadt.jpg | CC BY-SA 4.0 | W. Bulach
+highlights/koblenz-1.jpg | https://commons.wikimedia.org/wiki/File:Koblenz_-_Emperor_William_Memorial_at_Deutsches_Eck_-_20240603221436.jpg | CC BY-SA 4.0 | Gillfoto
+highlights/koblenz-2.jpg | https://commons.wikimedia.org/wiki/File:Festung_Ehrenbreitstein_048.jpg | CC BY-SA 4.0 | Wolkenkratzer
+highlights/koblenz-3.jpg | https://commons.wikimedia.org/wiki/File:Koblenz,_Blick_aus_Seilbahn_-_MS_Wappen_von_K%C3%B6ln_(2011-07-17_BUGA).JPG | CC BY-SA 2.0 de | Lothar Spurzem
+highlights/koblenz-4.jpg | https://commons.wikimedia.org/wiki/File:Koblenz_-_Basilica_of_St._Castor_-_20240603233251.jpg | CC BY-SA 4.0 | Gillfoto
+highlights/koblenz-5.jpg | https://commons.wikimedia.org/wiki/File:Liebfrauenkirche,_Koblenz,_Nave_view_20200624_3.jpg | CC BY-SA 4.0 | DXR
+highlights/koblenz-6.jpg | https://commons.wikimedia.org/wiki/File:Kurf%C3%BCrstliches_Schloss_Koblenz_im_Winter.jpg | CC BY-SA 4.0 | Rolf Kranz
+cities/worms.jpg | https://commons.wikimedia.org/wiki/File:Dreifaltigkeitskirche_-_Worms_-_Germany_2017.jpg | CC BY-SA 4.0 | José Luiz
+highlights/worms-1.jpg | https://commons.wikimedia.org/wiki/File:Wormser_Dom_Ostfassade.jpg | CC BY-SA 4.0 | H.Helmlechner
+highlights/worms-2.jpg | https://commons.wikimedia.org/wiki/File:Lutherdenkmal_Worms_01.jpg | Public domain | Immanuel Giel
+highlights/worms-3.jpg | https://commons.wikimedia.org/wiki/File:DSC_0082_Old_Jewish_Cemetery_in_Worms_or_Heiliger_Sand,_Worms,_Germany.jpg | CC BY-SA 4.0 | JulienWittenberg
+highlights/worms-4.jpg | https://commons.wikimedia.org/wiki/File:Synagoge_Worms-4156.jpg | CC BY-SA 3.0 | Dietrich Krieger
+cities/meersburg.jpg | https://commons.wikimedia.org/wiki/File:Blick_durchs_Obertor_auf_den_Marktplatz_Meersburg_(2018).jpg | CC BY-SA 4.0 | JoachimKohler-HB
+highlights/meersburg-1.jpg | https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Burg_Meersburg_(view_from_the_south).jpg | CC BY-SA 4.0 | Carsten Steger
+highlights/meersburg-2.jpg | https://commons.wikimedia.org/wiki/File:Neues_Schloss_Bensberg,_June_2021.jpg | CC BY-SA 4.0 | Martin Falbisoner
+highlights/meersburg-3.jpg | https://commons.wikimedia.org/wiki/File:Meersburg_Unterstadt_vom_neuen_Schloss_gesehen.jpg | CC BY 3.0 | Photo: Andreas Praefcke
+highlights/meersburg-4.jpg | https://commons.wikimedia.org/wiki/File:Pfahlbaumuseum_Unteruhldingen_Bronzezeitdorf_Unteruhldingen_SO_2010_04_10.jpg | CC BY-SA 4.0 | Andreas F. Borchert
+cities/coburg.jpg | https://commons.wikimedia.org/wiki/File:Panorama_Altstadt_Coburg.jpg | CC BY-SA 4.0 | Überfranke
+highlights/coburg-1.jpg | https://commons.wikimedia.org/wiki/File:Coburg_-_Marktplatz.jpg | Public domain | AnonymousUnknown author
+highlights/coburg-2.jpg | https://commons.wikimedia.org/wiki/File:Schloss_Ehrenburg_Coburg_Luftbild-20240811-RM-164312.jpg | CC BY-SA 4.0 | Reinhold Möller Ermell
+highlights/coburg-3.jpg | https://commons.wikimedia.org/wiki/File:Veste_Coburg_Luftbild-20240811-RM-162430.jpg | CC BY-SA 4.0 | Reinhold Möller Ermell
+highlights/coburg-4.jpg | https://commons.wikimedia.org/wiki/File:Schloss_Rosenau_1900.jpg | Public domain | Unknown authorUnknown author
+cities/mittenwald.jpg | https://commons.wikimedia.org/wiki/File:Luftbild_Mittenwald,_Lautersee,_Karwendel.jpg | CC BY-SA 4.0 | BDAttitude
+highlights/mittenwald-1.jpg | https://www.flickr.com/photos/99667320@N06/30790506441 | CC BY 2.0 | Pixelteufel
+highlights/mittenwald-2.jpg | https://commons.wikimedia.org/wiki/File:Mittenwald,_Ballenhausgasse_3,_Geigenbaumuseum,_6.jpeg | CC BY-SA 4.0 | Renardo la vulpo
+highlights/mittenwald-3.jpg | https://commons.wikimedia.org/wiki/File:20240911_xl_1243-Karwendelbahn_(Seilbahn),_Bergstation,_Blick_vom_Stein-Garten_in_Mittenwald.jpg | CC BY-SA 4.0 | Molgreen
+highlights/mittenwald-4.jpg | https://commons.wikimedia.org/wiki/File:Leutascher_Ache.jpg | CC BY-SA 3.0 | Tiia Monto
+cities/lubbenau.jpg | https://commons.wikimedia.org/wiki/File:20250207_xl_1044-L%C3%BCbbenau-Spreewald,_Willkommensschild,_Schmiedeeisen.jpg | CC BY-SA 4.0 | Molgreen
+highlights/lubbenau-1.jpg | https://commons.wikimedia.org/wiki/File:L%C3%BCbbenau_-_Spreewaldhafen_0001.jpg | CC BY-SA 3.0 | Stefan Fussan
+highlights/lubbenau-2.jpg | https://commons.wikimedia.org/wiki/File:Freilandmuseum_Lehde_1.JPG | Public domain | Brücke-Osteuropa
+highlights/lubbenau-3.jpg | https://commons.wikimedia.org/wiki/File:Schloss_L%C3%BCbbenau_(2016).jpg | CC BY-SA 4.0 | JoachimKohler-HB
+cities/bautzen.jpg | https://commons.wikimedia.org/wiki/File:Bautzen_Altstadt_57.jpg | CC BY-SA 4.0 | Jan-Herm Janßen
+highlights/bautzen-1.jpg | https://commons.wikimedia.org/wiki/File:Dom_St._Petri_(Bautzen)_(2).jpg | CC BY-SA 4.0 | Aagnverglaser
+highlights/bautzen-2.jpg | https://commons.wikimedia.org/wiki/File:Reichenturm_in_Bautzen_03.JPG | CC BY-SA 4.0 | Dr. Bernd Gross
+highlights/bautzen-3.jpg | https://commons.wikimedia.org/wiki/File:19891102200NR_Bautzen_Alte_Wasserkunst_und_Michaeliskirche.jpg | CC BY-SA 4.0 | Jörg Blobelt
+highlights/bautzen-4.jpg | https://commons.wikimedia.org/wiki/File:Bautzen_-_Ortenburg_-_Sorbisches_Museum_01_ies.jpg | CC BY-SA 3.0 | Frank Vincentz
+highlights/bautzen-5.jpg | https://commons.wikimedia.org/wiki/File:Gedenkst%C3%A4tte_Bautzen.jpg | CC BY-SA 3.0 | GedenkstätteBautzen
+cities/jena.jpg | https://commons.wikimedia.org/wiki/File:Heizkraftwerk_Jena_Luftbild.jpg | CC BY-SA 4.0 | Thüringer Energie (talk)
+highlights/jena-1.jpg | https://commons.wikimedia.org/wiki/File:Zeiss-Planetarium_1926_Ernst-Abbe-Stiftung_-_Jena_Th%C3%BCringen_Foto_Wolfgang_Pehlemann_Steinberg_PICT0028.jpg | CC BY-SA 3.0 | Wolfgang Pehlemann
+highlights/jena-2.jpg | https://commons.wikimedia.org/wiki/File:Botanischer_Garten_Jena_-_panoramio.jpg | CC BY-SA 3.0 | © R.Möhler
+highlights/jena-3.jpg | https://commons.wikimedia.org/wiki/File:Jentower_und_Pulverturm_(49690).jpg | CC0 | Daniel Mietchen
+highlights/jena-4.jpg | https://commons.wikimedia.org/wiki/File:Dornburger_Schl%C3%B6sser_2009_021.jpg | CC BY 4.0 | Sebastian Wallroth
+cities/gotha.jpg | https://commons.wikimedia.org/wiki/File:Gotha_Blick_vom_B%C3%BCrgerturm.jpg | CC BY-SA 3.0 | Muelli24 at German Wikipedia
+highlights/gotha-1.jpg | https://commons.wikimedia.org/wiki/File:Friedenstein_Castle_in_Gotha_25.jpg | CC BY-SA 4.0 | Krzysztof Golik
+highlights/gotha-2.jpg | https://commons.wikimedia.org/wiki/File:Ekhof-Theater_Zuschauerraum.JPG | CC BY-SA 3.0 | Stiftung Schloss Friedenstein Gotha
+highlights/gotha-3.jpg | https://commons.wikimedia.org/wiki/File:Gotha-Orangerie-5.jpg | CC BY-SA 4.0 | SchiDD
+highlights/gotha-4.jpg | https://commons.wikimedia.org/wiki/File:Altes_Rathaus_and_Hauptmarkt_Gotha_2026-06-28_07.jpg | CC BY 4.0 | Leonhard Lenz
+highlights/gotha-5.jpg | https://commons.wikimedia.org/wiki/File:Th%C3%BCringerwaldbahn_Gotha_G4-65_tram_no_216_in_Gotha,Th%C3%BCringen._Germany_Aug_1991_(4778279162).jpg | CC BY-SA 2.0 | Sludge G

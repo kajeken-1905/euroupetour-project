@@ -1745,6 +1745,146 @@ export const cityTransitById: Record<string, CityTransit> = {
       ta('db'),
     ],
   },
+  kiel: {
+    modes: ['walk', 'bus', 'train', 'ferry'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 홀테나우와 라보에는 버스나 피오르 정기선으로 갑니다.',
+      en: 'Walk the centre; take a bus or the fjord ferry to Holtenau and Laboe.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  schleswig: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '역에서 구시가까지 버스로 가고, 고토르프와 하이타부도 버스로 다닙니다.',
+      en: 'Take a bus from the station to the old town, Gottorf and Hedeby.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  braunschweig: {
+    modes: ['walk', 'tram', 'bus', 'train'],
+    howTo: {
+      ko: '중앙역에서 시내까지 트램을 타고, 구시가는 걸어서 다닙니다.',
+      en: 'Take a tram from the main station; walk the old town.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  wiesbaden: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 네로베르크와 비브리히는 버스로 갑니다.',
+      en: 'Walk the centre; take a bus to the Neroberg and Biebrich.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  fulda: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '바로크 지구는 걸어서 다니고, 근교는 버스나 차로 갑니다.',
+      en: 'Walk the Baroque quarter; reach the countryside by bus or car.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  koblenz: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '구시가는 걸어서 다니고, 요새는 케이블카나 버스로 올라갑니다.',
+      en: 'Walk the old town; go up to the fortress by cable car or bus.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  worms: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '역에서 구시가까지 걸어서 다닙니다.',
+      en: 'Walk from the station to the old town.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  meersburg: {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '기차역이 없어 버스나 배로 오고, 마을은 걸어서 다닙니다.',
+      en: 'There is no train station, so arrive by bus or boat; walk the town.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  coburg: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 요새와 로제나우 성은 버스로 갑니다.',
+      en: 'Walk the town; take a bus to the fortress and Rosenau Palace.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  mittenwald: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 케이블카 승강장도 역에서 걸어갑니다.',
+      en: 'Walk the village; the cable car station is also on foot from the station.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  lubbenau: {
+    modes: ['walk', 'bike', 'ferry', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 물길은 거룻배나 자전거로 다닙니다.',
+      en: 'Walk the town; explore the channels by punt or bike.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  bautzen: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다.',
+      en: 'Walk the old town.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  jena: {
+    modes: ['walk', 'tram', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 트램과 버스가 역과 시내를 잇습니다.',
+      en: 'Walk the centre; trams and buses link the stations and the centre.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
+  gotha: {
+    modes: ['walk', 'tram', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 튀링겐 숲 쪽은 트램 4번을 탑니다.',
+      en: 'Walk the town; take tram 4 towards the Thuringian Forest.',
+    },
+    apps: [
+      ta('db'),
+    ],
+  },
   hannover: {
     modes: ['walk', 'tram', 'bus', 'train'],
     howTo: {
