@@ -236,11 +236,6 @@
     9.53179,
     "earlier verified pin (Arcas square, Chur old town), kept when the maps query moved to St. Martin (2026-11-02)"
   ],
-  "brussels-h14": [
-    50.67977,
-    4.4043,
-    "OSM Nominatim \"Mémorial de Waterloo 1815\", 150 m from the Butte du Lion node (2026-11-02)"
-  ],
   "amsterdam-h16": [
     52.38386,
     4.9021,
@@ -22481,5 +22476,155 @@
     52.2519838,
     6.1552021,
     "OSM Nominatim + nl Wikipedia (47m)"
+  ],
+  "waterloo-h1": [
+    50.67977,
+    4.4043,
+    "OSM Nominatim \"Mémorial de Waterloo 1815\", 150 m from the Butte du Lion node (2026-11-02)"
+  ],
+  "waterloo-h2": [
+    50.71768,
+    4.39842,
+    "OSM Nominatim + Wikidata P625, 16 m apart (2026-12-06)"
+  ],
+  "waterloo-h3": [
+    50.67078,
+    4.39444,
+    "OSM Nominatim + Wikidata P625, 31 m apart (2026-12-06)"
+  ],
+  "ostend-h1": [
+    51.22676,
+    2.91943,
+    "OSM Nominatim + Wikidata P625, 38 m apart (2026-12-06)"
+  ],
+  "ostend-h2": [
+    51.23333,
+    2.91609,
+    "OSM Nominatim + Wikidata P625, 17 m apart (2026-12-06)"
+  ],
+  "ostend-h3": [
+    51.239,
+    2.93455,
+    "OSM Nominatim + Wikidata P625, 29 m apart (2026-12-06)"
+  ],
+  "ostend-h4": [
+    51.22961,
+    2.92119,
+    "OSM Nominatim + Wikidata P625, 35 m apart (2026-12-06)"
+  ],
+  "damme-h1": [
+    51.25166,
+    3.28167,
+    "OSM Nominatim + Wikidata P625, 147 m apart (2026-12-06)"
+  ],
+  "damme-h2": [
+    51.24944,
+    3.28269,
+    "OSM Nominatim + Wikidata P625, 1 m apart (2026-12-06)"
+  ],
+  "damme-h4": [
+    51.25046,
+    3.27748,
+    "OSM Nominatim + Wikidata P625, 0 m apart (2026-12-06)"
+  ],
+  "ypres-h1": [
+    50.85203,
+    2.89125,
+    "OSM Nominatim + Wikidata P625, 13 m apart (2026-12-06)"
+  ],
+  "ypres-h2": [
+    50.85119,
+    2.88485,
+    "OSM Nominatim + Wikidata P625, 96 m apart (2026-12-06)"
+  ],
+  "ypres-h3": [
+    50.8519,
+    2.8852,
+    "OSM Nominatim + Wikidata P625, 17 m apart (2026-12-06)"
+  ],
+  "ypres-h4": [
+    50.88721,
+    2.99923,
+    "OSM Nominatim + Wikidata P625, 40 m apart (2026-12-06)"
+  ],
+  "ypres-h5": [
+    50.87073,
+    2.98866,
+    "OSM Nominatim + Wikidata P625, 4 m apart (2026-12-06)"
+  ],
+  "kortrijk-h1": [
+    50.83061,
+    3.2669,
+    "OSM Nominatim + Wikidata P625, 2 m apart (2026-12-06)"
+  ],
+  "kortrijk-h2": [
+    50.82757,
+    3.26562,
+    "OSM Nominatim + Wikidata P625, 3 m apart (2026-12-06)"
+  ],
+  "kortrijk-h3": [
+    50.82857,
+    3.26763,
+    "OSM Nominatim + Wikidata P625, 21 m apart (2026-12-06)"
+  ],
+  "lier-h1": [
+    51.12913,
+    4.57012,
+    "OSM Nominatim + Wikidata P625, 28 m apart (2026-12-06)"
+  ],
+  "lier-h2": [
+    51.12805,
+    4.56803,
+    "OSM Nominatim + Wikidata P625, 2 m apart (2026-12-06)"
+  ],
+  "lier-h3": [
+    51.13002,
+    4.57455,
+    "OSM Nominatim + Wikidata P625, 8 m apart (2026-12-06)"
+  ],
+  "lier-h4": [
+    51.13087,
+    4.56996,
+    "OSM Nominatim + Wikidata P625, 17 m apart (2026-12-06)"
+  ],
+  "hasselt-h1": [
+    50.93424,
+    5.35813,
+    "OSM Nominatim + Wikidata P625, 3 m apart (2026-12-06)"
+  ],
+  "hasselt-h2": [
+    50.93268,
+    5.3407,
+    "OSM Nominatim + Wikidata P625, 26 m apart (2026-12-06)"
+  ],
+  "hasselt-h3": [
+    50.92988,
+    5.33883,
+    "OSM Nominatim + Wikidata P625, 23 m apart (2026-12-06)"
+  ],
+  "hasselt-h4": [
+    50.93377,
+    5.33803,
+    "OSM Nominatim + Wikidata P625, 29 m apart (2026-12-06)"
+  ],
+  "tongeren-h1": [
+    50.78115,
+    5.46644,
+    "OSM Nominatim + Wikidata P625, 18 m apart (2026-12-06)"
+  ],
+  "tongeren-h2": [
+    50.7809,
+    5.46461,
+    "OSM Nominatim + Wikidata P625, 8 m apart (2026-12-06)"
+  ],
+  "tongeren-h3": [
+    50.7806,
+    5.46327,
+    "OSM Nominatim + Wikidata P625, 39 m apart (2026-12-06)"
+  ],
+  "tongeren-h5": [
+    50.77921,
+    5.47144,
+    "OSM Nominatim + Wikidata P625, 17 m apart (2026-12-06)"
   ]
 }

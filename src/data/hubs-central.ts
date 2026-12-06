@@ -485,6 +485,37 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     rail: [['Dinant', '디낭역']],
   },
 
+  waterloo: {
+    air: [BRU('대중교통으로 약 1시간|about an hour by public transport'), ['Brussels South Charleroi (CRL)', '샤를루아 공항 (CRL)', '샤를루아|Charleroi']],
+    bus: [['Waterloo Eglise', '워털루 교회 정류장', 'W번 버스|bus W']],
+  },
+  ostend: {
+    air: [BRU('기차로 약 1시간 40분|about 1 hr 40 by train')],
+    rail: [['Oostende', '오스텐더역']],
+  },
+  damme: {
+    air: [BRU('브뤼허 경유|via Bruges')],
+  },
+  ypres: {
+    air: [BRU('기차로 약 2시간|about 2 hr by train')],
+    rail: [['Ieper', '이퍼르역']],
+  },
+  kortrijk: {
+    air: [BRU('기차로 약 1시간 30분|about 1 hr 30 by train')],
+    rail: [['Kortrijk', '코르트레이크역']],
+  },
+  lier: {
+    air: [BRU('기차로 약 45분|about 45 min by train')],
+    rail: [['Lier', '리르역']],
+  },
+  hasselt: {
+    air: [BRU('기차로 약 1시간 30분|about 1 hr 30 by train')],
+    rail: [['Hasselt', '하셀트역']],
+  },
+  tongeren: {
+    air: [BRU('기차로 약 1시간 40분|about 1 hr 40 by train'), ['Maastricht Aachen (MST)', '마스트리흐트 아헨 공항 (MST)', '운항편 적음|few flights']],
+    rail: [['Tongeren', '통에런역']],
+  },
   // —— nl ——
   amsterdam: {
     air: [['Amsterdam Schiphol (AMS)', '스히폴 공항 (AMS)']],

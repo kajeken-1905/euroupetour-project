@@ -1580,7 +1580,6 @@ highlights/brussels-9.jpg | https://commons.wikimedia.org/wiki/File:Galeries_Roy
 highlights/brussels-10.jpg | https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Saints-Michel-et-Gudule_de_Bruxelles_2017_2.jpg | CC BY-SA 4.0 | Pierre Goiffon
 highlights/brussels-12.jpg | https://commons.wikimedia.org/wiki/File:Arcade_du_Cinquantenaire_(DSCF7405).jpg | CC BY 4.0 | Trougnouf (Benoit Brummer)
 highlights/brussels-13.jpg | https://commons.wikimedia.org/wiki/File:Brussels-Victor_Horta_Museum.jpg | CC0 | Romaine
-highlights/brussels-14.jpg | https://commons.wikimedia.org/wiki/File:Braine-L%27Alleud_-_Butte_du_Lion_dite_de_Waterloo.jpg | CC BY 3.0 | Jean-Pol GRANDMONT
 highlights/bruges-7.jpg | https://commons.wikimedia.org/wiki/File:Church_Of_Our_Lady_Bruges.jpg | CC BY 2.0 | Wolfgang Staudt
 highlights/bruges-8.jpg | https://commons.wikimedia.org/wiki/File:Brugge_-_Stadhuis_van_Brugge_(48196367262).jpg | CC BY 2.0 | Fred Romero from Paris, France
 highlights/bruges-10.jpg | https://commons.wikimedia.org/wiki/File:Sint-Janshuismolen_(2).jpg | CC BY-SA 3.0 | Pedro J Pacheco
@@ -8188,3 +8187,46 @@ cities/valkenburg.jpg | https://commons.wikimedia.org/wiki/File:Zicht_op_Valkenb
 highlights/valkenburg-1.jpg | https://commons.wikimedia.org/wiki/File:Valkenburg-Kasteelru%C3%AFne_(2).jpg | CC0 | Romaine
 highlights/valkenburg-2.jpg | https://commons.wikimedia.org/wiki/File:Valkenburg-Gemeentegrot_(4).jpg | CC0 | Romaine
 highlights/valkenburg-3.jpg | https://commons.wikimedia.org/wiki/File:Valkenburg-Fluweelengrot_(2).jpg | CC0 | Romaine
+cities/waterloo.jpg | https://commons.wikimedia.org/wiki/File:Bataille_Waterloo_1815_reconstitution_2011_cuirassier.jpg | CC BY-SA 3.0 | Myrabella
+highlights/waterloo-1.jpg | https://commons.wikimedia.org/wiki/File:Braine-L%27Alleud_-_Butte_du_Lion_dite_de_Waterloo.jpg | CC BY 3.0 | Jean-Pol GRANDMONT
+highlights/waterloo-2.jpg | https://commons.wikimedia.org/wiki/File:Wellington_Museum_Waterloo_-_01b.JPG | CC BY-SA 3.0 | EmDee
+highlights/waterloo-3.jpg | https://commons.wikimedia.org/wiki/File:Generalview_hougoumont.jpg | CC BY-SA 3.0 | Paul Hermans
+cities/ostend.jpg | https://commons.wikimedia.org/wiki/File:Oostende_ondergaande_zon.jpg | CC BY-SA 4.0 | KrisRF
+highlights/ostend-1.jpg | https://commons.wikimedia.org/wiki/File:Mercator_ship_Oostende_2014_night_view..jpg | CC BY-SA 4.0 | Prof-Declercq
+highlights/ostend-2.jpg | https://commons.wikimedia.org/wiki/File:Oostende_James_Ensorhuis_souvenirwinkel_1-08-2025_16-05-48.jpg | CC BY-SA 4.0 | Paul Hermans
+highlights/ostend-3.jpg | https://commons.wikimedia.org/wiki/File:Fort_Napoleon_R02.jpg | CC BY 3.0 | Marc Ryckaert (MJJR)
+highlights/ostend-4.jpg | https://commons.wikimedia.org/wiki/File:Oostende_Sint-Petrus-en-Pauluskerk_R02.jpg | CC BY 3.0 | Marc Ryckaert (MJJR)
+cities/damme.jpg | https://commons.wikimedia.org/wiki/File:Damme_Schellemolen_R01.jpg | CC BY 3.0 | Marc Ryckaert
+highlights/damme-1.jpg | https://commons.wikimedia.org/wiki/File:Damme_Stadhuis_2.jpg | CC BY-SA 4.0 | The Land
+highlights/damme-2.jpg | https://commons.wikimedia.org/wiki/File:20110523_Onze-Lieve-Vrouwekerk_(Damme)_(11).jpg | CC BY 3.0 | Donar Reiskoffer
+highlights/damme-3.jpg | https://commons.wikimedia.org/wiki/File:Frozen_Damse_Vaart_at_Stenen_Kade,_Sluis,_2024.jpg | CC0 | DimiTalen
+highlights/damme-4.jpg | https://commons.wikimedia.org/wiki/File:Damme_Schellemolen_R01.jpg | CC BY 3.0 | Marc Ryckaert
+cities/ypres.jpg | https://commons.wikimedia.org/wiki/File:Ieper_Grote_Markt_R03.jpg | CC BY-SA 4.0 | Marc Ryckaert
+highlights/ypres-1.jpg | https://commons.wikimedia.org/wiki/File:Menenpoort_ieper.jpg | CC BY-SA 3.0 | Johan Bakker
+highlights/ypres-2.jpg | https://commons.wikimedia.org/wiki/File:Cloth_Hall,_Ypres,_Belgium_(17569204901).jpg | CC BY 2.0 | Larry from Charlottetown, PEI, Canada
+highlights/ypres-3.jpg | https://www.flickr.com/photos/67975030@N00/12036843274 | CC BY 2.0 | Bernt Rostad
+highlights/ypres-4.jpg | https://commons.wikimedia.org/wiki/File:Tyne_Cot_Cemetery_at_dusk_2_-_Redvers.jpg | Public domain | User:Redvers
+highlights/ypres-5.jpg | https://commons.wikimedia.org/wiki/File:Memorial_Museum_Passchendaele_1917_28.jpg | CC BY-SA 4.0 | Score Beethoven
+cities/kortrijk.jpg | https://commons.wikimedia.org/wiki/File:Kortrijk_Grote_Markt_en_Sint-Maartenskerk.jpg | CC BY-SA 4.0 | Smiley.toerist
+highlights/kortrijk-1.jpg | https://commons.wikimedia.org/wiki/File:Broel_Towers,_Kortrijk.jpg | CC BY-SA 4.0 | Ciprian Olteanu - Photography
+highlights/kortrijk-2.jpg | https://commons.wikimedia.org/wiki/File:Kortrijk,_het_Belfort_oeg59642_IMG_6559_2023-06-05_18.34.jpg | CC BY-SA 4.0 | Michielverbeek
+highlights/kortrijk-3.jpg | https://commons.wikimedia.org/wiki/File:2009-05-24_Begijnhof_Kortrijk_01.jpg | CC BY-SA 4.0 | Szilas
+highlights/kortrijk-4.jpg | https://commons.wikimedia.org/wiki/File:Kortrijk_-_Onze-Lieve-Vrouwekerk_4.jpg | CC BY 2.5 | User:LimoWreck
+cities/lier.jpg | https://commons.wikimedia.org/wiki/File:Lier_aerial.jpg | CC BY-SA 4.0 | Lieven Smits
+highlights/lier-1.jpg | https://commons.wikimedia.org/wiki/File:Lier_Zimmertoren_01.JPG | CC BY-SA 4.0 | Ad Meskens
+highlights/lier-2.jpg | https://commons.wikimedia.org/wiki/File:Begijnhof_Lier_(15).jpg | CC BY-SA 4.0 | Paul Hermans
+highlights/lier-3.jpg | https://commons.wikimedia.org/wiki/File:Collegiale_kerk_Sint-Gummarus_te_Lier.jpg | CC BY-SA 3.0 | Ivan Dillen
+highlights/lier-4.jpg | https://commons.wikimedia.org/wiki/File:10361_Stadhuis_van_Lier.jpg | CC BY-SA 3.0 | Johan Bakker
+cities/hasselt.jpg | https://commons.wikimedia.org/wiki/File:Hasselt-Rathaus-20060906.jpg | CC BY-SA 3.0 | Joachim Köhler at German Wikipedia
+highlights/hasselt-1.jpg | https://commons.wikimedia.org/wiki/File:Japanese_garden_(Hasselt,_Belgium)_(3).jpg | CC BY-SA 3.0 | Michiel Dumon
+highlights/hasselt-2.jpg | https://commons.wikimedia.org/wiki/File:Nationaal_Jenevermuseum_Hasselt_-_straatkant.jpg | CC BY-SA 1.0 | Paul Corbeel
+highlights/hasselt-3.jpg | https://commons.wikimedia.org/wiki/File:Hasselt_Sint-Quintinuskathedraal_1.JPG | CC0 | Torsade de Pointes
+highlights/hasselt-4.jpg | https://commons.wikimedia.org/wiki/File:Empirejurk_-_anoniem_-_Modemuseum_Hasselt_-_2.jpg | Public domain | Cedric Verhelst
+highlights/hasselt-5.jpg | https://commons.wikimedia.org/wiki/File:Bokrijk_haspengouw.JPG | CC BY-SA 3.0 | Bokrijkbart Bart Bosmans
+cities/tongeren.jpg | https://commons.wikimedia.org/wiki/File:20100706_tongeren25-c.JPG | CC BY-SA 3.0 | original: Jeanhousen
+derivative work: P199
+highlights/tongeren-1.jpg | https://commons.wikimedia.org/wiki/File:Neanderthal_hunters_depicted_in_the_Gallo-Romeins_Museum_Tongeren_(DSCF4334).jpg | CC BY 4.0 | Trougnouf (Benoit Brummer)
+highlights/tongeren-2.jpg | https://commons.wikimedia.org/wiki/File:Onze-Lieve-Vrouwebasiliek,_Tongeren_(07).jpg | CC BY-SA 4.0 | Chris06
+highlights/tongeren-3.jpg | https://commons.wikimedia.org/wiki/File:Tongres_ambiorix.jpg | CC BY-SA 4.0 | Velvet
+highlights/tongeren-4.jpg | https://commons.wikimedia.org/wiki/File:Begijnhof_Tongeren_15.jpg | CC BY-SA 4.0 | FrDr
+highlights/tongeren-5.jpg | https://commons.wikimedia.org/wiki/File:Moerenpoort_1.JPG | CC0 | Wasily

@@ -498,11 +498,11 @@ export const countries: Country[] = [
       background: '#F7F4E0',
       text: '#111111',
     },
-    cityIds: ['brussels', 'bruges', 'ghent', 'antwerp', 'leuven', 'mechelen', 'dinant'],
+    cityIds: ['brussels', 'bruges', 'ostend', 'damme', 'ypres', 'kortrijk', 'ghent', 'antwerp', 'mechelen', 'lier', 'leuven', 'hasselt', 'tongeren', 'waterloo', 'dinant'],
     cityGroups: [
       { title: { ko: '브뤼셀 수도권', en: 'Brussels-Capital Region' }, cityIds: ['brussels'] },
-      { title: { ko: '플랑드르', en: 'Flanders' }, cityIds: ['bruges', 'ghent', 'antwerp', 'leuven', 'mechelen'] },
-      { title: { ko: '왈롱', en: 'Wallonia' }, cityIds: ['dinant'] },
+      { title: { ko: '플랑드르', en: 'Flanders' }, cityIds: ['bruges', 'ostend', 'damme', 'ypres', 'kortrijk', 'ghent', 'antwerp', 'mechelen', 'lier', 'leuven', 'hasselt', 'tongeren'] },
+      { title: { ko: '왈롱', en: 'Wallonia' }, cityIds: ['waterloo', 'dinant'] },
     ],
   },
   {

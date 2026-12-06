@@ -804,11 +804,27 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'mechelen',
       tip: '기차로 약 20분. 성 롬바우츠 탑에 오르고 카제르너 도신과 베긴회 수녀원을 봅니다.|About 20 min by train: climb St Rumbold’s Tower, then Kazerne Dossin and the beguinage.',
     },
+    {
+      to: 'waterloo',
+      tip: '기차와 버스로 약 45분. 사자의 언덕에 오르고 기념관·파노라마와 우고몽 농장을 봅니다.|About 45 min by train and bus: climb the Lion’s Mound, then the memorial, the panorama and Hougoumont farm.',
+    },
   ],
   bruges: [
     {
       to: 'ghent',
       tip: '기차로 25분. 그라슬레이 강변과 성 바보 대성당을 봅니다.|25 min by train: the Graslei and St Bavo’s Cathedral.',
+    },
+    {
+      to: 'ostend',
+      tip: '기차로 약 15분. 해변을 걷고 범선 메르카토르호와 앙소르의 집을 봅니다.|About 15 min by train: the beach, the Mercator tall ship and Ensor’s house.',
+    },
+    {
+      to: 'damme',
+      tip: '운하 길을 따라 자전거로 약 30분. 중세 시청과 풍차가 있는 책의 마을입니다(봄~가을엔 유람선).|About 30 min by bike along the canal: a book town with a medieval town hall and a windmill (boats from spring to autumn).',
+    },
+    {
+      to: 'ypres',
+      tip: '기차로 약 1시간 30분(코르트레이크 환승). 1차대전 박물관과 메닌 게이트를 봅니다. 저녁 8시 라스트 포스트를 보려면 하룻밤 묵는 게 좋습니다.|About 1 hr 30 by train (change at Kortrijk): the war museum and the Menin Gate; stay the night to see the 8 pm Last Post.',
     },
   ],
   'luxembourg-city': [
@@ -1848,6 +1864,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'bruges',
       tip: '운하와 종탑, 마르크트 광장을 봅니다.|The canals, the Belfry and the Markt.',
     },
+    {
+      to: 'kortrijk',
+      tip: '기차로 약 30분. 브루얼 탑과 세계유산 종탑·베긴회 수녀원을 봅니다.|About 30 min by train: the Broel Towers, the World Heritage belfry and the beguinage.',
+    },
   ],
   antwerp: [
     {
@@ -1857,6 +1877,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'mechelen',
       tip: '기차로 약 17분. 대성당 탑과 흐로테 마르크트, 헷 앙커르 양조장을 봅니다.|17 min by train: the cathedral tower, the Grote Markt and the Het Anker brewery.',
+    },
+    {
+      to: 'lier',
+      tip: '기차로 약 15분. 천문 시계 치머 탑과 세계유산 베긴회 수녀원을 봅니다.|About 15 min by train: the Zimmer Tower clock and the World Heritage beguinage.',
     },
   ],
   aarhus: [
@@ -2628,6 +2652,22 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'valkenburg',
       tip: '기차로 약 10분. 언덕 위 성의 폐허와 이회토 동굴을 봅니다.|About 10 min by train: the hilltop castle ruin and the marl caves.',
+    },
+    {
+      to: 'tongeren',
+      tip: '62번 버스로 약 50분. 로마 시대부터 이어진 벨기에에서 가장 오래된 도시입니다(박물관 월요일 휴관).|About 50 min by bus 62: Belgium’s oldest town, a Roman foundation (museum closed Mondays).',
+    },
+  ],
+  leuven: [
+    {
+      to: 'hasselt',
+      tip: '기차로 약 45분. 일본 정원(3~10월)과 예네버르 박물관을 봅니다.|About 45 min by train: the Japanese Garden (March–October) and the Jenever Museum.',
+    },
+  ],
+  hasselt: [
+    {
+      to: 'tongeren',
+      tip: '기차로 약 25분. 벨기에에서 가장 오래된 도시의 갈로로망 박물관과 대성당을 봅니다(박물관 월요일 휴관).|About 25 min by train: the Gallo-Roman Museum and the basilica in Belgium’s oldest town (museum closed Mondays).',
     },
   ],
 }

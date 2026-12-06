@@ -72,3 +72,6 @@ SUBURB.update({'Schalke 04':('겔젠키르헨','Gelsenkirchen'),'SV Elversberg':
 # 2026-12-06: Eredivisie clubs in the new Dutch cities (batch 2), AZ and Telstar
 VENUE_KO.update({'Kooi Stadion':'코이 스타디온','Fortuna Sittard Stadion':'포르튀나 시타르트 스타디온','De Adelaarshorst':'더 아델라르스호르스트','Euroborg':'에우로보르흐','Stadion de Goffert':'스타디온 더 호페르트','MAC³PARK stadion':'MAC³PARK 스타디온','BUKO Stadion':'BUKO 스타디온'})
 SUBURB.update({'Fortuna Sittard':('시타르트','Sittard'),'SC Telstar':('벨선자위트','Velsen-Zuid')})
+# 2026-12-06: Pro League clubs for Mechelen and the new Belgian cities (batch 1); proleague.be/jpl-ranking
+VENUE_KO.update({'AFAS Stadion KV Mechelen':'AFAS 스타디온','Guldensporen Stadion':'휠던스포런 스타디온','Regenboogstadion':'레헨보호스타디온','Freethiel Stadion':'프레이틸 스타디온'})
+SUBURB.update({'S.V. Zulte Waregem':('바레험','Waregem'),'Sportkring Beveren':('베베런','Beveren')})

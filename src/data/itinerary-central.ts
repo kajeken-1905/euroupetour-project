@@ -52,7 +52,6 @@ export const itineraryCentral: Record<string, RawItinerary> = {
       ['아토미움과 그랑플라스|Atomium & the Grand-Place', 3, 4, 11, 10, 9, 2, 5],
       ['몽데자르와 생캉트네르|Mont des Arts & Cinquantenaire', 7, 6, 1, 8, 12, 13],
     ],
-    trips: [['워털루|Waterloo', 14]],
   },
   bruges: [10, 1, 2, 8, 5, 3, 6, 7, 11, 9, 4],
   ghent: [6, 2, 4, 8, 7, 1, 3, 5, 9],
@@ -60,6 +59,14 @@ export const itineraryCentral: Record<string, RawItinerary> = {
   leuven: [2, 4, 1, 3, 6, 5],
   mechelen: [2, 1, 3, 4, 5, 6],
   dinant: { days: [['', 2, 1, 5, 4, 3, 7, 6]], trips: [['프레이르 성|Château de Freÿr', 8]] },
+  waterloo: { days: [['', 2, 1, 3]] },
+  ostend: { days: [['', 1, 4, 2, 3]] },
+  damme: { days: [['', 3, 1, 2, 4]] },
+  ypres: { days: [['', 2, 3, 1]], trips: [['타인 코트와 파선데일레|Tyne Cot & Passchendaele', 4, 5]] },
+  kortrijk: { days: [['', 2, 4, 1, 3]] },
+  lier: { days: [['', 4, 1, 3, 2]] },
+  hasselt: { days: [['', 1, 3, 2, 4]], trips: [['보크레이크|Bokrijk', 5]] },
+  tongeren: { days: [['', 1, 2, 3, 4, 5]] },
   vienna: {
     days: [
       ['구시가와 왕궁|Old town & the Hofburg', 2, 5, 17, 10, 7],

@@ -4350,6 +4350,32 @@ export const STAY: Record<string, StayArea[]> = {
     a('나뮈르에서 다녀오기', 'Base in Namur', 'Namur station', '당일치기 거점|Day-trip base', '브뤼셀에서 직행열차로 1시간쯤이고 디낭까지 기차로 30분쯤입니다. 디낭은 작아 하루면 충분합니다.|About an hour by direct train from Brussels and 30 minutes on to Dinant; Dinant is small enough for a day.'),
     a('디낭 마을', 'Dinant town', 'Dinant', '뫼즈 계곡 거점|Meuse valley base', '뫼즈 계곡을 둘러보기 좋은 거점이지만 숙박비가 비싼 편입니다.|A good base for the Meuse valley, but rooms are pricey.'),
   ],
+  waterloo: [
+    a('워털루에서 묵기', 'In Waterloo', 'Waterloo', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('브뤼셀에서 다녀오기', 'Base in Brussels', 'Bruxelles-Central', '거점에서 다녀오기|Day trip from a base', '기차와 버스로 약 45분입니다.|About 45 min by train and bus.'),
+  ],
+  ostend: [
+    a('역과 해변 사이 시내', 'Town centre between the station and the beach', 'Wapenplein Oostende', '처음 가는 여행에 추천|Best for a first visit', '역·항구·해변이 모두 걸어서 닿습니다.|The station, the harbour and the beach are all on foot.'),
+  ],
+  damme: [
+    a('담에서 묵기', 'In Damme', 'Damme', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('브뤼허에서 다녀오기', 'Base in Bruges', 'Markt Brugge', '거점에서 다녀오기|Day trip from a base', '운하 길을 따라 자전거로 약 30분(약 7km)입니다.|About 30 min by bike along the canal (about 7 km).'),
+  ],
+  ypres: [
+    a('흐로터 마르크트 주변', 'Around the Grote Markt', 'Grote Markt Ieper', '처음 가는 여행에 추천|Best for a first visit', '박물관과 메닌 게이트가 걸어서 닿아 저녁 라스트 포스트를 보고 쉬기 좋습니다.|The museum and the Menin Gate are on foot, so you can stay for the evening Last Post.'),
+  ],
+  kortrijk: [
+    a('흐로터 마르크트 주변', 'Around the Grote Markt', 'Grote Markt Kortrijk', '처음 가는 여행에 추천|Best for a first visit', '역에서 걸어서 약 10분이고 볼거리가 모두 걸어서 닿습니다.|About 10 min from the station, with every sight on foot.'),
+  ],
+  lier: [
+    a('흐로터 마르크트 주변', 'Around the Grote Markt', 'Grote Markt Lier', '처음 가는 여행에 추천|Best for a first visit', '탑과 베긴회 수녀원이 걸어서 닿습니다.|The tower and the beguinage are on foot.'),
+  ],
+  hasselt: [
+    a('흐로터 마르크트 주변 시내', 'Centre around the Grote Markt', 'Grote Markt Hasselt', '처음 가는 여행에 추천|Best for a first visit', '박물관과 대성당이 걸어서 닿고, 보크레이크는 기차로 약 10분입니다.|The museums and the cathedral are on foot; Bokrijk is about 10 min by train.'),
+  ],
+  tongeren: [
+    a('흐로터 마르크트 주변', 'Around the Grote Markt', 'Grote Markt Tongeren', '처음 가는 여행에 추천|Best for a first visit', '박물관·대성당·베긴회 수녀원이 모두 걸어서 닿습니다.|The museum, the basilica and the beguinage are all on foot.'),
+  ],
   ravenna: [
     a('성벽 안 구시가', 'Inside the old walls', 'Ravenna centro storico', '모자이크 걸어서|Mosaics on foot', '세계유산 모자이크 건물 대부분이 몇 블록 안에 모여 있습니다. 숙소가 적어 일찍 예약하세요.|Most of the World Heritage mosaic monuments lie a few blocks apart; few hotels, so book early.'),
     a('기차역 주변', 'Near the station', 'Ravenna stazione', '가성비·기차|Value, trains', '구시가 안보다 싸고 구시가까지 걸어서 5~10분입니다.|Cheaper than inside the walls and a 5–10-minute walk from the centre.'),

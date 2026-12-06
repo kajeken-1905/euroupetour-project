@@ -14985,5 +14985,177 @@
   ],
   "homepage": "https://sctelstar.nl/",
   "tour": null
+ },
+ {
+  "league": "be-jpl",
+  "qid": "Q113000",
+  "title": "KV Mechelen",
+  "en": "KV Mechelen",
+  "ko": "KV 메헬렌",
+  "kowiki": "KV 메헬렌",
+  "inception": "1904",
+  "site": "https://www.kvmechelen.be/",
+  "wdVenues": [
+   "Q649755"
+  ],
+  "wpVenues": [],
+  "loc": "",
+  "cap": "13213",
+  "venueQ": "Q649755",
+  "venueAgree": true,
+  "venue": {
+   "en": "AFAS Stadion KV Mechelen",
+   "ko": null,
+   "kowiki": null,
+   "cap": 13213,
+   "coord": [
+    51.037222,
+    4.486389
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    1.2,
+    "mechelen"
+   ]
+  ],
+  "city": "mechelen",
+  "dist": 1.2,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://kvmechelen.be/",
+  "tour": null
+ },
+ {
+  "league": "be-jpl",
+  "qid": "Q618620",
+  "title": "KV Kortrijk",
+  "en": "K.V. Kortrijk",
+  "ko": "KV 코르트레이크",
+  "kowiki": "KV 코르트레이크",
+  "inception": "1901",
+  "site": "http://kvk.be/",
+  "wdVenues": [
+   "Q1554251"
+  ],
+  "wpVenues": [],
+  "loc": "",
+  "cap": "9399",
+  "venueQ": "Q1554251",
+  "venueAgree": true,
+  "venue": {
+   "en": "Guldensporen Stadion",
+   "ko": null,
+   "kowiki": null,
+   "cap": 9399,
+   "coord": [
+    50.830278,
+    3.248889
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    1.2,
+    "kortrijk"
+   ]
+  ],
+  "city": "kortrijk",
+  "dist": 1.2,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.kvk.be/",
+  "tour": null
+ },
+ {
+  "league": "be-jpl",
+  "qid": "Q376635",
+  "title": "SV Zulte Waregem",
+  "en": "S.V. Zulte Waregem",
+  "ko": "SV 쥘터 바레험",
+  "kowiki": "SV 쥘터 바레험",
+  "inception": "2001",
+  "site": "https://www.essevee.be/",
+  "wdVenues": [
+   "Q1850335"
+  ],
+  "wpVenues": [],
+  "loc": "",
+  "cap": "10200",
+  "venueQ": "Q1850335",
+  "venueAgree": true,
+  "venue": {
+   "en": "Regenboogstadion",
+   "ko": null,
+   "kowiki": null,
+   "cap": 10200,
+   "coord": [
+    50.883056,
+    3.428889
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    13.0,
+    "kortrijk"
+   ]
+  ],
+  "city": "kortrijk",
+  "dist": 13.0,
+  "suburb": true,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.essevee.be/",
+  "tour": null
+ },
+ {
+  "league": "be-jpl",
+  "qid": "Q509170",
+  "title": "SK Beveren",
+  "en": "Sportkring Beveren",
+  "ko": "SK 베베런",
+  "kowiki": "SK 베베런",
+  "inception": "1936",
+  "site": "https://www.skbeveren.be/",
+  "wdVenues": [
+   "Q2135912"
+  ],
+  "wpVenues": [],
+  "loc": "",
+  "cap": "13290",
+  "venueQ": "Q2135912",
+  "venueAgree": true,
+  "venue": {
+   "en": "Freethiel Stadion",
+   "ko": null,
+   "kowiki": null,
+   "cap": 13290,
+   "coord": [
+    51.214139,
+    4.243931
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    11.1,
+    "antwerp"
+   ]
+  ],
+  "city": "antwerp",
+  "dist": 11.1,
+  "suburb": true,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.skbeveren.be/",
+  "tour": null
  }
 ]

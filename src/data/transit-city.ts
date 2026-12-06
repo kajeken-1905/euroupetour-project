@@ -942,6 +942,93 @@ export const cityTransitById: Record<string, CityTransit> = {
       ta('bolt'),
     ],
   },
+  waterloo: {
+    modes: ['bus', 'walk', 'train'],
+    howTo: {
+      ko: '시내의 웰링턴 박물관에서 전장(사자의 언덕)까지 W번이나 365a번 버스로 약 15분입니다.',
+      en: 'From the Wellington Museum in town to the battlefield (Lion’s Mound) is about 15 min by bus W or 365a.',
+    },
+    apps: [
+      ta('sncb'),
+    ],
+  },
+  ostend: {
+    modes: ['walk', 'tram', 'train'],
+    howTo: {
+      ko: '시내와 해변은 걸어서 다니고, 해안 트램(Kusttram)이 해안 마을을 따라 달립니다.',
+      en: 'Walk the centre and the beach; the Coast Tram runs along the seaside towns.',
+    },
+    apps: [
+      ta('de-lijn', { ko: '표·노선·실시간', en: 'Tickets, routes, live times' }),
+      ta('sncb'),
+    ],
+  },
+  damme: {
+    modes: ['walk', 'bike', 'bus'],
+    howTo: {
+      ko: '브뤼허와 잇는 정기 버스는 없어졌고 De Lijn 플렉스(예약제 버스)만 다닙니다. 운하 길을 따라 자전거로 오는 게 가장 편합니다.',
+      en: 'The regular bus from Bruges has been withdrawn; only De Lijn Flex (on-demand bus) runs. Cycling along the canal is the easiest way.',
+    },
+    apps: [
+      ta('de-lijn', { ko: '표·노선·실시간', en: 'Tickets, routes, live times' }),
+      ta('sncb'),
+    ],
+  },
+  ypres: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 타인 코트와 파선데일레 박물관은 90번 버스로 갑니다.',
+      en: 'Walk the town; take bus 90 to Tyne Cot and the Passchendaele Museum.',
+    },
+    apps: [
+      ta('de-lijn', { ko: '표·노선·실시간', en: 'Tickets, routes, live times' }),
+      ta('sncb'),
+    ],
+  },
+  kortrijk: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다. 역에서 흐로터 마르크트까지 걸어서 약 10분입니다.',
+      en: 'Walk the centre, about 10 min from the station to the Grote Markt.',
+    },
+    apps: [
+      ta('de-lijn', { ko: '표·노선·실시간', en: 'Tickets, routes, live times' }),
+      ta('sncb'),
+    ],
+  },
+  lier: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다. 역에서 흐로터 마르크트까지 걸어서 약 10분입니다.',
+      en: 'Walk the town, about 10 min from the station to the Grote Markt.',
+    },
+    apps: [
+      ta('de-lijn', { ko: '표·노선·실시간', en: 'Tickets, routes, live times' }),
+      ta('sncb'),
+    ],
+  },
+  hasselt: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 보크레이크는 기차로 한 정거장(약 10분)입니다.',
+      en: 'Walk the centre; Bokrijk is one stop by train (about 10 min).',
+    },
+    apps: [
+      ta('de-lijn', { ko: '표·노선·실시간', en: 'Tickets, routes, live times' }),
+      ta('sncb'),
+    ],
+  },
+  tongeren: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '작은 도시라 걸어서 다닙니다. 역에서 흐로터 마르크트까지 걸어서 약 10분입니다.',
+      en: 'A small town to walk, about 10 min from the station to the Grote Markt.',
+    },
+    apps: [
+      ta('de-lijn', { ko: '표·노선·실시간', en: 'Tickets, routes, live times' }),
+      ta('sncb'),
+    ],
+  },
   // —— nl ——
   amsterdam: {
     modes: ['tram', 'bus', 'metro', 'train', 'ferry', 'bike', 'rideshare', 'taxi', 'walk'],
