@@ -1402,7 +1402,6 @@ highlights/durnstein-1.jpg | https://commons.wikimedia.org/wiki/File:Stift_D%C3%
 highlights/durnstein-2.jpg | https://commons.wikimedia.org/wiki/File:D%C3%BCrnstein_Burgruine_20211024_01.jpg | CC BY-SA 4.0 | Uoaei1
 highlights/durnstein-3.jpg | https://commons.wikimedia.org/wiki/File:D%C3%BCrnstein,_Hauptstra%C3%9Fe_(1).jpg | CC BY-SA 4.0 | Palickap
 highlights/durnstein-4.jpg | https://commons.wikimedia.org/wiki/File:DDSG-Wachau.JPG | Public domain | Ddsg-donau at German Wikipedia
-highlights/durnstein-5.jpg | https://commons.wikimedia.org/wiki/File:Steiner_Tor_2.jpg | CC BY-SA 3.0 at | Bauer Karl
 highlights/durnstein-6.jpg | https://commons.wikimedia.org/wiki/File:Stift_Melk_Nordseite_01.jpg | CC BY-SA 4.0 | Uoaei1
 cities/bad-ischl.jpg | https://commons.wikimedia.org/wiki/File:Bad_Ischl_and_Traun_River.jpg | CC BY-SA 2.0 | David McGregor
 highlights/bad-ischl-1.jpg | https://commons.wikimedia.org/wiki/File:Kaiservilla_1491_pano_5_cut.jpg | CC BY-SA 4.0 | Henry Kellner
@@ -1419,7 +1418,6 @@ highlights/zell-am-see-1.jpg | https://commons.wikimedia.org/wiki/File:2017-07-2
 highlights/zell-am-see-2.jpg | https://commons.wikimedia.org/wiki/File:Schmittenh%C3%B6he_-_Gipfel_(b).JPG | CC BY-SA 4.0 | C.Stadler/Bwag
 highlights/zell-am-see-3.jpg | https://commons.wikimedia.org/wiki/File:2017-07-15_Urlaub_Virgental_und_Zell_am_See_(182).jpg | CC BY-SA 4.0 | GT1976
 highlights/zell-am-see-4.jpg | https://commons.wikimedia.org/wiki/File:Stausee_Wasserfallboden_Kaprun_03.jpg | CC BY-SA 4.0 | Nxr-at
-highlights/zell-am-see-5.jpg | https://commons.wikimedia.org/wiki/File:Krimmler_Wasserf%C3%A4lle_(22146375560).jpg | CC BY 2.0 | Gido from The Netherlands
 highlights/zell-am-see-6.jpg | https://commons.wikimedia.org/wiki/File:Gro%C3%9Fglockner_Hochalpenstra%C3%9Fe_21082018_452.jpg | CC BY-SA 4.0 | PantheraLeo1359531
 cities/kitzbuhel.jpg | https://commons.wikimedia.org/wiki/File:AUT_%E2%80%94_Tirol_%E2%80%94_KB_%E2%80%94_Kitzb%C3%BChel_%E2%80%94_Hinterstadt_%E2%80%94_Hinterstadt_20_(Wappenreliefs_von_Kitzb%C3%BChel_und_Landshut)_2024-08-31_Mattes.jpg | CC BY-SA 4.0 | User:Mateus2019
 highlights/kitzbuhel-1.jpg | https://commons.wikimedia.org/wiki/File:Kitzb%C3%BChel,_die_Stra%C3%9Fe_Vorstadt.jpg | CC BY 4.0 | Dguendel
@@ -5020,13 +5018,11 @@ cities/eisenstadt.jpg | https://commons.wikimedia.org/wiki/File:Aerial_image_of_
 highlights/eisenstadt-1.jpg | https://commons.wikimedia.org/wiki/File:DSC08860_Schloss_Esterh%C3%A1zy,_Eisenstadt,_2023-05.jpg | CC BY-SA 4.0 | Aciarium
 highlights/eisenstadt-2.jpg | https://commons.wikimedia.org/wiki/File:Eisenstadt_-_Haydn-Haus,_Joseph_Haydn-Gasse_21.JPG | CC BY-SA 3.0 | C.Stadler/Bwag
 highlights/eisenstadt-3.jpg | https://commons.wikimedia.org/wiki/File:Bergkirche_Eisenstadt,_Portal.jpg | CC BY-SA 4.0 | Thomas Ledl
-highlights/eisenstadt-4.jpg | https://commons.wikimedia.org/wiki/File:Rust,_Burgenland,_Austria,_20220424_1640_4818.jpg | CC BY-SA 4.0 | Jakub Hałun
 highlights/eisenstadt-5.jpg | https://commons.wikimedia.org/wiki/File:Lake_Neusiedl_in_Rust_during_sunset,_20220424_1941_4889.jpg | CC BY-SA 4.0 | Jakub Hałun
 cities/alpbach.jpg | https://commons.wikimedia.org/wiki/File:Tirol_Day_at_European_Forum_Alpbach_2013.jpg | CC BY-SA 3.0 | Partisan Moro
 highlights/alpbach-1.jpg | https://commons.wikimedia.org/wiki/File:Inneralpbach_2.jpg | CC BY-SA 4.0 | The wub
 highlights/alpbach-2.jpg | https://commons.wikimedia.org/wiki/File:St._Oswald_mit_Heiligenkasten-Alpbach.JPG | CC BY-SA 3.0 at | Erich Schmid
 highlights/alpbach-3.jpg | https://commons.wikimedia.org/wiki/File:Wiedersberger_Horn_0278.jpg | Public domain | Hecki at German Wikipedia
-highlights/alpbach-4.jpg | https://commons.wikimedia.org/wiki/File:Rattenberg_Innufer.jpg | CC BY-SA 3.0 at | Linie29
 highlights/alpbach-5.jpg | https://commons.wikimedia.org/wiki/File:Tiroler_Bauernh%C3%B6fe_2009a.JPG | CC BY 3.0 | Holger.Ellgaard
 highlights/windsor-5.jpg | https://commons.wikimedia.org/wiki/File:Windsor_Great_Park_,_The_Long_Walk_-_geograph.org.uk_-_7773158.jpg | CC BY-SA 2.0 | Jim Osley
 highlights/windsor-6.jpg | https://commons.wikimedia.org/wiki/File:Guildhall,_Windsor,_Inglaterra,_2014-08-12,_DD_15.JPG | CC BY-SA 4.0 | Diego Delso
@@ -8277,3 +8273,67 @@ cities/bouillon.jpg | https://commons.wikimedia.org/wiki/File:Bouillon,_Br%C3%BC
 highlights/bouillon-1.jpg | https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Bouillon_(DSC_8437).jpg | CC BY 4.0 | Trougnouf (Benoit Brummer)
 highlights/bouillon-2.jpg | https://commons.wikimedia.org/wiki/File:2009-09-06_Mus%C3%A9e_Ducal_Bouillon_01.jpg | CC BY 4.0 | Szilas
 highlights/bouillon-3.jpg | https://commons.wikimedia.org/wiki/File:Sepulcrine_3.jpg | CC BY-SA 3.0 | Punkske
+cities/rust.jpg | https://commons.wikimedia.org/wiki/File:Rust,_Burgenland,_Austria,_20220424_1640_4818.jpg | CC BY-SA 4.0 | Jakub Hałun
+cities/krems.jpg | https://commons.wikimedia.org/wiki/File:Krems_an_der_Donau_von_der_Kremsleithen-0019-pano.jpg | CC BY-SA 4.0 | Isiwal
+cities/baden.jpg | https://commons.wikimedia.org/wiki/File:Baden_Panorama_01.jpg | CC BY-SA 4.0 | Uoaei1
+cities/steyr.jpg | https://commons.wikimedia.org/wiki/File:Steyr_Michaelerkirche_B%C3%BCrgerspital_-9659.jpg | CC BY-SA 4.0 | Isiwal
+cities/gmunden.jpg | https://commons.wikimedia.org/wiki/File:Gmunden_Esplanade_im_Winter-9497.jpg | CC BY-SA 4.0 | Isiwal
+cities/mondsee.jpg | https://commons.wikimedia.org/wiki/File:Mondsee_Lake_from_the_shoreline_at_the_town_of_Mondsee.jpg | CC BY-SA 4.0 | Rosser1954
+cities/st-gilgen.jpg | https://commons.wikimedia.org/wiki/File:Sankt_gilgen_2018_1.jpg | CC BY-SA 3.0 de | Arne Müseler
+cities/krimml.jpg | https://commons.wikimedia.org/wiki/File:View_of_Krimml_from_waterfalls_02.jpg | CC BY-SA 4.0 | Herzi Pinki
+cities/hall-in-tirol.jpg | https://commons.wikimedia.org/wiki/File:AUT_Hall_in_Tirol,_Burg_Hasegg_004.jpg | CC BY-SA 4.0 | -wuppertaler
+cities/rattenberg.jpg | https://commons.wikimedia.org/wiki/File:Rattenberg_Innufer.jpg | CC BY-SA 3.0 at | Linie29
+cities/kufstein.jpg | https://commons.wikimedia.org/wiki/File:Pfarrkirche_Kufstein_St._Vitus_04.jpg | CC BY-SA 4.0 | H.Helmlechner
+highlights/rust-1.jpg | https://commons.wikimedia.org/wiki/File:Rust,_Burgenland,_Austria,_20220424_1640_4818.jpg | CC BY-SA 4.0 | Jakub Hałun
+highlights/rust-2.jpg | https://commons.wikimedia.org/wiki/File:Fischerkirche,_Rust_am_See.jpg | CC BY-SA 4.0 | Doronenko
+highlights/rust-3.jpg | https://commons.wikimedia.org/wiki/File:Lake_Neusiedl,_Rust,_Burgenland,_sunrise,_20220428_0555_5690.jpg | CC BY-SA 4.0 | Jakub Hałun
+highlights/rust-4.jpg | https://commons.wikimedia.org/wiki/File:Backstage_M%C3%B6rbisch_am_Neusiedlersee,_Burgenland,_%C3%96sterreich.jpg | CC BY 4.0 | Naturpuur
+highlights/krems-1.jpg | https://commons.wikimedia.org/wiki/File:Steiner_Tor_2.jpg | CC BY-SA 3.0 at | Bauer Karl
+highlights/krems-2.jpg | https://commons.wikimedia.org/wiki/File:Krems_-_Landesgalerie_Nieder%C3%B6sterreich_(2).JPG | CC BY-SA 4.0 | C.Stadler/Bwag
+highlights/krems-3.jpg | https://commons.wikimedia.org/wiki/File:Karikaturmuseum_Au%C3%9Fenansicht,_Foto-_Christian_Redtenbacher.jpg | CC BY-SA 4.0 | Karikaturmuseum Krems
+highlights/krems-4.jpg | https://commons.wikimedia.org/wiki/File:Feldkirchen_Klein_St_Veit_Pfarrkirche_hl_Veit_NO-Ansicht_20042016_1582.jpg | CC BY-SA 4.0 | Johann Jaritz
+highlights/krems-5.jpg | https://commons.wikimedia.org/wiki/File:G%C3%B6ttweig_Abbey,_Austria,_20210729_1412_1011.jpg | CC BY-SA 4.0 | Jakub Hałun
+highlights/baden-1.jpg | https://commons.wikimedia.org/wiki/File:Baden_bei_Wien_Beethovenhaus.JPG | CC BY-SA 3.0 | Wolfgang Glock
+highlights/baden-2.jpg | https://commons.wikimedia.org/wiki/File:Baden_-_Kurpark_-_Undinebrunnen.jpg | CC BY-SA 3.0 at | Haeferl
+highlights/baden-3.jpg | https://commons.wikimedia.org/wiki/File:Baden_bei_Wien_Roemertherme.JPG | CC BY-SA 3.0 | Wolfgang Glock
+highlights/baden-4.jpg | https://commons.wikimedia.org/wiki/File:Rosarium_Baden_Doblhoffpark_Schlossparterre_02.jpg | CC BY-SA 4.0 | Geolina163
+highlights/baden-5.jpg | https://commons.wikimedia.org/wiki/File:Heiligenkreuz_-_Stift,_Luftaufnahme.JPG | CC BY-SA 4.0 | C.Stadler/Bwag
+highlights/steyr-1.jpg | https://commons.wikimedia.org/wiki/File:Steyr_2023-07-01_-_Stadtplatz_-_Bild_02.jpg | CC0 | Miloš Hlávka
+highlights/steyr-2.jpg | https://commons.wikimedia.org/wiki/File:Schloss_Lamberg.jpg | CC BY-SA 3.0 | Christoph Waghubinger (Lewenstein)
+highlights/steyr-3.jpg | https://commons.wikimedia.org/wiki/File:Steyrer_Stadtpfarrkirche.jpg | CC BY-SA 3.0 | Christoph Waghubinger (Lewenstein)
+highlights/steyr-4.jpg | https://commons.wikimedia.org/wiki/File:Museum_Arbeitswelt.jpg | CC BY-SA 3.0 | Christoph Waghubinger (Lewenstein)
+highlights/steyr-5.jpg | https://commons.wikimedia.org/wiki/File:Wallfahrtskirche_Zum_G%C3%B6ttlichen_Christuskind,_Christkindlweg,_Steyr_O%C3%96.jpg | CC BY-SA 4.0 | HGT64
+highlights/gmunden-1.jpg | https://commons.wikimedia.org/wiki/File:Gmunden_Seeschloss_Orth-9513.jpg | CC BY-SA 4.0 | Isiwal
+highlights/gmunden-2.jpg | https://commons.wikimedia.org/wiki/File:Verwaltungsgeb%C3%A4ude_Gmundner_Keramik,_Ober%C3%B6sterreich.jpg | CC BY 4.0 | Naturpuur
+highlights/gmunden-3.jpg | https://commons.wikimedia.org/wiki/File:Gmunden_Rathaus-0397.jpg | CC BY-SA 4.0 | Isiwal
+highlights/gmunden-4.jpg | https://commons.wikimedia.org/wiki/File:Gmunden_-_Gr%C3%BCnbergbahn.JPG | CC BY-SA 4.0 | C.Stadler/Bwag
+highlights/gmunden-5.jpg | https://commons.wikimedia.org/wiki/File:Traunsee_Gisela-4067.jpg | CC BY-SA 4.0 | Isiwal
+highlights/mondsee-1.jpg | https://commons.wikimedia.org/wiki/File:Basilika_Mondsee_2.jpg | CC BY-SA 4.0 | Thomas Ledl
+highlights/mondsee-2.jpg | https://commons.wikimedia.org/wiki/File:Bauernmuseum_Mondsee_Zuhaus.jpg | CC BY-SA 3.0 at | Thomas Ledl
+highlights/mondsee-3.jpg | https://commons.wikimedia.org/wiki/File:Rauchhaus_Mondsee.jpg | CC BY-SA 3.0 at | Mondsee (talk)
+highlights/mondsee-4.jpg | https://commons.wikimedia.org/wiki/File:Hauptanlegestelle_Schifffahrt_Mondsee.jpg | CC BY-SA 4.0 | Schifffahrt Mondsee
+highlights/st-gilgen-1.jpg | own photo (moved from highlights/salzburg-14.jpg) | own photo | 사용자 촬영
+highlights/st-gilgen-2.jpg | https://commons.wikimedia.org/wiki/File:St._Gilgen_-_Zw%C3%B6lferhorn-Seilbahn,_Talstation_(a).JPG | CC BY-SA 4.0 | C.Stadler/Bwag
+highlights/st-gilgen-3.jpg | https://commons.wikimedia.org/wiki/File:St._Gilgen_-_Kirche_mit_Friedhof.JPG | CC BY-SA 4.0 | C.Stadler/Bwag
+highlights/st-gilgen-4.jpg | https://commons.wikimedia.org/wiki/File:Sankt_gilgen_2018_1.jpg | CC BY-SA 3.0 de | Arne Müseler
+highlights/krimml-1.jpg | https://commons.wikimedia.org/wiki/File:Krimmler_Wasserf%C3%A4lle_-_Krimml,_Austria_-_August_17,_2002_01.jpg | CC BY 4.0 | Giorgio Galeotti
+highlights/krimml-3.jpg | https://commons.wikimedia.org/wiki/File:Gerlospass_westrampe_gerlosplatte.jpg | CC BY-SA 3.0 | Sönke Kraft aka Arnulf zu Linden
+highlights/hall-in-tirol-1.jpg | https://commons.wikimedia.org/wiki/File:Burg_Hasegg_(K16A9877).jpg | CC BY-SA 4.0 | Simon Legner (User:simon04)
+highlights/hall-in-tirol-2.jpg | https://commons.wikimedia.org/wiki/File:2016.08.18.104013_Pfarrkirche_S._Nikolaus_Josefskirche_Hall_in_Tirol.jpg | CC0 | Hermann Luyken
+highlights/hall-in-tirol-3.jpg | https://commons.wikimedia.org/wiki/File:Rathaus_Hall_in_Tirol_Austria_-_panoramio.jpg | CC BY 3.0 | Hiroki Ogawa
+highlights/rattenberg-1.jpg | https://commons.wikimedia.org/wiki/File:Rattenberg_Innufer.jpg | CC BY-SA 3.0 at | Linie29
+highlights/rattenberg-2.jpg | https://commons.wikimedia.org/wiki/File:Augustinermuseum_Rattenberg_081.JPG | CC BY-SA 3.0 | JoJan
+highlights/rattenberg-3.jpg | https://commons.wikimedia.org/wiki/File:20210831.Saint_Virgilius_in_Rattenberg_(Tirol).-016.jpg | CC BY-SA 4.0 | Bybbisch94, Christian Gebhardt
+highlights/rattenberg-4.jpg | https://commons.wikimedia.org/wiki/File:Burgruine_Rattenberg_P1200150_1_2_tonemapped_v3.png | CC BY-SA 4.0 | Xeno odem
+highlights/kufstein-1.jpg | https://commons.wikimedia.org/wiki/File:Festung_kufstein_2_sk.jpg | CC BY-SA 3.0 de | Simon Koopmann
+highlights/kufstein-2.jpg | https://commons.wikimedia.org/wiki/File:Kufstein,_die_R%C3%B6merhofgasse,_Bild_2.jpg | CC BY 4.0 | Dguendel
+highlights/kufstein-3.jpg | https://commons.wikimedia.org/wiki/File:Kaisertal_Kufstein_2.png | CC0 | Edelmauswaldgeist
+highlights/kufstein-4.jpg | https://commons.wikimedia.org/wiki/File:Hechtsee.jpg | CC BY-SA 3.0 | 
+highlights/vienna-19.jpg | https://commons.wikimedia.org/wiki/File:Spanische_Hofreitschule3,_Vienna.jpg | CC BY-SA 2.0 | sparre
+highlights/vienna-20.jpg | https://commons.wikimedia.org/wiki/File:Haus_der_Musik_Wien_Beethovenraum.jpg | CC BY-SA 4.0 | Agathe Freischütz
+highlights/vienna-21.jpg | https://commons.wikimedia.org/wiki/File:D%C3%B6bling_(Wien)_-_Kahlenberg.JPG | CC BY-SA 4.0 | C.Stadler/Bwag
+highlights/vienna-22.jpg | https://www.flickr.com/photos/94611718@N00/13666723105 | CC BY-SA 2.0 | andynash
+highlights/salzburg-15.jpg | https://commons.wikimedia.org/wiki/File:Salzburg_Museum_der_Moderne_M%C3%B6nchsberg-8129.jpg | CC BY-SA 4.0 | Isiwal
+highlights/innsbruck-10.jpg | https://commons.wikimedia.org/wiki/File:Hofburg_Innsbruck_2023-09-26_04.jpg | CC0 | Leonhard Lenz
+highlights/graz-8.jpg | https://commons.wikimedia.org/wiki/File:Graz,_Landeszeughaus,_Portal.jpg | CC BY-SA 4.0 | Palickap
+highlights/graz-9.jpg | https://commons.wikimedia.org/wiki/File:Graz,_Mausoleum_Kaiser_Ferdinands_II_(1).jpg | CC BY-SA 4.0 | Palickap

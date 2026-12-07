@@ -2425,6 +2425,51 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     air: [['Innsbruck (INN)', '인스브루크 공항 (INN)', '인스브루크|Innsbruck'], MUC()],
     rail: [['Brixlegg', '브릭슬레크역', '알프바흐행 620번 버스|bus 620 to Alpbach']],
   },
+  rust: {
+    air: [VIE('빈|Vienna')],
+    bus: [['Rust', '루스트 버스 정류장', '아이젠슈타트행 285·286번|buses 285 and 286 to Eisenstadt']],
+  },
+  krems: {
+    air: [VIE('빈|Vienna')],
+    rail: [['Krems an der Donau', '크렘스역']],
+  },
+  baden: {
+    air: [VIE('빈|Vienna')],
+    rail: [['Baden', '바덴역'], ['Baden Josefsplatz', '바덴 요제프 광장', '빈행 바트너반 트램|Badner Bahn tram to Vienna']],
+  },
+  steyr: {
+    air: [['Linz (LNZ)', '린츠 공항 (LNZ)', '린츠|Linz'], VIE('빈|Vienna')],
+    rail: [['Steyr', '슈타이어역']],
+  },
+  gmunden: {
+    air: [['Linz (LNZ)', '린츠 공항 (LNZ)', '린츠|Linz'], SZG()],
+    rail: [['Gmunden', '그문덴역', '시내까지 트라운 호수 트램|Traunsee tram into town']],
+  },
+  mondsee: {
+    air: [SZG()],
+    bus: [['Mondsee', '몬트제 버스 정류장', '잘츠부르크행 140번|bus 140 to Salzburg']],
+  },
+  'st-gilgen': {
+    air: [SZG()],
+    bus: [['St. Gilgen Busbahnhof', '장크트길겐 버스 터미널', '잘츠부르크·바트이슐행 150번|bus 150 to Salzburg and Bad Ischl']],
+    port: [['St. Gilgen', '장크트길겐 선착장', '볼프강 호수 유람선|Wolfgangsee boats']],
+  },
+  krimml: {
+    air: [SZG(), ['Innsbruck (INN)', '인스브루크 공항 (INN)', '인스브루크|Innsbruck']],
+    bus: [['Krimml Wasserfälle', '크리믈 폭포 정류장', '첼암제행 670번|bus 670 to Zell am See']],
+  },
+  'hall-in-tirol': {
+    air: [['Innsbruck (INN)', '인스브루크 공항 (INN)', '인스브루크|Innsbruck']],
+    rail: [['Hall in Tirol', '할인티롤역']],
+  },
+  rattenberg: {
+    air: [['Innsbruck (INN)', '인스브루크 공항 (INN)', '인스브루크|Innsbruck'], MUC()],
+    rail: [['Rattenberg-Kramsach', '라텐베르크-크람자흐역']],
+  },
+  kufstein: {
+    air: [['Innsbruck (INN)', '인스브루크 공항 (INN)', '인스브루크|Innsbruck'], MUC(), SZG()],
+    rail: [['Kufstein', '쿠프슈타인역']],
+  },
   // —— cz ——
   prague: {
     air: [['Praha Václav Havel (PRG)', '프라하 공항 (PRG)']],

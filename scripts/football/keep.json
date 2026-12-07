@@ -15200,5 +15200,95 @@
   ],
   "homepage": "https://standard.be/fr",
   "tour": null
+ },
+ {
+  "league": "at-abl",
+  "qid": "Q392310",
+  "title": "LASK",
+  "en": "LASK",
+  "ko": "LASK",
+  "kowiki": "LASK",
+  "inception": "1908",
+  "site": "https://www.lask.at/",
+  "wdVenues": [
+   "Q116693275"
+  ],
+  "wpVenues": [
+   "Raiffeisen Arena"
+  ],
+  "loc": "",
+  "cap": "19080",
+  "venueQ": "Q116693275",
+  "venueAgree": true,
+  "venue": {
+   "en": "Raiffeisen Arena",
+   "ko": "라이파이젠 아레나",
+   "kowiki": null,
+   "cap": 19080,
+   "coord": [
+    48.293717,
+    14.276595
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    1.5,
+    "linz"
+   ]
+  ],
+  "city": "linz",
+  "dist": 1.5,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.lask.at/",
+  "tour": null
+ },
+ {
+  "league": "at-abl",
+  "qid": "Q696507",
+  "title": "SC Austria Lustenau",
+  "en": "SC Austria Lustenau",
+  "ko": "SC 아우스트리아 루스테나우",
+  "kowiki": "SC 아우스트리아 루스테나우",
+  "inception": "1914",
+  "site": "https://www.austria-lustenau.at/",
+  "wdVenues": [
+   "Q489700"
+  ],
+  "wpVenues": [
+   "Reichshofstadion"
+  ],
+  "loc": "",
+  "cap": "",
+  "venueQ": "Q489700",
+  "venueAgree": true,
+  "venue": {
+   "en": "Reichshofstadion",
+   "ko": "라이히스호프슈타디온",
+   "kowiki": null,
+   "cap": null,
+   "coord": [
+    47.4211,
+    9.65278
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    11.6,
+    "bregenz"
+   ]
+  ],
+  "city": "bregenz",
+  "dist": 11.6,
+  "suburb": true,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.austria-lustenau.at/",
+  "tour": null
  }
 ]

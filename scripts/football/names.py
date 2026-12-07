@@ -75,3 +75,8 @@ SUBURB.update({'Fortuna Sittard':('시타르트','Sittard'),'SC Telstar':('벨�
 # 2026-12-06: Pro League clubs for Mechelen and the new Belgian cities (batch 1); proleague.be/jpl-ranking
 VENUE_KO.update({'AFAS Stadion KV Mechelen':'AFAS 스타디온','Guldensporen Stadion':'휠던스포런 스타디온','Regenboogstadion':'레헨보호스타디온','Freethiel Stadion':'프레이틸 스타디온','Stade Maurice Dufrasne':'스타드 모리스 뒤프랑'})
 SUBURB.update({'S.V. Zulte Waregem':('바레험','Waregem'),'Sportkring Beveren':('베베런','Beveren')})
+# 2026-12-07: Austrian Bundesliga 2026-27 (bundesliga.at table, 12 clubs): LASK and promoted Austria Lustenau; the rebuilt
+# Reichshofstadion (2025) plays as SUN MINIMEAL Arena per the club site; its new capacity is not published, so none is shown
+VENUE_EN.update({'Reichshofstadion':'SUN MINIMEAL Arena'})
+VENUE_KO.update({'Reichshofstadion':'SUN MINIMEAL 아레나','Raiffeisen Arena':'라이파이젠 아레나'})
+SUBURB.update({'SC Austria Lustenau':('루스테나우','Lustenau')})

@@ -2583,6 +2583,45 @@ export const STAY: Record<string, StayArea[]> = {
   alpbach: [
     a('알프바흐 마을', 'Alpbach village', 'Alpbach', '산골 마을|Mountain village', '전통 목조 건물 사이에 펜션과 호텔이 있습니다.|Guesthouses and hotels among the traditional wooden buildings.'),
   ],
+  rust: [
+    a('루스트에서 묵기', 'In Rust', 'Rust', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('아이젠슈타트에서 다녀오기', 'Base in Eisenstadt', 'Eisenstadt Bahnhof', '거점에서 다녀오기|Day trip from a base', '285·286번 버스로 약 30분입니다.|About 30 min by bus 285 or 286.'),
+  ],
+  krems: [
+    a('구시가(란트슈트라세 주변)', 'Old town around the Landstrasse', 'Landstraße Krems', '처음 가는 여행에 추천|Best for a first visit', '역에서 걸어서 약 10분이고 쿤스트마일레와 뒤른슈타인행 버스가 가깝습니다.|About 10 min on foot from the station, close to the Kunstmeile and the buses to Dürnstein.'),
+  ],
+  baden: [
+    a('바덴에서 묵기', 'In Baden', 'Baden bei Wien', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('빈에서 다녀오기', 'Base in Vienna', 'Wien Hauptbahnhof', '거점에서 다녀오기|Day trip from a base', '기차로 약 30분입니다.|About 30 min by train.'),
+  ],
+  steyr: [
+    a('중앙 광장 주변', 'Around the Stadtplatz', 'Stadtplatz Steyr', '처음 가는 여행에 추천|Best for a first visit', '역에서 걸어서 약 15분이고 볼거리가 모두 가깝습니다.|About 15 min on foot from the station, with the sights close by.'),
+  ],
+  gmunden: [
+    a('호숫가 시내(시청 광장 주변)', 'Lakeside centre around the Rathausplatz', 'Rathausplatz Gmunden', '처음 가는 여행에 추천|Best for a first visit', '선착장과 오르트 성 산책로가 가깝습니다.|Close to the pier and the walk to Schloss Ort.'),
+  ],
+  mondsee: [
+    a('몬트제에서 묵기', 'In Mondsee', 'Mondsee', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('잘츠부르크에서 다녀오기', 'Base in Salzburg', 'Salzburg Hauptbahnhof', '거점에서 다녀오기|Day trip from a base', '140번 버스로 약 1시간입니다.|About 1 hr by bus 140.'),
+  ],
+  'st-gilgen': [
+    a('호숫가 마을 중심', 'Village centre by the lake', 'Mozartplatz St. Gilgen', '처음 가는 여행에 추천|Best for a first visit', '버스 터미널과 선착장이 모두 걸어서 닿습니다.|The bus station and the pier are both on foot.'),
+  ],
+  krimml: [
+    a('크리믈에서 묵기', 'In Krimml', 'Krimml', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('첼암제에서 다녀오기', 'Base in Zell am See', 'Zell am See Bahnhof', '거점에서 다녀오기|Day trip from a base', '670번 버스로 약 1시간 25분입니다.|About 1 hr 25 by bus 670.'),
+  ],
+  'hall-in-tirol': [
+    a('할인티롤에서 묵기', 'In Hall in Tirol', 'Hall in Tirol', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('인스브루크에서 다녀오기', 'Base in Innsbruck', 'Innsbruck Hauptbahnhof', '거점에서 다녀오기|Day trip from a base', '기차로 약 10분입니다.|About 10 min by train.'),
+  ],
+  rattenberg: [
+    a('라텐베르크에서 묵기', 'In Rattenberg', 'Rattenberg', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('인스브루크에서 다녀오기', 'Base in Innsbruck', 'Innsbruck Hauptbahnhof', '거점에서 다녀오기|Day trip from a base', '기차로 약 45분입니다.|About 45 min by train.'),
+  ],
+  kufstein: [
+    a('구시가와 역 주변', 'Old town and station area', 'Unterer Stadtplatz Kufstein', '처음 가는 여행에 추천|Best for a first visit', '역과 요새가 모두 걸어서 닿습니다.|The station and the fortress are both on foot.'),
+  ],
   haarlem: [
     a('하를럼 시내 중심', 'Haarlem centre', 'Grote Markt, Haarlem', '하룻밤 묵을 때|For an overnight stay', '당일 관광객이 떠난 저녁이 한적하고 식당과 바가 많으며 기차역까지 걸어갑니다. 여름과 크리스마스 무렵에는 일찍 예약해야 합니다.|Calm in the evening after the day-trippers leave, with plenty of restaurants and bars and the station on foot; book early in summer and before Christmas.'),
     a('암스테르담에서 다녀오기', 'Day trip from Amsterdam', 'Amsterdam Centraal', '당일치기로 충분|Easy day trip', '직행 기차로 15~20분이라 몇 시간 둘러보기에 좋습니다.|Direct trains take 15–20 minutes, fine for a few hours’ visit.'),

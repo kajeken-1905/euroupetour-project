@@ -153,4 +153,26 @@ export const placesATExtra: Place[] = [
   place('alpbach-fine_dining-2', 'alpbach', 'fine_dining', 'Jausenstüberl Oberthaler', 'Alpbach 119, 6236 Alpbach', '알프바흐 골짜기의 작은 식당. 구글 지도 평점 4.9.', 'Small restaurant in the Alpbach valley. Rated 4.9 on Google Maps.'),
   place('alpbach-fine_dining-3', 'alpbach', 'fine_dining', 'Postalm', 'Alpbach 184/b, 6236 Alpbach', '마을 중심의 식당. 구글 지도 평점 4.3.', 'Restaurant in the village centre. Rated 4.3 on Google Maps.'),
   place('alpbach-cafe-1', 'alpbach', 'cafe', 'Bikerei 701', 'Alpbach 701, 6236 Alpbach', '마을의 카페. 구글 지도 평점 4.8.', 'Café in the village. Rated 4.8 on Google Maps.'),
+
+  // —— 2026-12-07 Austria batch 1 new cities: MICHELIN Guide Austria (guide.michelin.com, read 2026-12-07) ——
+  // —— rust ——
+  place('rust-fine_dining-1', 'rust', 'fine_dining', 'Kirchenwirt', 'Rathausplatz 18, 7071 Rust', '구시가 시청 광장의 식당. 부르겐란트 향토 요리를 냅니다. 미쉐린 빕 구르망.', 'Restaurant on the town-hall square serving regional Burgenland cooking. MICHELIN Bib Gourmand.', { michelin: 'bib' }),
+  place('rust-fine_dining-2', 'rust', 'fine_dining', 'Im Hofgassl', 'Rathausplatz 10, 7071 Rust', '시청 광장의 식당. 제철 향토 요리를 냅니다. 미쉐린 가이드 선정.', 'Restaurant on the town-hall square serving seasonal regional cooking. Listed in the MICHELIN Guide.'),
+  // —— baden ——
+  place('baden-fine_dining-1', 'baden', 'fine_dining', 'Le Rendez-Vous', 'Weilburgstraße 3, 2500 Baden', '프랑스 요리 레스토랑. 미쉐린 가이드 선정.', 'French restaurant. Listed in the MICHELIN Guide.'),
+  // —— steyr ——
+  place('steyr-fine_dining-1', 'steyr', 'fine_dining', 'Lukas Kapeller', 'Damberggasse 27, 4400 Steyr', '제철 재료로 현대 요리를 내는 레스토랑. 미쉐린 1스타.', 'Modern cooking with seasonal produce. One MICHELIN star.', { michelin: 'star1', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Lukas%20Kapeller%20Damberggasse%2027%2C%204400%20Steyr&query_place_id=ChIJSQmCNfbFc0cRpgPuyIO-aSk' }),
+  // —— gmunden ——
+  place('gmunden-fine_dining-1', 'gmunden', 'fine_dining', 'Zum Goldenen Hirschen – Hirschenstube', 'Linzer Straße 4, 4810 Gmunden', '전통 요리와 현대 요리를 함께 내는 식당. 미쉐린 가이드 선정.', 'Traditional and contemporary cooking. Listed in the MICHELIN Guide.'),
+  // —— mondsee ——
+  place('mondsee-fine_dining-1', 'mondsee', 'fine_dining', 'Lackner', 'Mondseestraße 1, 5310 Mondsee', '호숫가의 식당. 농장과 지역 재료로 요리합니다. 미쉐린 가이드 선정.', 'Lakeside restaurant cooking with farm and local produce. Listed in the MICHELIN Guide.'),
+  // —— st-gilgen ——
+  place('st-gilgen-fine_dining-1', 'st-gilgen', 'fine_dining', 'Atelier Fischer', 'Ischler Straße 16, 5340 St. Gilgen', '창의적인 현대 요리를 내는 레스토랑. 미쉐린 1스타.', 'Creative modern cooking. One MICHELIN star.', { michelin: 'star1' }),
+  place('st-gilgen-fine_dining-2', 'st-gilgen', 'fine_dining', 'Batzenhäusl', 'Schmalnau 1, 5340 St. Gilgen', '프랑스·인터내셔널 요리를 내는 식당. 미쉐린 가이드 선정.', 'French and international cooking. Listed in the MICHELIN Guide.'),
+  place('st-gilgen-fine_dining-3', 'st-gilgen', 'fine_dining', 'Luckys Restaurant Haus am Hang', 'Mondsee-Bundesstraße 10, 5340 St. Gilgen', '클래식·인터내셔널 요리를 내는 레스토랑. 미쉐린 가이드 선정.', 'Classic and international cooking. Listed in the MICHELIN Guide.'),
+  // —— hall-in-tirol ——
+  place('hall-in-tirol-fine_dining-1', 'hall-in-tirol', 'fine_dining', 'Schwarzer Adler', 'Eugenstraße 3, 6060 Hall in Tirol', '구시가 골목 옛 나무 천장 아래의 레스토랑. 제철 현대 요리 코스를 냅니다. 미쉐린 2스타.', 'Old-town restaurant under a fine old wooden ceiling, serving a seasonal modern set menu. Two MICHELIN stars.', { michelin: 'star2' }),
+  place('hall-in-tirol-fine_dining-2', 'hall-in-tirol', 'fine_dining', 'Secco', 'Eugenstraße 3, 6060 Hall in Tirol', '슈바르처 아들러와 같은 건물의 비스트로. 아시아 풍미를 더한 향토 요리를 냅니다. 미쉐린 빕 구르망.', 'Bistro in the same building as Schwarzer Adler, serving regional cooking with Asian touches. MICHELIN Bib Gourmand.', { michelin: 'bib' }),
+  // —— kufstein ——
+  place('kufstein-fine_dining-1', 'kufstein', 'fine_dining', "MINUTE'S", 'Theatergasse 1, 6330 Kufstein', '이탈리아 요리 식당. 미쉐린 가이드 선정.', 'Italian restaurant. Listed in the MICHELIN Guide.'),
 ]

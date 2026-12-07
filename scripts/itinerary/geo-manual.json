@@ -131,11 +131,6 @@
     13.44827,
     "previous verified pin (St. Wolfgang village; Wikipedia article match changed on 2026-11-01 rerun)"
   ],
-  "salzburg-h14": [
-    47.76663,
-    13.36795,
-    "OSM Nominatim \"Mozart Haus St. Gilgen, Ischlerstraße 15\" and Wikidata Q1648992 agree (2026-11-01)"
-  ],
   "werfen-h3": [
     47.47825,
     13.18806,
@@ -13246,11 +13241,6 @@
     14.50019,
     "OSM Nominatim: KZ-Gedenkstätte Mauthausen, Erinnerungsstraße, Mauthausen, B (Wikipedia 70m)"
   ],
-  "durnstein-h5": [
-    48.40982,
-    15.59649,
-    "OSM Nominatim: Steiner Tor, 1, Südtirolerplatz, Innenstadt, Katastralgemein (Wikipedia 13m)"
-  ],
   "werfen-h1": [
     47.51086,
     13.19323,
@@ -13265,11 +13255,6 @@
     47.18804,
     12.6875,
     "OSM Nominatim: Kitzsteinhorn, Kaprun, Bezirk Zell am See, Salzburg, 5710, Ö (Wikipedia 1m)"
-  ],
-  "zell-am-see-h5": [
-    47.20838,
-    12.17022,
-    "OSM Nominatim: Krimmler Wasserfälle, Wasserfallweg, Krimml, Bezirk Zell am "
   ],
   "bregenz-h1": [
     47.50566,
@@ -22741,5 +22726,157 @@
     49.79273,
     5.06533,
     "OSM Nominatim + Wikidata P625, 82 m apart (2026-12-06)"
+  ],
+  "krems-h1": [
+    48.40982,
+    15.59649
+  ],
+  "st-gilgen-h1": [
+    47.76663,
+    13.36795
+  ],
+  "krimml-h1": [
+    47.20838,
+    12.17022
+  ],
+  "rust-h2": [
+    47.8001,
+    16.67412,
+    "OSM Nominatim: Fischerkirche, 17, Rathausplatz, Katastralgemeinde Rust, Rus (Wikipedia 3m)"
+  ],
+  "krems-h3": [
+    48.40465,
+    15.58815,
+    "OSM Nominatim: Karikaturmuseum, 3a, Steiner Landstraße, Und, Katastralgemei (Wikipedia 6m)"
+  ],
+  "krems-h5": [
+    48.3665,
+    15.61236,
+    "OSM Nominatim: Stift Göttweig, 1, Stift Göttweig, Katastralgemeinde Göttwei (Wikipedia 10m)"
+  ],
+  "baden-h1": [
+    48.00776,
+    16.23292,
+    "OSM Nominatim: Beethovenhaus, 10, Rathausgasse, Katastralgemeinde Baden, Ba (Wikipedia 2m)"
+  ],
+  "baden-h3": [
+    48.00852,
+    16.22986,
+    "OSM Nominatim: Römertherme Baden, 4, Brusattiplatz, Katastralgemeinde Baden (Wikipedia 17m)"
+  ],
+  "baden-h5": [
+    48.05505,
+    16.13196,
+    "OSM Nominatim: Stift Heiligenkreuz, 1, Heiligenkreuz, Katastralgemeinde Hei (Wikipedia 127m)"
+  ],
+  "steyr-h1": [
+    48.03899,
+    14.41841,
+    "OSM Nominatim: Bummerlhaus, 32, Stadtplatz, Zwischenbrücken, Innere Stadt,  (Wikipedia 25m)"
+  ],
+  "steyr-h3": [
+    48.03745,
+    14.41714,
+    "OSM Nominatim: Stadtpfarrkirche Hl. Ägydius und Kolomann, 5, Brucknerplatz, (Wikipedia 16m)"
+  ],
+  "steyr-h4": [
+    48.04277,
+    14.41652,
+    "OSM Nominatim: Museum Arbeitswelt, 1, Gaswerkgasse, Zwischenbrücken, Steyrd (Wikipedia 10m)"
+  ],
+  "steyr-h5": [
+    48.03828,
+    14.38749,
+    "OSM Nominatim: Wallfahrtskirche Christkindl, Engelsstiege, Christkindl, Ste (Wikipedia 2m)"
+  ],
+  "gmunden-h1": [
+    47.91144,
+    13.79206,
+    "OSM Nominatim: Seeschloss Ort, 1, Ort, Edt, Kranichsteg, Gmunden, Bezirk Gm (Wikipedia 23m)"
+  ],
+  "gmunden-h4": [
+    47.91287,
+    13.80872,
+    "OSM Nominatim: Grünbergseilbahn, Im Gsperr, Gmunden, Bezirk Gmunden, Oberös (Wikipedia 82m)"
+  ],
+  "st-gilgen-h3": [
+    47.76671,
+    13.3657,
+    "OSM Nominatim: Pfarrkirche St.Gilgen, 1, Kirchenplatz, Wengl, Laim, Katastr (Wikipedia 9m)"
+  ],
+  "hall-in-tirol-h1": [
+    47.27947,
+    11.50726,
+    "OSM Nominatim: Burg Hasegg, Saline, Heiligkreuz, Hall in Tirol, Bezirk Inns (Wikipedia 40m)"
+  ],
+  "rattenberg-h3": [
+    47.43916,
+    11.89444,
+    "OSM Nominatim: Pfarrkirche Sankt Virgil, Bienerstraße, Rattenberg, Bezirk K (Wikipedia 2m)"
+  ],
+  "kufstein-h1": [
+    47.58101,
+    12.16887,
+    "OSM Nominatim: Festung Kufstein, Baumgartnerstraße, Mitterndorf, Weissach,  (Wikipedia 38m)"
+  ],
+  "kufstein-h4": [
+    47.61005,
+    12.16269,
+    "OSM Nominatim: Hechtsee, Aigen, Kufstein, Bezirk Kufstein, Tirol, Österreic (Wikipedia 138m)"
+  ],
+  "vienna-h19": [
+    48.20731,
+    16.36671,
+    "OSM Nominatim: Spanische Hofreitschule, 1, Michaelerplatz, Widmerviertel, K (Wikipedia 44m)"
+  ],
+  "vienna-h20": [
+    48.20379,
+    16.37315,
+    "OSM Nominatim: Haus der Musik, 30, Seilerstätte, Kärntner Viertel, Katastra (Wikipedia 44m)"
+  ],
+  "vienna-h21": [
+    48.27634,
+    16.33307,
+    "OSM Nominatim: Kahlenberg, Wien, 1190, Österreich (Wikipedia 32m)"
+  ],
+  "salzburg-h15": [
+    47.79751,
+    13.04198,
+    "OSM Nominatim: Museum der Moderne, Mönchsberg, Parkgarage Zugang, Altstadt, (Wikipedia 112m)"
+  ],
+  "graz-h8": [
+    47.0698,
+    15.43988,
+    "OSM Nominatim: Landeszeughaus, 16, Herrengasse, Katastralgemeinde Innere St (Wikipedia 23m)"
+  ],
+  "krems-h4": [
+    48.41178,
+    15.59988,
+    "OSM Nominatim: Pfarrkirche St. Veit, Pfarrplatz, Innenstadt, Katastralgemei (Wikipedia 34m)"
+  ],
+  "steyr-h2": [
+    48.04177,
+    14.41935,
+    "OSM Nominatim: Schloss Lamberg, Schlossleitenweg, Zwischenbrücken, Steyrdor (Wikipedia 36m)"
+  ],
+  "mondsee-h1": [
+    47.85618,
+    13.35142,
+    "OSM Nominatim: Basilika St. Michael, 3, Wredeplatz, Schlößl, Mondsee, Bezir (Wikipedia 34m)"
+  ],
+  "rattenberg-h4": [
+    47.4389,
+    11.89322,
+    "OSM Nominatim: Burg Rattenberg, Pfarrgasse, Rattenberg, Bezirk Kufstein, Ti (Wikipedia 1m)"
+  ],
+  "innsbruck-h10": [
+    47.26918,
+    11.39471,
+    "OSM Nominatim: Hofburg, 1, Rennweg, Innenstadt, Innsbruck, Tirol, 6020, Öst (Wikipedia 38m)"
+  ],
+  "st-gilgen-h2": [
+    47.74251,
+    13.35143,
+    "OSM Nominatim: Zwölferhorn, Sankt Gilgen, Bezirk Salzburg-Umgebung, Salzbur (Wikipedia 9m)"
   ]
 }

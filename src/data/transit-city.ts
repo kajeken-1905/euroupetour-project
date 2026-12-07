@@ -3639,6 +3639,116 @@ export const cityTransitById: Record<string, CityTransit> = {
       ta('oebb'),
     ],
   },
+  rust: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '작은 마을이라 걸어 다니고, 호숫가까지는 자전거가 편합니다.',
+      en: 'A small town to walk; a bike is handy for the lakeshore.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  krems: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '구시가와 쿤스트마일레는 걸어서 다닙니다. 뒤른슈타인은 715번 버스로 약 20분입니다.',
+      en: 'Walk the old town and the Kunstmeile; Dürnstein is about 20 min by bus 715.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  baden: {
+    modes: ['walk', 'train', 'tram'],
+    howTo: {
+      ko: '시내와 온천 공원은 걸어서 다닙니다. 빈과는 기차나 바트너반 트램으로 이어집니다.',
+      en: 'Walk the centre and the spa park; trains and the Badner Bahn tram link it to Vienna.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  steyr: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다.',
+      en: 'Walk the old town.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  gmunden: {
+    modes: ['walk', 'tram', 'train', 'ferry'],
+    howTo: {
+      ko: '시내와 호숫가는 걸어 다니고, 역과 시내는 트라운 호수 트램으로 이어집니다.',
+      en: 'Walk the centre and the lakefront; the Traunsee tram links the station and the town.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  mondsee: {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the town.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  'st-gilgen': {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 잘츠부르크·바트이슐은 150번 버스, 장크트볼프강은 봄~가을 유람선으로 갑니다.',
+      en: 'Walk the village; bus 150 runs to Salzburg and Bad Ischl, and spring-to-autumn boats to St. Wolfgang.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  krimml: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '폭포 길은 걸어서 오르고, 첼암제와는 670번 버스로 이어집니다.',
+      en: 'Walk up the waterfall path; bus 670 links the village to Zell am See.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  'hall-in-tirol': {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '구시가는 걸어서 다니고, 역에서 위쪽 광장까지 걸어서 약 10분입니다.',
+      en: 'Walk the old town; the upper square is about 10 min on foot from the station.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  rattenberg: {
+    modes: ['walk', 'train'],
+    howTo: {
+      ko: '구시가는 걸어서 10분이면 끝에서 끝까지 닿습니다.',
+      en: 'The old town is about 10 min on foot from end to end.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  kufstein: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '구시가와 요새는 걸어서 다닙니다.',
+      en: 'Walk the old town and the fortress.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
   // —— li ——
   vaduz: {
     modes: ['bus', 'taxi', 'walk'],

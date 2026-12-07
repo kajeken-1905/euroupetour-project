@@ -904,6 +904,14 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'sopron',
       tip: '기차로 약 1시간 30분. 국경 너머 헝가리의 중세 성벽 도시와 불의 탑을 봅니다.|About 1 hr 30 by train: Hungary’s walled medieval border town and its Firewatch Tower.',
     },
+    {
+      to: 'krems',
+      tip: '기차로 약 1시간 10분. 바하우 입구의 구시가와 쿤스트마일레 미술관을 봅니다.|About 1 hr 10 by train: the Wachau gateway town and its Kunstmeile museums.',
+    },
+    {
+      to: 'baden',
+      tip: '기차로 약 30분. 베토벤하우스와 온천 공원을 보고 온천을 즐깁니다(박물관 월요일 휴관).|About 30 min by train: the Beethovenhaus, the spa park and a soak (museum closed Mondays).',
+    },
   ],
   budapest: [
     {
@@ -1798,6 +1806,14 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'zell-am-see',
       tip: '기차로 첼암제에 가 슈미텐회헤 곤돌라에 오르고 호숫가를 걷습니다. 하루 더 있으면 카프룬 빙하나 고산 댐까지 갑니다.|By train to Zell am See for the Schmittenhöhe gondola and the lakeside; with another day, add the Kaprun glacier or reservoirs.',
     },
+    {
+      to: 'mondsee',
+      tip: '140번 버스로 약 1시간. ‘사운드 오브 뮤직’ 결혼식 성당과 호숫가를 봅니다.|About 1 hr by bus 140: The Sound of Music wedding church and the lakeside.',
+    },
+    {
+      to: 'st-gilgen',
+      tip: '150번 버스로 약 50분. 모차르트하우스와 츠뵐퍼호른 케이블카, 볼프강 호수를 봅니다.|About 50 min by bus 150: the Mozart House, the Zwölferhorn cable car and the Wolfgangsee.',
+    },
   ],
   bath: [
     {
@@ -1917,6 +1933,18 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'mittenwald',
       tip: '미텐발트선을 타고 국경 너머 바이올린의 마을에 갑니다.|Over the border on the Mittenwald Railway to the violin-making village.',
+    },
+    {
+      to: 'hall-in-tirol',
+      tip: '기차로 약 10분. 조폐 박물관과 티롤에서 가장 큰 구시가를 걷습니다(박물관 월요일 휴관).|About 10 min by train: the mint museum and the largest old town in Tyrol (museum closed Mondays).',
+    },
+    {
+      to: 'rattenberg',
+      tip: '기차로 약 45분. 오스트리아에서 가장 작은 도시의 유리 공방과 구시가를 봅니다.|About 45 min by train: the glass workshops and old town of Austria’s smallest town.',
+    },
+    {
+      to: 'kufstein',
+      tip: '기차로 약 55분. 요새에 올라 정오의 영웅 오르간 연주를 듣습니다.|About 55 min by train: climb the fortress and hear the Heroes’ Organ at noon.',
     },
   ],
   graz: [
@@ -2712,6 +2740,40 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'durbuy',
       tip: '기차와 버스로 약 1시간 30분. ‘세계에서 가장 작은 도시’의 돌 골목과 토피어리 공원을 봅니다.|About 1 hr 30 by train and bus: the stone lanes and topiary park of the “world’s smallest city”.',
+    },
+  ],
+  eisenstadt: [
+    {
+      to: 'rust',
+      tip: '285·286번 버스로 약 30분. 황새 둥지가 얹힌 와인 마을과 호숫가를 봅니다.|About 30 min by bus 285 or 286: the stork-topped wine town and the lakeshore.',
+    },
+  ],
+  durnstein: [
+    {
+      to: 'krems',
+      tip: '715번 버스로 약 20분. 슈타이너 문과 쿤스트마일레 미술관을 봅니다.|About 20 min by bus 715: the Steiner Tor and the Kunstmeile museums.',
+    },
+  ],
+  linz: [
+    {
+      to: 'steyr',
+      tip: '기차로 약 55분. 철의 도시의 중앙 광장과 람베르크 성을 봅니다.|About 55 min by train: the iron town’s main square and Lamberg Castle.',
+    },
+    {
+      to: 'gmunden',
+      tip: '기차와 버스로 약 1시간 5분. 호수 위의 오르트 성과 도자기 공방을 봅니다.|About 1 hr 5 by train and bus: Schloss Ort on the lake and the ceramics workshop.',
+    },
+  ],
+  'bad-ischl': [
+    {
+      to: 'gmunden',
+      tip: '기차와 트램으로 약 1시간 10분. 호수 위의 오르트 성과 도자기 공방을 봅니다.|About 1 hr 10 by train and tram: Schloss Ort on the lake and the ceramics workshop.',
+    },
+  ],
+  'zell-am-see': [
+    {
+      to: 'krimml',
+      tip: '670번 버스로 약 1시간 25분. 세 단으로 떨어지는 폭포 길을 오릅니다(봄~가을).|About 1 hr 25 by bus 670: climb the three-tiered waterfalls (spring to autumn).',
     },
   ],
 }
