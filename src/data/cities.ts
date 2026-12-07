@@ -11260,7 +11260,7 @@ export const cities: City[] = [
         name: { ko: "알베르티나", en: "Albertina" },
         description: { ko: "합스부르크 궁전 건물에 뒤러의 〈토끼〉와 모네·피카소 등 근현대 명작을 모은 미술관입니다.", en: "A Habsburg palace holding Dürer’s Hare and modern masters from Monet to Picasso." },
         image: "/highlights/vienna-10.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Albertina%20Wien",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Albertina%20Wien&query_place_id=ChIJwVp-8psHbUcRuN43n5iK72Y",
         group: { ko: "구시가", en: "Inner City" },
       },
       {
@@ -11276,7 +11276,7 @@ export const cities: City[] = [
         name: { ko: "링슈트라세", en: "Ringstrasse" },
         description: { ko: "역사주의 건축이 늘어선 순환 대로입니다.", en: "Grand boulevard of historicist architecture." },
         image: "/highlights/vienna-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Universit%C3%A4tsring%201%2C%201010%20Wien",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Universit%C3%A4t%20Wien%20Hauptgeb%C3%A4ude",
         group: { ko: "링슈트라세", en: "The Ringstrasse" },
       },
       {
@@ -11324,7 +11324,7 @@ export const cities: City[] = [
         name: { ko: "나슈마르크트", en: "Naschmarkt" },
         description: { ko: "1.5km에 걸쳐 노점과 식당이 늘어선 빈 최대의 상설 시장입니다.", en: "Vienna’s biggest market, 1.5 km of stalls and eateries." },
         image: "/highlights/vienna-13.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Wiener%20Naschmarkt",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Naschmarkt%20Wien&query_place_id=ChIJR1_EzZ0HbUcR9sCjK2-FMvg",
         group: { ko: "링 남쪽", en: "South of the Ring" },
       },
       {
@@ -11364,7 +11364,7 @@ export const cities: City[] = [
         name: { ko: "빈 중앙묘지", en: "Vienna Central Cemetery" },
         description: { ko: "베토벤·슈베르트·브람스·요한 슈트라우스가 잠든 음악가 묘역이 있는 거대한 묘지입니다.", en: "The vast cemetery where Beethoven, Schubert, Brahms and Johann Strauss lie in the musicians’ plot." },
         image: "/highlights/vienna-18.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zentralfriedhof%20Wien%20Tor%202",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Wiener%20Zentralfriedhof",
         group: { ko: "도심 밖", en: "Beyond the centre" },
       },
       {
@@ -11461,7 +11461,7 @@ export const cities: City[] = [
         name: { ko: "게트라이데 거리", en: "Getreidegasse" },
         description: { ko: "철제 간판이 줄지어 걸린 좁은 쇼핑 거리로 모차르트 생가가 이 거리에 있습니다.", en: "The narrow shopping lane of wrought-iron signs, home to Mozart’s birthplace." },
         image: "/highlights/salzburg-9.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Getreidegasse%205020%20Salzburg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mozart%20Geburtshaus%20Salzburg",
         group: { ko: "구시가", en: "Old Town" },
       },
       {
@@ -11485,7 +11485,7 @@ export const cities: City[] = [
         name: { ko: "카피텔플라츠 황금공", en: "Sphaera, Kapitelplatz" },
         description: { ko: "황금 공 위에 사람이 서 있는 현대 조형물입니다.", en: "Contemporary sculpture of a figure standing atop a golden sphere." },
         image: "/highlights/salzburg-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kapitelgasse%201%2C%205020%20Salzburg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sphaera%20Salzburg",
         group: { ko: "구시가", en: "Old Town" },
       },
       {
@@ -11517,7 +11517,7 @@ export const cities: City[] = [
         name: { ko: "모차르트 거처", en: "Mozart Residence" },
         description: { ko: "모차르트 가족이 1773년부터 살던 집으로 악기와 자필 악보를 전시합니다.", en: "The home of the Mozart family from 1773, with instruments and manuscripts." },
         image: "/highlights/salzburg-11.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mozart%20Wohnhaus%20Salzburg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mozart%20Wohnhaus%20Salzburg&query_place_id=ChIJHd0TY2OQdkcR59EiCmY5mTo",
         group: { ko: "신시가 (잘차흐강 오른쪽)", en: "New Town (right bank)" },
       },
       {
@@ -11541,7 +11541,7 @@ export const cities: City[] = [
         name: { ko: "운터스베르크 케이블카", en: "Untersberg cable car" },
         description: { ko: "잘츠부르크 남쪽 운터스베르크 정상(약 1,800m)에 올라 알프스와 시내를 내려다봅니다.", en: "Up the Untersberg (about 1,800 m) south of Salzburg for views over the Alps and the city." },
         image: "/highlights/salzburg-13.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Untersbergbahn",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Untersbergbahn&query_place_id=ChIJ5Wur8ueTdkcRTQ-DLbWBpMY",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -11549,7 +11549,7 @@ export const cities: City[] = [
         name: { ko: "장크트길겐 모차르트하우스", en: "Mozart House, St. Gilgen" },
         description: { ko: "볼프강 호숫가 마을 장크트길겐에 있는 모차르트 어머니의 생가로, 누나 난네를도 이 집에 살았습니다.", en: "The birthplace of Mozart’s mother in St. Gilgen on the Wolfgangsee, later home to his sister Nannerl." },
         image: "/highlights/salzburg-14.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mozarthaus%20St.%20Gilgen",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mozarthaus%20St.%20Gilgen&query_place_id=ChIJg2kIoNq6dkcRazDbasyfCqg",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -11572,14 +11572,14 @@ export const cities: City[] = [
         name: { ko: "황금 지붕", en: "Golden Roof" },
         description: { ko: "티롤의 상징인 금빛 발코니입니다.", en: "Gilded balcony and Tyrolean icon." },
         image: "/highlights/innsbruck-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Goldenes%20Dachl%20Innsbruck",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Goldenes%20Dachl%20Innsbruck&query_place_id=ChIJA4MyyPtrnUcR5dC7leoCk40",
       },
       {
         id: "innsbruck-h2",
         name: { ko: "노르드케테 케이블카", en: "Nordkette Cable Car" },
         description: { ko: "시내에서 알프스 정상으로 바로 오릅니다.", en: "From city centre straight into the Alps." },
         image: "/highlights/innsbruck-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Nordkette%20Innsbruck",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Nordkettenbahnen%20Innsbruck",
       },
       {
         id: "innsbruck-h3",
@@ -11600,7 +11600,7 @@ export const cities: City[] = [
         name: { ko: "암브라스 성", en: "Ambras Castle" },
         description: { ko: "르네상스 성곽 박물관입니다.", en: "Renaissance castle museum." },
         image: "/highlights/innsbruck-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Schloss%20Ambras",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Schloss%20Ambras%20Innsbruck&query_place_id=ChIJm7aMYDtpnUcR7hAzem32mjU",
       },
       {
         id: "innsbruck-h6",
@@ -11665,7 +11665,7 @@ export const cities: City[] = [
         name: { ko: "비더스베르거호른", en: "Wiedersberger Horn" },
         description: { ko: "케이블카로 오르는 해발 2,127m 산으로, 여름엔 산길을 걷고 겨울엔 스키장이 됩니다.", en: "A 2,127 m mountain reached by lifts, for hiking in summer and skiing in winter." },
         image: "/highlights/alpbach-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Alpbacher%20Bergbahnen",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Wiedersbergerhornbahn%20Alpbach",
       },
       {
         id: "alpbach-h4",
@@ -11701,14 +11701,7 @@ export const cities: City[] = [
         name: { ko: "슐로스베르크", en: "Schlossberg" },
         description: { ko: "시계탑이 있는 도심 언덕입니다.", en: "Hilltop clock tower above the centre." },
         image: "/highlights/graz-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Schlossberg%20Graz",
-      },
-      {
-        id: "graz-h2",
-        name: { ko: "우르슈프룽", en: "Kunsthaus Graz" },
-        description: { ko: "현대미술 ‘친환경 외계인’ 건축입니다.", en: "Contemporary art in the ‘Friendly Alien’." },
-        image: "/highlights/graz-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kunsthaus%20Graz",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Schlossberg%20Graz&query_place_id=ChIJAxv1cYM1bkcRZYKlvDdd6Q8",
       },
       {
         id: "graz-h3",
@@ -11718,18 +11711,11 @@ export const cities: City[] = [
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Graz%20Altstadt",
       },
       {
-        id: "graz-h4",
-        name: { ko: "무어 강변", en: "Mur Riverfront" },
-        description: { ko: "무어인셀과 강변 산책로입니다.", en: "Murinsel and riverside walks." },
-        image: "/highlights/graz-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Murinsel%20Graz",
-      },
-      {
         id: "graz-h5",
         name: { ko: "에그엔베르크 성", en: "Eggenberg Palace" },
         description: { ko: "바로크 성곽과 정원입니다.", en: "Baroque palace and gardens." },
         image: "/highlights/graz-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Schloss%20Eggenberg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Schloss%20Eggenberg%20Graz&query_place_id=ChIJFSEgEP40bkcRaBIAY7jvlQ0",
       },
       {
         id: "graz-h6",
@@ -11786,7 +11772,7 @@ export const cities: City[] = [
         name: { ko: "시장 광장", en: "Market Square" },
         description: { ko: "호수 마을 중심 광장입니다.", en: "Lakeside village square." },
         image: "/highlights/hallstatt-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Marktplatz%2047%2C%204830%20Hallstatt",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dreifaltigkeitss%C3%A4ule%20Hallstatt",
       },
       {
         id: "hallstatt-h5",
@@ -11807,7 +11793,7 @@ export const cities: City[] = [
         name: { ko: "다흐슈타인 얼음 동굴과 5 핑거스", en: "Dachstein Ice Cave and 5fingers" },
         description: { ko: "거대한 얼음 동굴과, 절벽 위로 손가락처럼 뻗은 전망대 ‘5 핑거스’를 케이블카로 찾아갑니다.", en: "A giant ice cave and the 5fingers platform reaching out over the cliff, by cable car from Obertraun." },
         image: "/highlights/hallstatt-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dachstein%20Krippenstein%20Seilbahn%20Obertraun",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Seilbahn%20Krippenstein&query_place_id=ChIJB9rOe9Y3cUcR0wrS-AEhlkU",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -11916,14 +11902,14 @@ export const cities: City[] = [
         name: { ko: "바하우 유람선", en: "Wachau boat" },
         description: { ko: "크렘스·뒤른슈타인에서 멜크까지 포도밭과 성 사이로 도나우강을 거슬러 오릅니다.", en: "Sail up the Danube from Krems and Dürnstein to Melk, between vineyards and castles." },
         image: "/highlights/durnstein-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Schiffsstation%20D%C3%BCrnstein",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Schiffsanlegestelle%20D%C3%BCrnstein",
       },
       {
         id: "durnstein-h5",
         name: { ko: "크렘스 구시가", en: "Krems old town" },
         description: { ko: "슈타이너 문과 와인 골목, 미술관 거리가 있는 바하우 입구 도시입니다.", en: "The gateway town to the Wachau, with the Steiner Tor, wine lanes and a museum mile." },
         image: "/highlights/durnstein-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Steiner%20Tor%20Krems",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Steinertor%20Krems&query_place_id=ChIJMTCcYUSEckcRKlWermlRZYs",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -11996,7 +11982,7 @@ export const cities: City[] = [
         name: { ko: "에스플라나데", en: "Esplanade" },
         description: { ko: "트라운강을 따라 이어지는 산책로로 옛 제과점과 카페가 늘어서 있습니다.", en: "The promenade along the River Traun, lined with old pastry shops and cafés." },
         image: "/highlights/bad-ischl-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sophien%20Esplanade%20Bad%20Ischl",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Esplanade%20Bad%20Ischl&query_place_id=ChIJDQTn1iZNcUcRjb8vS69UlDE",
       },
       {
         id: "bad-ischl-h3",
@@ -12146,7 +12132,7 @@ export const cities: City[] = [
         name: { ko: "슈미텐회헤", en: "Schmittenhöhe" },
         description: { ko: "시내에서 곤돌라로 해발 약 2,000m에 올라 호수와 호에 타우에른 설산을 봅니다.", en: "A gondola from town to about 2,000 m, looking over the lake to the snowy Hohe Tauern." },
         image: "/highlights/zell-am-see-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Schmittenh%C3%B6hebahn",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Schmittenh%C3%B6hebahn&query_place_id=ChIJe_QXnwIDd0cRxHudOWThiEQ",
       },
       {
         id: "zell-am-see-h3",
@@ -12167,7 +12153,7 @@ export const cities: City[] = [
         name: { ko: "크리믈 폭포", en: "Krimml Waterfalls" },
         description: { ko: "세 단으로 380m를 떨어지는 오스트리아에서 가장 높은 폭포로 물보라 속 산책로를 오릅니다.", en: "Austria’s highest waterfalls, dropping 380 m in three tiers, climbed by a path through the spray." },
         image: "/highlights/zell-am-see-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Krimmler%20Wasserf%C3%A4lle",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Krimmler%20Wasserf%C3%A4lle&query_place_id=ChIJJ-4zEz25d0cRnQp8bbWQIJ8",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -12205,7 +12191,7 @@ export const cities: City[] = [
         name: { ko: "하넨캄 케이블카와 슈트라이프", en: "Hahnenkamm and the Streif" },
         description: { ko: "시내에서 곤돌라로 하넨캄에 올라 1월 월드컵 활강 경기가 열리는 슈트라이프 출발점과 전망을 봅니다.", en: "A gondola from town up the Hahnenkamm to the start of the Streif, raced every January, and its views." },
         image: "/highlights/kitzbuhel-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hahnenkammbahn%20Kitzb%C3%BChel",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hahnenkammbahn%20Kitzb%C3%BChel&query_place_id=ChIJh9WBVnFNdkcRoRgIVo9YeXA",
       },
       {
         id: "kitzbuhel-h3",
@@ -12320,7 +12306,7 @@ export const cities: City[] = [
         name: { ko: "뵈르터 호수 수영장", en: "Wörthersee lido" },
         description: { ko: "호수 동쪽 끝의 큰 호숫가 수영장으로 운하를 따라 걷거나 여름엔 유람선을 탑니다.", en: "The big lakeside lido at the east end of the lake; walk along the canal or take a summer boat." },
         image: "/highlights/klagenfurt-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Strandbad%20Klagenfurt",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Strandbad%20Klagenfurt&query_place_id=ChIJ11nf7xN0cEcR79pOxYlQhOE",
       },
       {
         id: "klagenfurt-h5",

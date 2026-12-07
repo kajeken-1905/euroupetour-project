@@ -8,12 +8,11 @@ export const placesATExtra: Place[] = [
   place('vienna-fine_dining-3', 'vienna', 'fine_dining', 'Mraz & Sohn', 'Wallensteinstraße 59, 1200 Vienna, Austria', '창의 코스 다이닝.', 'Creative tasting menus.', { michelin: 'star2' }),
   place('vienna-fine_dining-4', 'vienna', 'fine_dining', 'Plachutta Wollzeile', 'Wollzeile 38, 1010 Wien', '타펠슈피츠 클래식.', 'Classic Tafelspitz.', { image: '/places/vienna-fine_dining-4.jpg' }),
   place('vienna-fine_dining-5', 'vienna', 'fine_dining', 'Figlmüller', 'Wollzeile 5, 1010 Wien', '1905년부터 슈니첼을 내 온 식당. 점심에는 자리가 차니 예약을 권합니다.', 'Serving schnitzel since 1905; book ahead as lunch fills up.', { image: '/places/vienna-fine_dining-5.jpg' }),
-  place('vienna-bakery-2', 'vienna', 'bakery', 'Der Mann', 'Mariahilfer Straße 1, 1060 Wien', '빈 곳곳에 지점이 있는 빵집 체인.', 'Bakery chain with branches across Vienna.'),
+  place('vienna-bakery-2', 'vienna', 'bakery', 'Der Mann', 'Mariahilfer Straße 1, 1060 Wien', '빈 곳곳에 지점이 있는 빵집 체인.', 'Bakery chain with branches across Vienna.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Der%20Mann%20Mariahilfer%20Stra%C3%9Fe%201%2C%201060%20Wien&query_place_id=ChIJubT6r5oHbUcRj0U_5WkI8UU' }),
   place('vienna-bakery-3', 'vienna', 'bakery', 'Demel', 'Kohlmarkt 14, 1010 Wien', '호프부르크 근처의 옛 황실 납품 제과점(1786년 창업).', 'Former imperial court confectioner near the Hofburg, founded 1786.', { image: '/places/vienna-bakery-3.jpg' }),
-  place('vienna-bakery-4', 'vienna', 'bakery', 'Gragger & Cie', 'Spiegelgasse 23, 1010 Wien', '매장 안 장작 화덕에서 사워도우를 굽는 빵집.', 'Bakery baking sourdough in an on-site wood-fired oven.'),
   place('vienna-bakery-5', 'vienna', 'bakery', 'Kurkonditorei Oberlaa', 'Neuer Markt 16, 1010 Wien', '빈에 여러 지점을 둔 제과점 체인의 노이어 마르크트 본점.', 'Neuer Markt flagship of a Viennese pâtisserie chain.', { image: '/places/vienna-bakery-5.jpg' }),
   place('vienna-cafe-1', 'vienna', 'cafe', 'Café Central', 'Herrengasse 14, 1010 Wien', '1876년 문을 연 빈의 대표 커피하우스. 2026년 3월부터 대대적인 보수로 닫고 그해 겨울 다시 열 예정이라는 보도가 있으니 가기 전에 확인하세요(그동안 프라이웅 3에 임시 매장 운영).', 'Vienna’s landmark coffee house, opened 1876. Reported closed for a major renovation from March 2026 with reopening planned for winter 2026—check before going (a pop-up runs at Freyung 3 meanwhile).', { image: '/places/vienna-cafe-1.jpg' }),
-  place('vienna-cafe-2', 'vienna', 'cafe', 'Café Sacher', 'Philharmonikerstraße 4, 1010 Wien', '자허 호텔 안의 카페. 원조 자허토르테로 유명합니다.', 'Café inside Hotel Sacher, home of the original Sachertorte.', { image: '/places/vienna-cafe-2.jpg' }),
+  place('vienna-cafe-2', 'vienna', 'cafe', 'Café Sacher', 'Philharmonikerstraße 4, 1010 Wien', '자허 호텔 안의 카페. 원조 자허토르테로 유명합니다.', 'Café inside Hotel Sacher, home of the original Sachertorte.', { image: '/places/vienna-cafe-2.jpg', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Sacher%20Philharmonikerstra%C3%9Fe%204%2C%201010%20Wien&query_place_id=ChIJI85wbpwHbUcR2nlviUzwg9s' }),
   place('vienna-cafe-3', 'vienna', 'cafe', 'Café Hawelka', 'Dorotheergasse 6, 1010 Wien', '1939년부터 하벨카 가족이 운영하는 커피하우스. 저녁 8시부터 부흐텔른을 냅니다.', 'Coffee house run by the Hawelka family since 1939; Buchteln served from 8 pm.', { image: '/places/vienna-cafe-3.jpg' }),
   place('vienna-cafe-4', 'vienna', 'cafe', 'Balthasar Kaffee Bar', 'Praterstraße 38, 1020 Wien', '스페셜티 커피.', 'Specialty coffee.'),
   place('vienna-cafe-5', 'vienna', 'cafe', 'Kaffemik', 'Zollergasse 5, 1070 Wien', '7구의 모던 스페셜티 커피.', "Modern specialty coffee in Vienna's 7th district.", { image: '/places/vienna-cafe-5.jpg' }),
@@ -42,17 +41,16 @@ export const placesATExtra: Place[] = [
   place('salzburg-cafe-1', 'salzburg', 'cafe', 'Café Tomaselli', 'Alter Markt 9, 5020 Salzburg', '알터 마르크트의 오래된 커피하우스. 예약을 받지 않습니다.', 'Historic coffee house on the Alter Markt; no reservations.', { image: '/places/salzburg-cafe-1.jpg' }),
   place('salzburg-cafe-2', 'salzburg', 'cafe', 'Café Bazar', 'Schwarzstraße 3, 5020 Salzburg', '1882년부터 카페가 있던 잘차흐 강변 건물의 커피하우스. 아침 식사를 종일 냅니다.', 'Riverside coffee house in a building home to a café since 1882; breakfast all day.', { image: '/places/salzburg-cafe-2.jpg' }),
   place('salzburg-cafe-3', 'salzburg', 'cafe', 'Kaffee-Alchemie', 'Rudolfskai 38, 5020 Salzburg', '잘츠부르크 스페셜티 커피 씬을 대표하는 로스터리 카페.', 'Roastery café at the forefront of Salzburg\'s specialty coffee scene.'),
-  place('salzburg-cafe-4', 'salzburg', 'cafe', '220 Grad', 'Chiemseegasse 5, 5020 Salzburg', '축제극장 인근의 자가 로스팅 카페.', 'House-roasting café near the Festspielhaus.'),
+  place('salzburg-cafe-4', 'salzburg', 'cafe', '220 Grad', 'Wiener-Philharmoniker-Gasse 9, 5020 Salzburg', '축제극장 인근의 자가 로스팅 카페.', 'House-roasting café near the Festspielhaus.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=220%20Grad%20Wiener-Philharmoniker-Gasse%209%2C%205020%20Salzburg&query_place_id=ChIJo2i5TmiRdkcR5uHkIdNU-tM' }),
 
   // —— innsbruck ——
   place('innsbruck-fine_dining-1', 'innsbruck', 'fine_dining', 'Ottoburg', 'Herzog-Friedrich-Straße 1, 6020 Innsbruck', '구시가 옛 탑 건물 여러 층에 자리한 티롤 요리 식당. 인 강과 황금지붕이 보입니다.', 'Tyrolean restaurant over several floors of an old tower, with views of the Inn and the Golden Roof.', { image: '/places/innsbruck-fine_dining-1.jpg' }),
   place('innsbruck-fine_dining-2', 'innsbruck', 'fine_dining', 'Die Wilderin', 'Seilergasse 5, 6020 Innsbruck', '제철 티롤 재료로 매일 바뀌는 메뉴를 내는 구시가 식당. 통째로 들여온 고기를 직접 손질합니다. 예약을 권합니다.', 'Old Town restaurant with a daily menu from seasonal Tyrolean produce, butchering whole animals in-house; booking recommended.'),
   place('innsbruck-fine_dining-3', 'innsbruck', 'fine_dining', 'Lichtblick', 'Maria-Theresien-Straße 18 (Rathausgalerien, 7th floor), 6020 Innsbruck', '라트하우스갈레리엔 7층의 레스토랑. 낮에는 카페, 저녁에는 코스 요리이고 지붕과 알프스가 보입니다.', 'Seventh-floor restaurant in the Rathausgalerien—café by day, set menus by night—with views over rooftops and the Alps.'),
-  place('innsbruck-fine_dining-4', 'innsbruck', 'fine_dining', 'Weinhaus Happ', 'Herzog-Friedrich-Straße 14, 6020 Innsbruck', '15세기부터 와인을 팔아 온 구시가 호텔 겸 식당. 티롤 요리를 냅니다.', 'Old Town hotel-restaurant serving wine since the 15th century, with Tyrolean dishes.', { image: '/places/innsbruck-fine_dining-4.jpg' }),
   place('innsbruck-bakery-2', 'innsbruck', 'bakery', 'Café-Konditorei Munding', 'Kiebachgasse 16, 6020 Innsbruck', '1803년부터 이어온 티롤에서 가장 오래된 제과점.', 'Tyrol\'s oldest patisserie, in business since 1803.'),
   place('innsbruck-bakery-3', 'innsbruck', 'bakery', 'Strudel-Café Kröll', 'Hofgasse 6, 6020 Innsbruck', '황금지붕 인근 골목의 슈트루델 전문 카페.', 'Strudel specialist in an alley near the Golden Roof.', { image: '/places/innsbruck-bakery-3.jpg' }),
   place('innsbruck-cafe-1', 'innsbruck', 'cafe', 'Café Katzung', 'Herzog-Friedrich-Straße 16, 6020 Innsbruck, Austria', '늦은 고딕 양식 카충하우스 건물의 구시가 카페.', 'Old Town café in the late-Gothic Katzunghaus.'),
-  place('innsbruck-cafe-2', 'innsbruck', 'cafe', 'Café Central', 'Gilmstraße 5, 6020 Innsbruck', '1884년부터 이어온 빈 스타일 커피하우스. 신문이 많고 일요일·공휴일에 쉽니다.', 'Viennese-style coffee house since 1884, with plenty of newspapers; closed Sundays and holidays.', { image: '/places/innsbruck-cafe-2.jpg' }),
+  place('innsbruck-cafe-2', 'innsbruck', 'cafe', 'Café Central', 'Gilmstraße 5, 6020 Innsbruck', '1884년부터 이어온 빈 스타일 커피하우스. 신문이 많고 일요일·공휴일에 쉽니다.', 'Viennese-style coffee house since 1884, with plenty of newspapers; closed Sundays and holidays.', { image: '/places/innsbruck-cafe-2.jpg', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Central%20Gilmstra%C3%9Fe%205%2C%206020%20Innsbruck&query_place_id=ChIJ5Tl8lfxrnUcRl5chm6TY6KI' }),
 
   // —— graz ——
   place('graz-fine_dining-1', 'graz', 'fine_dining', 'Artis', 'Schmiedgasse 20, 8010 Graz', '미쉐린 가이드 등재 레스토랑.', 'Michelin Guide-listed restaurant.', { michelin: 'star1' }),
@@ -83,7 +81,6 @@ export const placesATExtra: Place[] = [
   place('bad-ischl-cafe-2', 'bad-ischl', 'cafe', 'Café Bar Johann', 'Schröpferplatz 2, 4820 Bad Ischl', '슈뢰퍼 광장의 카페.', 'Café on the Schröpferplatz.'),
 
   // —— werfen ——
-  place('werfen-fine_dining-1', 'werfen', 'fine_dining', 'Obauer', 'Markt 46, 5450 Werfen', '오바우어 형제의 레스토랑. 미쉐린 2스타.', 'The Obauer brothers’ restaurant. Two Michelin stars.', { michelin: 'star2' }),
   place('werfen-fine_dining-2', 'werfen', 'fine_dining', 'Stiege No1', 'Markt 10, 5450 Werfen', '마르크트 거리의 레스토랑.', 'Restaurant on the Markt.'),
 
   // —— zell-am-see ——
@@ -122,7 +119,7 @@ export const placesATExtra: Place[] = [
   place('durnstein-cafe-1', 'durnstein', 'cafe', 'Schloss Greisslerei', 'Dürnstein 32, 3601 Dürnstein', '마을 중심의 식료품점 겸 카페. 구글 지도 평점 4.7.', 'Delicatessen and café in the village centre. Rated 4.7 on Google Maps.'),
 
   // —— st-wolfgang: restaurants, bakeries and cafés (2026-11-22) ——
-  place('st-wolfgang-fine_dining-1', 'st-wolfgang', 'fine_dining', 'Paula', 'Markt 88, 5360 St. Wolfgang im Salzkammergut', '장크트볼프강의 미쉐린 1스타 레스토랑.', 'One-MICHELIN-star restaurant in St. Wolfgang.', { michelin: 'star1' }),
+  place('st-wolfgang-fine_dining-1', 'st-wolfgang', 'fine_dining', 'Paula', 'Markt 88, 5360 St. Wolfgang im Salzkammergut', '장크트볼프강의 미쉐린 1스타 레스토랑.', 'One-MICHELIN-star restaurant in St. Wolfgang.', { michelin: 'star1', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Paula%20Markt%2088%2C%205360%20St.%20Wolfgang%20im%20Salzkammergut&query_place_id=ChIJ6-vfv-exdkcRxmLeaNjoU-o' }),
   place('st-wolfgang-fine_dining-2', 'st-wolfgang', 'fine_dining', 'Poll\'s Kaiserterrasse', 'Markt 74, 5360 St. Wolfgang im Salzkammergut', '백마 여관 호텔 안의 레스토랑으로 미쉐린 가이드에 실려 있습니다.', 'Restaurant in the Weisses Rössl hotel, listed in the MICHELIN Guide.'),
   place('st-wolfgang-fine_dining-3', 'st-wolfgang', 'fine_dining', 'Genussschmied', 'Markt 30, 5360 St. Wolfgang im Salzkammergut', '마을 중심의 퓨전 레스토랑. 구글 지도 평점 4.6.', 'Fusion restaurant in the village centre. Rated 4.6 on Google Maps.'),
   place('st-wolfgang-fine_dining-4', 'st-wolfgang', 'fine_dining', 'Dorf-Alm zu St. Wolfgang', 'Markt 123, 5360 St. Wolfgang im Salzkammergut', '오스트리아 산장풍 식당. 구글 지도 평점 4.5.', 'Austrian alpine-hut-style restaurant. Rated 4.5 on Google Maps.'),

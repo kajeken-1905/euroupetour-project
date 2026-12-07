@@ -433,7 +433,6 @@ places/salzburg-fine_dining-4.jpg | https://commons.wikimedia.org/wiki/File:Salz
 places/salzburg-cafe-1.jpg | https://www.flickr.com/photos/72513606@N00/210171861 | BY-SA 2.0 | a4o
 places/salzburg-cafe-2.jpg | https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Bazar_01.jpg | CC BY 3.0 | Photo: Andreas Praefcke
 places/innsbruck-fine_dining-1.jpg | https://commons.wikimedia.org/wiki/File:AUT_Innsbruck,_Ottoburg_001.jpg | CC BY-SA 4.0 | -wuppertaler
-places/innsbruck-fine_dining-4.jpg | https://commons.wikimedia.org/wiki/File:Innsbruck,_Friedrichstr_14,_Weinhaus_Happ,_3.jpeg | CC0 | Renardo la vulpo
 places/innsbruck-bakery-3.jpg | https://commons.wikimedia.org/wiki/File:Strudel_bei_Strudel-Caf%C3%A9_Kr%C3%B6ll_in_Innsbruck_1.jpg | CC BY 4.0 | Burkhard Mücke
 places/innsbruck-cafe-2.jpg | https://commons.wikimedia.org/wiki/File:Hotel_Central_Innsbruck_01.jpg | CC BY-SA 4.0 | Luftschiffhafen
 places/graz-fine_dining-2.jpg | https://www.flickr.com/photos/33140066@N08/4523972334 | BY 2.0 | crosseye Marketing

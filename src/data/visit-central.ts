@@ -54,9 +54,7 @@ export const visitCentral: Record<string, HighlightVisit> = {
   'innsbruck-h9': v(90, 120, { c: 'daily', s: 'https://www.alpenzoo.at/en/', n: '매일 엽니다. 4~10월 9:00~18:00, 11~3월 9:00~17:00입니다.|Open daily: 9:00–18:00 April–October, 9:00–17:00 November–March.', k: '2026-10' }),
   // Graz
   'graz-h1': v(90, 120, { b: 'no', s: 'https://graztourismus.at/en/sightseeing-culture/sights/schlossberg-funicular_shg_1482', n: '언덕은 무료로 걸어 오르고 푸니쿨라·엘리베이터는 그라츠 대중교통 표(101구역)로 탑니다.|The hill is free on foot; the funicular and lift take Graz public-transport tickets (zone 101).', k: '2026-10' }),
-  'graz-h2': v(60, 75, { c: 'mon', s: 'https://www.museum-joanneum.at/en/kunsthaus-graz', k: '2026-10' }),
   'graz-h3': v(60, 90),
-  'graz-h4': v(20, 30),
   'graz-h5': v(90, 120, { c: 'mon', s: 'https://www.museum-joanneum.at/schloss-eggenberg-prunkraeume-und-gaerten', n: '궁전 내부(화려한 방들)는 3월 말~10월 말에만 화~일 가이드 투어(10·11·12·14·15·16시)로 봅니다. 정원은 연중 엽니다.|The state rooms open only from late March to late October, by guided tour Tue–Sun (10, 11, 12, 14, 15 and 16 h); the park is open all year.', k: '2026-10' }),
   'graz-h6': v(60, 90, { c: 'mon', s: 'https://www.museum-joanneum.at/en/kunsthaus-graz', n: '화~일 10:00~18:00에 열고 월요일에 쉽니다.|Open Tuesday to Sunday 10:00–18:00; closed on Mondays.', k: '2026-10' }),
   'graz-h7': v(15, 30, { n: '무료로 드나듭니다.|Free to walk through.' }),
