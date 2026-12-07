@@ -8230,3 +8230,51 @@ highlights/tongeren-2.jpg | https://commons.wikimedia.org/wiki/File:Onze-Lieve-V
 highlights/tongeren-3.jpg | https://commons.wikimedia.org/wiki/File:Tongres_ambiorix.jpg | CC BY-SA 4.0 | Velvet
 highlights/tongeren-4.jpg | https://commons.wikimedia.org/wiki/File:Begijnhof_Tongeren_15.jpg | CC BY-SA 4.0 | FrDr
 highlights/tongeren-5.jpg | https://commons.wikimedia.org/wiki/File:Moerenpoort_1.JPG | CC0 | Wasily
+cities/mons.jpg | https://www.flickr.com/photos/28415633@N00/9180235011 | CC BY 2.0 | Jirka Matousek
+highlights/mons-1.jpg | https://commons.wikimedia.org/wiki/File:0_Beffroi_de_Mons_(1).JPG | CC BY-SA 3.0 | Jean-Pol GRANDMONT
+highlights/mons-2.jpg | https://commons.wikimedia.org/wiki/File:Mons_Grand-Place%2BBelfried.jpg | CC BY-SA 4.0 | Mr N
+highlights/mons-3.jpg | https://commons.wikimedia.org/wiki/File:Coll%C3%A9giale_Sainte-Waudru_de_Mons_(DSCF8090).jpg | CC BY 4.0 | Trougnouf (Benoit Brummer)
+highlights/mons-4.jpg | https://commons.wikimedia.org/wiki/File:Mundaneum_Mons.jpg | CC BY-SA 4.0 | Mr N
+highlights/mons-5.jpg | https://commons.wikimedia.org/wiki/File:Neolithic_Flint_Mines_at_Spiennes_2.jpg | CC BY-SA 3.0 | Thilo Parg
+cities/tournai.jpg | https://commons.wikimedia.org/wiki/File:Relief_of_soldiers_returning_from_war,_by_Alo%C3%AFs_De_Beule,_war_memorial,_Tournai,_2026.jpg | CC0 | DimiTalen
+highlights/tournai-1.jpg | https://commons.wikimedia.org/wiki/File:TOURNAI_cath%C3%A9drale_Notre_Dame_vue_du_haut_du_beffroi.jpg | CC BY-SA 4.0 | Jpcuvelier
+highlights/tournai-2.jpg | https://commons.wikimedia.org/wiki/File:0_Beffroi_de_Tournai_27451653.JPG | CC BY 3.0 | Jean-Pol GRANDMONT
+highlights/tournai-3.jpg | https://commons.wikimedia.org/wiki/File:Tournai,_Pont_des_Trous_57081-CLT-0220-01_IMG_6477_2023-06-05_09.36.jpg | CC BY-SA 4.0 | Michielverbeek
+highlights/tournai-4.jpg | https://commons.wikimedia.org/wiki/File:Tournai,_mus%C3%A9e_des_beaux-arts,_01.jpg | CC BY 3.0 | Sailko
+cities/namur.jpg | https://commons.wikimedia.org/wiki/File:Namur_Belgium_Bridges-over-the-Meuse-01.jpg | CC BY-SA 3.0 | CEphoto, Uwe Aranas
+highlights/namur-1.jpg | https://commons.wikimedia.org/wiki/File:Citadelle_de_Namur_2.jpg | CC BY-SA 4.0 | Tichon Samuel
+highlights/namur-2.jpg | https://www.flickr.com/photos/83468718@N06/51425910976 | CC BY 2.0 | Rutger van der Maar
+highlights/namur-3.jpg | https://commons.wikimedia.org/wiki/File:Namur-Cath%C3%A9drale_Saint-Aubain_-_vue_de_la_Citadelle.jpg | CC BY-SA 3.0 | DasaBezak
+highlights/namur-4.jpg | https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_F%C3%A9licien_Rops_Namen_23-03-2018_10-11-17.JPG | CC BY-SA 4.0 | Paul Hermans
+highlights/namur-5.jpg | https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Loup,_Namur.jpg | CC BY-SA 4.0 | Karmakolle
+cities/han-sur-lesse.jpg | https://commons.wikimedia.org/wiki/File:00_Han-sur-Lesse_050828_(3).JPG | CC BY-SA 3.0 | Jean-Pol GRANDMONT
+highlights/han-sur-lesse-1.jpg | https://www.flickr.com/photos/149556095@N03/37536935511 | CC PDM 1.0 | marcostetter
+highlights/han-sur-lesse-2.jpg | https://commons.wikimedia.org/wiki/File:Herd_of_red_deer_(Cervus_elaphus)_in_the_Domaine_des_Grottes_de_Han_animal_park,_Han-sur-Lesse,_Rochefort,_2024.jpg | CC0 | DimiTalen
+cities/liege.jpg | https://commons.wikimedia.org/wiki/File:View_of_central_Li%C3%A8ge_from_the_Coteaux_de_la_Citadelle_viewpoint,_Li%C3%A8ge,_2026.jpg | CC0 | DimiTalen
+highlights/liege-1.jpg | https://commons.wikimedia.org/wiki/File:Montagne_de_Bueren_R01.jpg | CC BY-SA 4.0 | Marc Ryckaert
+highlights/liege-2.jpg | https://commons.wikimedia.org/wiki/File:Entrance_area_Gare_de_Li%C3%A8ge-Guillemins.jpg | CC BY-SA 4.0 | Choinowski
+highlights/liege-3.jpg | https://commons.wikimedia.org/wiki/File:Palais_Princes_%C3%89v%C3%AAques_-_Li%C3%A8ge_(BE33)_-_2026-09-27_-_4.jpg | CC BY-SA 4.0 | Chabe01
+highlights/liege-4.jpg | https://commons.wikimedia.org/wiki/File:Palais_Curtius_Li%C3%A8ge_2017.jpg | CC BY-SA 4.0 | Choinowski
+highlights/liege-5.jpg | https://commons.wikimedia.org/wiki/File:2014_Li%C3%A8ge,_Cath%C3%A9dral_St-Paul_(01).jpg | CC BY-SA 4.0 | Kleon3
+cities/spa.jpg | https://commons.wikimedia.org/wiki/File:View_of_spa_HW.jpg | CC BY-SA 4.0 | Hannes wilms
+highlights/spa-1.jpg | https://commons.wikimedia.org/wiki/File:Spa-Pouhon_Pierre-le-Grand_(5).jpg | CC0 | Romaine
+highlights/spa-2.jpg | https://commons.wikimedia.org/wiki/File:2020-08_-_Thermes_de_Luxeuil-les-Bains_-_01.jpg | CC BY-SA 4.0 | A.BourgeoisP
+highlights/spa-3.jpg | https://commons.wikimedia.org/wiki/File:2022_4_Hours_of_Spa-Francorchamps_-_Circuit.jpg | CC BY-SA 2.0 | United Autosports
+cities/durbuy.jpg | https://commons.wikimedia.org/wiki/File:Durbuy_vu_du_jardin_de_l%27anticlinal.jpg | CC BY-SA 4.0 | JackyM59
+highlights/durbuy-1.jpg | https://commons.wikimedia.org/wiki/File:Durbuy_-_L%27%C3%A9glise_et_le_ch%C3%A2teau.jpg | CC BY-SA 4.0 | JackyM59
+highlights/durbuy-2.jpg | https://commons.wikimedia.org/wiki/File:Durbuy,_parque_de_topiaria_05.jpg | CC BY-SA 4.0 | LBM1948
+highlights/durbuy-3.jpg | https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Nicolas,_Durbuy.jpg | CC BY-SA 4.0 | Ravindra Hegade
+highlights/durbuy-4.jpg | https://commons.wikimedia.org/wiki/File:Anticline_of_Durbuy.JPG | CC BY-SA 3.0 | Juan Antonio Cordero
+cities/la-roche-en-ardenne.jpg | https://commons.wikimedia.org/wiki/File:La_Roche-en-Ardenne_-_Le_ch%C3%A2teau_f%C3%A9odal_et_l%27%C3%A9glise_Saint-Nicolas.jpg | CC BY-SA 4.0 | JackyM59
+highlights/la-roche-en-ardenne-1.jpg | https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_La_Roche-en-Ardenne.jpg | CC BY-SA 4.0 | JackyM59
+highlights/la-roche-en-ardenne-2.jpg | https://commons.wikimedia.org/wiki/File:Chapelle_Sainte-Marguerite,_La_Roche-en-Ardenne.03.jpg | CC BY-SA 4.0 | Nenea hartia
+highlights/la-roche-en-ardenne-3.jpg | https://commons.wikimedia.org/wiki/File:La_Roche-en-Ardenne_-_%C3%89glise_Saint-Nicolas.jpg | CC BY-SA 4.0 | JackyM59
+cities/bastogne.jpg | https://commons.wikimedia.org/wiki/File:Bastogne_JPG03.jpg | CC BY-SA 2.5 | 
+highlights/bastogne-1.jpg | https://commons.wikimedia.org/wiki/File:Bastogne_War_Museum_7-08-2025_14-59-35.jpg | CC BY-SA 4.0 | Paul Hermans
+highlights/bastogne-2.jpg | https://commons.wikimedia.org/wiki/File:Bastogne_Mardasson_Memorial_R01.jpg | CC BY 3.0 | Marc Ryckaert
+highlights/bastogne-3.jpg | https://commons.wikimedia.org/wiki/File:Tank_Sherman_(Bastogne)_foto_2.JPG | Public domain | Alf van Beem
+highlights/bastogne-4.jpg | https://commons.wikimedia.org/wiki/File:Bastogne_Barracks_october_2026_01.jpg | CC BY 4.0 | Arkland
+cities/bouillon.jpg | https://commons.wikimedia.org/wiki/File:Bouillon,_Br%C3%BCcke_%C3%BCber_La_Semois_3,_Sicht_auf_die_Stadt.jpg | CC BY-SA 4.0 | Horst J. Meuter
+highlights/bouillon-1.jpg | https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Bouillon_(DSC_8437).jpg | CC BY 4.0 | Trougnouf (Benoit Brummer)
+highlights/bouillon-2.jpg | https://commons.wikimedia.org/wiki/File:2009-09-06_Mus%C3%A9e_Ducal_Bouillon_01.jpg | CC BY 4.0 | Szilas
+highlights/bouillon-3.jpg | https://commons.wikimedia.org/wiki/File:Sepulcrine_3.jpg | CC BY-SA 3.0 | Punkske

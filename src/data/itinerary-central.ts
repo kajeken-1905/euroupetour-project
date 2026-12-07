@@ -67,6 +67,16 @@ export const itineraryCentral: Record<string, RawItinerary> = {
   lier: { days: [['', 4, 1, 3, 2]] },
   hasselt: { days: [['', 1, 3, 2, 4]], trips: [['보크레이크|Bokrijk', 5]] },
   tongeren: { days: [['', 1, 2, 3, 4, 5]] },
+  mons: { days: [['', 2, 1, 3, 4]], trips: [['스피엔|Spiennes', 5]] },
+  tournai: { days: [['', 1, 2, 3, 4]] },
+  namur: { days: [['', 2, 1, 5, 3, 4]] },
+  'han-sur-lesse': { days: [['', 1, 2]] },
+  liege: { days: [['', 2, 5, 3, 1, 4]] },
+  spa: { days: [['', 1, 2]], trips: [['스파프랑코르샹|Spa-Francorchamps', 3]] },
+  durbuy: { days: [['', 1, 4, 3, 2]] },
+  'la-roche-en-ardenne': { days: [['', 1, 2, 3]] },
+  bastogne: { days: [['', 3, 1, 2, 4]] },
+  bouillon: { days: [['', 1, 3, 2]] },
   vienna: {
     days: [
       ['구시가와 왕궁|Old town & the Hofburg', 2, 5, 17, 10, 7],

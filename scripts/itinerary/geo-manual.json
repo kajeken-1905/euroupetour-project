@@ -22626,5 +22626,120 @@
     50.77921,
     5.47144,
     "OSM Nominatim + Wikidata P625, 17 m apart (2026-12-06)"
+  ],
+  "mons-h1": [
+    50.45409,
+    3.94997,
+    "OSM Nominatim + Wikidata P625, 5 m apart (2026-12-06)"
+  ],
+  "mons-h3": [
+    50.45346,
+    3.94774,
+    "OSM Nominatim + Wikidata P625, 22 m apart (2026-12-06)"
+  ],
+  "mons-h4": [
+    50.45762,
+    3.95558,
+    "OSM Nominatim + Wikidata P625, 10 m apart (2026-12-06)"
+  ],
+  "tournai-h1": [
+    50.60648,
+    3.38886,
+    "OSM Nominatim + Wikidata P625, 4 m apart (2026-12-06)"
+  ],
+  "tournai-h2": [
+    50.60575,
+    3.38802,
+    "OSM Nominatim + Wikidata P625, 4 m apart (2026-12-06)"
+  ],
+  "tournai-h3": [
+    50.61292,
+    3.38373,
+    "OSM Nominatim + Wikidata P625, 9 m apart (2026-12-06)"
+  ],
+  "tournai-h4": [
+    50.60258,
+    3.38543,
+    "OSM Nominatim + Wikidata P625, 24 m apart (2026-12-06)"
+  ],
+  "namur-h3": [
+    50.46451,
+    4.86002,
+    "OSM Nominatim + Wikidata P625, 6 m apart (2026-12-06)"
+  ],
+  "namur-h4": [
+    50.46301,
+    4.86259,
+    "OSM Nominatim + Wikidata P625, 1 m apart (2026-12-06)"
+  ],
+  "namur-h5": [
+    50.46399,
+    4.86327,
+    "OSM Nominatim + Wikidata P625, 3 m apart (2026-12-06)"
+  ],
+  "liege-h1": [
+    50.64735,
+    5.57821,
+    "OSM Nominatim + Wikidata P625, 132 m apart (2026-12-06)"
+  ],
+  "liege-h2": [
+    50.62455,
+    5.56617,
+    "OSM Nominatim + Wikidata P625, 59 m apart (2026-12-06)"
+  ],
+  "liege-h3": [
+    50.64623,
+    5.57427,
+    "OSM Nominatim + Wikidata P625, 68 m apart (2026-12-06)"
+  ],
+  "liege-h4": [
+    50.64714,
+    5.58353,
+    "OSM Nominatim + Wikidata P625, 5 m apart (2026-12-06)"
+  ],
+  "liege-h5": [
+    50.64013,
+    5.57152,
+    "OSM Nominatim + Wikidata P625, 19 m apart (2026-12-06)"
+  ],
+  "spa-h1": [
+    50.4922,
+    5.86697,
+    "OSM Nominatim + Wikidata P625, 2 m apart (2026-12-06)"
+  ],
+  "spa-h3": [
+    50.43693,
+    5.97013,
+    "OSM Nominatim + Wikidata P625, 95 m apart (2026-12-06)"
+  ],
+  "durbuy-h1": [
+    50.35267,
+    5.45583,
+    "OSM Nominatim + Wikidata P625, 24 m apart (2026-12-06)"
+  ],
+  "durbuy-h3": [
+    50.35302,
+    5.45644,
+    "OSM Nominatim + Wikidata P625, 0 m apart (2026-12-06)"
+  ],
+  "la-roche-en-ardenne-h1": [
+    50.18204,
+    5.57662,
+    "OSM Nominatim + Wikidata P625, 11 m apart (2026-12-06)"
+  ],
+  "la-roche-en-ardenne-h2": [
+    50.18358,
+    5.58003,
+    "OSM Nominatim + Wikidata P625, 3 m apart (2026-12-06)"
+  ],
+  "bastogne-h1": [
+    50.01061,
+    5.73925,
+    "OSM Nominatim + Wikidata P625, 14 m apart (2026-12-06)"
+  ],
+  "bouillon-h1": [
+    49.79273,
+    5.06533,
+    "OSM Nominatim + Wikidata P625, 82 m apart (2026-12-06)"
   ]
 }

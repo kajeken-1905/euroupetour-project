@@ -4376,6 +4376,39 @@ export const STAY: Record<string, StayArea[]> = {
   tongeren: [
     a('흐로터 마르크트 주변', 'Around the Grote Markt', 'Grote Markt Tongeren', '처음 가는 여행에 추천|Best for a first visit', '박물관·대성당·베긴회 수녀원이 모두 걸어서 닿습니다.|The museum, the basilica and the beguinage are all on foot.'),
   ],
+  mons: [
+    a('그랑플라스 주변', 'Around the Grand-Place', 'Grand-Place Mons', '처음 가는 여행에 추천|Best for a first visit', '종탑과 성당, 문다네움이 걸어서 닿습니다.|The belfry, the church and the Mundaneum are on foot.'),
+  ],
+  tournai: [
+    a('그랑플라스 주변', 'Around the Grand-Place', 'Grand-Place Tournai', '처음 가는 여행에 추천|Best for a first visit', '대성당과 종탑이 광장에 붙어 있습니다.|The cathedral and the belfry are right on the square.'),
+  ],
+  namur: [
+    a('역과 구시가 사이', 'Between the station and the old town', 'Place d’Armes Namur', '처음 가는 여행에 추천|Best for a first visit', '구시가와 케이블카 승강장이 걸어서 닿습니다.|The old town and the cable car station are on foot.'),
+  ],
+  'han-sur-lesse': [
+    a('앙쉬르레스에서 묵기', 'In Han-sur-Lesse', 'Han-sur-Lesse', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('나뮈르에서 다녀오기', 'Base in Namur', 'Namur station', '거점에서 다녀오기|Day trip from a base', '기차와 버스로 약 1시간 20분입니다.|About 1 hr 20 by train and bus.'),
+  ],
+  liege: [
+    a('생랑베르 광장과 구시가', 'Place Saint-Lambert and the old town', 'Place Saint-Lambert Liège', '처음 가는 여행에 추천|Best for a first visit', '궁전·대성당·박물관이 걸어서 닿고, 기유맹역은 버스로 약 10분입니다.|The palace, the cathedral and the museums are on foot; Guillemins station is about 10 min by bus.'),
+  ],
+  spa: [
+    a('시내 중심', 'Town centre', 'Place Royale Spa', '처음 가는 여행에 추천|Best for a first visit', '광천과 시내 볼거리가 걸어서 닿습니다.|The spring and the town sights are on foot.'),
+  ],
+  durbuy: [
+    a('뒤르뷔에서 묵기', 'In Durbuy', 'Durbuy', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('리에주에서 다녀오기', 'Base in Liège', 'Liège-Guillemins', '거점에서 다녀오기|Day trip from a base', '기차와 버스로 약 1시간 30분입니다.|About 1 hr 30 by train and bus.'),
+  ],
+  'la-roche-en-ardenne': [
+    a('라로슈에서 묵기', 'In La Roche', 'La Roche-en-Ardenne', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('나뮈르에서 다녀오기', 'Base in Namur', 'Namur station', '거점에서 다녀오기|Day trip from a base', '기차와 버스로 약 1시간 30분입니다.|About 1 hr 30 by train and bus.'),
+  ],
+  bastogne: [
+    a('맥콜리프 광장 주변', 'Around the Place McAuliffe', 'Place McAuliffe Bastogne', '처음 가는 여행에 추천|Best for a first visit', '시내 식당과 버스 정류장이 가깝고, 박물관은 걸어서 약 30분입니다.|Close to restaurants and the bus stop; the museum is about 30 min on foot.'),
+  ],
+  bouillon: [
+    a('스무아 강가 시내', 'Town centre by the Semois', 'Bouillon', '처음 가는 여행에 추천|Best for a first visit', '성과 박물관이 걸어서 닿습니다.|The castle and the museums are on foot.'),
+  ],
   ravenna: [
     a('성벽 안 구시가', 'Inside the old walls', 'Ravenna centro storico', '모자이크 걸어서|Mosaics on foot', '세계유산 모자이크 건물 대부분이 몇 블록 안에 모여 있습니다. 숙소가 적어 일찍 예약하세요.|Most of the World Heritage mosaic monuments lie a few blocks apart; few hotels, so book early.'),
     a('기차역 주변', 'Near the station', 'Ravenna stazione', '가성비·기차|Value, trains', '구시가 안보다 싸고 구시가까지 걸어서 5~10분입니다.|Cheaper than inside the walls and a 5–10-minute walk from the centre.'),

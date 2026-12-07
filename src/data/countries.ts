@@ -498,11 +498,11 @@ export const countries: Country[] = [
       background: '#F7F4E0',
       text: '#111111',
     },
-    cityIds: ['brussels', 'bruges', 'ostend', 'damme', 'ypres', 'kortrijk', 'ghent', 'antwerp', 'mechelen', 'lier', 'leuven', 'hasselt', 'tongeren', 'waterloo', 'dinant'],
+    cityIds: ['brussels', 'bruges', 'ostend', 'damme', 'ypres', 'kortrijk', 'ghent', 'antwerp', 'mechelen', 'lier', 'leuven', 'hasselt', 'tongeren', 'waterloo', 'mons', 'tournai', 'namur', 'dinant', 'han-sur-lesse', 'liege', 'spa', 'durbuy', 'la-roche-en-ardenne', 'bastogne', 'bouillon'],
     cityGroups: [
       { title: { ko: '브뤼셀 수도권', en: 'Brussels-Capital Region' }, cityIds: ['brussels'] },
       { title: { ko: '플랑드르', en: 'Flanders' }, cityIds: ['bruges', 'ostend', 'damme', 'ypres', 'kortrijk', 'ghent', 'antwerp', 'mechelen', 'lier', 'leuven', 'hasselt', 'tongeren'] },
-      { title: { ko: '왈롱', en: 'Wallonia' }, cityIds: ['waterloo', 'dinant'] },
+      { title: { ko: '왈롱', en: 'Wallonia' }, cityIds: ['waterloo', 'mons', 'tournai', 'namur', 'dinant', 'han-sur-lesse', 'liege', 'spa', 'durbuy', 'la-roche-en-ardenne', 'bastogne', 'bouillon'] },
     ],
   },
   {

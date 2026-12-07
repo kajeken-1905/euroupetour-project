@@ -516,6 +516,46 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     air: [BRU('기차로 약 1시간 40분|about 1 hr 40 by train'), ['Maastricht Aachen (MST)', '마스트리흐트 아헨 공항 (MST)', '운항편 적음|few flights']],
     rail: [['Tongeren', '통에런역']],
   },
+  mons: {
+    air: [['Brussels South Charleroi (CRL)', '샤를루아 공항 (CRL)', '버스로 약 40분|about 40 min by bus'], BRU('기차로 약 1시간 20분|about 1 hr 20 by train')],
+    rail: [['Mons', '몽스역']],
+  },
+  tournai: {
+    air: [BRU('기차로 약 1시간 30분|about 1 hr 30 by train'), ['Lille (LIL)', '릴 공항 (LIL)', '프랑스|France']],
+    rail: [['Tournai', '투르네역']],
+  },
+  namur: {
+    air: [['Brussels South Charleroi (CRL)', '샤를루아 공항 (CRL)', '버스로 약 40분|about 40 min by bus'], BRU('기차로 약 1시간 20분|about 1 hr 20 by train')],
+    rail: [['Namur', '나뮈르역']],
+  },
+  'han-sur-lesse': {
+    air: [['Brussels South Charleroi (CRL)', '샤를루아 공항 (CRL)', '운항편 많음|many flights'], BRU('대중교통으로 약 2시간 30분|about 2 hr 30 by public transport')],
+    rail: [['Rochefort-Jemelle', '로슈포르제멜역', '29번 버스로 약 15분|bus 29, about 15 min']],
+  },
+  liege: {
+    air: [['Liège Airport (LGG)', '리에주 공항 (LGG)', '운항편 적음|few flights'], BRU('기차로 약 1시간 20분|about 1 hr 20 by train')],
+    rail: [['Liège-Guillemins', '리에주 기유맹역', '고속철도|High-speed trains']],
+  },
+  spa: {
+    air: [['Liège Airport (LGG)', '리에주 공항 (LGG)', '운항편 적음|few flights'], BRU('기차로 약 2시간|about 2 hr by train')],
+    rail: [['Spa', '스파역'], ['Spa-Géronstère', '스파 제롱스테르역']],
+  },
+  durbuy: {
+    air: [['Liège Airport (LGG)', '리에주 공항 (LGG)', '대중교통으로 약 2시간|about 2 hr by public transport'], BRU('대중교통으로 약 2시간 30분|about 2 hr 30 by public transport')],
+    rail: [['Barvaux', '바르보역', '99번 버스로 약 12분|bus 99, about 12 min']],
+  },
+  'la-roche-en-ardenne': {
+    air: [['Liège Airport (LGG)', '리에주 공항 (LGG)', '대중교통으로 약 2시간|about 2 hr by public transport'], BRU('대중교통으로 약 2시간 30분|about 2 hr 30 by public transport')],
+    rail: [['Marloie', '마를루아역', '15번 버스로 약 30분|bus 15, about 30 min']],
+  },
+  bastogne: {
+    air: [['Liège Airport (LGG)', '리에주 공항 (LGG)', '대중교통으로 약 1시간 30분|about 1 hr 30 by public transport'], ['Luxembourg (LUX)', '룩셈부르크 공항 (LUX)', '룩셈부르크|Luxembourg']],
+    bus: [['Bastogne Gare du Sud', '바스토뉴 남역 정류장', 'FlixBus·E78번 버스|FlixBus and bus E78']],
+  },
+  bouillon: {
+    air: [['Liège Airport (LGG)', '리에주 공항 (LGG)', '대중교통으로 약 2시간 30분|about 2 hr 30 by public transport'], ['Luxembourg (LUX)', '룩셈부르크 공항 (LUX)', '룩셈부르크|Luxembourg']],
+    rail: [['Libramont', '리브라몽역', '8번 버스로 약 45분|bus 8, about 45 min']],
+  },
   // —— nl ——
   amsterdam: {
     air: [['Amsterdam Schiphol (AMS)', '스히폴 공항 (AMS)']],

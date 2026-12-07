@@ -1029,6 +1029,106 @@ export const cityTransitById: Record<string, CityTransit> = {
       ta('sncb'),
     ],
   },
+  mons: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다. 역에서 그랑플라스까지 언덕을 올라 걸어서 약 15분입니다.',
+      en: 'Walk the centre; the Grand-Place is about 15 min uphill from the station.',
+    },
+    apps: [
+      ta('sncb'),
+    ],
+  },
+  tournai: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다. 역에서 그랑플라스까지 걸어서 약 15분입니다.',
+      en: 'Walk the centre, about 15 min from the station to the Grand-Place.',
+    },
+    apps: [
+      ta('sncb'),
+    ],
+  },
+  namur: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '구시가는 걸어서 다니고, 성채는 케이블카나 걸어서 오릅니다.',
+      en: 'Walk the old town; reach the citadel by cable car or on foot.',
+    },
+    apps: [
+      ta('sncb'),
+    ],
+  },
+  'han-sur-lesse': {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '작은 마을이라 걸어서 다닙니다. 로슈포르제멜역에서 29번 버스로 옵니다.',
+      en: 'A small village to walk; come by bus 29 from Rochefort-Jemelle station.',
+    },
+    apps: [
+      ta('sncb'),
+    ],
+  },
+  liege: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '구시가는 걸어서 다니고, 기유맹역과 시내 사이는 버스로 다닙니다.',
+      en: 'Walk the old town; take a bus between Guillemins station and the centre.',
+    },
+    apps: [
+      ta('sncb'),
+    ],
+  },
+  spa: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 언덕 위 온천까지는 버스나 택시로 갑니다.',
+      en: 'Walk the town; take a bus or taxi up to the baths on the hill.',
+    },
+    apps: [
+      ta('sncb'),
+    ],
+  },
+  durbuy: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '작은 마을이라 걸어서 다닙니다. 바르보역에서 99번 버스로 옵니다.',
+      en: 'A tiny town to walk; come by bus 99 from Barvaux station.',
+    },
+    apps: [
+      ta('sncb'),
+    ],
+  },
+  'la-roche-en-ardenne': {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '작은 도시라 걸어서 다닙니다. 마를루아역에서 15번 버스로 옵니다.',
+      en: 'A small town to walk; come by bus 15 from Marloie station.',
+    },
+    apps: [
+      ta('sncb'),
+    ],
+  },
+  bastogne: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 전쟁 박물관과 기념비는 시내에서 북동쪽으로 약 2km입니다.',
+      en: 'Walk the town; the war museum and the monument are about 2 km north-east of the centre.',
+    },
+    apps: [
+      ta('sncb'),
+    ],
+  },
+  bouillon: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '작은 도시라 걸어서 다닙니다. 리브라몽역에서 8번 버스로 옵니다.',
+      en: 'A small town to walk; come by bus 8 from Libramont station.',
+    },
+    apps: [
+      ta('sncb'),
+    ],
+  },
   // —— nl ——
   amsterdam: {
     modes: ['tram', 'bus', 'metro', 'train', 'ferry', 'bike', 'rideshare', 'taxi', 'walk'],

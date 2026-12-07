@@ -808,6 +808,14 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'waterloo',
       tip: '기차와 버스로 약 45분. 사자의 언덕에 오르고 기념관·파노라마와 우고몽 농장을 봅니다.|About 45 min by train and bus: climb the Lion’s Mound, then the memorial, the panorama and Hougoumont farm.',
     },
+    {
+      to: 'mons',
+      tip: '기차로 약 55분. 세계유산 바로크 종탑과 그랑플라스, 문다네움을 봅니다.|About 55 min by train: the World Heritage Baroque belfry, the Grand-Place and the Mundaneum.',
+    },
+    {
+      to: 'namur',
+      tip: '기차로 약 1시간. 케이블카로 성채에 올라 두 강이 만나는 곳을 내려다봅니다.|About an hour by train: ride the cable car up to the citadel above the meeting of two rivers.',
+    },
   ],
   bruges: [
     {
@@ -2657,17 +2665,53 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'tongeren',
       tip: '62번 버스로 약 50분. 로마 시대부터 이어진 벨기에에서 가장 오래된 도시입니다(박물관 월요일 휴관).|About 50 min by bus 62: Belgium’s oldest town, a Roman foundation (museum closed Mondays).',
     },
+    {
+      to: 'liege',
+      tip: '기차로 약 40분. 374계단 몽타뉴 드 뷔랑과 기유맹역, 그랑 퀴르티우스를 봅니다.|About 40 min by train: the 374 steps of the Montagne de Bueren, Guillemins station and the Grand Curtius.',
+    },
   ],
   leuven: [
     {
       to: 'hasselt',
       tip: '기차로 약 45분. 일본 정원(3~10월)과 예네버르 박물관을 봅니다.|About 45 min by train: the Japanese Garden (March–October) and the Jenever Museum.',
     },
+    {
+      to: 'liege',
+      tip: '기차로 약 35분. 왈롱 최대 도시의 구시가와 기유맹역을 봅니다.|About 35 min by train: the old town of Wallonia’s largest city and Guillemins station.',
+    },
   ],
   hasselt: [
     {
       to: 'tongeren',
       tip: '기차로 약 25분. 벨기에에서 가장 오래된 도시의 갈로로망 박물관과 대성당을 봅니다(박물관 월요일 휴관).|About 25 min by train: the Gallo-Roman Museum and the basilica in Belgium’s oldest town (museum closed Mondays).',
+    },
+  ],
+  kortrijk: [
+    {
+      to: 'tournai',
+      tip: '기차로 약 30분. 세계유산 대성당과 종탑, 퐁 데 트루를 봅니다.|About 30 min by train: the World Heritage cathedral and belfry and the Pont des Trous.',
+    },
+  ],
+  dinant: [
+    {
+      to: 'namur',
+      tip: '기차로 약 30분. 왈롱의 주도에서 성채와 구시가를 봅니다.|About 30 min by train: the citadel and old town of the Walloon capital.',
+    },
+  ],
+  namur: [
+    {
+      to: 'han-sur-lesse',
+      tip: '기차와 버스로 약 1시간 20분. 강이 만든 한 동굴과 야생동물 공원을 봅니다(봄~가을).|About 1 hr 20 by train and bus: the river-carved Caves of Han and the wildlife park (spring to autumn).',
+    },
+  ],
+  liege: [
+    {
+      to: 'spa',
+      tip: '기차로 약 1시간. 세계유산 온천 도시에서 광천을 마시고 온천에 들릅니다.|About an hour by train: taste the spring water and visit the baths in a World Heritage spa town.',
+    },
+    {
+      to: 'durbuy',
+      tip: '기차와 버스로 약 1시간 30분. ‘세계에서 가장 작은 도시’의 돌 골목과 토피어리 공원을 봅니다.|About 1 hr 30 by train and bus: the stone lanes and topiary park of the “world’s smallest city”.',
     },
   ],
 }

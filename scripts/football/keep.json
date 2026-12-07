@@ -15157,5 +15157,48 @@
   ],
   "homepage": "https://www.skbeveren.be/",
   "tour": null
+ },
+ {
+  "league": "be-jpl",
+  "qid": "Q190561",
+  "title": "Standard Liège",
+  "en": "Standard Liège",
+  "ko": "스탕다르 리에주",
+  "kowiki": "스탕다르 리에주",
+  "inception": "1898",
+  "site": "https://standard.be/fr",
+  "wdVenues": [
+   "Q959934"
+  ],
+  "wpVenues": [],
+  "loc": "",
+  "cap": "30023",
+  "venueQ": "Q959934",
+  "venueAgree": true,
+  "venue": {
+   "en": "Stade Maurice Dufrasne",
+   "ko": "스타드 모리스 뒤프랑",
+   "kowiki": "스타드 모리스 뒤프란",
+   "cap": 30023,
+   "coord": [
+    50.609908,
+    5.543344
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    4.0,
+    "liege"
+   ]
+  ],
+  "city": "liege",
+  "dist": 4.0,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://standard.be/fr",
+  "tour": null
  }
 ]
