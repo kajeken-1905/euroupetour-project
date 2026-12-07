@@ -2622,6 +2622,53 @@ export const STAY: Record<string, StayArea[]> = {
   kufstein: [
     a('구시가와 역 주변', 'Old town and station area', 'Unterer Stadtplatz Kufstein', '처음 가는 여행에 추천|Best for a first visit', '역과 요새가 모두 걸어서 닿습니다.|The station and the fortress are both on foot.'),
   ],
+  villach: [
+    a('중앙 광장 주변', 'Around the Hauptplatz', 'Hauptplatz Villach', '처음 가는 여행에 추천|Best for a first visit', '중앙역에서 걸어서 약 10분입니다.|About 10 min on foot from the main station.'),
+  ],
+  velden: [
+    a('호숫가 중심', 'Lakeside centre', 'Kärntner Straße Velden', '처음 가는 여행에 추천|Best for a first visit', '선착장과 산책로가 가깝습니다.|Close to the pier and the promenade.'),
+  ],
+  heiligenblut: [
+    a('하일리겐블루트에서 묵기', 'In Heiligenblut', 'Heiligenblut am Großglockner', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('리엔츠에서 다녀오기', 'Base in Lienz', 'Lienz Bahnhof', '거점에서 다녀오기|Day trip from a base', '버스로 1시간~1시간 30분입니다.|About 1–1½ hr by bus.'),
+  ],
+  semmering: [
+    a('젬머링에서 묵기', 'In Semmering', 'Semmering', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('빈에서 다녀오기', 'Base in Vienna', 'Wien Hauptbahnhof', '거점에서 다녀오기|Day trip from a base', '기차로 1시간 30분~1시간 45분입니다.|About 1½–1¾ hr by train.'),
+  ],
+  'bad-gastein': [
+    a('폭포 주변 중심가', 'Centre around the falls', 'Straubingerplatz Bad Gastein', '처음 가는 여행에 추천|Best for a first visit', '역에서 걸어서 약 10분이고 길이 가파릅니다.|About 10 min on foot from the station, on steep streets.'),
+  ],
+  riegersburg: [
+    a('리거스부르크에서 묵기', 'In Riegersburg', 'Riegersburg', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('그라츠에서 다녀오기', 'Base in Graz', 'Graz Hauptbahnhof', '거점에서 다녀오기|Day trip from a base', '기차와 버스로 약 2시간입니다.|About 2 hr by train and bus.'),
+  ],
+  mariazell: [
+    a('대성당 주변', 'Around the basilica', 'Hauptplatz Mariazell', '처음 가는 여행에 추천|Best for a first visit', '버스 터미널과 대성당이 걸어서 닿습니다.|The bus station and the basilica are on foot.'),
+  ],
+  admont: [
+    a('아드몬트에서 묵기', 'In Admont', 'Admont', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('그라츠에서 다녀오기', 'Base in Graz', 'Graz Hauptbahnhof', '거점에서 다녀오기|Day trip from a base', '기차와 버스로 약 2시간입니다.|About 2 hr by train and bus.'),
+  ],
+  schladming: [
+    a('시내 중심(중앙 광장 주변)', 'Town centre around the main square', 'Hauptplatz Schladming', '처음 가는 여행에 추천|Best for a first visit', '역과 곤돌라 승강장이 걸어서 닿습니다.|The station and the gondola are on foot.'),
+  ],
+  'bad-aussee': [
+    a('시내 중심(쿠어하우스 주변)', 'Centre around the Kurhaus', 'Kurhausplatz Bad Aussee', '처음 가는 여행에 추천|Best for a first visit', '버스 정류장이 가깝고 역까지는 버스로 갑니다.|Close to the buses; the station is a short bus ride.'),
+  ],
+  seefeld: [
+    a('제펠트에서 묵기', 'In Seefeld', 'Seefeld in Tirol', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('인스브루크에서 다녀오기', 'Base in Innsbruck', 'Innsbruck Hauptbahnhof', '거점에서 다녀오기|Day trip from a base', '기차(S6)로 약 40분입니다.|About 40 min on the S6.'),
+  ],
+  mayrhofen: [
+    a('마을 중심', 'Village centre', 'Hauptstraße Mayrhofen', '처음 가는 여행에 추천|Best for a first visit', '역과 케이블카 승강장이 걸어서 닿습니다.|The station and the cable cars are on foot.'),
+  ],
+  lienz: [
+    a('중앙 광장 주변', 'Around the Hauptplatz', 'Hauptplatz Lienz', '처음 가는 여행에 추천|Best for a first visit', '역에서 걸어서 약 5분입니다.|About 5 min on foot from the station.'),
+  ],
+  feldkirch: [
+    a('구시가', 'Old town', 'Marktplatz Feldkirch', '처음 가는 여행에 추천|Best for a first visit', '역에서 걸어서 약 10분입니다.|About 10 min on foot from the station.'),
+  ],
   haarlem: [
     a('하를럼 시내 중심', 'Haarlem centre', 'Grote Markt, Haarlem', '하룻밤 묵을 때|For an overnight stay', '당일 관광객이 떠난 저녁이 한적하고 식당과 바가 많으며 기차역까지 걸어갑니다. 여름과 크리스마스 무렵에는 일찍 예약해야 합니다.|Calm in the evening after the day-trippers leave, with plenty of restaurants and bars and the station on foot; book early in summer and before Christmas.'),
     a('암스테르담에서 다녀오기', 'Day trip from Amsterdam', 'Amsterdam Centraal', '당일치기로 충분|Easy day trip', '직행 기차로 15~20분이라 몇 시간 둘러보기에 좋습니다.|Direct trains take 15–20 minutes, fine for a few hours’ visit.'),

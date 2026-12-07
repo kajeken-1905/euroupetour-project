@@ -912,6 +912,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'baden',
       tip: '기차로 약 30분. 베토벤하우스와 온천 공원을 보고 온천을 즐깁니다(박물관 월요일 휴관).|About 30 min by train: the Beethovenhaus, the spa park and a soak (museum closed Mondays).',
     },
+    {
+      to: 'semmering',
+      tip: '기차로 1시간 30분~1시간 45분. 세계유산 젬머링 철도의 고가교와 산악 휴양지를 봅니다.|About 1½–1¾ hr by train: the viaducts of the World Heritage Semmering Railway and the old mountain resort.',
+    },
   ],
   budapest: [
     {
@@ -1814,6 +1818,14 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'st-gilgen',
       tip: '150번 버스로 약 50분. 모차르트하우스와 츠뵐퍼호른 케이블카, 볼프강 호수를 봅니다.|About 50 min by bus 150: the Mozart House, the Zwölferhorn cable car and the Wolfgangsee.',
     },
+    {
+      to: 'bad-gastein',
+      tip: '기차로 약 1시간 30분. 마을 한가운데 폭포와 벨에포크 호텔가, 온천을 봅니다.|About 1½ hr by train: the waterfall in the middle of town, the Belle Époque hotels and the spa.',
+    },
+    {
+      to: 'schladming',
+      tip: '기차로 약 1시간 45분. 플라나이와 다흐슈타인 빙하 전망대에 오릅니다.|About 1¾ hr by train: the Planai and the Dachstein glacier.',
+    },
   ],
   bath: [
     {
@@ -1946,6 +1958,14 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'kufstein',
       tip: '기차로 약 55분. 요새에 올라 정오의 영웅 오르간 연주를 듣습니다.|About 55 min by train: climb the fortress and hear the Heroes’ Organ at noon.',
     },
+    {
+      to: 'seefeld',
+      tip: '기차(S6)로 약 40분. 카르벤델 철도를 타고 고원의 마을과 제키르흘을 봅니다.|About 40 min on the S6 up the Karwendel line: the plateau village and the Seekirchl.',
+    },
+    {
+      to: 'mayrhofen',
+      tip: '기차로 약 1시간 25분(옌바흐 환승). 칠러탈 계곡 끝 마을에서 케이블카로 산에 오릅니다.|About 1 hr 25 by train via Jenbach: cable cars up from the village at the head of the Zillertal.',
+    },
   ],
   graz: [
     {
@@ -1955,6 +1975,18 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'klagenfurt',
       tip: '새 코랄름 철도로 클라겐푸르트에 가 용 분수와 문장의 방을 보고 뵈르터 호숫가를 걷습니다.|Take the new Koralm line to Klagenfurt for the dragon fountain and the Hall of Arms, then a walk by the Wörthersee.',
+    },
+    {
+      to: 'riegersburg',
+      tip: '기차와 버스로 약 2시간. 화산 바위 위 성과 초콜릿 공방을 봅니다(성은 3월 말~11월 1일).|About 2 hr by train and bus: the castle on its volcanic rock and the chocolate factory (castle late March – 1 November).',
+    },
+    {
+      to: 'mariazell',
+      tip: '기차와 버스로 약 2시간 20분. 중부 유럽 최대의 성모 순례지 대성당을 봅니다.|About 2 hr 20 by train and bus: Central Europe’s greatest Marian shrine.',
+    },
+    {
+      to: 'admont',
+      tip: '기차와 버스로 약 2시간. 세계 최대의 수도원 도서관을 봅니다(겨울엔 닫는 기간이 있음).|About 2 hr by train and bus: the world’s largest monastic library (closed for part of the winter).',
     },
   ],
   brno: [
@@ -2769,11 +2801,37 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'gmunden',
       tip: '기차와 트램으로 약 1시간 10분. 호수 위의 오르트 성과 도자기 공방을 봅니다.|About 1 hr 10 by train and tram: Schloss Ort on the lake and the ceramics workshop.',
     },
+    {
+      to: 'bad-aussee',
+      tip: '기차·버스로 약 1시간. 알타우스제 호수와 소금 광산을 봅니다.|About 1 hr by train or bus: the Altausseer See and the salt mine.',
+    },
   ],
   'zell-am-see': [
     {
       to: 'krimml',
       tip: '670번 버스로 약 1시간 25분. 세 단으로 떨어지는 폭포 길을 오릅니다(봄~가을).|About 1 hr 25 by bus 670: climb the three-tiered waterfalls (spring to autumn).',
+    },
+  ],
+  klagenfurt: [
+    {
+      to: 'villach',
+      tip: '기차로 약 30분. 중앙 광장과 란츠크론 성터, 온천을 봅니다.|About 30 min by train: the main square, Landskron Castle and the spa.',
+    },
+    {
+      to: 'velden',
+      tip: '기차로 약 20분(봄~가을엔 유람선). 호숫가의 벨덴 성과 산책로를 봅니다.|About 20 min by train (or the boat in season): the lakeside castle and promenade.',
+    },
+  ],
+  lienz: [
+    {
+      to: 'heiligenblut',
+      tip: '버스로 1시간~1시간 30분. 그로스글로크너 아래의 순례 성당을 보고, 여름엔 빙하 전망대까지 오릅니다.|About 1–1½ hr by bus: the pilgrimage church below the Grossglockner and, in summer, the glacier viewpoint.',
+    },
+  ],
+  bregenz: [
+    {
+      to: 'feldkirch',
+      tip: '기차로 약 35분. 샤텐부르크 성과 아케이드가 늘어선 구시가를 봅니다.|About 35 min by train: Schattenburg Castle and the arcaded old town.',
     },
   ],
 }

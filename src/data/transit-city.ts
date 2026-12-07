@@ -3749,6 +3749,146 @@ export const cityTransitById: Record<string, CityTransit> = {
       ta('oebb'),
     ],
   },
+  villach: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 온천과 성터는 버스로 갑니다.',
+      en: 'Walk the centre; buses go to the spa and the castle.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  velden: {
+    modes: ['walk', 'bus', 'train', 'ferry'],
+    howTo: {
+      ko: '호숫가는 걸어서 다니고, 다른 호숫가 마을은 유람선이나 버스로 갑니다.',
+      en: 'Walk the lakefront; boats and buses go to the other lakeside villages.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  heiligenblut: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 여름엔 산악 도로 위까지 버스가 다닙니다.',
+      en: 'Walk the village; in summer buses run up the mountain road.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  semmering: {
+    modes: ['walk', 'train', 'bus'],
+    howTo: {
+      ko: '마을과 전망대는 걸어서 다니고, 철도 산책로로 역 사이를 걷습니다.',
+      en: 'Walk the village and viewpoints, and the railway trail between stations.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  'bad-gastein': {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '중심가는 걸어서 다니지만 비탈이 가파르고, 계곡 마을 사이는 버스가 다닙니다.',
+      en: 'Walk the centre (steep), with buses along the valley.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  riegersburg: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '성과 마을은 걸어서 다니고, 초콜릿 공방까지는 약 3km라 버스나 택시를 탑니다.',
+      en: 'Walk the castle and village; the chocolate factory is about 3 km away by bus or taxi.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  mariazell: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 케이블카와 호수까지는 걷거나 버스를 탑니다.',
+      en: 'Walk the town; walk or take a bus to the cable car and the lake.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  admont: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을과 수도원은 걸어서 다니고, 국립공원은 버스나 차로 갑니다.',
+      en: 'Walk the village and the abbey; the national park is reached by bus or car.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  schladming: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 람자우와 다흐슈타인은 버스를 탑니다.',
+      en: 'Walk the town; buses go to Ramsau and the Dachstein.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  'bad-aussee': {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 호수들과 소금 광산은 버스로 갑니다.',
+      en: 'Walk the town; buses go to the lakes and the salt mine.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  seefeld: {
+    modes: ['walk', 'train'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the village.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  mayrhofen: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 힌터툭스는 버스를 탑니다.',
+      en: 'Walk the village; buses go to Hintertux.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  lienz: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 브루크 성까지는 걸어서 약 20분입니다.',
+      en: 'Walk the centre; Bruck Castle is about 20 min on foot.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
+  feldkirch: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다. 리히텐슈타인 파두츠까지 버스로 약 40분입니다.',
+      en: 'Walk the old town; Vaduz in Liechtenstein is about 40 min by bus.',
+    },
+    apps: [
+      ta('oebb'),
+    ],
+  },
   // —— li ——
   vaduz: {
     modes: ['bus', 'taxi', 'walk'],

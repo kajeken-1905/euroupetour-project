@@ -80,3 +80,7 @@ SUBURB.update({'S.V. Zulte Waregem':('바레험','Waregem'),'Sportkring Beveren'
 VENUE_EN.update({'Reichshofstadion':'SUN MINIMEAL Arena'})
 VENUE_KO.update({'Reichshofstadion':'SUN MINIMEAL 아레나','Raiffeisen Arena':'라이파이젠 아레나'})
 SUBURB.update({'SC Austria Lustenau':('루스테나우','Lustenau')})
+# 2026-12-07: SCR Altach (Bundesliga 2026-27) for the new city Feldkirch; ground plays as CASHPOINT Arena (sponsor name)
+VENUE_EN.update({'Stadion Schnabelholz':'CASHPOINT Arena'})
+VENUE_KO.update({'Stadion Schnabelholz':'캐시포인트 아레나'})
+SUBURB.update({'SC Rheindorf Altach':('알타흐','Altach')})

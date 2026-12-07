@@ -2470,6 +2470,63 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     air: [['Innsbruck (INN)', '인스브루크 공항 (INN)', '인스브루크|Innsbruck'], MUC(), SZG()],
     rail: [['Kufstein', '쿠프슈타인역']],
   },
+  villach: {
+    air: [['Klagenfurt (KLU)', '클라겐푸르트 공항 (KLU)', '클라겐푸르트|Klagenfurt'], ['Ljubljana (LJU)', '류블랴나 공항 (LJU)', '슬로베니아 류블랴나|Ljubljana, Slovenia']],
+    rail: [['Villach Hbf', '필라흐 중앙역']],
+  },
+  velden: {
+    air: [['Klagenfurt (KLU)', '클라겐푸르트 공항 (KLU)', '클라겐푸르트|Klagenfurt']],
+    rail: [['Velden am Wörthersee', '벨덴암뵈르터제역']],
+    port: [['Velden', '벨덴 선착장', '뵈르터 호수 유람선|Wörthersee boats']],
+  },
+  heiligenblut: {
+    air: [['Klagenfurt (KLU)', '클라겐푸르트 공항 (KLU)', '클라겐푸르트|Klagenfurt'], SZG()],
+    bus: [['Heiligenblut', '하일리겐블루트 버스 정류장', '리엔츠행 버스|buses to Lienz']],
+  },
+  semmering: {
+    air: [VIE('빈|Vienna')],
+    rail: [['Semmering', '젬머링역']],
+  },
+  'bad-gastein': {
+    air: [SZG()],
+    rail: [['Bad Gastein', '바트가슈타인역']],
+  },
+  riegersburg: {
+    air: [['Graz (GRZ)', '그라츠 공항 (GRZ)', '그라츠|Graz']],
+    bus: [['Riegersburg', '리거스부르크 버스 정류장', '펠트바흐역행 버스|buses to Feldbach station']],
+  },
+  mariazell: {
+    air: [['Graz (GRZ)', '그라츠 공항 (GRZ)', '그라츠|Graz'], VIE('빈|Vienna')],
+    bus: [['Mariazell Busbahnhof', '마리아첼 버스 터미널', '브루크안데어무어행 버스|buses to Bruck an der Mur']],
+  },
+  admont: {
+    air: [['Graz (GRZ)', '그라츠 공항 (GRZ)', '그라츠|Graz'], SZG()],
+    bus: [['Admont', '아드몬트 버스 정류장', '리첸역행 버스|buses to Liezen station']],
+  },
+  schladming: {
+    air: [SZG(), ['Graz (GRZ)', '그라츠 공항 (GRZ)', '그라츠|Graz']],
+    rail: [['Schladming', '슐라트밍역']],
+  },
+  'bad-aussee': {
+    air: [SZG()],
+    rail: [['Bad Aussee', '바트아우스제역']],
+  },
+  seefeld: {
+    air: [['Innsbruck (INN)', '인스브루크 공항 (INN)', '인스브루크|Innsbruck'], MUC()],
+    rail: [['Seefeld in Tirol', '제펠트역']],
+  },
+  mayrhofen: {
+    air: [['Innsbruck (INN)', '인스브루크 공항 (INN)', '인스브루크|Innsbruck'], MUC()],
+    rail: [['Mayrhofen', '마이어호펜역']],
+  },
+  lienz: {
+    air: [['Innsbruck (INN)', '인스브루크 공항 (INN)', '인스브루크|Innsbruck'], ['Klagenfurt (KLU)', '클라겐푸르트 공항 (KLU)', '클라겐푸르트|Klagenfurt']],
+    rail: [['Lienz', '리엔츠역']],
+  },
+  feldkirch: {
+    air: [['Zürich (ZRH)', '취리히 공항 (ZRH)', '스위스 취리히|Zürich, Switzerland'], ['Friedrichshafen (FDH)', '프리드리히스하펜 공항 (FDH)', '프리드리히스하펜|Friedrichshafen']],
+    rail: [['Feldkirch', '펠트키르히역']],
+  },
   // —— cz ——
   prague: {
     air: [['Praha Václav Havel (PRG)', '프라하 공항 (PRG)']],

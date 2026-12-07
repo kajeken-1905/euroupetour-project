@@ -8337,3 +8337,64 @@ highlights/salzburg-15.jpg | https://commons.wikimedia.org/wiki/File:Salzburg_Mu
 highlights/innsbruck-10.jpg | https://commons.wikimedia.org/wiki/File:Hofburg_Innsbruck_2023-09-26_04.jpg | CC0 | Leonhard Lenz
 highlights/graz-8.jpg | https://commons.wikimedia.org/wiki/File:Graz,_Landeszeughaus,_Portal.jpg | CC BY-SA 4.0 | Palickap
 highlights/graz-9.jpg | https://commons.wikimedia.org/wiki/File:Graz,_Mausoleum_Kaiser_Ferdinands_II_(1).jpg | CC BY-SA 4.0 | Palickap
+cities/seefeld.jpg | https://commons.wikimedia.org/wiki/File:%C3%96BB_4024-076_near_Seefeld_in_Tirol,_Mittenwaldbahn,_20.02.2017.jpg | CC BY-SA 3.0 | Liberaler Humanist
+highlights/seefeld-1.jpg | https://commons.wikimedia.org/wiki/File:Ausblick_auf_Pfarrkirche_St._Oswald_und_Seefeld_vom_Pfarrh%C3%BCgel_aus_2023-10-11.jpg | CC BY-SA 4.0 | Strubbl
+highlights/seefeld-2.jpg | https://commons.wikimedia.org/wiki/File:20230129_Seefeld_Seekirchl.jpg | CC BY-SA 3.0 | Ailura
+highlights/seefeld-3.jpg | https://commons.wikimedia.org/wiki/File:Rossh%C3%BCtte_bei_Seefeld_in_Tirol.jpg | CC BY 4.0 | Gerd Fahrenhorst
+highlights/seefeld-4.jpg | https://commons.wikimedia.org/wiki/File:Wildsee_in_Seefeld,_September_2021.jpg | CC BY 4.0 | Gerd Fahrenhorst
+cities/mayrhofen.jpg | https://commons.wikimedia.org/wiki/File:Mayrhofen_006.jpg | CC BY-SA 4.0 | Wolkenkratzer
+highlights/mayrhofen-1.jpg | https://commons.wikimedia.org/wiki/File:Ahornbahn_Talstation.jpg | CC BY 3.0 de | Axel Mauruszat
+highlights/mayrhofen-2.jpg | https://commons.wikimedia.org/wiki/File:Mayrhoffen_-_view_from_Penkenbahn_-_panoramio.jpg | CC BY 3.0 | DrStr
+highlights/mayrhofen-3.jpg | https://commons.wikimedia.org/wiki/File:Zug_nahe_dem_Bahnhof_Mayrhofen,_29.12.2017.jpg | CC BY-SA 3.0 | Liberaler Humanist
+highlights/mayrhofen-4.jpg | https://commons.wikimedia.org/wiki/File:Hintertuxer_Gletscher_Piste_5_Riepensattel.jpg | CC BY 4.0 | Linie29
+cities/riegersburg.jpg | https://commons.wikimedia.org/wiki/File:Riegersburg_-_Ort_mit_Burg.JPG | CC BY-SA 4.0 | C.Stadler/Bwag
+highlights/riegersburg-1.jpg | https://commons.wikimedia.org/wiki/File:Riegersburg_-_Burg,_Westansicht.JPG | CC BY-SA 4.0 | C.Stadler/Bwag
+highlights/riegersburg-2.jpg | https://commons.wikimedia.org/wiki/File:Schokoladenmanufaktur_Zotter_Bergl_Riegersburg_08.jpg | CC BY-SA 4.0 | Nxr-at
+cities/mariazell.jpg | https://commons.wikimedia.org/wiki/File:Basilika_Mariazell_20171104_02.jpg | CC BY-SA 4.0 | Uoaei1
+highlights/mariazell-1.jpg | https://commons.wikimedia.org/wiki/File:Basilika_Mariazell_20171104_01.jpg | CC BY-SA 4.0 | Uoaei1
+highlights/mariazell-2.jpg | https://commons.wikimedia.org/wiki/File:1099-007_%C3%96tscher_B%C3%A4r_N%C3%96VOG_E7_Bahnhof_Mariazell_und_N%C3%96VOG_ET9%E2%80%93ET1_03.jpg | CC BY-SA 4.0 | Iswoar
+highlights/mariazell-3.jpg | https://commons.wikimedia.org/wiki/File:2017-03-04_(12)_K%C3%A4ssbohrer_PistenBully_600_at_Bergstation_B%C3%BCrgeralpe,_Mariazell,_Austria.jpg | CC BY-SA 4.0 | Ing. Günter Tuder, A-3213 Frankenfels
+highlights/mariazell-4.jpg | https://commons.wikimedia.org/wiki/File:2018-01-27_(198)_View_from_Gemeindealpe,_Mitterbach_am_Erlaufsee_to_%C3%96tscher,_Austria.jpg | CC BY-SA 4.0 | GT1976
+cities/admont.jpg | https://commons.wikimedia.org/wiki/File:Erzzug_bei_Admont,_11.09.2023.jpg | CC BY-SA 4.0 | Liberaler Humanist
+highlights/admont-2.jpg | https://commons.wikimedia.org/wiki/File:Gesaeuse_AdmReichenstein01.jpg | CC BY-SA 3.0 | Bbb
+cities/schladming.jpg | https://commons.wikimedia.org/wiki/File:Schladming-aerial.jpg | CC BY-SA 4.0 | Guessitsavis
+highlights/schladming-1.jpg | https://commons.wikimedia.org/wiki/File:St-Planai-Blick-1.jpg | CC BY-SA 4.0 | SchiDD
+highlights/schladming-2.jpg | https://commons.wikimedia.org/wiki/File:I09_850_Dachsteins%C3%BCdwandbahn,_Talstation.jpg | CC BY-SA 4.0 | Falk2
+cities/bad-aussee.jpg | https://commons.wikimedia.org/wiki/File:Bad_Aussee_-_Ortszentrum.JPG | CC BY-SA 4.0 | C.Stadler/Bwag
+highlights/bad-aussee-1.jpg | https://commons.wikimedia.org/wiki/File:Bad_Aussee_Kammerhof_01.jpg | CC BY-SA 4.0 | PaulT (Gunther Tschuch)
+highlights/bad-aussee-2.jpg | https://www.flickr.com/photos/44296132@N06/41830219055 | CC BY 2.0 | Bernd Thaller
+highlights/bad-aussee-3.jpg | https://commons.wikimedia.org/wiki/File:Salzbergwerk_Altaussee_Stollen_20220924c.jpg | CC BY-SA 4.0 | Tigerente
+highlights/bad-aussee-4.jpg | https://commons.wikimedia.org/wiki/File:Grundlsee_from_G%C3%B6%C3%9Fl_20210926.jpg | CC BY-SA 3.0 | Daniel Kraft
+cities/semmering.jpg | https://www.flickr.com/photos/7926079@N03/53179947222 | CC BY-SA 2.0 | Sandor_Somkuti
+highlights/semmering-1.jpg | https://commons.wikimedia.org/wiki/File:Semmering_-_Semmeringbahn,_20-Schilling-Blick.JPG | CC BY-SA 4.0 | C.Stadler/Bwag
+highlights/semmering-2.jpg | https://commons.wikimedia.org/wiki/File:Trafostation,_1,_Am_Zauberberg,_Bad_Harzburg,_Landkreis_Goslar.jpg | CC BY-SA 4.0 | GeorgDerReisende
+highlights/semmering-3.jpg | https://commons.wikimedia.org/wiki/File:Semmering_-_S%C3%BCdbahnhotel.JPG | CC BY-SA 4.0 | C.Stadler/Bwag
+cities/bad-gastein.jpg | https://commons.wikimedia.org/wiki/File:Bad_Gastein_-_Zentrum.JPG | CC BY-SA 4.0 | C.Stadler/Bwag
+highlights/bad-gastein-1.jpg | https://commons.wikimedia.org/wiki/File:Gasteiner_Wasserfall,_Bad_Gastein_01.jpg | CC BY-SA 4.0 | Naturpuur
+highlights/bad-gastein-2.jpg | https://commons.wikimedia.org/wiki/File:Bad_Gastein,_Ansicht_von_der_Br%C3%BCcke_n%C3%A4chst_dem_Straubingerplatz,_17.02.2019.jpg | CC BY-SA 3.0 | Liberaler Humanist
+highlights/bad-gastein-3.jpg | https://commons.wikimedia.org/wiki/File:Felsentherme_Bad_Gastein_2025.jpg | CC BY 4.0 | Linie29
+highlights/bad-gastein-4.jpg | https://commons.wikimedia.org/wiki/File:H%C3%A4ngebr%C3%BCcke,_Stubnerkogel,_Bad_Gastein_01.jpg | CC BY-SA 4.0 | Wald1siedel
+cities/lienz.jpg | https://commons.wikimedia.org/wiki/File:Lienz_vom_Schlossberg.jpg | CC0 | Helmlechner
+highlights/lienz-1.jpg | https://commons.wikimedia.org/wiki/File:Schloss_Bruck.JPG | CC BY-SA 3.0 at | Lambert Oitzinger (talk)
+highlights/lienz-2.jpg | https://commons.wikimedia.org/wiki/File:Lienz_Hauptplatz_01.jpg | CC0 | Helmlechner
+highlights/lienz-3.jpg | https://commons.wikimedia.org/wiki/File:Lienz_-_Pfarrkirche1.jpg | Public domain | Mefusbren69
+highlights/lienz-4.jpg | https://commons.wikimedia.org/wiki/File:Die_R%C3%B6merstadt_Aguntum_(Grundrisse)_23082018_031.jpg | CC BY-SA 4.0 | PantheraLeo1359531
+cities/feldkirch.jpg | https://commons.wikimedia.org/wiki/File:Feldkirch3.jpg | CC BY-SA 3.0 | Welleschik
+highlights/feldkirch-1.jpg | https://commons.wikimedia.org/wiki/File:Feldkirch,_de_Schattenburg_Dm121116_IMG_9330_2025-08-20_17.15.jpg | CC BY 4.0 | Michielverbeek
+highlights/feldkirch-2.jpg | https://commons.wikimedia.org/wiki/File:MarktgasseFK2.JPG | CC BY-SA 2.5 | böhringer friedrich
+highlights/feldkirch-3.jpg | https://commons.wikimedia.org/wiki/File:Feldkirch_Katzenturm.jpg | CC BY-SA 3.0 | B. Welleschik
+highlights/feldkirch-4.jpg | https://commons.wikimedia.org/wiki/File:Feldkirch_Dom_Luftbild.jpg | CC BY-SA 4.0 | Herbert Heim
+cities/villach.jpg | https://www.flickr.com/photos/96029790@N03/14089883763 | CC BY 2.0 | -marika bortolami-
+highlights/villach-1.jpg | https://commons.wikimedia.org/wiki/File:Villach_Innenstadt_Hauptplatz_Dreifaltigkeitss%C3%A4ule_Palais_26_Stadtpfarrkirche_23042021_0843.jpg | CC BY-SA 4.0 | Johann Jaritz
+highlights/villach-2.jpg | https://commons.wikimedia.org/wiki/File:3D_Gem%C3%A4lde,_Eingang_K%C3%A4rnten_Therme_in_Villach_Warmbad,_K%C3%A4rnten_02.jpg | CC BY-SA 4.0 | Naturpuur
+highlights/villach-3.jpg | https://commons.wikimedia.org/wiki/File:Villach_Landskron_Burgruine_S-Teil_Aussenmauer_14042017_7565.jpg | CC BY-SA 4.0 | Johann Jaritz
+highlights/villach-4.jpg | https://commons.wikimedia.org/wiki/File:Villach_Dobratsch_Rosstratte_Almh%C3%BCtten_mit_H%C3%B6henrain_13022015_9830.jpg | CC BY-SA 4.0 | Johann Jaritz
+cities/velden.jpg | https://commons.wikimedia.org/wiki/File:Velden_am_W%C3%B6rther_See_Augsdorf_Kathreinkogel_Karawanken_18012022_9055.jpg | CC BY-SA 4.0 | Johann Jaritz
+highlights/velden-1.jpg | https://commons.wikimedia.org/wiki/File:Velden_am_Woerther_See_Seecorso_10_Hotel_Schloss_Velden_03042015_1432.jpg | CC BY-SA 4.0 | Johann Jaritz
+highlights/velden-2.jpg | https://commons.wikimedia.org/wiki/File:Velden_am_W%C3%B6rther_See_Am_Corso_17_Casino_SSO-Ansicht_06052019_6710.jpg | CC BY-SA 4.0 | Johann Jaritz
+highlights/velden-3.jpg | https://commons.wikimedia.org/wiki/File:Velden_Seecorso_Schiffsanlegestelle_Verkaufsbuden_19032024_0928.jpg | CC BY-SA 4.0 | Johann Jaritz
+highlights/velden-4.jpg | https://commons.wikimedia.org/wiki/File:Maria_W%C3%B6rth_Pfarrkirche_und_Winterkirche_24092013_9741.jpg | CC BY-SA 4.0 | Johann Jaritz
+cities/heiligenblut.jpg | https://commons.wikimedia.org/wiki/File:Heiligenblut_am_Gro%C3%9Fglockner.jpg | CC0 | Dimitry Anikin
+highlights/heiligenblut-1.jpg | https://commons.wikimedia.org/wiki/File:Kath_Pfarrkirche_in_Heiligenblut_(NOE).jpg | CC BY-SA 3.0 at | Duke of W4
+highlights/heiligenblut-2.jpg | https://commons.wikimedia.org/wiki/File:Kaiser-Franz-Josefs-H%C3%B6he,_2014_(01).JPG | CC BY-SA 4.0 | Bahnfrend
+highlights/admont-1.jpg | https://commons.wikimedia.org/wiki/File:Austria_-_Admont_Abbey_Library_-_1277.jpg | CC BY-SA 3.0 | Jorge Royan

@@ -175,4 +175,20 @@ export const placesATExtra: Place[] = [
   place('hall-in-tirol-fine_dining-2', 'hall-in-tirol', 'fine_dining', 'Secco', 'Eugenstraße 3, 6060 Hall in Tirol', '슈바르처 아들러와 같은 건물의 비스트로. 아시아 풍미를 더한 향토 요리를 냅니다. 미쉐린 빕 구르망.', 'Bistro in the same building as Schwarzer Adler, serving regional cooking with Asian touches. MICHELIN Bib Gourmand.', { michelin: 'bib' }),
   // —— kufstein ——
   place('kufstein-fine_dining-1', 'kufstein', 'fine_dining', "MINUTE'S", 'Theatergasse 1, 6330 Kufstein', '이탈리아 요리 식당. 미쉐린 가이드 선정.', 'Italian restaurant. Listed in the MICHELIN Guide.'),
+  // —— mayrhofen ——
+  place('mayrhofen-fine_dining-1', 'mayrhofen', 'fine_dining', 'KLE', 'Dornaustraße 612, 6290 Mayrhofen', '부티크 호텔 안의 현대 요리 레스토랑. 미쉐린 가이드 선정.', 'Contemporary cooking in a boutique hotel. Listed in the MICHELIN Guide.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Restaurant%20Kle%20Mayrhofen' }),
+  // —— lienz ——
+  place('lienz-fine_dining-1', 'lienz', 'fine_dining', 'Ansitz 12', 'Schweizergasse 40, 9900 Lienz', '구시가 옛 저택의 레스토랑. 제철 재료로 오스트리아 요리를 냅니다. 미쉐린 1스타.', 'Restaurant in an old town mansion, serving seasonal Austrian cooking. One MICHELIN star.', { michelin: 'star1' }),
+  // —— seefeld ——
+  place('seefeld-fine_dining-1', 'seefeld', 'fine_dining', 'Zomm', 'Leutascher Straße 485, 6100 Seefeld in Tirol', '현대 요리와 클래식 요리를 함께 내는 레스토랑. 미쉐린 가이드 선정.', 'Contemporary and classic cooking. Listed in the MICHELIN Guide.'),
+  // —— velden ——
+  place('velden-fine_dining-1', 'velden', 'fine_dining', 'Im Garten', 'Europaplatz 1, 9220 Velden am Wörthersee', '호숫가 호텔 제호텔 후베르투스호프의 레스토랑. 농장 재료로 제철 요리를 냅니다. 미쉐린 가이드 선정.', 'Restaurant of the lakeside Seehotel Hubertushof, cooking seasonal farm produce. Listed in the MICHELIN Guide.'),
+  place('velden-fine_dining-2', 'velden', 'fine_dining', 'Seespitz', 'Schlosspark 1, 9220 Velden am Wörthersee', '벨덴 성 옆 호숫가 레스토랑. 아시아와 서양 요리를 냅니다. 미쉐린 가이드 선정.', 'Lakeside restaurant by Velden Castle, serving Asian and Western dishes. Listed in the MICHELIN Guide.'),
+  // —— feldkirch ——
+  place('feldkirch-fine_dining-1', 'feldkirch', 'fine_dining', 'Gutwinski', 'Rosengasse 6, 6800 Feldkirch', '구시가 호텔의 레스토랑. 농장 재료로 인터내셔널 요리를 냅니다. 미쉐린 가이드 선정.', 'Old-town hotel restaurant cooking international dishes with farm produce. Listed in the MICHELIN Guide.'),
+  // —— villach ——
+  place('villach-fine_dining-1', 'villach', 'fine_dining', 'Aurea', 'Paracelsusgasse 6, 9500 Villach', '창의적인 현대 요리를 내는 레스토랑. 미쉐린 가이드 선정.', 'Creative modern cooking. Listed in the MICHELIN Guide.'),
+  place('villach-fine_dining-2', 'villach', 'fine_dining', 'Frierss Feines Haus', 'Gewerbezeile 2b, 9500 Villach', '케른텐 햄·소시지 명가 프리어스의 레스토랑. 향토 요리에 다른 나라 풍미를 더합니다. 미쉐린 가이드 선정.', 'Restaurant of the Carinthian ham and sausage maker Frierss, adding outside flavours to regional cooking. Listed in the MICHELIN Guide.'),
+  // —— mariazell ——
+  place('mariazell-fine_dining-1', 'mariazell', 'fine_dining', 'Lurgbauer', 'Lurg 1, 8630 Mariazell', '시골 농가 식당. 제철 재료로 요리합니다. 미쉐린 가이드 선정.', 'Country farmhouse restaurant cooking with seasonal produce. Listed in the MICHELIN Guide.'),
 ]

@@ -22878,5 +22878,95 @@
     47.74251,
     13.35143,
     "OSM Nominatim: Zwölferhorn, Sankt Gilgen, Bezirk Salzburg-Umgebung, Salzbur (Wikipedia 9m)"
+  ],
+  "villach-h3": [
+    46.64246,
+    13.89649,
+    "OSM Nominatim: Burg Landskron, 30, Schloßbergweg, Sankt Andrä, Landskron, V (Wikipedia 29m)"
+  ],
+  "semmering-h3": [
+    47.6469,
+    15.82547,
+    "OSM Nominatim: Südbahnhotel, Adlitzgrabenstraße, Katastralgemeinde Kurort S (Wikipedia 14m)"
+  ],
+  "riegersburg-h2": [
+    46.99166,
+    15.90833,
+    "OSM Nominatim: Zotter Schokoladen Manufaktur, 56, Bergl, Riegersburg, Bezir (Wikipedia 13m)"
+  ],
+  "mariazell-h1": [
+    47.77281,
+    15.31887,
+    "OSM Nominatim: Basilika Mariazell, 1, Wiener Neustädter Straße, Katastralge (Wikipedia 16m)"
+  ],
+  "bad-aussee-h2": [
+    47.64193,
+    13.78669,
+    "OSM Nominatim: Altausseer See, Altaussee, Bezirk Liezen, Steiermark, Österr (Wikipedia 53m)"
+  ],
+  "bad-aussee-h3": [
+    47.65141,
+    13.73916,
+    "OSM Nominatim: Salzwelten Altaussee, 25, Lichtersberg, Katastralgemeinde Al (Wikipedia 3m)"
+  ],
+  "seefeld-h1": [
+    47.32877,
+    11.18645,
+    "OSM Nominatim: Pfarrkirche St. Oswald, Maximilianweg, Seefeld in Tirol, Bez (Wikipedia 3m)"
+  ],
+  "seefeld-h4": [
+    47.32294,
+    11.18989,
+    "OSM Nominatim: Wildsee, Seefeld in Tirol, Bezirk Innsbruck-Land, Tirol, Öst (Wikipedia 107m)"
+  ],
+  "mayrhofen-h2": [
+    47.16342,
+    11.86064,
+    "OSM Nominatim: Penkenbahn, Hauptstraße, Waldfeld, Kumbichl, Mayrhofen, Bezi (Wikipedia 15m)"
+  ],
+  "lienz-h1": [
+    46.8323,
+    12.74917,
+    "OSM Nominatim: Schloss Bruck, 1, Schloßberg, Patriasdorf, Lienz, Bezirk Lie (Wikipedia 74m)"
+  ],
+  "lienz-h4": [
+    46.82679,
+    12.82385,
+    "OSM Nominatim: Aguntum, 1a, Römerstraße, Stribach, Dölsach, Bezirk Lienz, T (Wikipedia 77m)"
+  ],
+  "feldkirch-h1": [
+    47.23636,
+    9.59923,
+    "OSM Nominatim: Schattenburg, 1, Burggasse, Feldkirch-Innenstadt, Feldkirch, (Wikipedia 13m)"
+  ],
+  "feldkirch-h3": [
+    47.23838,
+    9.59674,
+    "OSM Nominatim: Katzenturm, 18, Herrengasse, Feldkirch-Innenstadt, Feldkirch (Wikipedia 37m)"
+  ],
+  "feldkirch-h4": [
+    47.23813,
+    9.59819,
+    "OSM Nominatim: Dom Sankt Nikolaus, 2, Domplatz, Feldkirch-Innenstadt, Feldk (Wikipedia 2m)"
+  ],
+  "heiligenblut-h2": [
+    47.07592,
+    12.75086,
+    "OSM Nominatim: Besucherzentrum Kaiser-Franz-Josefs-Höhe, Europaplatz, Heili (Wikipedia 104m)"
+  ],
+  "bad-gastein-h1": [
+    47.11354,
+    13.13636,
+    "OSM Nominatim: Gasteiner Wasserfall, Bad Gastein, Salzburg, 5640, Österreic (Wikipedia 81m)"
+  ],
+  "lienz-h2": [
+    46.82918,
+    12.76898,
+    "OSM Nominatim: Liebburg, 7, Hauptplatz, Mienekugel, Patriasdorf, Lienz, Bez (Wikipedia 41m)"
+  ],
+  "admont-h1": [
+    47.57433,
+    14.46273,
+    "OSM Nominatim: Museum Stift Admont, Kirchplatz, Katastralgemeinde Admont, A (Wikipedia 233m)"
   ]
 }

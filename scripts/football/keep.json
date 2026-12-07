@@ -15290,5 +15290,50 @@
   ],
   "homepage": "https://www.austria-lustenau.at/",
   "tour": null
+ },
+ {
+  "league": "at-abl",
+  "qid": "Q670438",
+  "title": "SC Rheindorf Altach",
+  "en": "SC Rheindorf Altach",
+  "ko": "SC 라인도르프 알타흐",
+  "kowiki": "SC 라인도르프 알타흐",
+  "inception": "1929",
+  "site": "https://www.scra.at/",
+  "wdVenues": [
+   "Q267159"
+  ],
+  "wpVenues": [
+   "Stadion Schnabelholz"
+  ],
+  "loc": "",
+  "cap": "8500",
+  "venueQ": "Q267159",
+  "venueAgree": true,
+  "venue": {
+   "en": "Stadion Schnabelholz",
+   "ko": "슈나벨홀츠 경기장",
+   "kowiki": null,
+   "cap": 8500,
+   "coord": [
+    47.3536,
+    9.6372
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    13.3,
+    "feldkirch"
+   ]
+  ],
+  "city": "feldkirch",
+  "dist": 13.3,
+  "suburb": true,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.scra.at/",
+  "tour": null
  }
 ]
