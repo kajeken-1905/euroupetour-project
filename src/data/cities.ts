@@ -56583,7 +56583,7 @@ export const cities: City[] = [
         name: { ko: "로트르슈차크 탑", en: "Lotrščak Tower" },
         description: { ko: "윗마을 성벽의 13세기 탑으로, 매일 정오에 그리치 대포를 쏩니다. 꼭대기에서 아랫마을이 내려다보입니다.", en: "A 13th-century tower on the Upper Town walls that fires the Grič cannon at noon every day, with views over the Lower Town." },
         image: "/highlights/zagreb-8.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lotr%C5%A1%C4%8Dak%20Tower%20Zagreb",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lotr%C5%A1%C4%8Dak%20Tower%20Zagreb&query_place_id=ChIJO9f2UP3WZUcR36vSGxppSsE",
         group: { ko: "윗마을(고르니 그라드)", en: "Upper Town (Gornji grad)" },
       },
       {
@@ -56591,7 +56591,7 @@ export const cities: City[] = [
         name: { ko: "그리치 터널", en: "Grič Tunnel" },
         description: { ko: "제2차 세계 대전 때 윗마을 아래에 판 방공호 터널로, 지금은 아랫마을과 윗마을을 잇는 무료 통로입니다.", en: "A World War II air-raid tunnel under the Upper Town, now a free passage between the Lower and Upper Towns." },
         image: "/highlights/zagreb-12.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gri%C4%8D%20Tunnel%20Zagreb",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tunel%20Gri%C4%8D&query_place_id=ChIJG2YLBQDXZUcRd7nrGaqU6NY",
         group: { ko: "윗마을(고르니 그라드)", en: "Upper Town (Gornji grad)" },
       },
       {
@@ -56607,7 +56607,7 @@ export const cities: City[] = [
         name: { ko: "스트로스마이어 산책로", en: "Strossmayer Promenade" },
         description: { ko: "윗마을 남쪽 옛 성벽 위 산책로로, 아랫마을 지붕들과 대성당 첨탑이 한눈에 보입니다. 여름 저녁엔 공연이 열립니다.", en: "The walk along the Upper Town’s old southern walls, looking over the Lower Town’s roofs to the cathedral spires; summer evenings bring live music." },
         image: "/highlights/zagreb-14.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Strossmayer%20Promenade%20Zagreb",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Strossmayerovo%20%C5%A1etali%C5%A1te",
         group: { ko: "윗마을(고르니 그라드)", en: "Upper Town (Gornji grad)" },
       },
       {
@@ -56631,7 +56631,7 @@ export const cities: City[] = [
         name: { ko: "트칼치체바 거리", en: "Tkalčićeva Street" },
         description: { ko: "옛 개울을 메워 만든 길로, 파스텔색 집마다 카페와 바가 늘어선 자그레브의 대표 산책 거리입니다.", en: "A street built over an old stream, its pastel houses lined with cafés and bars — Zagreb’s favourite place to stroll." },
         image: "/highlights/zagreb-10.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tkal%C4%8Di%C4%87eva%20Zagreb",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Marija%20Juri%C4%87%20Zagorka%20statue%20Zagreb&query_place_id=ChIJb24kfQLXZUcRipxz0GaX2J4",
         group: { ko: "카프톨", en: "Kaptol" },
       },
       {
@@ -56639,7 +56639,7 @@ export const cities: City[] = [
         name: { ko: "젤레니흐 광장", en: "Ban Jelačić Square" },
         description: { ko: "중심 광장과 트램입니다.", en: "Main square and trams." },
         image: "/highlights/zagreb-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ban%20Jela%C4%8Di%C4%87%20Square%20Zagreb",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Trg%20bana%20Josipa%20Jela%C4%8Di%C4%87a&query_place_id=ChIJsYKtw_3WZUcRNNyUQYUiS-s",
         group: { ko: "아랫마을(도니 그라드)", en: "Lower Town (Donji grad)" },
       },
       {
@@ -56744,7 +56744,7 @@ export const cities: City[] = [
         name: { ko: "트르슈키 브르흐 성당", en: "Trški Vrh Church" },
         description: { ko: "도시 위 언덕의 바로크 순례 성당으로, 안쪽 벽과 천장이 그림으로 덮여 있습니다.", en: "A Baroque pilgrimage church on the hill above town, its walls and ceilings covered in paintings." },
         image: "/highlights/krapina-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Crkva%20Majke%20Bo%C5%BEje%20Jeruzalemske%20Tr%C5%A1ki%20Vrh",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Church%20of%20St.%20Mary%20of%20Jerusalem%20Tr%C5%A1ki%20Vrh&query_place_id=ChIJaXMcu5btZUcR5W5JHFb1ygg",
       },
       {
         id: "krapina-h3",
@@ -56869,7 +56869,7 @@ export const cities: City[] = [
         name: { ko: "트르사트 성", en: "Trsat Castle" },
         description: { ko: "레치나 협곡 위 138m 언덕의 성으로, 성벽에서 항구와 크바르네르만이 내려다보입니다.", en: "The castle on a 138 m hill above the Rječina gorge, with views over the port and the Kvarner Gulf." },
         image: "/highlights/rijeka-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Trsat%20Castle",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Trsat%20Castle&query_place_id=ChIJTw6nA-CgZEcRNPXYGoMF4lQ",
       },
       {
         id: "rijeka-h2",
@@ -56883,7 +56883,7 @@ export const cities: City[] = [
         name: { ko: "코르조와 시계탑", en: "Korzo & City Clock Tower" },
         description: { ko: "시내 중심의 보행자 거리와 그 위에 선 바로크 시계탑 성문입니다.", en: "The pedestrian main street in the centre and the Baroque clock-tower gate above it." },
         image: "/highlights/rijeka-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gradski%20toranj%20Rijeka",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=City%20Clock%20Tower%20Rijeka&query_place_id=ChIJOey1QeKgZEcRIcnpatZ9WVk",
       },
       {
         id: "rijeka-h4",
@@ -56912,7 +56912,7 @@ export const cities: City[] = [
         name: { ko: "룽고마레", en: "Lungomare" },
         description: { ko: "볼로스코에서 오파티야를 지나 로브란까지 바닷가를 따라 이어지는 긴 산책로입니다.", en: "The long seaside promenade from Volosko through Opatija towards Lovran." },
         image: "/highlights/opatija-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lungomare%20Opatija",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Opatija%20lungomare&query_place_id=ChIJxX4VyMGpZEcRKBi2ldyxnB0",
       },
       {
         id: "opatija-h2",
@@ -56933,7 +56933,7 @@ export const cities: City[] = [
         name: { ko: "볼로스코", en: "Volosko" },
         description: { ko: "룽고마레 북쪽 끝의 작은 어촌 마을로, 골목과 항구 식당이 있습니다.", en: "The little fishing village at the northern end of the Lungomare, with lanes and harbour restaurants." },
         image: "/highlights/opatija-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Volosko",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Volosko%20Opatija",
       }
     ],
   },
@@ -57052,7 +57052,7 @@ export const cities: City[] = [
         name: { ko: "스트라둔", en: "Stradun" },
         description: { ko: "대리석 메인 거리입니다.", en: "Marble main street." },
         image: "/highlights/dubrovnik-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Stradun",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Church%20of%20St.%20Saviour%20Dubrovnik",
         group: { ko: "구시가", en: "Old Town" },
       },
       {
@@ -57060,7 +57060,7 @@ export const cities: City[] = [
         name: { ko: "오노프리오 대분수", en: "Large Onofrio’s Fountain" },
         description: { ko: "필레 문 바로 안쪽의 1438년 원형 분수로, 12km 수로로 끌어온 물이 16개의 석조 얼굴 입에서 흘러나옵니다.", en: "The round fountain of 1438 just inside the Pile Gate, where water brought by a 12 km aqueduct pours from 16 carved masks." },
         image: "/highlights/dubrovnik-17.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Onofrio%E2%80%99s%20Fountain%20Dubrovnik",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Big%20Onofrio%20Fountain%20Dubrovnik&query_place_id=ChIJrRQV8Sl1TBMRQgJUuy8kapE",
         group: { ko: "구시가", en: "Old Town" },
       },
       {
@@ -57116,7 +57116,7 @@ export const cities: City[] = [
         name: { ko: "군둘리치 광장", en: "Gundulić Square" },
         description: { ko: "시인 이반 군둘리치 동상이 선 구시가 광장으로, 오전마다 과일·라벤더·말린 무화과를 파는 노점 시장이 섭니다.", en: "The old-town square with a statue of the poet Ivan Gundulić, where a morning stall market sells fruit, lavender and dried figs." },
         image: "/highlights/dubrovnik-19.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gunduli%C4%87%20Square%20Dubrovnik",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Monument%20of%20Ivan%20Gunduli%C4%87&query_place_id=ChIJLU_MrDMLTBMRKbPTOJexQjI",
         group: { ko: "구시가", en: "Old Town" },
       },
       {
@@ -57132,7 +57132,7 @@ export const cities: City[] = [
         name: { ko: "옛 항구", en: "Old Port" },
         description: { ko: "성벽 동쪽의 작은 항구로, 로크룸섬과 차브타트로 가는 배와 유리 바닥 배가 떠납니다.", en: "The little harbour on the east side of the walls, where boats leave for Lokrum, Cavtat and glass-bottom tours." },
         image: "/highlights/dubrovnik-11.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Old%20Port%20Dubrovnik",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Old%20Port%20of%20Dubrovnik&query_place_id=ChIJKWCjpjMLTBMRug74-sFoPLs",
         group: { ko: "구시가", en: "Old Town" },
       },
       {
@@ -57140,7 +57140,7 @@ export const cities: City[] = [
         name: { ko: "성벽 산책", en: "City Walls" },
         description: { ko: "성벽 위 도시 전망입니다.", en: "Views from the city walls." },
         image: "/highlights/dubrovnik-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dubrovnik%20City%20Walls",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Walls%20of%20Dubrovnik&query_place_id=ChIJ40WyYi0LTBMRDdPD0cAJZvo",
         group: { ko: "성벽과 요새", en: "City walls & forts" },
       },
       {
@@ -57164,7 +57164,7 @@ export const cities: City[] = [
         name: { ko: "반예 해변", en: "Banje Beach" },
         description: { ko: "플로체 문 바로 밖의 자갈 해변으로, 바다 쪽에서 성벽과 옛 항구를 바라볼 수 있습니다.", en: "The pebble beach just outside the Ploče Gate, looking back at the walls and the Old Port." },
         image: "/highlights/dubrovnik-13.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Banje%20Beach%20Dubrovnik",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Banje%20Beach%20Dubrovnik&query_place_id=ChIJlczNgQQLTBMRabepoBhtYcA",
         group: { ko: "성벽 밖과 로크룸섬", en: "Beyond the walls & Lokrum" },
       },
       {
@@ -57188,7 +57188,7 @@ export const cities: City[] = [
         name: { ko: "스톤 성벽", en: "Walls of Ston" },
         description: { ko: "두브로브니크 공화국이 소금밭을 지키려고 쌓은 길이 5km 남짓의 성벽으로, 마을은 굴과 홍합 양식으로도 유명합니다.", en: "The 5-plus-kilometre walls the Republic of Ragusa built to guard its salt pans; the village is also known for its oysters and mussels." },
         image: "/highlights/dubrovnik-14.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ston%20Walls",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ston%20Walls&query_place_id=ChIJ2cxBU76XSxMRBvj2Vs5_rdU",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -57226,7 +57226,7 @@ export const cities: City[] = [
         name: { ko: "항구 산책로와 라트 곶", en: "Harbour promenade & Rat peninsula" },
         description: { ko: "야자수 늘어선 항구와, 소나무 숲 곶을 한 바퀴 도는 바닷가 산책길입니다.", en: "The palm-lined harbour and the seaside path round the pine-covered cape." },
         image: "/highlights/cavtat-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rat%20peninsula%20Cavtat",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Poluotok%20Rat%20Cavtat&query_place_id=ChIJRc_UDeQXTBMRHd_6kxNl7dQ",
       },
       {
         id: "cavtat-h3",
@@ -57279,7 +57279,7 @@ export const cities: City[] = [
         name: { ko: "페리스틸", en: "Peristyle" },
         description: { ko: "디오클레티아누스 궁전의 중앙 열주 광장으로, 황제가 모습을 드러내던 자리 앞에서 여름 저녁마다 공연이 열립니다.", en: "The colonnaded central court of Diocletian’s Palace, where the emperor once appeared; summer evenings bring performances." },
         image: "/highlights/split-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Peristyle%20Split",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Peristil%20Split&query_place_id=ChIJleRUL_5dNRMRW4mmLTVahJk",
         group: { ko: "디오클레티아누스 궁전", en: "Diocletian’s Palace" },
       },
       {
@@ -57351,7 +57351,7 @@ export const cities: City[] = [
         name: { ko: "바치비체 해변", en: "Bačvice Beach" },
         description: { ko: "구시가에서 걸어서 갈 수 있는 모래 해변으로, 얕은 물에서 공을 치는 ‘피치긴’ 놀이가 이곳에서 시작됐습니다.", en: "The sandy beach within walking distance of the old town, birthplace of picigin, the shallow-water ball game." },
         image: "/highlights/split-12.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ba%C4%8Dvice%20Beach%20Split",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ba%C4%8Dvice%20Beach%20Split&query_place_id=ChIJubjChKlgNRMRto77sl1QG78",
         group: { ko: "리바와 마르얀 언덕", en: "Riva & Marjan Hill" },
       },
       {
@@ -57359,7 +57359,7 @@ export const cities: City[] = [
         name: { ko: "흐바르·브라치 페리", en: "Island ferries" },
         description: { ko: "섬으로 가는 페리 허브입니다.", en: "Ferry hub to the islands." },
         image: "/highlights/split-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Split%20ferry%20port",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Trajektna%20luka%20Split&query_place_id=ChIJccpFcABeNRMRLx4VkBGXFSs",
         group: { ko: "리바와 마르얀 언덕", en: "Riva & Marjan Hill" },
       },
       {
@@ -57375,7 +57375,7 @@ export const cities: City[] = [
         name: { ko: "살로나 유적", en: "Salona" },
         description: { ko: "디오클레티아누스의 고향이자 로마 달마티아주의 주도였던 도시 유적으로, 원형 극장과 초기 기독교 묘지가 남아 있습니다.", en: "The ruins of Diocletian’s home town and capital of Roman Dalmatia, with an amphitheatre and early Christian cemeteries." },
         image: "/highlights/split-14.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Salona%20Solin",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Arheolo%C5%A1ki%20park%20Salona",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -57406,7 +57406,7 @@ export const cities: City[] = [
         name: { ko: "구시가 골목", en: "Old Town lanes" },
         description: { ko: "석조 골목과 카페입니다.", en: "Stone lanes and cafés." },
         image: "/highlights/zadar-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zadar%20Old%20Town",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Stari%20grad%20Zadar&query_place_id=ChIJYQqLIQD7YUcRTAHY6ZpbRv8",
         group: { ko: "구시가", en: "Old Town" },
       },
       {
@@ -57438,7 +57438,7 @@ export const cities: City[] = [
         name: { ko: "성 마리아 성당과 보물관", en: "St. Mary’s Church & Treasury" },
         description: { ko: "포룸 옆 베네딕도회 수녀원의 성당으로, 수녀원 안 ‘자다르의 금과 은’ 상설 전시에 중세 금은 성유물함이 모여 있습니다.", en: "The Benedictine convent church beside the Forum, whose “Gold and Silver of Zadar” exhibition gathers medieval gold and silver reliquaries." },
         image: "/highlights/zadar-11.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=St.%20Mary%E2%80%99s%20Church%20Zadar",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Church%20of%20St.%20Mary%20Zadar&query_place_id=ChIJ5y-XytXkYUcRDPce0eodD2M",
         group: { ko: "구시가", en: "Old Town" },
       },
       {
@@ -57582,14 +57582,14 @@ export const cities: City[] = [
         name: { ko: "항구", en: "Rovinj harbour" },
         description: { ko: "어선과 카페 항구입니다.", en: "Fishing boats and café harbour." },
         image: "/highlights/rovinj-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rovinj%20harbour",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Harbour%20of%20Rovinj&query_place_id=ChIJC70RB4TAfEcRwxy_fP9AGlA",
       },
       {
         id: "rovinj-h8",
         name: { ko: "바타나 하우스", en: "Batana House" },
         description: { ko: "로빈의 납작한 나무 고깃배 ‘바타나’와 어부들의 생활을 보여 주는 작은 박물관입니다.", en: "A small museum of the batana, Rovinj’s flat-bottomed wooden fishing boat, and the fishermen’s life." },
         image: "/highlights/rovinj-8.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Batana%20House%20Rovinj",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Batana%20Eco-Museum&query_place_id=ChIJL-aMv4PAfEcRac4G5JZH3xs",
       },
       {
         id: "rovinj-h6",
@@ -57603,14 +57603,14 @@ export const cities: City[] = [
         name: { ko: "구시가 골목", en: "Old Town Rovinj" },
         description: { ko: "색색 집과 좁은 골목입니다.", en: "Colourful houses and lanes." },
         image: "/highlights/rovinj-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rovinj%20Old%20Town",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Stari%20Grad%20Rovinj&query_place_id=ChIJ6Tt7TIPAfEcRGuaSh6C0QxQ",
       },
       {
         id: "rovinj-h7",
         name: { ko: "그리시아 거리", en: "Grisia Street" },
         description: { ko: "성 에우페미아 성당으로 오르는 돌길로, 화가들의 작업실과 갤러리가 이어집니다.", en: "The cobbled lane up to St Euphemia, lined with artists’ studios and galleries." },
         image: "/highlights/rovinj-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Grisia%20Rovinj",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Artstronaut%20Gallery%20Rovinj&query_place_id=ChIJr6XjjjTBfEcRK_Kbcj_KLgo",
       },
       {
         id: "rovinj-h1",
@@ -57710,7 +57710,7 @@ export const cities: City[] = [
         name: { ko: "카메냐크 곶", en: "Cape Kamenjak" },
         description: { ko: "이스트라 최남단의 보호 구역으로, 바위 해안과 작은 만이 이어져 수영과 다이빙 명소입니다.", en: "Istria’s protected southern tip, a run of rocky shores and coves popular for swimming and cliff-jumping." },
         image: "/highlights/pula-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rt%20Kamenjak",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rt%20Kamenjak%20Premantura",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -57740,14 +57740,14 @@ export const cities: City[] = [
         name: { ko: "데쿠마누스 거리", en: "Decumanus" },
         description: { ko: "로마 시대에 놓인 동서 중심 도로로, 지금도 반도를 가로지르는 구시가의 중심 거리입니다.", en: "The Roman east–west main street, still the old town’s spine across the peninsula." },
         image: "/highlights/porec-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Decumanus%20Pore%C4%8D",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=The%20Romanesque%20House%20Pore%C4%8D&query_place_id=ChIJl2CSGXSXfEcRz8YIComHEcc",
       },
       {
         id: "porec-h3",
         name: { ko: "마라포르 광장과 로마 신전", en: "Marafor Square & Roman temples" },
         description: { ko: "로마 포룸 자리의 광장으로, 넵투누스 신전과 큰 신전의 기둥 터가 남아 있습니다.", en: "The square on the site of the Roman forum, with the remains of the Temple of Neptune and a larger temple." },
         image: "/highlights/porec-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Marafor%20Pore%C4%8D",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Temple%20of%20Neptune%20Pore%C4%8D",
       },
       {
         id: "porec-h4",
@@ -57869,7 +57869,7 @@ export const cities: City[] = [
         name: { ko: "즐라트니 라트", en: "Zlatni Rat" },
         description: { ko: "마을 서쪽 2km에 바람과 물결 따라 모양이 바뀌는 뾰족한 자갈 곶 해변으로, 윈드서핑 명소입니다.", en: "A pointed pebble spit 2 km west of town whose tip shifts with wind and waves—a windsurfing hotspot." },
         image: "/highlights/bol-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zlatni%20Rat",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zlatni%20Rat%20Bol&query_place_id=ChIJT1N_aAaEShMRoE6Vx65p2c8",
       },
       {
         id: "bol-h2",
@@ -57913,7 +57913,7 @@ export const cities: City[] = [
         name: { ko: "비셰보 푸른 동굴", en: "Blue Cave, Biševo" },
         description: { ko: "비셰보섬의 바다 동굴로, 맑은 날 한낮에 물속으로 들어온 햇빛이 동굴 안을 푸르게 비춥니다.", en: "A sea cave on Biševo where, around midday on sunny days, light through the water turns the cave blue." },
         image: "/highlights/vis-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Modra%20%C5%A1pilja%20Bi%C5%A1evo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Blue%20Cave%20Bi%C5%A1evo&query_place_id=ChIJhfTeAcG5NRMRzn5_WTEWSRY",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -58003,7 +58003,7 @@ export const cities: City[] = [
         name: { ko: "모레슈카 칼춤", en: "Moreška sword dance" },
         description: { ko: "15세기부터 코르출라에서 이어 온 칼춤으로, 두 무리가 베일 쓴 아가씨를 두고 칼싸움을 벌입니다. 지금은 관광객을 위해 정기적으로 공연합니다.", en: "A sword dance performed on Korčula since the 15th century, in which two groups fight a mock battle over a veiled girl; today it is staged regularly for visitors." },
         image: "/highlights/korcula-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=More%C5%A1ka%20Kor%C4%8Dula",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=More%C5%A1ka%20Kor%C4%8Dula&query_place_id=ChIJ8UndTS5QShMRk8IcTHkM4Bg",
       },
     ],
   },
@@ -58039,7 +58039,7 @@ export const cities: City[] = [
         name: { ko: "폴라체 로마 궁전", en: "Polače Roman palace" },
         description: { ko: "폴라체 항구 마을에 남은 고대 로마 궁전의 높은 벽입니다.", en: "The tall walls of an ancient Roman palace in the harbour village of Polače." },
         image: "/highlights/mljet-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pola%C4%8De%20Roman%20palace",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rimska%20pala%C4%8Da%20Pola%C4%8De&query_place_id=ChIJS8q_S9q1SxMRybE2bNL_Nio",
       },
       {
         id: "mljet-h4",
@@ -58068,7 +58068,7 @@ export const cities: City[] = [
         name: { ko: "북문(육지 문)", en: "North Town Gate" },
         description: { ko: "다리를 건너 구시가로 들어가는 르네상스 성문으로, 위에 트로기르의 수호성인 성 이반 오르시니 상이 있습니다.", en: "The Renaissance gate at the end of the bridge into the old town, topped by the town’s patron saint, St John of Trogir." },
         image: "/highlights/trogir-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=North%20Town%20Gate%20Trogir",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sjeverna%20gradska%20vrata%20Trogir&query_place_id=ChIJkQXeCwBrNRMR_73dTfNa3Z4",
       },
       {
         id: "trogir-h4",
@@ -58096,14 +58096,14 @@ export const cities: City[] = [
         name: { ko: "성 니콜라 수녀원(카이로스)", en: "St. Nicholas Convent (Kairos)" },
         description: { ko: "베네딕도회 수녀원의 작은 소장품전으로, 시간의 신 ‘카이로스’를 새긴 그리스 시대 부조가 대표 작품입니다.", en: "A Benedictine convent’s small collection, best known for a Greek relief of Kairos, god of the fleeting moment." },
         image: "/highlights/trogir-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kairos%20St%20Nicholas%20Monastery%20Trogir",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zbirka%20umjetnina%20Kairos&query_place_id=ChIJ9WiVQB5qNRMRTkl7bW9wcdc",
       },
       {
         id: "trogir-h3",
         name: { ko: "리바 산책로", en: "Riva Promenade" },
         description: { ko: "야자수가 늘어선 항구 산책로입니다.", en: "Palm-lined harborfront promenade." },
         image: "/highlights/trogir-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Trogir%20Riva",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Trogir%20Promenade&query_place_id=ChIJ3ZyeN5lrNRMRmQIf5Ed1lWg",
       },
       {
         id: "trogir-h2",
@@ -58175,14 +58175,14 @@ export const cities: City[] = [
         name: { ko: "비오코보 스카이워크", en: "Biokovo Skywalk" },
         description: { ko: "비오코보 자연공원 안 절벽에서 바다 쪽으로 튀어나온 유리 바닥 전망대입니다.", en: "The glass-floored platform jutting out from a cliff in Biokovo Nature Park, over the coast." },
         image: "/highlights/makarska-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Skywalk%20Biokovo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Skywalk%20Biokovo&query_place_id=ChIJA1wo_8rvShMRDQW0fWQPA3M",
       },
       {
         id: "makarska-h2",
         name: { ko: "마카르스카 리바와 카치치 광장", en: "Riva & Kačić Square" },
         description: { ko: "야자수가 늘어선 항구 산책로와 성 마르코 성당 앞 광장입니다.", en: "The palm-lined harbour promenade and the square before St. Mark’s Church." },
         image: "/highlights/makarska-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ka%C4%8Di%C4%87ev%20trg%20Makarska",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ka%C4%8Di%C4%87ev%20trg%20Makarska&query_place_id=ChIJO8kyVjLvShMRqAyxc-dWgPk",
       },
       {
         id: "makarska-h3",
@@ -58218,7 +58218,7 @@ export const cities: City[] = [
         name: { ko: "아래 호수", en: "Lower Lakes" },
         description: { ko: "석회암 협곡 안의 호수 네 곳으로, 벨리키 슬라프와 가장 유명한 전망대가 이 구간에 있습니다.", en: "Four lakes in a limestone canyon, home to the Veliki Slap and the best-known viewpoints." },
         image: "/highlights/plitvice-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lower%20Lakes%20Plitvice",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plitvice%20Lakes%20Entrance%201&query_place_id=ChIJi8ts-7xZYUcReJ3vjoK0YXU",
       },
       {
         id: "plitvice-h1",
@@ -58239,14 +58239,14 @@ export const cities: City[] = [
         name: { ko: "위 호수", en: "Upper Lakes" },
         description: { ko: "숲속 계단식 호수 12개가 이어지는 구간으로, 나무 데크를 따라 크고 작은 폭포를 지나갑니다.", en: "Twelve stepped lakes in the forest, with boardwalks past waterfalls large and small." },
         image: "/highlights/plitvice-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Upper%20Lakes%20Plitvice",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Great%20Pr%C5%A1tavac&query_place_id=ChIJ12Sb4G9fYUcRCYXMp_WGhcc",
       },
       {
         id: "plitvice-h3",
         name: { ko: "목재 산책로", en: "Wooden Boardwalks" },
         description: { ko: "폭포 사이를 가로지르는 산책로입니다.", en: "Boardwalk trails weaving between the falls." },
         image: "/highlights/plitvice-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plitvice%20Lakes%20boardwalk",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mali%20Pr%C5%A1tavac&query_place_id=ChIJ27ePjsVfYUcR-O9psNXeinc",
       },
       {
         id: "plitvice-h2",
@@ -58296,14 +58296,14 @@ export const cities: City[] = [
         name: { ko: "드라바 강변 산책로", en: "Drava promenade" },
         description: { ko: "도심과 트브르자를 잇는 강변 산책로와 보행자 다리입니다.", en: "The riverside walk and footbridge linking the centre with Tvrđa." },
         image: "/highlights/osijek-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Promenada%20Osijek",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Promenada%20Osijek&query_place_id=ChIJQ08WG4vnXEcRWi9B2Eg7hL4",
       },
       {
         id: "osijek-h4",
         name: { ko: "코파치키 리트 자연공원", en: "Kopački Rit Nature Park" },
         description: { ko: "드라바강과 도나우강이 만나는 곳 북서쪽의 넓은 습지로, 배와 나무 데크로 새를 봅니다.", en: "A vast wetland north-west of where the Drava meets the Danube, explored by boat and boardwalk for birdwatching." },
         image: "/highlights/osijek-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Park%20prirode%20Kopa%C4%8Dki%20rit",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Nature%20Park%20Kopa%C4%8Dki%20Rit&query_place_id=ChIJbZGcXSXdXEcRcg01wR2INGc",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
