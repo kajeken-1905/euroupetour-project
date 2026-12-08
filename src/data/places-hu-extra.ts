@@ -275,4 +275,6 @@ export const placesHUExtra: Place[] = [
   place('visegrad-hu-fine_dining-5', 'visegrad-hu', 'fine_dining', 'Gulyás Csárda', 'Nagy Lajos u. 4, Visegrád, Hungary', '차르다(헝가리 전통 주막 식당). 구글 지도 평점 4.3(리뷰 2026개).', 'Csárda (traditional Hungarian inn). Rated 4.3 on Google Maps (2026 reviews).'),
   place('visegrad-hu-bakery-1', 'visegrad-hu', 'bakery', 'Édeske Alíz Cukrászda', 'Dózsa György út 21, Visegrád, Hungary', '과자점. 구글 지도 평점 4.6(리뷰 2060개).', 'Pastry shop. Rated 4.6 on Google Maps (2060 reviews).'),
   place('visegrad-hu-bakery-2', 'visegrad-hu', 'bakery', 'Rigoletto Cukrászda', 'Rév u. 13, Visegrád, Hungary', '디저트 가게. 구글 지도 평점 4.6(리뷰 1254개).', 'Dessert shop. Rated 4.6 on Google Maps (1254 reviews).'),
+  // —— tata ——
+  place('tata-fine_dining-1', 'tata', 'fine_dining', 'Platán Bisztró', 'Kastély tér 6, 2890 Tata, Hungary', '성 옆 호숫가 저택 호텔의 비스트로. 240년 된 플라타너스 아래 테라스에서 현대 헝가리 요리를 냅니다. 미쉐린 빕 구르망.', 'Bistro of a lakeside manor hotel beside the castle, serving modern Hungarian cooking on a terrace under a 240-year-old plane tree. MICHELIN Bib Gourmand.', { michelin: 'bib' }),
 ]

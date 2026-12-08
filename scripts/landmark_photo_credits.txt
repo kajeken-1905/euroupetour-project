@@ -2016,7 +2016,6 @@ highlights/szentendre-6.jpg | https://commons.wikimedia.org/wiki/File:Szentendre
 highlights/szentendre-7.jpg | https://commons.wikimedia.org/wiki/File:G%C3%B6r%C3%B6gkeleti_p%C3%BCsp%C3%B6ki_sz%C3%A9kesegyh%C3%A1z_(Belgr%C3%A1d-templom)_(7388._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k)_4.jpg | CC BY 2.5 hu | Szvitek Péter
 highlights/szentendre-8.jpg | https://commons.wikimedia.org/wiki/File:Visegr%C3%A1d,_Fellegv%C3%A1r,_pohled_z_%C3%BApat%C3%AD_Nagy-Vill%C3%A1m.JPG | CC BY-SA 3.0 | I would appreciate being notified if you use my work outside
 highlights/debrecen-6.jpg | https://commons.wikimedia.org/wiki/File:Debreceni_Reform%C3%A1tus_Koll%C3%A9gium_%C3%A9p%C3%BClete_a_Nagytemplom_torny%C3%A1b%C3%B3l_n%C3%A9zve_(2017).jpg | CC BY-SA 4.0 | Manuista
-highlights/debrecen-7.jpg | https://commons.wikimedia.org/wiki/File:Hortob%C3%A1gy_2017-07-22_%E2%80%93_7.jpg | CC BY-SA 4.0 | Johan Jönsson (Julle)
 highlights/pecs-6.jpg | https://commons.wikimedia.org/wiki/File:Building_of_Csontvary_Museum_Pecs.JPG | CC BY-SA 3.0 | Mrszantogabor
 highlights/pecs-7.jpg | https://commons.wikimedia.org/wiki/File:Vill%C3%A1ny_v%C3%A1rosa_a_kil%C3%A1t%C3%B3b%C3%B3l.jpg | CC BY-SA 4.0 | Szajci
 highlights/szeged-6.jpg | https://commons.wikimedia.org/wiki/File:Szeged-Als%C3%B3v%C3%A1ros,_ferences_templom_2021_01.jpg | CC BY-SA 4.0 | Pasztilla aka Attila Terbócs
@@ -2029,12 +2028,10 @@ highlights/gyor-1.jpg | https://commons.wikimedia.org/wiki/File:Sz%C3%A9chenyi_S
 highlights/gyor-2.jpg | https://commons.wikimedia.org/wiki/File:P%C3%BCsp%C3%B6kv%C3%A1r_Basilica_Minor_in_Gy%C5%91r_02.jpg | CC BY-SA 4.0 | Nxr-at
 highlights/gyor-3.jpg | https://commons.wikimedia.org/wiki/File:Dunakapu_Square.jpg | CC BY-SA 4.0 | S7inG R
 highlights/gyor-4.jpg | https://commons.wikimedia.org/wiki/File:Gy%C5%91r,_R%C3%A1ba_Quelle_Gy%C3%B3gy-,_Term%C3%A1l-_%C3%A9s_%C3%89lm%C3%A9nyf%C3%BCrd%C5%91.jpg | CC BY-SA 4.0 | Random photos 1989
-highlights/gyor-5.jpg | https://commons.wikimedia.org/wiki/File:Pannonhalma_-_Benc%C3%A9s_ap%C3%A1ts%C3%A1g.jpg | CC BY-SA 2.5 | Unknown authorUnknown author
 cities/sopron.jpg | https://commons.wikimedia.org/wiki/File:Sopron,_Villa_sori_panor%C3%A1ma_2022_04.jpg | CC BY-SA 4.0 | Pasztilla aka Attila Terbócs
 highlights/sopron-1.jpg | https://commons.wikimedia.org/wiki/File:Fire_Tower_(Sopron,_Hungary).jpg | CC BY-SA 3.0 | HV~huwiki at Hungarian Wikipedia
 highlights/sopron-2.jpg | https://commons.wikimedia.org/wiki/File:Goat_Church_Sopron_02.jpg | CC BY-SA 4.0 | Zeitblick
 highlights/sopron-3.jpg | https://commons.wikimedia.org/wiki/File:SopronStornoFotoThalerTamas1.jpg | CC BY-SA 4.0 | Thaler Tamas
-highlights/sopron-5.jpg | https://commons.wikimedia.org/wiki/File:Esterh%C3%A1zy_Palace,_Fert%C5%91d,_20220426_1058_5447.jpg | CC BY-SA 4.0 | Jakub Hałun
 highlights/sopron-6.jpg | https://commons.wikimedia.org/wiki/File:Fert%C5%91r%C3%A1kos,_the_Roman_quarry,_image_2.jpg | CC BY 3.0 | Dguendel
 cities/holloko.jpg | https://commons.wikimedia.org/wiki/File:Holl%C3%B3k%C5%91-panorama.jpg | CC BY-SA 3.0 | Pe-Jo
 highlights/holloko-1.jpg | https://commons.wikimedia.org/wiki/File:Holl%C3%B3k%C5%91_%C3%93falu_F%C5%91_utca_(r%C3%A9szlet)_002.jpg | CC BY 3.0 | Krzyżówki
@@ -2050,7 +2047,6 @@ cities/keszthely.jpg | https://commons.wikimedia.org/wiki/File:Keszthely_town_ce
 highlights/keszthely-1.jpg | https://commons.wikimedia.org/wiki/File:Festetics-kast%C3%A9ly,_Angolpark_(Keszthely)_03.jpg | CC BY 4.0 | Derbrauni
 highlights/keszthely-2.jpg | https://commons.wikimedia.org/wiki/File:Medicinal_Bath_H%C3%A9v%C3%ADz_01.jpg | CC BY-SA 2.5 | Unknown authorUnknown author
 highlights/keszthely-3.jpg | https://commons.wikimedia.org/wiki/File:Pier,_Port_of_Keszthely,_2016_Hungary.jpg | CC BY-SA 3.0 | Globetrotter19
-highlights/keszthely-5.jpg | https://commons.wikimedia.org/wiki/File:Badacsony_Szigligetr%C5%91l.jpg | CC BY-SA 3.0 | hu:User:Pilgab
 highlights/sopron-4.jpg | https://commons.wikimedia.org/wiki/File:SopronZsinagogaFotoThalerTamas.JPG | CC BY-SA 3.0 | Thaler Tamas
 highlights/keszthely-4.jpg | https://commons.wikimedia.org/wiki/File:Balaton_Museum,_Keszthely_01.jpg | CC BY 4.0 | Derbrauni
 highlights/tokaj-2.jpg | https://commons.wikimedia.org/wiki/File:Tokaj.zsinagoga.jpg | CC BY-SA 2.5 | Stipkovits7 in Hungarian Wikipedia
@@ -6374,8 +6370,6 @@ highlights/heviz-2.jpg | https://commons.wikimedia.org/wiki/File:Szent_Magdolna-
 highlights/heviz-3.jpg | https://commons.wikimedia.org/wiki/File:Views_of_Festetics_Palace,_Keszthely_02.jpg | CC BY 4.0 | Derbrauni
 cities/villany.jpg | https://commons.wikimedia.org/wiki/File:Vill%C3%A1ny_v%C3%A1rosa_a_kil%C3%A1t%C3%B3b%C3%B3l.jpg | CC BY-SA 4.0 | Szajci
 highlights/villany-1.jpg | https://commons.wikimedia.org/wiki/File:Vill%C3%A1ny,_Baross_utcai_pincesor_egy_r%C3%A9sze.JPG | CC BY-SA 3.0 | Szajci
-highlights/villany-3.jpg | https://commons.wikimedia.org/wiki/File:Sikl%C3%B3s_Castle_(221970791).jpeg | CC BY 3.0 | Krisztián Krémer
-highlights/villany-4.jpg | https://www.flickr.com/photos/22822922@N00/21624674048 | BY-SA 2.0 | Dr Korom
 highlights/matra-3.jpg | https://commons.wikimedia.org/wiki/File:Par%C3%A1dsasv%C3%A1r,_elhagyatott_gy%C3%A1r.jpg | CC BY-SA 4.0 | Christo
 highlights/kecskemet-3.jpg | https://commons.wikimedia.org/wiki/File:Naiv_M%C5%B1v%C3%A9szek_M%C3%BAzeuma_1.jpg | CC BY-SA 3.0 | Cséplő Gábor
 highlights/kecskemet-4.jpg | https://commons.wikimedia.org/wiki/File:Sz%C3%A9kely_flag_-_Bugac,_Kurult%C3%A1j_2014_(2).JPG | CC BY-SA 4.0 | Derzsi Elekes Andor
@@ -8398,3 +8392,50 @@ cities/heiligenblut.jpg | https://commons.wikimedia.org/wiki/File:Heiligenblut_a
 highlights/heiligenblut-1.jpg | https://commons.wikimedia.org/wiki/File:Kath_Pfarrkirche_in_Heiligenblut_(NOE).jpg | CC BY-SA 3.0 at | Duke of W4
 highlights/heiligenblut-2.jpg | https://commons.wikimedia.org/wiki/File:Kaiser-Franz-Josefs-H%C3%B6he,_2014_(01).JPG | CC BY-SA 4.0 | Bahnfrend
 highlights/admont-1.jpg | https://commons.wikimedia.org/wiki/File:Austria_-_Admont_Abbey_Library_-_1277.jpg | CC BY-SA 3.0 | Jorge Royan
+cities/vac.jpg | https://commons.wikimedia.org/wiki/File:V%C3%A1c,_Ady_Endre_s%C3%A9t%C3%A1ny,_3.jpg | CC BY-SA 4.0 | Random photos 1989
+highlights/vac-1.jpg | https://commons.wikimedia.org/wiki/File:Esterh%C3%A1zy_utca_2.,_M%C3%A1rcius_15._t%C3%A9r_13_(V%C3%A1c).JPG | CC BY-SA 3.0 | Globetrotter19
+highlights/vac-2.jpg | https://commons.wikimedia.org/wiki/File:V%C3%A1c,_Memento_Mori_M%C3%BAzeum_Nepomuki_Szent_J%C3%A1nos-szobra_2022_01.jpg | CC BY-SA 4.0 | Pasztilla aka Attila Terbócs
+highlights/vac-3.jpg | https://commons.wikimedia.org/wiki/File:V%C3%A1c_Cathedral_on_Konstantin_Square._-_Hungary.JPG | CC BY-SA 3.0 | Globetrotter19
+highlights/vac-4.jpg | https://commons.wikimedia.org/wiki/File:V%C3%A1c,_diadal%C3%ADv,_1.jpg | CC BY-SA 4.0 | Random photos 1989
+highlights/vac-5.jpg | https://commons.wikimedia.org/wiki/File:Dunaparti_ker%C3%A9kp%C3%A1r%C3%BAt_kezdete,_Sz%C3%A9chenyi_s%C3%A9t%C3%A1ny_%C3%A9s_R%C3%A9v_utca_sarok,_2020_Szob.jpg | CC BY-SA 3.0 | Globetrotter19
+cities/tata.jpg | https://commons.wikimedia.org/wiki/File:Tata,_Hungary_-_panoramio_(1).jpg | CC BY 3.0 | SamuT
+highlights/tata-1.jpg | https://commons.wikimedia.org/wiki/File:Tatai_v%C3%A1r_2021_02.jpg | CC BY-SA 4.0 | Pasztilla aka Attila Terbócs
+highlights/tata-2.jpg | https://commons.wikimedia.org/wiki/File:Tata,_%C3%96reg-t%C3%B3,_20.jpg | CC BY-SA 4.0 | Random photos 1989
+highlights/tata-3.jpg | https://commons.wikimedia.org/wiki/File:Footbridge._English_Garden_in_Tata._Hungary.JPG | CC BY-SA 3.0 | Globetrotter19
+highlights/tata-4.jpg | https://commons.wikimedia.org/wiki/File:Cifra_malom_(6472._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k)_3.jpg | CC BY-SA 2.5 hu | Glanthor (User:Glanthor Reviol)
+cities/badacsony.jpg | https://commons.wikimedia.org/wiki/File:Badacsonytomaj_%C3%A9s_Hegymagas_k%C3%B6z%C3%B6tt,_3.jpg | CC BY-SA 4.0 | Random photos 1989
+highlights/badacsony-1.jpg | https://commons.wikimedia.org/wiki/File:Badacsony_-.jpg | CC BY-SA 4.0 | Elekes Andor
+highlights/badacsony-2.jpg | https://commons.wikimedia.org/wiki/File:Kisfaludy_Kil%C3%A1t%C3%B3_(3).jpg | CC BY-SA 4.0 | Elekes Andor
+highlights/badacsony-4.jpg | https://commons.wikimedia.org/wiki/File:Badacsony_(43).jpg | CC BY-SA 4.0 | Elekes Andor
+cities/pannonhalma.jpg | https://commons.wikimedia.org/wiki/File:Pannonhalma,_6.jpg | CC BY-SA 4.0 | Christo
+highlights/pannonhalma-1.jpg | https://commons.wikimedia.org/wiki/File:Pannonhalma_-_Benc%C3%A9s_ap%C3%A1ts%C3%A1g.jpg | CC BY-SA 2.5 | Unknown authorUnknown author
+highlights/pannonhalma-3.jpg | https://commons.wikimedia.org/wiki/File:Pannonhalmi_arbor%C3%A9tum,_2018-6-16_(2).jpg | CC BY-SA 4.0 | Pe-Jo
+cities/fertod.jpg | https://commons.wikimedia.org/wiki/File:Fertod07jul0004.jpg | CC BY-SA 4.0 | Daniel Somogyi-Tóth, www.legifotok.hu
+highlights/fertod-1.jpg | https://commons.wikimedia.org/wiki/File:Esterh%C3%A1zy_Palace,_Fert%C5%91d,_20220426_1053_5444.jpg | CC BY-SA 4.0 | Jakub Hałun
+highlights/fertod-2.jpg | https://commons.wikimedia.org/wiki/File:Muzsikah%C3%A1z_(Fert%C5%91d).jpg | CC BY 3.0 | Pellinger Attila
+cities/siklos.jpg | https://commons.wikimedia.org/wiki/File:Siklos_latkep.jpg | Public domain | Takkk at Hungarian Wikipedia
+highlights/siklos-1.jpg | https://commons.wikimedia.org/wiki/File:Sikl%C3%B3s_Castle_(221970791).jpeg | CC BY 3.0 | Krisztián Krémer
+highlights/siklos-2.jpg | https://commons.wikimedia.org/wiki/File:Malkocs_bej_dzsami_Siklos.jpg | Public domain | 
+highlights/siklos-3.jpg | https://www.flickr.com/photos/22822922@N00/21624674048 | CC BY-SA 2.0 | Dr Korom
+cities/siofok.jpg | https://commons.wikimedia.org/wiki/File:Sarl%C3%B3s_Boldogasszony-templom,_2012-08-14_Si%C3%B3fok,_Hungary_-_panoramio_(10).jpg | CC BY-SA 3.0 | Magdus Laszló  Hunga…
+highlights/siofok-1.jpg | https://commons.wikimedia.org/wiki/File:A_m%C3%A9lygar%C3%A1zs_kij%C3%A1rata_%C3%A9s_a_V%C3%ADztorony,_2019_Si%C3%B3fok.jpg | CC BY-SA 3.0 | Globetrotter19
+highlights/siofok-2.jpg | https://commons.wikimedia.org/wiki/File:Si%C3%B3foki_Nagystrand_(4).jpg | CC BY-SA 4.0 | Elekes Andor
+highlights/siofok-3.jpg | https://commons.wikimedia.org/wiki/File:Interior_in_the_Imre_K%C3%A1lm%C3%A1n_museum.jpg | Public domain | Szilas
+highlights/siofok-4.jpg | https://commons.wikimedia.org/wiki/File:Lutheran_church_of_Si%C3%B3fok,_front_view.jpg | CC BY-SA 4.0 | Sudzuki Erina
+cities/szilvasvarad.jpg | https://commons.wikimedia.org/wiki/File:21.09.96_Szilv%C3%A1sv%C3%A1rad_Bzmot_307_and_195_(15388654431).jpg | CC BY-SA 2.0 | Phil Richards from London, UK
+highlights/szilvasvarad-1.jpg | https://commons.wikimedia.org/wiki/File:F%C3%A1tyol-v%C3%ADzes%C3%A9s,_Wodospad_F%C3%A1tyol_-_panoramio.jpg | CC BY-SA 3.0 | Hanc Tomasz
+highlights/szilvasvarad-2.jpg | https://commons.wikimedia.org/wiki/File:Stable_of_the_Erd%C5%91dy-Pallavicini_Mansion_in_Szilv%C3%A1sv%C3%A1rad,_2016_Hungary.jpg | CC BY-SA 3.0 | Globetrotter19
+highlights/szilvasvarad-4.jpg | https://commons.wikimedia.org/wiki/File:Ist%C3%A1ll%C3%B3sk%C5%91i-barlang_-_panoramio.jpg | CC BY-SA 3.0 | Hanc Tomasz
+cities/hajduszoboszlo.jpg | https://commons.wikimedia.org/wiki/File:Flag_Hungary_Town_History_Hajd%C3%BAszoboszl%C3%B3_(Bocskai)_Side_A.png | Public domain | Madboy74
+highlights/hajduszoboszlo-1.jpg | https://commons.wikimedia.org/wiki/File:Hajd%C3%BAszoboszl%C3%B3i_Aquapark.jpg | CC BY-SA 3.0 | The original uploader was MrSilesian at Hungarian Wikipedia.
+highlights/hajduszoboszlo-2.jpg | https://commons.wikimedia.org/wiki/File:Bocskai_Stra%C3%9Fe_12,_2025_Hajd%C3%BAszoboszl%C3%B3.jpg | CC BY-SA 4.0 | Globetrotter19
+highlights/hajduszoboszlo-3.jpg | https://commons.wikimedia.org/wiki/File:K%C3%A1lvin_Platz_7-8,_O,_2025_Hajd%C3%BAszoboszl%C3%B3.jpg | CC BY-SA 4.0 | Globetrotter19
+cities/hortobagy.jpg | https://commons.wikimedia.org/wiki/File:Hortob%C3%A1gy_National_Park_kz08.jpg | CC BY-SA 4.0 | Krzysztof Ziarnek, Kenraiz
+highlights/hortobagy-1.jpg | https://commons.wikimedia.org/wiki/File:Hortob%C3%A1gy_2017-07-22_%E2%80%93_7.jpg | CC BY-SA 4.0 | Johan Jönsson (Julle)
+highlights/hortobagy-2.jpg | https://commons.wikimedia.org/wiki/File:Hortob%C3%A1gy,_egykori_szek%C3%A9r%C3%A1ll%C3%A1s_(5335)_3.JPG | CC BY-SA 3.0 | Einstein2
+highlights/hortobagy-3.jpg | https://commons.wikimedia.org/wiki/File:Nagyhortob%C3%A1gyi_cs%C3%A1rda_(5333._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k)_2.jpg | CC BY-SA 2.5 hu | tilet
+cities/gyula.jpg | https://commons.wikimedia.org/wiki/File:Silhouette_of_Gyula_Andr%C3%A1ssy_statue_(Budapest,_Hungary).jpg | CC BY-SA 4.0 | Jules Verne Times Two
+highlights/gyula-1.jpg | https://commons.wikimedia.org/wiki/File:Gyulai_v%C3%A1r_-_panoramio.jpg | CC BY-SA 3.0 | Sztudva Gyöngyi
+highlights/gyula-2.jpg | https://commons.wikimedia.org/wiki/File:V%C3%A1rkert_Stra%C3%9Fe_2,_Eingang,_2022_Gyula.jpg | CC BY-SA 3.0 | Globetrotter19
+highlights/gyula-3.jpg | https://commons.wikimedia.org/wiki/File:Gyula,_Harruckern%E2%80%93Wenckheim%E2%80%93Alm%C3%A1ssy-kast%C3%A9ly,_f%C5%91bej%C3%A1rat.jpg | CC BY-SA 3.0 | Czupponkati
+highlights/gyula-4.jpg | https://commons.wikimedia.org/wiki/File:Gyula_Erkel_Emlekhaz.JPG | CC BY-SA 3.0 | Istvánka

@@ -3266,6 +3266,47 @@ export const STAY: Record<string, StayArea[]> = {
     a('시내 중심 (궁전 주변)', 'Town centre (near the palace)', 'Keszthely centre', '처음 가는 여행에 추천|Best for a first visit', '궁전과 식당, 버스터미널이 가깝고 호숫가까지 걸어서 약 15분입니다.|Close to the palace, restaurants and the bus station; the lakeshore is about 15 min on foot.'),
     a('헤비즈', 'Hévíz', 'Hévíz', '온천 휴양|Spa stay', '온천 호텔이 모여 있어 온천 위주로 쉬기 좋습니다. 케스트헤이까지 버스로 약 30분입니다.|Spa hotels cluster here—good for a thermal break; about 30 min by bus to Keszthely.'),
   ],
+  vac: [
+    a('바츠에서 묵기', 'In Vác', 'Vác', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('부다페스트에서 다녀오기', 'Base in Budapest', 'Budapest Nyugati', '거점에서 다녀오기|Day trip from a base', '서역에서 기차로 약 30~40분입니다.|About 30–40 min by train from Nyugati station.'),
+  ],
+  tata: [
+    a('터터에서 묵기', 'In Tata', 'Tata', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('부다페스트에서 다녀오기', 'Base in Budapest', 'Budapest Keleti', '거점에서 다녀오기|Day trip from a base', '기차로 약 1시간입니다.|About 1 hr by train.'),
+  ],
+  badacsony: [
+    a('바다초니에서 묵기', 'In Badacsony', 'Badacsonytomaj', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('케스트헤이에서 다녀오기', 'Base in Keszthely', 'Keszthely', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간입니다.|About 1 hr by bus.'),
+  ],
+  pannonhalma: [
+    a('판논할마에서 묵기', 'In Pannonhalma', 'Pannonhalma', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('죄르에서 다녀오기', 'Base in Győr', 'Győr', '거점에서 다녀오기|Day trip from a base', '기차로 약 40분입니다.|About 40 min by train.'),
+  ],
+  fertod: [
+    a('페르퇴드에서 묵기', 'In Fertőd', 'Fertőd', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('쇼프론에서 다녀오기', 'Base in Sopron', 'Sopron', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간입니다.|About 1 hr by bus.'),
+  ],
+  siklos: [
+    a('시클로시에서 묵기', 'In Siklós', 'Siklós', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('페치에서 다녀오기', 'Base in Pécs', 'Pécs', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간입니다.|About 1 hr by bus.'),
+  ],
+  siofok: [
+    a('역과 호숫가 사이', 'Between the station and the lakeshore', 'Siófok Víztorony', '처음 가는 여행에 추천|Best for a first visit', '역과 호숫가, 물탑이 모두 걸어서 닿습니다.|The station, the lakeshore and the water tower are all on foot.'),
+  ],
+  szilvasvarad: [
+    a('실바샤바러드에서 묵기', 'In Szilvásvárad', 'Szilvásvárad', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('에게르에서 다녀오기', 'Base in Eger', 'Eger', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간입니다.|About 1 hr by bus.'),
+  ],
+  hajduszoboszlo: [
+    a('온천 단지 주변', 'Around the spa complex', 'Hungarospa Hajdúszoboszló', '처음 가는 여행에 추천|Best for a first visit', '온천과 호텔·식당이 모여 있습니다.|The spa, hotels and restaurants are all here.'),
+  ],
+  hortobagy: [
+    a('호르토바지에서 묵기', 'In Hortobágy', 'Hortobágy', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('데브레첸에서 다녀오기', 'Base in Debrecen', 'Debrecen', '거점에서 다녀오기|Day trip from a base', '기차로 약 50분입니다.|About 50 min by train.'),
+  ],
+  gyula: [
+    a('성과 온천 주변', 'Around the castle and the spa', 'Várfürdő Gyula', '처음 가는 여행에 추천|Best for a first visit', '성과 온천, 시내가 모두 걸어서 닿습니다.|The castle, the spa and the centre are all on foot.'),
+  ],
   eger: [
     a('구시가 (도보 광장 주변)', 'Old town (Dobó Square)', 'Dobó tér, Eger', '성·광장·식당|Castle, square, restaurants', '에게르 성과 바로크 광장, 식당이 걸어서 닿습니다.|Eger Castle, the Baroque square and restaurants on foot.'),
     a('미녀의 계곡 근처', 'Near the Valley of Beautiful Women', 'Szépasszony-völgy, Eger', '와인 저장고|Wine cellars', '와인 저장고가 바로 앞이라 돌아갈 걱정이 없습니다. 시내까지 걸어서 20~30분이고 숙소가 적습니다.|The wine cellars on your doorstep, so no trip back after tasting; 20–30 minutes’ walk to town and few rooms.'),

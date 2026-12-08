@@ -3003,7 +3003,51 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     air: [BUD()],
     bus: [['Visegrád, Nagymarosi rév', '비셰그라드 버스 정류장', '부다페스트·에스테르곰행|to Budapest, Esztergom']],
     port: [['Visegrád hajóállomás', '비셰그라드 선착장', '부다페스트행 배·너지마로시 나룻배|boats to Budapest, ferry to Nagymaros']],
+  },  vac: {
+    air: [BUD()],
+    rail: [['Vác', '바츠역']],
   },
+  tata: {
+    air: [BUD()],
+    rail: [['Tata', '터터역', '성까지 시내버스나 걸어서 약 25분|about 25 min to the castle by local bus or on foot']],
+  },
+  badacsony: {
+    air: [BUD()],
+    rail: [['Badacsony', '바다초니역']],
+  },
+  pannonhalma: {
+    air: [VIE('오스트리아 빈|Vienna, Austria'), BUD()],
+    rail: [['Pannonhalma', '판논할마역', '수도원까지 오르막을 걸어서 약 30분|about 30 min uphill on foot to the abbey']],
+  },
+  fertod: {
+    air: [VIE('오스트리아 빈|Vienna, Austria'), BUD()],
+    bus: [['Fertőd, Eszterházy-kastély', '페르퇴드 궁전 앞 정류장', '쇼프론행 버스|buses to Sopron']],
+  },
+  siklos: {
+    air: [BUD()],
+    bus: [['Siklós autóbusz-állomás', '시클로시 버스터미널', '페치행 버스|buses to Pécs']],
+  },
+  siofok: {
+    air: [BUD()],
+    rail: [['Siófok', '시오포크역']],
+  },
+  szilvasvarad: {
+    air: [BUD()],
+    bus: [['Szilvásvárad', '실바샤바러드 버스 정류장', '에게르행 버스|buses to Eger']],
+  },
+  hajduszoboszlo: {
+    air: [['Debrecen (DEB)', '데브레첸 공항 (DEB)', '데브레첸|Debrecen'], BUD()],
+    rail: [['Hajdúszoboszló', '하이두소보슬로역', '온천까지 시내버스로 약 10분|about 10 min to the spa by local bus']],
+  },
+  hortobagy: {
+    air: [['Debrecen (DEB)', '데브레첸 공항 (DEB)', '데브레첸|Debrecen'], BUD()],
+    rail: [['Hortobágy', '호르토바지역']],
+  },
+  gyula: {
+    air: [BUD()],
+    rail: [['Gyula', '줄러역']],
+  },
+
   // —— pl ——
   warsaw: {
     air: [

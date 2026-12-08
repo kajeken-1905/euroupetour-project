@@ -1621,11 +1621,6 @@
     21.62354,
     "OSM Nominatim: Debreceni Református Kollégium, 16, Kálvin tér, Belváros, De"
   ],
-  "debrecen-h7": [
-    47.58179,
-    21.14765,
-    "OSM Nominatim: Kilenclyukú híd, Hortobágy, Balmazújvárosi járás, Hajdú-Biha"
-  ],
   "pecs-h6": [
     46.0774,
     18.22508,
@@ -1671,11 +1666,6 @@
     17.62639,
     "OSM Nominatim: Rába Quelle Gyógyászat, Palotai Károly tér, Sziget, Győr, Gy (Wikipedia 732m)"
   ],
-  "gyor-h5": [
-    47.54933,
-    17.76349,
-    "OSM Nominatim: Pannonhalmi Főapátság, Váralja, Tabán, Újtelep, Pannonhalma, (Wikipedia 423m)"
-  ],
   "sopron-h1": [
     47.6868,
     16.59137,
@@ -1690,11 +1680,6 @@
     47.68668,
     16.59116,
     "OSM Nominatim: Storno-ház, 8, Fő tér, Belváros, Sopron, Soproni járás, Győr (Wikipedia 639m)"
-  ],
-  "sopron-h5": [
-    47.62101,
-    16.87065,
-    "OSM Nominatim: Esterházy-kastély, Joseph Haydn út, Baross-telep, Eszterháza (Wikipedia 91m)"
   ],
   "sopron-h6": [
     47.72627,
@@ -1770,11 +1755,6 @@
     46.75825,
     17.25578,
     "OSM Nominatim: Keszthely kikötő, Mikus Gyula sétány, Keszthely"
-  ],
-  "keszthely-h5": [
-    46.80329,
-    17.49617,
-    "OSM Nominatim: Badacsony, Badacsonytomaj (Wikipedia: Badacsony)"
   ],
   "brno-h8": [
     49.19634,
@@ -18535,16 +18515,6 @@
     18.45224,
     "OSM Nominatim: Baross Gábor utca, Pincesor, Virágos, Villány, Siklósi járás"
   ],
-  "villany-h3": [
-    45.85246,
-    18.29528,
-    "OSM Nominatim: Siklósi vár, Benyovszky sétány, Postaszállás, Siklós, Siklós (Wikipedia 50m)"
-  ],
-  "villany-h4": [
-    45.85015,
-    18.23581,
-    "OSM Nominatim: Harkányi Gyógyfürdő Zrt. Központi Iroda, Kossuth Lajos utca,"
-  ],
   "kecskemet-h1": [
     46.90663,
     19.69168,
@@ -22968,5 +22938,66 @@
     47.57433,
     14.46273,
     "OSM Nominatim: Museum Stift Admont, Kirchplatz, Katastralgemeinde Admont, A (Wikipedia 233m)"
+  ],
+  "pannonhalma-h1": [
+    47.54933,
+    17.76349
+  ],
+  "fertod-h1": [
+    47.62101,
+    16.87065
+  ],
+  "hortobagy-h1": [
+    47.58179,
+    21.14765,
+    "OSM Nominatim: Kilenclyukú híd, Hortobágy, Balmazújvárosi járás, Hajdú-Biha (Wikipedia 7m)"
+  ],
+  "badacsony-h1": [
+    46.80329,
+    17.49617
+  ],
+  "siklos-h1": [
+    45.85246,
+    18.29528,
+    "OSM Nominatim: Siklósi vár, Benyovszky sétány, Postaszállás, Siklós, Siklós (Wikipedia 50m)"
+  ],
+  "siklos-h3": [
+    45.85015,
+    18.23581
+  ],
+  "tata-h1": [
+    47.64885,
+    18.31923,
+    "OSM Nominatim: Tatai vár, Fellner híd, Váralja, Tata, Tatai járás, Komárom- (Wikipedia 17m)"
+  ],
+  "tata-h3": [
+    47.65002,
+    18.33182,
+    "OSM Nominatim: Angolpark, Agostyáni úti ipartelep, Tata, Tatai járás, Komár (Wikipedia 12m)"
+  ],
+  "siklos-h2": [
+    45.85148,
+    18.30014,
+    "OSM Nominatim: Malkocs Bej dzsámi, Vörösmarty Mihály utca, Postaszállás, Si (Wikipedia 24m)"
+  ],
+  "siofok-h1": [
+    46.90578,
+    18.05238,
+    "OSM Nominatim: Víztorony, Fő tér, Belváros, Siófok, Siófoki járás, Somogy m (Wikipedia 11m)"
+  ],
+  "siofok-h4": [
+    46.90841,
+    18.05899,
+    "OSM Nominatim: Siófoki Evangélikus egyházközség temploma, 220, Fő utca, Bel (Wikipedia 12m)"
+  ],
+  "szilvasvarad-h1": [
+    48.07601,
+    20.41035,
+    "OSM Nominatim: Fátyol-vízesés, Szilvásvárad, Bélapátfalvai járás, Heves meg (Wikipedia 13m)"
+  ],
+  "gyula-h1": [
+    46.64598,
+    21.2857,
+    "OSM Nominatim: Gyulai vár, Maróthy tér, Csigakert, Gyula, Gyulai járás, Bék (Wikipedia 19m)"
   ]
 }

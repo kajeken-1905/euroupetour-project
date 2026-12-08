@@ -951,6 +951,18 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'visegrad-hu',
       tip: '버스로 약 1시간 15분, 여름엔 배로도 갑니다. 성채에서 다뉴브 굽이를 내려다봅니다.|About 1 hr 15 by bus, or by boat in summer: the Danube Bend from the citadel.',
     },
+    {
+      to: 'vac',
+      tip: '서역에서 기차로 약 30~40분. 바로크 광장과 미라 박물관 메멘토 모리를 봅니다(월요일 휴관).|About 30–40 min by train from Nyugati: the Baroque square and the Memento Mori mummy museum (closed Mondays).',
+    },
+    {
+      to: 'tata',
+      tip: '기차로 약 1시간. 호숫가의 성과 영국식 정원을 걷습니다.|About 1 hr by train: the lakeside castle and the English Garden.',
+    },
+    {
+      to: 'siofok',
+      tip: '남역에서 기차로 약 1시간 35분. 여름엔 벌러톤 호숫가에서 해수욕을 즐깁니다.|About 1 hr 35 by train from Déli: a summer swim in Lake Balaton.',
+    },
   ],
   prague: [
     {
@@ -2832,6 +2844,46 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'feldkirch',
       tip: '기차로 약 35분. 샤텐부르크 성과 아케이드가 늘어선 구시가를 봅니다.|About 35 min by train: Schattenburg Castle and the arcaded old town.',
+    },
+  ],
+  keszthely: [
+    {
+      to: 'badacsony',
+      tip: '버스로 약 1시간. 화산 언덕 포도밭을 걷고 와인을 맛봅니다.|About 1 hr by bus: walk the volcanic vineyard hill and taste the wine.',
+    },
+  ],
+  gyor: [
+    {
+      to: 'pannonhalma',
+      tip: '기차로 약 40분. 언덕 위 천 년 된 대수도원과 도서관을 봅니다.|About 40 min by train: the thousand-year-old hilltop archabbey and its library.',
+    },
+  ],
+  sopron: [
+    {
+      to: 'fertod',
+      tip: '버스로 약 1시간. ‘헝가리의 베르사유’ 에스테르하지 궁전을 봅니다.|About 1 hr by bus: the Esterházy Palace, the “Hungarian Versailles”.',
+    },
+  ],
+  pecs: [
+    {
+      to: 'siklos',
+      tip: '버스로 약 1시간. 중세 성과 오스만 모스크를 보고 하르카니 온천에 들릅니다.|About 1 hr by bus: the medieval castle, the Ottoman mosque and a soak in Harkány.',
+    },
+  ],
+  eger: [
+    {
+      to: 'szilvasvarad',
+      tip: '버스로 약 1시간. 설러이커 계곡 폭포를 걷고 리피차너 종마장을 봅니다.|About 1 hr by bus: the Szalajka Valley waterfalls and the Lipizzaner stud.',
+    },
+  ],
+  debrecen: [
+    {
+      to: 'hajduszoboszlo',
+      tip: '기차와 버스로 약 45분. 헝가리 최대 온천 단지에서 하루를 보냅니다.|About 45 min by train and bus: a day at Hungary’s largest spa complex.',
+    },
+    {
+      to: 'hortobagy',
+      tip: '기차로 약 50분. 아홉 아치 다리와 목동 박물관을 보고 마차로 초원을 돕니다.|About 50 min by train: the Nine-hole Bridge, the Herdsmen Museum and a carriage ride on the plain.',
     },
   ],
 }

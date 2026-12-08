@@ -4921,6 +4921,116 @@ export const cityTransitById: Record<string, CityTransit> = {
       ta('mav'),
     ],
   },
+  vac: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '구시가와 강변은 걸어서 다닙니다. 역에서 광장까지 걸어서 약 15분입니다.',
+      en: 'Walk the old town and the riverside; the main square is about 15 min on foot from the station.',
+    },
+    apps: [
+      ta('mav'),
+    ],
+  },
+  tata: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '성과 호숫가는 걸어서 다닙니다. 역에서 성까지는 시내버스가 편합니다.',
+      en: 'Walk the castle and the lakeshore; take a local bus from the station to the castle.',
+    },
+    apps: [
+      ta('mav'),
+    ],
+  },
+  badacsony: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '마을과 포도밭 길은 걸어서 다닙니다.',
+      en: 'Walk the village and the vineyard lanes.',
+    },
+    apps: [
+      ta('mav'),
+    ],
+  },
+  pannonhalma: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '역에서 수도원까지 오르막을 걸어서 약 30분입니다.',
+      en: 'It is about 30 min uphill on foot from the station to the abbey.',
+    },
+    apps: [
+      ta('mav'),
+    ],
+  },
+  fertod: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '궁전과 마을은 걸어서 다닙니다.',
+      en: 'Walk the palace and the village.',
+    },
+    apps: [
+      ta('mav'),
+    ],
+  },
+  siklos: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 하르카니까지는 버스로 약 10분입니다.',
+      en: 'Walk the town; Harkány is about 10 min by bus.',
+    },
+    apps: [
+      ta('mav'),
+    ],
+  },
+  siofok: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내와 호숫가는 걸어서 다닙니다.',
+      en: 'Walk the town and the lakeshore.',
+    },
+    apps: [
+      ta('mav'),
+    ],
+  },
+  szilvasvarad: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을과 계곡은 걸어서 다닙니다.',
+      en: 'Walk the village and the valley.',
+    },
+    apps: [
+      ta('mav'),
+    ],
+  },
+  hajduszoboszlo: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '온천 주변은 걸어서 다니고, 역에서 온천까지는 시내버스를 탑니다.',
+      en: 'Walk around the spa; take a local bus from the station.',
+    },
+    apps: [
+      ta('mav'),
+    ],
+  },
+  hortobagy: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 초원은 마차 투어로 봅니다.',
+      en: 'Walk the village; see the grassland on a carriage tour.',
+    },
+    apps: [
+      ta('mav'),
+    ],
+  },
+  gyula: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '성과 온천, 시내는 걸어서 다닙니다.',
+      en: 'Walk between the castle, the spa and the centre.',
+    },
+    apps: [
+      ta('mav'),
+    ],
+  },
   eger: {
     modes: ['bus', 'train', 'taxi', 'rideshare', 'walk'],
     howTo: {

@@ -7972,6 +7972,51 @@
   "tour": null
  },
  {
+  "league": "hu-nb1",
+  "qid": "Q276346",
+  "title": "Győri ETO FC",
+  "en": "ETO FC",
+  "ko": "죄르 ETO FC",
+  "kowiki": "죄르 ETO FC",
+  "inception": "1904",
+  "site": "https://etofc.hu/",
+  "wdVenues": [
+   "Q522693"
+  ],
+  "wpVenues": [
+   "ETO Park"
+  ],
+  "loc": "Győr",
+  "cap": "16000",
+  "venueQ": "Q522693",
+  "venueAgree": true,
+  "venue": {
+   "en": "ETO Park",
+   "ko": "ETO 파크",
+   "kowiki": null,
+   "cap": 16000,
+   "coord": [
+    47.695769,
+    17.663827
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    1.3,
+    "gyor"
+   ]
+  ],
+  "city": "gyor",
+  "dist": 1.3,
+  "suburb": false,
+  "infoboxGround": [
+   "ETO Park"
+  ],
+  "homepage": "https://etofc.hu/",
+  "tour": null
+ },
+ {
   "league": "pl-ekstra",
   "qid": "Q24074158",
   "title": "KS Cracovia",
