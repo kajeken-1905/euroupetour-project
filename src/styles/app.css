@@ -2396,6 +2396,13 @@ button.back-link {
   color: #2a1840;
 }
 
+/* City cards and the flag hero sit on a dark image: the English/local name stays white on themed country pages too. */
+.city-item .local-title-alt,
+.theme-page .city-item .local-title-alt,
+.theme-page .country-hero--flag .local-title-alt {
+  color: #fff;
+}
+
 .theme-page .page-header .blurb,
 .theme-page .disclaimer,
 .theme-page .phase-note,
