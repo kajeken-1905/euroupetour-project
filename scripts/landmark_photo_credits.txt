@@ -8439,3 +8439,47 @@ highlights/gyula-1.jpg | https://commons.wikimedia.org/wiki/File:Gyulai_v%C3%A1r
 highlights/gyula-2.jpg | https://commons.wikimedia.org/wiki/File:V%C3%A1rkert_Stra%C3%9Fe_2,_Eingang,_2022_Gyula.jpg | CC BY-SA 3.0 | Globetrotter19
 highlights/gyula-3.jpg | https://commons.wikimedia.org/wiki/File:Gyula,_Harruckern%E2%80%93Wenckheim%E2%80%93Alm%C3%A1ssy-kast%C3%A9ly,_f%C5%91bej%C3%A1rat.jpg | CC BY-SA 3.0 | Czupponkati
 highlights/gyula-4.jpg | https://commons.wikimedia.org/wiki/File:Gyula_Erkel_Emlekhaz.JPG | CC BY-SA 3.0 | Istvánka
+cities/szombathely.jpg | https://commons.wikimedia.org/wiki/File:20241130_123114_Szombathely_Szily_eml%C3%A9kt%C3%A1bla.jpg | CC0 | Solymári
+highlights/szombathely-1.jpg | https://commons.wikimedia.org/wiki/File:Iseum_(9446._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k)_7.jpg | CC BY-SA 2.5 hu | Covyy
+highlights/szombathely-2.jpg | https://commons.wikimedia.org/wiki/File:Szombathely_katedr%C3%A1la_int_5.jpg | CC BY-SA 4.0 | VitVit
+highlights/szombathely-3.jpg | https://commons.wikimedia.org/wiki/File:Burgruine,_2026_Szombathely.jpg | CC BY-SA 4.0 | Globetrotter19
+highlights/szombathely-4.jpg | https://commons.wikimedia.org/wiki/File:Szombathely_Vasi_Skanzen_2022_17.jpg | CC BY-SA 4.0 | Iswoar
+highlights/szombathely-5.jpg | https://commons.wikimedia.org/wiki/File:Faunok_sz%C3%B6k%C5%91k%C3%BAt_F%C5%91_t%C3%A9r,_Szombathely_01.jpg | CC BY-SA 4.0 | Iswoar
+cities/sarvar.jpg | https://commons.wikimedia.org/wiki/File:S%C3%A1rv%C3%A1r,_Hungary_-_panoramio_(1).jpg | CC BY 3.0 | Verőczi Zoltán
+highlights/sarvar-1.jpg | https://commons.wikimedia.org/wiki/File:S%C3%A1rv%C3%A1r_castle_1.jpg | CC BY-SA 4.0 | Goga504
+highlights/sarvar-2.jpg | https://commons.wikimedia.org/wiki/File:S%C3%A1rv%C3%A1r,_Hungary_-_panoramio.jpg | CC BY 3.0 | Verőczi Zoltán
+highlights/sarvar-3.jpg | https://commons.wikimedia.org/wiki/File:Forest_Research_Institute,_entry,_2020_S%C3%A1rv%C3%A1r.jpg | CC BY-SA 3.0 | Globetrotter19
+cities/oriszentpeter.jpg | https://commons.wikimedia.org/wiki/File:%C5%90riszentp%C3%A9ter_vas%C3%BAt%C3%A1llom%C3%A1s.jpg | CC BY 4.0 | Pallor
+highlights/oriszentpeter-1.jpg | https://commons.wikimedia.org/wiki/File:Reformed_Church_%C5%90riszentp%C3%A9ter.jpg | CC BY-SA 4.0 | Nxr-at
+highlights/oriszentpeter-2.jpg | https://commons.wikimedia.org/wiki/File:Pityerszer_Szalaf%C5%91_Interior_06.JPG | CC BY-SA 4.0 | Nxr-at
+highlights/oriszentpeter-3.jpg | https://commons.wikimedia.org/wiki/File:Holy_Trinity_and_Saint_Stephen_of_Hungary_church_in_Velem%C3%A9r_02.jpg | CC BY-SA 4.0 | Nxr-at
+cities/zirc.jpg | https://commons.wikimedia.org/wiki/File:Zirc_esti.jpg | CC BY-SA 4.0 | Civertan
+highlights/zirc-1.jpg | https://commons.wikimedia.org/wiki/File:Orsz%C3%A1gos_K%C3%A9kt%C3%BAra_egyedi_pecs%C3%A9tel%C5%91hely_Zirc_Ap%C3%A1ts%C3%A1g.jpg | CC BY-SA 4.0 | Csernus L. Gábor
+highlights/zirc-2.jpg | https://commons.wikimedia.org/wiki/File:Zirci_ap%C3%A1ts%C3%A1g,_m%C3%BAzeum_%C3%A9s_k%C3%B6nyvt%C3%A1r.jpg | Public domain | Petrobolos
+highlights/zirc-3.jpg | https://commons.wikimedia.org/wiki/File:ZIRC_3x_P1160835.jpg | CC BY-SA 3.0 | Kiss Tamás (Kit36a at Hungarian Wikipedia)
+highlights/zirc-4.jpg | https://commons.wikimedia.org/wiki/File:Naturwissenschaftliches_Museum,_W,_2024_Zirc.jpg | CC BY-SA 4.0 | Globetrotter19
+cities/mohacs.jpg | https://commons.wikimedia.org/wiki/File:Mohacs_festival.jpg | CC0 | Busojaras2024
+highlights/mohacs-1.jpg | https://commons.wikimedia.org/wiki/File:Marienkirche,_Kreuz,_2024_Moh%C3%A1cs.jpg | CC BY-SA 4.0 | Globetrotter19
+highlights/mohacs-2.jpg | https://commons.wikimedia.org/wiki/File:Moh%C3%A1csi_Fogadalmi_templom_(by_Pudelek).JPG | CC BY-SA 3.0 | Pudelek (Marcin Szala)
+highlights/mohacs-3.jpg | https://commons.wikimedia.org/wiki/File:Bus%C3%B3_Statue_von_Ferenc_Trischler,_2024_Moh%C3%A1cs.jpg | CC BY-SA 4.0 | Globetrotter19
+highlights/mohacs-4.jpg | https://commons.wikimedia.org/wiki/File:Kisfaludy_Stra%C3%9Fe_9,_O,_2024_Moh%C3%A1cs.jpg | CC BY-SA 4.0 | Globetrotter19
+cities/szigetvar.jpg | https://commons.wikimedia.org/wiki/File:Szigetv%C3%A1r_-_Castle.jpg | CC BY-SA 2.5 | Unknown authorUnknown author
+highlights/szigetvar-1.jpg | https://commons.wikimedia.org/wiki/File:Szigetv%C3%A1r_v%C3%A1r_2.jpg | Public domain | No machine-readable author provided. Csanády assumed (based 
+highlights/szigetvar-2.jpg | https://commons.wikimedia.org/wiki/File:Park_of_Hungarian_Turkish_Friendship_Szigetv%C3%A1r_1.jpg | Public domain | User:Csanády
+highlights/szigetvar-3.jpg | https://commons.wikimedia.org/wiki/File:Szigetv%C3%A1r,_r%C3%B3mai_katolikus_templom_2025_01.jpg | CC BY-SA 4.0 | Pasztilla aka Attila Terbócs
+highlights/szigetvar-4.jpg | https://commons.wikimedia.org/wiki/File:T%C3%B6r%C3%B6k_h%C3%A1z_Szigetv%C3%A1r.jpg | Public domain | 
+cities/kaposvar.jpg | https://commons.wikimedia.org/wiki/File:Kaposv%C3%A1r,_Hungary_July_2025_-_02.jpg | CC BY 4.0 | Sharon Hahn Darlin
+highlights/kaposvar-1.jpg | https://commons.wikimedia.org/wiki/File:Rippl_R%C3%B3nai_Stra%C3%9Fe_1,_2021_Ter%C3%A9zv%C3%A1ros.jpg | CC BY-SA 3.0 | Globetrotter19
+highlights/kaposvar-2.jpg | https://commons.wikimedia.org/wiki/File:Brunnen,_Kossuth_Platz,_SO,_2021_Kaposv%C3%A1r.jpg | CC BY-SA 3.0 | Globetrotter19
+highlights/kaposvar-3.jpg | https://commons.wikimedia.org/wiki/File:Kaposv%C3%A1r_Csiky_Gergely_Sz%C3%ADnh%C3%A1z.JPG | Public domain | own work
+highlights/kaposvar-4.jpg | https://commons.wikimedia.org/wiki/File:Rippl-R%C3%B3nai_Platz_1,_S_Fassade_O_Teil,_2021_Kaposv%C3%A1r.jpg | CC BY-SA 3.0 | Globetrotter19
+cities/mezokovesd.jpg | https://commons.wikimedia.org/wiki/File:Amez%C5%91k%C3%B6vesdikatolikustemet%C5%91faharangl%C3%A1bja2026.jpg | CC0 | Pestipapa
+highlights/mezokovesd-1.jpg | https://commons.wikimedia.org/wiki/File:Maty%C3%B3_Museum,_2018_Mez%C5%91k%C3%B6vesd.jpg | CC BY-SA 3.0 | Globetrotter19
+highlights/mezokovesd-2.jpg | https://commons.wikimedia.org/wiki/File:Hadas_kapu,_Kis_Jank%C3%B3_Bori_utca,_2018_Mez%C5%91k%C3%B6vesd.jpg | CC BY-SA 3.0 | Globetrotter19
+highlights/mezokovesd-3.jpg | https://commons.wikimedia.org/wiki/File:St._Ladislaus-Kirche,_2018_Mez%C5%91k%C3%B6vesd.jpg | CC BY-SA 3.0 | Globetrotter19
+highlights/mezokovesd-4.jpg | https://commons.wikimedia.org/wiki/File:Zs%C3%B3ry_Thermal_Bath_and_Spa,_beach_volleyball_court,_2018_Mez%C5%91k%C3%B6vesd.jpg | CC BY-SA 3.0 | Globetrotter19
+cities/nyiregyhaza.jpg | https://commons.wikimedia.org/wiki/File:Ny%C3%ADregyh%C3%A1za_Zoo,_Aquarium,_underground_passage.jpg | Public domain | Szilas
+highlights/nyiregyhaza-1.jpg | https://commons.wikimedia.org/wiki/File:Sosto_ZOO_-_Ny%C3%ADregyh%C3%A1za,_Hungary_-_panoramio_(3).jpg | CC BY 3.0 | Andrei Dan Suciu
+highlights/nyiregyhaza-2.jpg | https://commons.wikimedia.org/wiki/File:Ny%C3%ADregyh%C3%A1za,_S%C3%B3st%C3%B3i_M%C3%BAzeumfalu,_D%C3%A9l-Ny%C3%ADrs%C3%A9gi_porta_-_panoramio.jpg | CC BY-SA 3.0 | Szemes Elek
+highlights/nyiregyhaza-3.jpg | https://commons.wikimedia.org/wiki/File:Ny%C3%ADregyh%C3%A1za_1968,_Kossuth_t%C3%A9r,_az_%C3%A1ruh%C3%A1z_el%C5%91tt_a_Luther_utca_van._Fortepan_31113.jpg | CC BY-SA 3.0 | FOTO:Fortepan — ID 21905: Adományozó/Donor: Lechner Nonprofi
+highlights/nyiregyhaza-5.jpg | https://commons.wikimedia.org/wiki/File:A_sziget_%C3%A9s_az_Aquarius_%C3%89lm%C3%A9nyf%C3%BCrd%C5%91,_2017_S%C3%B3st%C3%B3gy%C3%B3gyf%C3%BCrd%C5%91.jpg | CC BY-SA 3.0 | Globetrotter19

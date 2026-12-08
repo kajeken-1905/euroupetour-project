@@ -5031,6 +5031,96 @@ export const cityTransitById: Record<string, CityTransit> = {
       ta('mav'),
     ],
   },
+  szombathely: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내 중심은 걸어서 다니고, 민속촌까지는 시내버스를 탑니다.',
+      en: 'Walk the centre; take a local bus to the museum village.',
+    },
+    apps: [
+      ta('mav'),
+    ],
+  },
+  sarvar: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '성과 온천, 시내는 걸어서 다닙니다.',
+      en: 'Walk between the castle, the spa and the centre.',
+    },
+    apps: [
+      ta('mav'),
+    ],
+  },
+  oriszentpeter: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을 안은 걸어서 다니고, 설러푀와 벨레메르는 차나 자전거가 편합니다.',
+      en: 'Walk the village; Szalafő and Velemér are easier by car or bike.',
+    },
+    apps: [
+      ta('mav'),
+    ],
+  },
+  zirc: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '수도원과 수목원, 박물관은 걸어서 다닙니다.',
+      en: 'Walk between the abbey, the arboretum and the museum.',
+    },
+    apps: [
+      ta('mav'),
+    ],
+  },
+  mohacs: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 전투 기념지까지는 차나 택시가 편합니다.',
+      en: 'Walk the town; take a car or taxi to the battle memorial.',
+    },
+    apps: [
+      ta('mav'),
+    ],
+  },
+  szigetvar: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 우정 공원은 시내에서 차로 약 10분입니다.',
+      en: 'Walk the town; the Friendship Park is about 10 min by car.',
+    },
+    apps: [
+      ta('mav'),
+    ],
+  },
+  kaposvar: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 로마 언덕의 빌라까지는 시내버스나 택시를 탑니다.',
+      en: 'Walk the centre; take a local bus or taxi up Róma Hill to the villa.',
+    },
+    apps: [
+      ta('mav'),
+    ],
+  },
+  mezokovesd: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내와 허더시 지구는 걸어서 다닙니다. 온천까지는 시내버스가 다닙니다.',
+      en: 'Walk the centre and the Hadas quarter; a local bus runs to the spa.',
+    },
+    apps: [
+      ta('mav'),
+    ],
+  },
+  nyiregyhaza: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 쇼슈토까지는 시내버스를 탑니다.',
+      en: 'Walk the centre; take a local bus out to Sóstó.',
+    },
+    apps: [
+      ta('mav'),
+    ],
+  },
   eger: {
     modes: ['bus', 'train', 'taxi', 'rideshare', 'walk'],
     howTo: {

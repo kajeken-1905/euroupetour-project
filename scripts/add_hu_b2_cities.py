@@ -1,0 +1,216 @@
+#!/usr/bin/env python3
+"""Hungary batch 2 (2026-12-08, user decision): nine new cities — Szombathely, Sárvár, Őriszentpéter (Őrség), Zirc,
+Szigetvár, Mohács, Kaposvár, Mezőkövesd and Nyíregyháza — in the existing eight region groups.
+
+Sources: English Wikipedia for facts; opening hours read 2026-12-08 (sarvar.hu for the Nádasdy museum; the others from
+museum.hu / programturizmus.hu listings, so they say to check before visiting); train and bus times from Transitous
+(api.transitous.org, official GTFS) for Tuesday 15 December 2026. Run once."""
+import add_daytrip_places3 as T
+from add_daytrip_places3 import trip, village
+from add_de_b1_cities import centre
+from add_fr_b1_cities import H, add_trip
+from add_hu_b1_cities import C, R, walk, hubs, BUD, DEB, VIE, NEAR, FREE
+
+CHECK = '방문 전 확인하세요.|Check before visiting.'
+W, CT, ST, NH, NP = '서부 트란스다누비아', '중부 트란스다누비아', '남부 트란스다누비아', '북부 헝가리', '북부 대평원'
+
+CITIES = [
+    # ——— Western Transdanubia ———
+    C(id='szombathely', after='koszeg', group_title=W, ko='솜버트헤이', en='Szombathely', native='Szombathely', lat=47.2307, lng=16.6218,
+      blurb=['서기 43년 로마 속주 판노니아의 도시 사바리아로 세워진, 헝가리에서 가장 오래된 도시로 꼽히는 곳. 이시스 신전과 로마 유적 위에 바로크 대성당과 광장이 서 있습니다.',
+             'Founded in AD 43 as Savaria in the Roman province of Pannonia and often called Hungary’s oldest town, with an Isis temple and Roman ruins beneath its Baroque cathedral and squares.'],
+      highlights=[
+          H('이세움 사바리엔세', 'Iseum Savariense', '2세기 이시스 신전 터에 정면 일부를 다시 세운 유적이자 박물관으로, 알프스 북쪽에서 손꼽히는 이시스 성소입니다.', 'A 2nd-century temple of Isis with part of its façade rebuilt, one of the most important Isis sanctuaries north of the Alps, with a museum.', 'Iseum Savariense',
+            min=60, max=90, c='mon', n='4~10월엔 화~일요일 10~18시, 11~3월엔 수~일요일 9~17시에 엽니다. ' + CHECK.split('|')[0] + '|Open Tuesday to Sunday 10:00–18:00 from April to October, Wednesday to Sunday 9:00–17:00 from November to March. ' + CHECK.split('|')[1]),
+          H('솜버트헤이 대성당', 'Szombathely Cathedral', '18세기 말에 지은 고전주의 대성당으로, 제2차 세계 대전 때 폭격으로 부서진 뒤 다시 지었습니다.', 'A Neoclassical cathedral of the late 18th century, rebuilt after it was bombed in the Second World War.', 'Szombathelyi székesegyház',
+            min=20, max=30, b='no'),
+          H('폐허 정원', 'Garden of Ruins', '대성당 뒤편의 로마 유적지로, 총독 궁전과 성 퀴리누스 바실리카 터, 모자이크 바닥이 남아 있습니다.', 'The Roman site behind the cathedral, with remains of the governor’s palace, the basilica of St Quirinus and mosaic floors.', 'Romkert Szombathely',
+            min=30, max=45),
+          H('바시 민속촌', 'Vas County Museum Village', '시내 서쪽 호숫가의 야외 민속 박물관으로, 이 지역 옛 농가와 마을을 옮겨 지었습니다.', 'An open-air museum by a lake west of the centre, with old farmhouses moved here from villages across the county.', 'Vasi Múzeumfalu',
+            min=60, max=90, c='mon', n='4월~11월 초에만 화~일요일에 엽니다.|Open Tuesday to Sunday from April to early November only.'),
+          H('중앙 광장', 'Fő tér', '보행자 거리와 카페가 이어지는 시내 중심 광장입니다.', 'The main square in the centre, lined with pedestrian streets and cafés.', 'Fő tér Szombathely',
+            min=20, max=30, b='no', n=FREE),
+      ],
+      hubs=hubs([VIE, BUD], ["['Szombathely', '솜버트헤이역']"]),
+      itinerary={'days': [['', 5, 2, 3, 1], ['', 4]]},
+      season='민속촌은 4월~11월 초에만 열고, 이세움은 겨울에 월·화요일에 쉽니다.|The museum village opens only from April to early November; the Iseum closes on Mondays and, in winter, Tuesdays.',
+      stay=centre('중앙 광장 주변', 'Around Fő tér', 'Fő tér Szombathely', '대성당과 이세움, 식당이 모두 걸어서 닿습니다.', 'The cathedral, the Iseum and restaurants are all on foot.'),
+      routes=R(('budapest', 'szombathely', 'train', 165, {'fa': '부다페스트 켈렌푈드·동역|Budapest-Kelenföld or Keleti'}),
+               ('koszeg', 'szombathely', 'train', 25, None)),
+      transit=walk('시내 중심은 걸어서 다니고, 민속촌까지는 시내버스를 탑니다.', 'Walk the centre; take a local bus to the museum village.'),
+      daytrips=[('koszeg', trip('szombathely', '기차로 약 25분. 로마 도시 사바리아의 이시스 신전과 유적을 봅니다.|About 25 min by train: the Isis temple and Roman ruins of Savaria.'))]),
+    C(id='sarvar', after='szombathely', group_title=W, ko='샤르바르', en='Sárvár', native='Sárvár', lat=47.2539, lng=16.9353,
+      blurb=['라바강 가의 온천 도시. 나더슈디 가문의 르네상스 성이 있고, 이곳에서 1541년 헝가리어 신약 성경이 처음 인쇄되었습니다.',
+             'A spa town on the Rába river, with the Renaissance castle of the Nádasdy family, where the first Hungarian New Testament was printed in 1541.'],
+      highlights=[
+          H('나더슈디 성', 'Nádasdy Castle', '물길로 둘러싸인 르네상스 성으로, 큰 홀의 전투 프레스코와 나더슈디 페렌츠 박물관이 있습니다.', 'A moated Renaissance castle with battle frescoes in its great hall and the Ferenc Nádasdy Museum.', 'Nádasdy-vár Sárvár',
+            min=60, max=90, c='mon', s='https://sarvar.hu/en/aktivitas/nadasdy-ferenc-muzeum/', n='화~일요일 9~17시에 엽니다(입장은 16시 30분까지).|Open Tuesday to Sunday 9:00–17:00 (last entry 16:30).'),
+          H('샤르바르 온천', 'Sárvár Spa', '두 종류의 온천수를 쓰는 온천으로, 야외와 실내 온천 풀이 있습니다.', 'A thermal spa using two kinds of thermal water, with outdoor and indoor pools.', 'Sárvári Gyógy- és Wellnessfürdő',
+            min=180, max=240),
+          H('샤르바르 수목원', 'Sárvár Arboretum', '성 뒤편 옛 영지의 수목원으로, 오래된 나무와 연못 사이로 산책로가 있습니다.', 'An arboretum on the old estate behind the castle, with paths among old trees and ponds.', 'Sárvári Arborétum',
+            min=45, max=60),
+      ],
+      hubs=hubs([VIE, BUD], ["['Sárvár', '샤르바르역']"]),
+      itinerary={'days': [['', 1, 3], ['', 2]]},
+      season='온천은 일 년 내내 열고, 성 박물관은 월요일에 쉽니다.|The spa is open all year; the castle museum closes on Mondays.',
+      stay=centre('온천 주변', 'Around the spa', 'Sárvári Gyógy- és Wellnessfürdő', '온천 호텔이 모여 있고 성까지 걸어서 약 15분입니다.', 'The spa hotels are here; the castle is about 15 min on foot.'),
+      routes=R(('szombathely', 'sarvar', 'train', 25, None)),
+      transit=walk('성과 온천, 시내는 걸어서 다닙니다.', 'Walk between the castle, the spa and the centre.'),
+      daytrips=[('szombathely', trip('sarvar', '기차로 약 25분. 르네상스 성을 보고 온천에 들릅니다.|About 25 min by train: the Renaissance castle and a soak in the spa.'))]),
+    C(id='oriszentpeter', after='sarvar', group_title=W, ko='외리센트페테르', en='Őriszentpéter', native='Őriszentpéter', lat=46.8389, lng=16.4211,
+      blurb=['오스트리아·슬로베니아 국경의 숲과 언덕 지대 외르셰그의 중심 마을. 띄엄띄엄 흩어진 집들이 모인 ‘세르’ 마을 구조와 중세 교회가 남아 있고, 외르셰그 국립공원 본부가 있습니다.',
+             'The main village of the Őrség, a land of woods and hills on the Austrian and Slovenian border, where scattered hamlets called szer and medieval churches survive; home of the Őrség National Park headquarters.'],
+      highlights=[
+          H('외리센트페테르 로마네스크 교회', 'Őriszentpéter Romanesque church', '13세기 언덕 위에 지은 로마네스크 교회로, 남쪽 문의 조각 장식이 아름답습니다.', 'A 13th-century Romanesque church on a hill, with a finely carved south portal.', 'Őriszentpéter Árpád-kori templom',
+            min=20, max=30, b='no'),
+          H('피티에르세르 민속 건축 마을', 'Pityerszer open-air museum', '이웃 설러푀의 ‘세르’ 마을을 그대로 보존한 야외 박물관으로, 초가지붕 농가와 헛간이 있습니다.', 'A preserved szer hamlet in neighbouring Szalafő, kept as an open-air museum of thatched farmhouses and barns.', 'Szalafő Pityerszer', NEAR,
+            min=60, max=90, n='4~10월이 중심이고 겨울엔 운영이 줄어듭니다. ' + CHECK.split('|')[0] + '|Mainly April–October, with limited winter opening. ' + CHECK.split('|')[1]),
+          H('벨레메르 삼위일체 교회', 'Velemér Holy Trinity Church', '1378년 화가 아퀼라 야노시가 그린 프레스코로 가득한 작은 중세 교회입니다.', 'A small medieval church filled with frescoes painted by János Aquila in 1378.', 'Veleméri Szentháromság-templom', NEAR,
+            min=30, max=45),
+      ],
+      hubs=hubs([VIE, BUD], bus=["['Őriszentpéter', '외리센트페테르 버스 정류장', '솜버트헤이행 버스|buses to Szombathely']"]),
+      itinerary={'days': [['', 1], ['', 2]], 'trips': [['벨레메르|Velemér', 3]]},
+      season='숲과 마을 길은 봄~가을이 좋고, 피티에르세르는 겨울에 운영이 줄어듭니다.|The woods and hamlets are best from spring to autumn; Pityerszer keeps limited hours in winter.',
+      stay=village('솜버트헤이', 'Szombathely', 'Szombathely', '버스로 약 1시간 30분입니다.', 'About 1 hr 30 by bus.', '외리센트페테르', 'Őriszentpéter'),
+      routes=R(('szombathely', 'oriszentpeter', 'bus', 95, None)),
+      transit=walk('마을 안은 걸어서 다니고, 설러푀와 벨레메르는 차나 자전거가 편합니다.', 'Walk the village; Szalafő and Velemér are easier by car or bike.', ('walk', 'bus')),
+      daytrips=[('szombathely', trip('oriszentpeter', '버스로 약 1시간 30분. 외르셰그의 숲과 중세 교회를 봅니다.|About 1 hr 30 by bus: the woods and medieval churches of the Őrség.'))]),
+    # ——— Central Transdanubia ———
+    C(id='zirc', after='veszprem', group_title=CT, ko='지르츠', en='Zirc', native='Zirc', lat=47.2629, lng=17.8723,
+      blurb=['버코니 산지 한가운데의 작은 도시. 1182년 세워진 시토회 수도원과 그 안의 역사 도서관이 있습니다.',
+             'A small town in the heart of the Bakony hills, with a Cistercian abbey founded in 1182 and its historic library.'],
+      highlights=[
+          H('지르츠 수도원', 'Zirc Abbey', '1182년 세운 시토회 수도원으로, 지금의 바로크 성당은 18세기에 지었습니다.', 'A Cistercian abbey founded in 1182; its present Baroque church dates from the 18th century.', 'Zirci Ciszterci Apátság',
+            min=45, max=60),
+          H('레굴리 언털 역사 도서관', 'Antal Reguly Historical Library', '수도원 안의 도서관으로, 18~19세기 나무 서가에 6만 5천 권이 넘는 책이 있습니다.', 'The abbey library, with more than 65,000 volumes on 18th–19th-century wooden shelves.', 'Ciszterci Műemlékkönyvtár Zirc',
+            min=30, max=45, b='rec', n='가이드 투어로만 볼 수 있습니다.|Visits by guided tour only.'),
+          H('지르츠 수목원', 'Zirc Arboretum', '수도원 뒤편의 옛 수도원 정원으로, 버코니에서 가장 오래된 수목원입니다.', 'The former abbey garden behind the abbey, the oldest arboretum in the Bakony.', 'Zirci Arborétum',
+            min=45, max=60),
+          H('버코니 자연사 박물관', 'Bakony Natural History Museum', '버코니 산지의 자연과 동식물을 보여 주는 박물관입니다.', 'A museum of the nature, plants and animals of the Bakony hills.', 'Bakonyi Természettudományi Múzeum',
+            min=45, max=60, c='mon'),
+      ],
+      hubs=hubs([BUD], bus=["['Zirc, autóbusz-állomás', '지르츠 버스터미널', '베스프렘행 버스|buses to Veszprém']"]),
+      itinerary={'days': [['', 1, 2, 3, 4]]},
+      season='수목원은 봄~가을이 좋습니다. 도서관은 가이드 투어로만 볼 수 있습니다.|The arboretum is best from spring to autumn; the library is shown by guided tour only.',
+      stay=village('베스프렘', 'Veszprém', 'Veszprém', '버스로 약 35분입니다.', 'About 35 min by bus.', '지르츠', 'Zirc'),
+      routes=R(('veszprem', 'zirc', 'bus', 35, None)),
+      transit=walk('수도원과 수목원, 박물관은 걸어서 다닙니다.', 'Walk between the abbey, the arboretum and the museum.', ('walk', 'bus')),
+      daytrips=[('veszprem', trip('zirc', '버스로 약 35분. 시토회 수도원과 역사 도서관을 봅니다.|About 35 min by bus: the Cistercian abbey and its historic library.'))]),
+    # ——— Southern Transdanubia ———
+    C(id='mohacs', after='siklos', group_title=ST, ko='모하치', en='Mohács', native='Mohács', lat=45.9931, lng=18.6831,
+      blurb=['도나우강 가의 도시. 1526년 오스만 군대에 헝가리 왕국이 크게 패한 모하치 전투의 무대이고, 겨울의 끝을 쫓는 가면 축제 부쇼야라시(유네스코 무형유산)로 유명합니다.',
+             'A town on the Danube, scene of the 1526 battle in which the Hungarian kingdom was crushed by the Ottomans, and famous for the Busójárás masked carnival that chases away winter (UNESCO intangible heritage).'],
+      highlights=[
+          H('모하치 전투 국립 기념지', 'Mohács National Memorial', '전투가 벌어진 들판에 세운 기념지로, 나무 조각 묘표들이 숲처럼 서 있습니다.', 'The memorial on the battlefield, with carved wooden grave markers standing like a forest.', 'Mohácsi Nemzeti Emlékhely', NEAR,
+            min=60, max=90, n='시내에서 남서쪽으로 약 7km입니다. 겨울엔 9~16시에 엽니다. ' + CHECK.split('|')[0] + '|About 7 km south-west of town; 9:00–16:00 in winter. ' + CHECK.split('|')[1]),
+          H('봉헌 성당', 'Votive Church', '전투 400주년을 기념해 1940년에 완공한 성당으로, 비잔틴풍 돔이 광장을 내려다봅니다.', 'A church completed in 1940 for the 400th anniversary of the battle, its Byzantine-style dome overlooking the main square.', 'Mohácsi Fogadalmi templom',
+            min=20, max=30, b='no'),
+          H('부쇼 마당', 'Busóudvar', '부쇼야라시 축제의 가면과 의상, 전통을 보여 주는 전시관입니다.', 'An exhibition on the masks, costumes and traditions of the Busójárás carnival.', 'Busóudvar Mohács',
+            min=45, max=60),
+          H('커니저이 도로티어 박물관', 'Kanizsai Dorottya Museum', '전투의 역사와 이 지역 남슬라브·독일계 주민의 민속을 보여 주는 박물관입니다.', 'A museum of the battle and of the folk life of the area’s South Slav and German communities.', 'Kanizsai Dorottya Múzeum',
+            min=45, max=60, c='mon'),
+      ],
+      hubs=hubs([BUD], bus=["['Mohács, autóbusz-állomás', '모하치 버스터미널', '페치행 버스|buses to Pécs']"]),
+      itinerary={'days': [['', 2, 3, 4]], 'trips': [['전투 기념지|Battle memorial', 1]]},
+      season='부쇼야라시는 사순절 직전 2월 무렵에 열립니다.|The Busójárás carnival takes place in February, just before Lent.',
+      stay=village('페치', 'Pécs', 'Pécs', '버스로 약 1시간 20분입니다.', 'About 1 hr 20 by bus.', '모하치', 'Mohács'),
+      routes=R(('pecs', 'mohacs', 'bus', 80, None)),
+      transit=walk('시내는 걸어서 다니고, 전투 기념지까지는 차나 택시가 편합니다.', 'Walk the town; take a car or taxi to the battle memorial.', ('walk', 'bus')),
+      daytrips=[('pecs', trip('mohacs', '버스로 약 1시간 20분. 모하치 전투 기념지와 부쇼 가면 전시를 봅니다.|About 1 hr 20 by bus: the battlefield memorial and the busó mask exhibition.'))]),
+    C(id='szigetvar', after='mohacs', group_title=ST, ko='시게트바르', en='Szigetvár', native='Szigetvár', lat=46.0476, lng=17.8053,
+      blurb=['1566년 즈리니 미클로시가 이끈 수비대가 술레이만 대제의 오스만 대군에 맞서 싸우다 전멸한 시게트바르 포위전의 도시. 술레이만도 포위 중에 이곳에서 숨졌습니다.',
+             'The town of the 1566 siege, where Miklós Zrínyi’s garrison fought to the last against the Ottoman army of Suleiman the Magnificent, who himself died here during the siege.'],
+      highlights=[
+          H('시게트바르 성', 'Szigetvár Castle', '포위전의 무대였던 성으로, 성벽과 오스만 시대 모스크 안에 즈리니 박물관이 있습니다.', 'The castle of the siege, with its walls and the Zrínyi museum inside an Ottoman-era mosque.', 'Szigetvári Zrínyi-vár',
+            min=60, max=90),
+          H('헝가리–튀르키예 우정 공원', 'Hungarian–Turkish Friendship Park', '술레이만 대제의 심장이 묻혔다는 자리 근처에 즈리니와 술레이만의 조각상을 함께 세운 공원입니다.', 'A park near the site where Suleiman’s heart is said to have been buried, with statues of Zrínyi and Suleiman side by side.', 'Magyar-Török Barátság Park',
+            min=20, max=30, b='no', n=FREE),
+          H('알리 파샤 모스크 성당', 'Ali Pasha Mosque church', '16세기 오스만 모스크를 18세기에 가톨릭 성당으로 바꾼 건물로, 천장에 도르프마이스터의 프레스코가 있습니다.', 'A 16th-century Ottoman mosque turned into a Catholic church in the 18th century, with ceiling frescoes by Dorfmeister.', 'Ali pasa dzsámi Szigetvár',
+            min=15, max=20, b='no'),
+          H('튀르키예 집', 'Turkish House', '오스만 시대 건물로 남은 옛 여관으로, 작은 전시관이 있습니다.', 'An Ottoman-era building, probably once an inn, with a small exhibition.', 'Török ház Szigetvár',
+            min=15, max=20),
+      ],
+      hubs=hubs([BUD], ["['Szigetvár', '시게트바르역']"]),
+      itinerary={'days': [['', 1, 3, 4, 2]]},
+      season='성과 공원은 봄~가을이 좋습니다. 겨울엔 성 박물관 시간이 짧아질 수 있습니다.|The castle and park are best from spring to autumn; the castle museum may keep shorter hours in winter.',
+      stay=village('페치', 'Pécs', 'Pécs', '버스로 약 1시간입니다.', 'About 1 hr by bus.', '시게트바르', 'Szigetvár'),
+      routes=R(('pecs', 'szigetvar', 'bus', 55, None)),
+      transit=walk('시내는 걸어서 다니고, 우정 공원은 시내에서 차로 약 10분입니다.', 'Walk the town; the Friendship Park is about 10 min by car.', ('walk', 'bus')),
+      daytrips=[('pecs', trip('szigetvar', '버스로 약 1시간. 1566년 포위전의 성과 우정 공원을 봅니다.|About 1 hr by bus: the castle of the 1566 siege and the Friendship Park.'))]),
+    C(id='kaposvar', after='szigetvar', group_title=ST, ko='커포슈바르', en='Kaposvár', native='Kaposvár', lat=46.3594, lng=17.7968,
+      blurb=['쇼모지주의 주도. 헝가리 근대 회화를 연 화가 리플로너이 요제프의 고향으로, 그의 언덕 위 빌라와 아르누보 극장이 있습니다.',
+             'The capital of Somogy county and home town of József Rippl-Rónai, the father of modern Hungarian painting, with his hilltop villa and an Art Nouveau theatre.'],
+      highlights=[
+          H('리플로너이 기념관(로마 빌라)', 'Rippl-Rónai Memorial House (Róma Villa)', '로마 언덕 위에 화가가 말년을 보낸 빌라로, 그의 그림과 가구를 그대로 보여 줍니다.', 'The villa on Róma Hill where the painter spent his last years, with his paintings and furniture as he left them.', 'Rippl-Rónai Emlékház Kaposvár',
+            min=60, max=90, c='mon', n='4~10월엔 화~일요일 10~18시에 엽니다. 겨울 운영은 확인되지 않았습니다.|Open Tuesday to Sunday 10:00–18:00 from April to October; winter opening not confirmed.'),
+          H('코슈트 광장과 중앙 거리', 'Kossuth tér & Fő utca', '시청과 성당이 있는 광장에서 보행자 거리가 이어지는 시내 중심입니다.', 'The town centre, from the square with the town hall and church along the pedestrian main street.', 'Kossuth tér Kaposvár',
+            min=30, max=45, b='no', n=FREE),
+          H('치키 게르게이 극장', 'Csiky Gergely Theatre', '1911년 문을 연 아르누보 극장으로, 헝가리에서 손꼽히는 지방 극장입니다.', 'An Art Nouveau theatre opened in 1911, one of the leading regional theatres in Hungary.', 'Csiky Gergely Színház',
+            min=15, max=20, b='no'),
+          H('리플로너이 박물관', 'Rippl-Rónai Museum', '중앙 거리의 주립 박물관으로, 리플로너이의 그림과 쇼모지 민속을 보여 줍니다.', 'The county museum on the main street, with paintings by Rippl-Rónai and Somogy folk art.', 'Rippl-Rónai Múzeum Kaposvár',
+            min=45, max=60, c='mon', n='11~3월엔 화~일요일 10~15시에 엽니다.|Open Tuesday to Sunday 10:00–15:00 from November to March.'),
+      ],
+      hubs=hubs([BUD], ["['Kaposvár', '커포슈바르역']"]),
+      itinerary={'days': [['', 2, 3, 4], ['', 1]]},
+      season='화가의 빌라는 4~10월에 열고, 겨울엔 시내 박물관을 봅니다.|The painter’s villa opens from April to October; in winter visit the museum in town.',
+      stay=centre('중앙 거리 주변', 'Around Fő utca', 'Kossuth tér Kaposvár', '광장과 극장, 박물관이 모두 걸어서 닿습니다.', 'The square, the theatre and the museum are all on foot.'),
+      routes=R(('budapest', 'kaposvar', 'train', 155, {'fa': '부다페스트 남역|Budapest-Déli', 'n': '돔보바르 환승|change at Dombóvár'}),
+               ('pecs', 'kaposvar', 'train', 110, {'n': '환승 1회|one change'})),
+      transit=walk('시내는 걸어서 다니고, 로마 언덕의 빌라까지는 시내버스나 택시를 탑니다.', 'Walk the centre; take a local bus or taxi up Róma Hill to the villa.'),
+      daytrips=[]),
+    # ——— Northern Hungary ———
+    C(id='mezokovesd', after='miskolc', group_title=NH, ko='메죄쾨베슈드', en='Mezőkövesd', native='Mezőkövesd', lat=47.8097, lng=20.5733,
+      blurb=['화려한 꽃 자수로 이름난 마툐 사람들의 도시. 마툐 민속 예술은 유네스코 인류 무형유산에 올라 있고, 옛 마툐 집들이 모인 허더시 지구와 온천이 있습니다.',
+             'The town of the Matyó people, famous for their brilliant floral embroidery — Matyó folk art is on UNESCO’s intangible heritage list — with the old Hadas quarter of Matyó houses and a thermal spa.'],
+      highlights=[
+          H('마툐 박물관', 'Matyó Museum', '마툐 자수와 옷, 생활을 보여 주는 박물관입니다.', 'A museum of Matyó embroidery, costume and daily life.', 'Matyó Múzeum Mezőkövesd',
+            min=45, max=60, c='mon', n='11~3월엔 화~일요일 9~15시에 엽니다. ' + CHECK.split('|')[0] + '|Open Tuesday to Sunday 9:00–15:00 from November to March. ' + CHECK.split('|')[1]),
+          H('허더시 지구', 'Hadas quarter', '초가지붕 옛 마툐 집들이 남은 동네로, 자수와 도자기 장인들의 공방이 있습니다.', 'The old quarter of thatched Matyó houses, with embroidery and pottery workshops.', 'Hadas városrész Mezőkövesd',
+            min=45, max=90, b='no'),
+          H('성 라슬로 성당', 'St Ladislaus Church', '시내 중심의 성당으로, 옆의 영웅 예배당엔 마툐 무늬를 담은 프레스코가 있습니다.', 'The church in the centre; the Heroes’ Chapel beside it has frescoes with Matyó motifs.', 'Szent László-templom Mezőkövesd',
+            min=20, max=30, b='no'),
+          H('조리 온천', 'Zsóry Spa', '시내 남쪽 외곽의 온천으로, 야외와 실내 온천 풀이 있습니다.', 'A thermal spa on the southern edge of town, with outdoor and indoor pools.', 'Zsóry Gyógy- és Strandfürdő',
+            min=120, max=240),
+      ],
+      hubs=hubs([BUD], ["['Mezőkövesd', '메죄쾨베슈드역', '시내까지 걸어서 약 20분|about 20 min on foot to the centre']"]),
+      itinerary={'days': [['', 3, 1, 2], ['', 4]]},
+      season='마툐 축제와 부활절 행사 때 전통 옷을 입은 사람들을 볼 수 있습니다. 박물관은 월요일에 쉽니다.|Festivals and Easter bring out the traditional costume; the museum closes on Mondays.',
+      stay=village('에게르', 'Eger', 'Eger', '버스로 약 50분입니다.', 'About 50 min by bus.', '메죄쾨베슈드', 'Mezőkövesd'),
+      routes=R(('budapest', 'mezokovesd', 'train', 110, {'fa': '부다페스트 동역|Budapest-Keleti'}), ('eger', 'mezokovesd', 'bus', 50, None)),
+      transit=walk('시내와 허더시 지구는 걸어서 다닙니다. 온천까지는 시내버스가 다닙니다.', 'Walk the centre and the Hadas quarter; a local bus runs to the spa.'),
+      daytrips=[('eger', trip('mezokovesd', '버스로 약 50분. 마툐 자수 박물관과 허더시 지구의 공방을 봅니다.|About 50 min by bus: the Matyó embroidery museum and the workshops of the Hadas quarter.'))]),
+    # ——— Northern Great Plain ———
+    C(id='nyiregyhaza', after='debrecen', group_title=NP, ko='니레지하저', en='Nyíregyháza', native='Nyíregyháza', lat=47.9554, lng=21.7167,
+      blurb=['헝가리 북동부 서볼치주의 주도. 숲속 휴양지 쇼슈토에 동물원과 민속촌, 온천이 모여 있습니다.',
+             'The capital of Szabolcs county in north-eastern Hungary; the wooded resort of Sóstó, just outside town, has a zoo, an open-air museum and spas.'],
+      highlights=[
+          H('니레지하저 동물원', 'Nyíregyháza Zoo', '쇼슈토 숲속의 동물원으로, 대륙별로 꾸민 전시관과 열대 피라미드 수족관이 있습니다.', 'A zoo in the Sóstó woods, with exhibits arranged by continent and a tropical pyramid aquarium.', 'Nyíregyházi Állatpark',
+            min=180, max=240),
+          H('쇼슈토 민속촌', 'Sóstó Museum Village', '이 지역 옛 마을의 집과 학교, 교회를 옮겨 지은 야외 박물관입니다.', 'An open-air museum of houses, a school and a church moved from the region’s old villages.', 'Sóstói Múzeumfalu',
+            min=60, max=90, c='mon', n='4~10월이 중심이고, 겨울엔 집 안은 닫고 마당만 열 수 있습니다.|Mainly April–October; in winter only the grounds may be open, with the houses closed.'),
+          H('코슈트 광장', 'Kossuth tér', '시청과 가톨릭 성당이 있는 시내 중심 광장입니다.', 'The main square in the centre, with the town hall and the Catholic church.', 'Kossuth tér Nyíregyháza',
+            min=20, max=30, b='no', n=FREE),
+          H('요셔 언드라시 박물관', 'András Jósa Museum', '주립 박물관으로, 이 지역의 고고학과 역사, 미술을 보여 줍니다.', 'The county museum of the region’s archaeology, history and art.', 'Jósa András Múzeum',
+            min=45, max=60, c='mon'),
+          H('쇼슈토 온천', 'Sóstó spa', '쇼슈토 호숫가의 온천과 물놀이장입니다.', 'The thermal baths and water park by the Sóstó lake.', 'Sóstó Gyógyfürdő Nyíregyháza',
+            min=120, max=240),
+      ],
+      hubs=hubs([DEB, BUD], ["['Nyíregyháza', '니레지하저역']"]),
+      itinerary={'days': [['', 1, 2], ['', 3, 4, 5]]},
+      season='동물원과 온천은 일 년 내내 열고, 민속촌은 4~10월이 좋습니다.|The zoo and spa are open all year; the museum village is best from April to October.',
+      stay=centre('코슈트 광장 주변', 'Around Kossuth tér', 'Kossuth tér Nyíregyháza', '시내 중심에서 쇼슈토까지 버스로 약 15분입니다.', 'Sóstó is about 15 min by bus from the centre.'),
+      routes=R(('debrecen', 'nyiregyhaza', 'train', 40, None), ('budapest', 'nyiregyhaza', 'train', 180, {'fa': '부다페스트 동역·서역|Budapest-Keleti or Nyugati'})),
+      transit=walk('시내는 걸어서 다니고, 쇼슈토까지는 시내버스를 탑니다.', 'Walk the centre; take a local bus out to Sóstó.'),
+      daytrips=[('debrecen', trip('nyiregyhaza', '기차로 약 40분. 쇼슈토 동물원과 민속촌을 봅니다.|About 40 min by train: the Sóstó zoo and museum village.'))]),
+]
+
+if __name__ == '__main__':
+    own = []
+    for c in CITIES:
+        own += c['daytrips']
+        c['daytrips'] = []
+    T.CITIES = CITIES
+    T.main()
+    for base, entry in own:
+        add_trip(f"'{base}'" if '-' in base else base, entry)
+    print(len(CITIES), 'cities')

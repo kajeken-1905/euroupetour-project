@@ -3047,6 +3047,42 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     air: [BUD()],
     rail: [['Gyula', '줄러역']],
   },
+  szombathely: {
+    air: [VIE('오스트리아 빈|Vienna, Austria'), BUD()],
+    rail: [['Szombathely', '솜버트헤이역']],
+  },
+  sarvar: {
+    air: [VIE('오스트리아 빈|Vienna, Austria'), BUD()],
+    rail: [['Sárvár', '샤르바르역']],
+  },
+  oriszentpeter: {
+    air: [VIE('오스트리아 빈|Vienna, Austria'), BUD()],
+    bus: [['Őriszentpéter', '외리센트페테르 버스 정류장', '솜버트헤이행 버스|buses to Szombathely']],
+  },
+  zirc: {
+    air: [BUD()],
+    bus: [['Zirc, autóbusz-állomás', '지르츠 버스터미널', '베스프렘행 버스|buses to Veszprém']],
+  },
+  mohacs: {
+    air: [BUD()],
+    bus: [['Mohács, autóbusz-állomás', '모하치 버스터미널', '페치행 버스|buses to Pécs']],
+  },
+  szigetvar: {
+    air: [BUD()],
+    rail: [['Szigetvár', '시게트바르역']],
+  },
+  kaposvar: {
+    air: [BUD()],
+    rail: [['Kaposvár', '커포슈바르역']],
+  },
+  mezokovesd: {
+    air: [BUD()],
+    rail: [['Mezőkövesd', '메죄쾨베슈드역', '시내까지 걸어서 약 20분|about 20 min on foot to the centre']],
+  },
+  nyiregyhaza: {
+    air: [['Debrecen (DEB)', '데브레첸 공항 (DEB)', '데브레첸|Debrecen'], BUD()],
+    rail: [['Nyíregyháza', '니레지하저역']],
+  },
 
   // —— pl ——
   warsaw: {

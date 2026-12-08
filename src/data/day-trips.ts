@@ -2869,11 +2869,23 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'siklos',
       tip: '버스로 약 1시간. 중세 성과 오스만 모스크를 보고 하르카니 온천에 들릅니다.|About 1 hr by bus: the medieval castle, the Ottoman mosque and a soak in Harkány.',
     },
+    {
+      to: 'mohacs',
+      tip: '버스로 약 1시간 20분. 모하치 전투 기념지와 부쇼 가면 전시를 봅니다.|About 1 hr 20 by bus: the battlefield memorial and the busó mask exhibition.',
+    },
+    {
+      to: 'szigetvar',
+      tip: '버스로 약 1시간. 1566년 포위전의 성과 우정 공원을 봅니다.|About 1 hr by bus: the castle of the 1566 siege and the Friendship Park.',
+    },
   ],
   eger: [
     {
       to: 'szilvasvarad',
       tip: '버스로 약 1시간. 설러이커 계곡 폭포를 걷고 리피차너 종마장을 봅니다.|About 1 hr by bus: the Szalajka Valley waterfalls and the Lipizzaner stud.',
+    },
+    {
+      to: 'mezokovesd',
+      tip: '버스로 약 50분. 마툐 자수 박물관과 허더시 지구의 공방을 봅니다.|About 50 min by bus: the Matyó embroidery museum and the workshops of the Hadas quarter.',
     },
   ],
   debrecen: [
@@ -2884,6 +2896,32 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'hortobagy',
       tip: '기차로 약 50분. 아홉 아치 다리와 목동 박물관을 보고 마차로 초원을 돕니다.|About 50 min by train: the Nine-hole Bridge, the Herdsmen Museum and a carriage ride on the plain.',
+    },
+    {
+      to: 'nyiregyhaza',
+      tip: '기차로 약 40분. 쇼슈토 동물원과 민속촌을 봅니다.|About 40 min by train: the Sóstó zoo and museum village.',
+    },
+  ],
+  koszeg: [
+    {
+      to: 'szombathely',
+      tip: '기차로 약 25분. 로마 도시 사바리아의 이시스 신전과 유적을 봅니다.|About 25 min by train: the Isis temple and Roman ruins of Savaria.',
+    },
+  ],
+  szombathely: [
+    {
+      to: 'sarvar',
+      tip: '기차로 약 25분. 르네상스 성을 보고 온천에 들릅니다.|About 25 min by train: the Renaissance castle and a soak in the spa.',
+    },
+    {
+      to: 'oriszentpeter',
+      tip: '버스로 약 1시간 30분. 외르셰그의 숲과 중세 교회를 봅니다.|About 1 hr 30 by bus: the woods and medieval churches of the Őrség.',
+    },
+  ],
+  veszprem: [
+    {
+      to: 'zirc',
+      tip: '버스로 약 35분. 시토회 수도원과 역사 도서관을 봅니다.|About 35 min by bus: the Cistercian abbey and its historic library.',
     },
   ],
 }

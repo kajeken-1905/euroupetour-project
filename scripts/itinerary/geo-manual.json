@@ -22999,5 +22999,35 @@
     46.64598,
     21.2857,
     "OSM Nominatim: Gyulai vár, Maróthy tér, Csigakert, Gyula, Gyulai járás, Bék (Wikipedia 19m)"
+  ],
+  "szombathely-h2": [
+    47.2314,
+    16.61735,
+    "OSM Nominatim: Sarlós Boldogasszony Székesegyház, 1, Mindszenty József tér, (Wikipedia 44m)"
+  ],
+  "sarvar-h1": [
+    47.25203,
+    16.9376,
+    "OSM Nominatim: Nádasdy-vár, Várkerület, Vármellék, Sárvár, Sárvári járás, V (Wikipedia 46m)"
+  ],
+  "szigetvar-h1": [
+    46.0507,
+    17.79698,
+    "OSM Nominatim: Szigetvári vár, Óvárosi híd, Móra Ferenc-lakótelep, Szigetvá (Wikipedia 100m)"
+  ],
+  "szigetvar-h2": [
+    46.07342,
+    17.81455,
+    "OSM Nominatim: Magyar-Török Barátság park (1994), 67, Csertő, Szigetvári já (Wikipedia 72m)"
+  ],
+  "nyiregyhaza-h1": [
+    47.99927,
+    21.72638,
+    "OSM Nominatim: Nyíregyházi Állatpark (Sóstó ZOO), Sóstói út, Tópart, Sóstóg (Wikipedia 105m)"
+  ],
+  "nyiregyhaza-h4": [
+    47.95218,
+    21.71358,
+    "OSM Nominatim: Jósa András múzeum, Széchenyi utca, Belváros, Nyíregyháza, N (Wikipedia 34m)"
   ]
 }

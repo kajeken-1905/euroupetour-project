@@ -8017,6 +8017,51 @@
   "tour": null
  },
  {
+  "league": "hu-nb1",
+  "qid": "Q1051340",
+  "title": "Nyíregyháza Spartacus FC",
+  "en": "Nyíregyháza Spartacus FC",
+  "ko": "니레지하저 스파르타쿠스 FC",
+  "kowiki": null,
+  "inception": "1928",
+  "site": "https://nyiregyhazaspartacus.hu/",
+  "wdVenues": [
+   "Q129980668"
+  ],
+  "wpVenues": [
+   "Városi Stadion"
+  ],
+  "loc": "Nyíregyháza",
+  "cap": "8150",
+  "venueQ": "Q129980668",
+  "venueAgree": true,
+  "venue": {
+   "en": "Városi Stadion",
+   "ko": "니레지하저 시립 경기장",
+   "kowiki": null,
+   "cap": 8150,
+   "coord": [
+    47.970278,
+    21.712778
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    1.7,
+    "nyiregyhaza"
+   ]
+  ],
+  "city": "nyiregyhaza",
+  "dist": 1.7,
+  "suburb": false,
+  "infoboxGround": [
+   "Városi Stadion"
+  ],
+  "homepage": "https://nyiregyhazaspartacus.hu/",
+  "tour": null
+ },
+ {
   "league": "pl-ekstra",
   "qid": "Q24074158",
   "title": "KS Cracovia",
