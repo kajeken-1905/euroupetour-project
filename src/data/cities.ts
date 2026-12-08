@@ -13446,7 +13446,7 @@ export const cities: City[] = [
         name: { ko: "겔레르트 언덕과 치타델라", en: "Gellért Hill and the Citadella" },
         description: { ko: "다뉴브강과 부다·페스트 시내가 한눈에 보이는 언덕 위 요새로, 11년 만인 2026년 봄에 새로 단장해 다시 열었습니다.", en: "The hilltop fortress with the widest view over the Danube and both halves of the city, reopened after renovation in spring 2026 after eleven years shut." },
         image: "/highlights/budapest-10.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Citadella%20Budapest",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Citadella%20Budapest&query_place_id=ChIJZzczEADdQUcRFJu-w9bs8RY",
         group: { ko: "부다 · 왕궁 언덕과 겔레르트 언덕", en: "Buda · Castle Hill & Gellért Hill" },
       },
       {
@@ -13550,7 +13550,7 @@ export const cities: City[] = [
         name: { ko: "영웅광장", en: "Heroes' Square" },
         description: { ko: "밀레니엄 기념비와 시티파크 입구입니다.", en: "Millennium monument and City Park gate." },
         image: "/highlights/budapest-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Heroes%20Square%20Budapest",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=H%C5%91s%C3%B6k%20tere&query_place_id=ChIJaSHx-YfbQUcRPylIurx8QTQ",
         group: { ko: "안드라시 거리와 시티 파크", en: "Andrássy Avenue & City Park" },
       },
       {
@@ -13566,7 +13566,7 @@ export const cities: City[] = [
         name: { ko: "세체니 온천", en: "Széchenyi Thermal Bath" },
         description: { ko: "황금빛 야외 온천의 상징입니다.", en: "Iconic outdoor thermal baths." },
         image: "/highlights/budapest-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sz%C3%A9chenyi%20Thermal%20Bath",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sz%C3%A9chenyi%20Thermal%20Bath&query_place_id=ChIJd1VnBYbbQUcREiSNtgjDwMs",
         group: { ko: "안드라시 거리와 시티 파크", en: "Andrássy Avenue & City Park" },
       },
       {
@@ -13636,7 +13636,7 @@ export const cities: City[] = [
         name: { ko: "서모시 마르치판 박물관", en: "Szamos Marzipan Museum" },
         description: { ko: "마르치판으로 만든 인형과 조형물을 전시하는 박물관으로, 만드는 모습을 볼 수 있는 공방과 과자점이 함께 있습니다.", en: "A museum of marzipan figures and sculptures, with a workshop where you can watch them being made and a confectionery shop." },
         image: "/highlights/szentendre-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Szamos%20Marcip%C3%A1n%20M%C3%BAzeum%20Szentendre",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Szamos%20Marcip%C3%A1n%20Szentendre&query_place_id=ChIJD6VClRjXQUcRWEZuWPGN40Q",
       },
       {
         id: "szentendre-h2",
@@ -13657,7 +13657,7 @@ export const cities: City[] = [
         name: { ko: "교회 언덕", en: "Church Hill" },
         description: { ko: "마을 위 가톨릭 성당 언덕으로 지붕과 도나우강이 내려다보입니다.", en: "The hill of the Catholic parish church, looking over the roofs and the Danube." },
         image: "/highlights/szentendre-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Templomdomb%20Szentendre",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Templom%20t%C3%A9r%20Szentendre&query_place_id=ChIJX4mH2PDXQUcRI4CmPaQzYRE",
       },
       {
         id: "szentendre-h3",
@@ -13671,7 +13671,7 @@ export const cities: City[] = [
         name: { ko: "스칸젠 야외 민속 박물관", en: "Skanzen Open-Air Museum" },
         description: { ko: "헝가리 각 지방의 옛 농가와 마을을 옮겨 놓은 넓은 야외 박물관입니다.", en: "A large open-air museum of farmhouses and villages moved here from across Hungary." },
         image: "/highlights/szentendre-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Skanzen%20Szentendre",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Skanzen%20Szentendre&query_place_id=ChIJs7sii_rVQUcRsOtvVUoYaNM",
       },
       {
         id: "szentendre-h8",
@@ -13796,14 +13796,14 @@ export const cities: City[] = [
         name: { ko: "두너커푸 광장과 강변", en: "Dunakapu Square & the riverside" },
         description: { ko: "모손 도나우강과 라바강이 만나는 강변 광장으로, 시장이 서고 산책하기 좋습니다.", en: "The riverside square where the Mosoni-Duna and Rába meet, with a market and pleasant walks." },
         image: "/highlights/gyor-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dunakapu%20t%C3%A9r%20Gy%C5%91r",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dunakapu%20t%C3%A9ri%20piac%20Gy%C5%91r&query_place_id=ChIJcfvFnke_a0cRDWELrElZ_no",
       },
       {
         id: "gyor-h4",
         name: { ko: "라바 크벨레 온천", en: "Rába Quelle Thermal Spa" },
         description: { ko: "강변의 온천·수영장 단지입니다.", en: "The riverside thermal and swimming complex." },
         image: "/highlights/gyor-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=R%C3%A1ba%20Quelle%20Gy%C5%91r",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=R%C3%A1ba%20Quelle%20Gy%C5%91r&query_place_id=ChIJKz4HZgC_a0cRFCdY0YGgoNA",
       },
       {
         id: "gyor-h5",
@@ -13869,7 +13869,7 @@ export const cities: City[] = [
         name: { ko: "페르퇴라코시 채석장", en: "Fertőrákos Quarry" },
         description: { ko: "로마 시대부터 돌을 캔 거대한 석회암 채석장으로, 안에 동굴 극장이 있습니다. 페르퇴 호수 문화 경관(유네스코) 안에 있습니다.", en: "A vast limestone quarry worked since Roman times, with a cave theatre inside, within the UNESCO-listed Fertő/Neusiedlersee cultural landscape." },
         image: "/highlights/sopron-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fert%C5%91r%C3%A1kos%20Quarry",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fert%C5%91r%C3%A1kosi%20K%C5%91fejt%C5%91%20%C3%A9s%20Barlangsz%C3%ADnh%C3%A1z&query_place_id=ChIJCc-6SDk8bEcRmbaS83jUPGg",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -13899,7 +13899,7 @@ export const cities: City[] = [
         name: { ko: "유리시치 광장", en: "Jurisics Square" },
         description: { ko: "색색의 건물과 두 성당이 둘러싼 구시가 광장입니다.", en: "The old-town square of colourful houses and two churches." },
         image: "/highlights/koszeg-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Jurisics%20t%C3%A9r%20K%C5%91szeg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=K%C5%91szeg%20V%C3%A1rosh%C3%A1za%20Jurisics%20t%C3%A9r",
       },
       {
         id: "koszeg-h3",
@@ -13950,7 +13950,7 @@ export const cities: City[] = [
         name: { ko: "개혁파 대학", en: "Reformed College of Debrecen" },
         description: { ko: "1538년 세운 학교로, 1849년 헝가리 독립 선언이 이곳 기도실에서 이뤄졌습니다. 옛 도서관을 볼 수 있습니다.", en: "The college founded in 1538, where Hungary’s 1849 Declaration of Independence was made in its oratory; its historic library can be visited." },
         image: "/highlights/debrecen-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Reformed%20College%20of%20Debrecen",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Debreceni%20Reform%C3%A1tus%20Koll%C3%A9gium&query_place_id=ChIJNRCVe30PR0cRFk11saaW6Ao",
       },
       {
         id: "debrecen-h2",
@@ -13971,7 +13971,7 @@ export const cities: City[] = [
         name: { ko: "아쿠아티쿰 온천", en: "Aquaticum" },
         description: { ko: "온천·워터파크 단지입니다.", en: "Thermal spa and water park." },
         image: "/highlights/debrecen-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Aquaticum%20Debrecen",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Aquaticum%20Debrecen&query_place_id=ChIJUwbwC-0NR0cRunKJa6Gidv8",
       },
       {
         id: "debrecen-h7",
@@ -14001,7 +14001,7 @@ export const cities: City[] = [
         name: { ko: "세체니 광장", en: "Széchenyi Square" },
         description: { ko: "카페가 늘어선 메인 광장입니다.", en: "Main square lined with cafés." },
         image: "/highlights/pecs-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sz%C3%A9chenyi%20Square%20P%C3%A9cs",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sz%C3%A9chenyi%20t%C3%A9r%20P%C3%A9cs&query_place_id=ChIJzaGQywOxQkcRT47rAt7xyOQ",
       },
       {
         id: "pecs-h2",
@@ -14022,7 +14022,7 @@ export const cities: City[] = [
         name: { ko: "초기 기독교 묘지", en: "Early Christian Necropolis" },
         description: { ko: "유네스코 지하 묘지입니다.", en: "UNESCO early Christian tombs." },
         image: "/highlights/pecs-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Early%20Christian%20Necropolis%20P%C3%A9cs",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Cella%20Septichora%20P%C3%A9cs&query_place_id=ChIJddn6sO6xQkcRbJwS1ao9kmE",
       },
       {
         id: "pecs-h6",
@@ -14076,7 +14076,7 @@ export const cities: City[] = [
           en: "In neighbouring Villánykövesd, 3 km from Villány, rows of wine cellars line the hillside lanes.",
         },
         image: "/highlights/villany-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vill%C3%A1nyk%C3%B6vesd%20pincesor",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vill%C3%A1nyk%C3%B6vesd%20Hungary",
       },
       {
         id: "villany-h3",
@@ -14091,7 +14091,7 @@ export const cities: City[] = [
         name: { ko: "하르카니 온천", en: "Harkány thermal bath" },
         description: { ko: "근처 하르카니의 온천장입니다.", en: "The thermal baths in nearby Harkány." },
         image: "/highlights/villany-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hark%C3%A1nyi%20Gy%C3%B3gyf%C3%BCrd%C5%91",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hark%C3%A1ny%20Spa&query_place_id=ChIJpakv_zBIXUcR6sHyT5VEsgY",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -14121,7 +14121,7 @@ export const cities: City[] = [
         name: { ko: "보티브 교회", en: "Votive Church" },
         description: { ko: "붉은 벽돌의 네오고딕 교회입니다.", en: "Red-brick neo-Gothic church." },
         image: "/highlights/szeged-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Votive%20Church%20Szeged",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Votive%20Church%20Szeged&query_place_id=ChIJI8rhym-IREcRw1nZNSDWbgg",
       },
       {
         id: "szeged-h7",
@@ -14142,7 +14142,7 @@ export const cities: City[] = [
         name: { ko: "하부 도시 프란치스코회 성당", en: "Lower Town Franciscan Church" },
         description: { ko: "15세기 말에 세운 고딕 성당과 수도원으로, 세게드에서 가장 오래된 건물 가운데 하나입니다.", en: "A late-15th-century Gothic church and friary, among the oldest buildings in Szeged." },
         image: "/highlights/szeged-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Als%C3%B3v%C3%A1rosi%20Ferences%20templom%20Szeged",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Als%C3%B3v%C3%A1rosi%20ferences%20templom%20Szeged&query_place_id=ChIJs0SLQgCJREcRVDM7B8iyq4Q",
       },
       {
         id: "szeged-h5",
@@ -14244,7 +14244,7 @@ export const cities: City[] = [
         name: { ko: "파프리카 박물관", en: "Paprika Museum" },
         description: { ko: "헝가리 파프리카 재배와 가공을 보여 주는 박물관입니다.", en: "A museum of growing and processing Hungarian paprika." },
         image: "/highlights/kalocsa-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Paprika%20M%C3%BAzeum%20Kalocsa",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Paprika%20M%C3%BAzeum%20Kalocsa&query_place_id=ChIJIysMwj5XQkcR2tWPkYdBgjY",
       },
       {
         id: "kalocsa-h4",
@@ -14337,7 +14337,7 @@ export const cities: City[] = [
         name: { ko: "케케스테퇴", en: "Kékestető" },
         description: { ko: "해발 1,014m 헝가리 최고봉으로, 방송탑 전망대가 있습니다.", en: "At 1,014 m Hungary’s highest point, with a lookout on the TV tower." },
         image: "/highlights/matra-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=K%C3%A9kestet%C5%91",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=K%C3%A9kestet%C5%91&query_place_id=ChIJTUnOKINeQEcRrmyu2aWDbcw",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -14376,7 +14376,7 @@ export const cities: City[] = [
         name: { ko: "홀로쾨 옛 마을", en: "Hollókő Old Village" },
         description: { ko: "17~20세기 초 팔로츠 농가가 줄지은 두 갈래 길로, 공방과 작은 박물관이 이어집니다.", en: "Two lanes of 17th–early 20th-century Palóc farmhouses, with craft workshops and small museums." },
         image: "/highlights/holloko-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Holl%C3%B3k%C5%91%20Old%20Village",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Holl%C3%B3k%C5%91%20Old%20Village&query_place_id=ChIJr33cMD4XQEcR5PGx-6jVMvw",
       },
       {
         id: "holloko-h2",
@@ -14441,7 +14441,7 @@ export const cities: City[] = [
         name: { ko: "릴러퓌레드 숲 열차", en: "Lillafüred forest railway" },
         description: { ko: "좁은 궤도 숲 열차로 계곡을 따라 오릅니다.", en: "A narrow-gauge forest railway up the valley." },
         image: "/highlights/miskolc-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lillaf%C3%BCredi%20%C3%81llami%20Erdei%20Vas%C3%BAt",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=L%C3%81EV%20kisvas%C3%BAt%20%C3%A1llom%C3%A1s%20Lillaf%C3%BCred&query_place_id=ChIJBYESX9SdQEcR_AkTXSHjrWs",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -14464,7 +14464,7 @@ export const cities: City[] = [
         name: { ko: "바러들러 동굴 (아그텔레크)", en: "Baradla Cave (Aggtelek)" },
         description: { ko: "종유석이 가득한 큰 동굴로, 아그텔레크 입구에서 짧은 투어를 합니다.", en: "A vast cave full of formations, with short tours from the Aggtelek entrance." },
         image: "/highlights/aggtelek-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Baradla-barlang%20Aggtelek",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Baradla-barlang%20Aggtelek&query_place_id=ChIJ964apRGfP0cRhEbXN2B4PtQ",
       },
       {
         id: "aggtelek-h2",
@@ -14502,7 +14502,7 @@ export const cities: City[] = [
         name: { ko: "코슈트 광장과 강변", en: "Kossuth Square & the riverside" },
         description: { ko: "와인 가게와 저장고 입구가 늘어선 작은 중앙 광장과, 두 강이 만나는 강변입니다.", en: "The small main square lined with wine shops and cellar doors, and the riverside where the two rivers meet." },
         image: "/highlights/tokaj-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kossuth%20t%C3%A9r%20Tokaj",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tokaj%20V%C3%A1rosh%C3%A1za",
       },
       {
         id: "tokaj-h2",
@@ -14604,7 +14604,7 @@ export const cities: City[] = [
         name: { ko: "피스키 산책로", en: "Pisky promenade" },
         description: { ko: "수도원 뒤 언덕 가장자리를 따라 이어지는 산책로로, 발라톤 호수와 남쪽 기슭이 내려다보입니다.", en: "The promenade along the hill edge behind the abbey, looking over Lake Balaton to the southern shore." },
         image: "/highlights/tihany-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pisky%20s%C3%A9t%C3%A1ny%20Tihany",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pisky%20s%C3%A9t%C3%A1ny%20Tihany&query_place_id=ChIJwVbaQL69aUcRXR19IjBJIgo",
       },
       {
         id: "tihany-h3",
@@ -14661,7 +14661,7 @@ export const cities: City[] = [
         name: { ko: "구시가와 시청 광장", en: "Old town & Town Hall Square" },
         description: { ko: "바로크 건물과 보행자 거리가 이어지는 구시가입니다.", en: "A Baroque old town of pedestrian streets." },
         image: "/highlights/szekesfehervar-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=V%C3%A1rosh%C3%A1z%20t%C3%A9r%20Sz%C3%A9kesfeh%C3%A9rv%C3%A1r",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sz%C3%A9kesfeh%C3%A9rv%C3%A1r%20V%C3%A1rosh%C3%A1za",
       },
       {
         id: "szekesfehervar-h3",
@@ -14675,7 +14675,7 @@ export const cities: City[] = [
         name: { ko: "보리 성", en: "Bory Castle" },
         description: { ko: "조각가 보리 예뇌가 40년 가까이 직접 지은 성으로, 탑과 회랑에 조각이 가득합니다.", en: "The castle sculptor Jenő Bory built himself over nearly 40 years, its towers and arcades full of statues." },
         image: "/highlights/szekesfehervar-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bory-v%C3%A1r",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bory-v%C3%A1r%20Sz%C3%A9kesfeh%C3%A9rv%C3%A1r",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -14698,7 +14698,7 @@ export const cities: City[] = [
         name: { ko: "성채 지구", en: "Castle district" },
         description: { ko: "좁은 언덕 위로 바로크 건물과 성당이 이어지고, 끝의 전망대에서 계곡이 보입니다.", en: "Baroque buildings and churches along a narrow hill, ending at a lookout over the valley." },
         image: "/highlights/veszprem-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Veszpr%C3%A9mi%20v%C3%A1r",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Veszpr%C3%A9m%20Castle%20Hill%20Heroes%20Gate",
       },
       {
         id: "veszprem-h2",
@@ -14719,7 +14719,7 @@ export const cities: City[] = [
         name: { ko: "헤렌드 도자기 공방", en: "Herend Porcelain Manufactory" },
         description: { ko: "1826년부터 이어 온 도자기 공방으로, 박물관과 작업 시연이 있습니다.", en: "The porcelain works founded in 1826, with a museum and live demonstrations." },
         image: "/highlights/veszprem-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Herend%20Porcelanium",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Porcelanium%20Herend&query_place_id=ChIJCX4p63SdaUcRx15FJdXNzD4",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -14763,7 +14763,7 @@ export const cities: City[] = [
         name: { ko: "발라톤 유람선", en: "Lake Balaton boat trip" },
         description: { ko: "부두에서 티하니 등으로 가는 유람선이 떠납니다.", en: "Boats leave the pier for Tihany and around the lake." },
         image: "/highlights/balatonfured-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Balatonf%C3%BCred%20haj%C3%B3%C3%A1llom%C3%A1s",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Balatonf%C3%BCred%20Haj%C3%B3%C3%A1llom%C3%A1s&query_place_id=ChIJqU5-qge9aUcR-fpPRNErSJU",
       }
     ],
   },
@@ -14792,7 +14792,7 @@ export const cities: City[] = [
         name: { ko: "승천 성당", en: "Church of the Ascension" },
         description: { ko: "마울베르치의 바로크 프레스코로 벽과 천장이 덮인 성당입니다.", en: "A church covered in Baroque frescoes by Maulbertsch." },
         image: "/highlights/sumeg-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Nagyboldogasszony-templom%20S%C3%BCmeg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Church%20of%20the%20Ascension%20S%C3%BCmeg&query_place_id=ChIJoZtGCrUXaUcRzoI6B0tOrp8",
       },
       {
         id: "sumeg-h3",
@@ -14878,7 +14878,7 @@ export const cities: City[] = [
         name: { ko: "호숫가 부두", en: "Lakeside pier & promenade" },
         description: { ko: "발라톤 호수 유람선이 뜨는 부두와 호숫가 산책로입니다.", en: "The pier where Balaton cruise boats leave, and the lakeside promenade." },
         image: "/highlights/keszthely-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Keszthely%20pier&query_place_id=ChIJEyLPfK7iaEcR32qVwx-ZnNM",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Keszthely%20Haj%C3%B3%C3%A1llom%C3%A1s",
       },
       {
         id: "keszthely-h4",
@@ -14930,7 +14930,7 @@ export const cities: City[] = [
         name: { ko: "케스트헤이 페슈테티치 궁전", en: "Festetics Palace (Keszthely)" },
         description: { ko: "근처 케스트헤이의 바로크 궁전과 도서관입니다.", en: "The Baroque palace and library in nearby Keszthely." },
         image: "/highlights/heviz-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Festetics-kast%C3%A9ly",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Festetics%20Palace%20Keszthely&query_place_id=ChIJ65Os9GAdaUcRnnsIWtC_aUA",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
