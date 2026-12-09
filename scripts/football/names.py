@@ -86,3 +86,4 @@ VENUE_KO.update({'Stadion Schnabelholz':'캐시포인트 아레나'})
 SUBURB.update({'SC Rheindorf Altach':('알타흐','Altach')})
 
 VENUE_KO.update({'Stadion Rujevica':'스타디온 루예비차','Opus Arena':'오푸스 아레나','Stadion Varteks':'스타디온 바르테크스','Stadion Aldo Drosina':'스타디온 알도 드로시나'})
+VENUE_KO.update({'Gradski stadion Koprivnica':'코프리브니차 시립 경기장'})

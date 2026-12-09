@@ -12294,6 +12294,114 @@ export const cityTransitById: Record<string, CityTransit> = {
     apps: [
     ],
   },
+  sisak: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내와 요새는 걸어서 다닙니다. 치고치는 차가 편합니다.',
+      en: 'Walk the town and the fortress; Čigoć is easiest by car.',
+    },
+    apps: [
+    ],
+  },
+  koprivnica: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 흘레비네는 차가 편합니다.',
+      en: 'Walk the town; Hlebine is easiest by car.',
+    },
+    apps: [
+    ],
+  },
+  pozega: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 쿠트예보는 차가 편합니다.',
+      en: 'Walk the town; Kutjevo is easiest by car.',
+    },
+    apps: [
+    ],
+  },
+  'slavonski-brod': {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내와 요새는 걸어서 다닙니다.',
+      en: 'Walk the town and the fortress.',
+    },
+    apps: [
+    ],
+  },
+  djakovo: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '대성당과 종마장은 걸어서 다닙니다.',
+      en: 'Walk between the cathedral and the stud.',
+    },
+    apps: [
+    ],
+  },
+  knin: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 요새까지는 오르막입니다.',
+      en: 'Walk the town; the fortress is uphill.',
+    },
+    apps: [
+    ],
+  },
+  sinj: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다.',
+      en: 'Walk the town.',
+    },
+    apps: [
+    ],
+  },
+  imotski: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '두 호수와 요새는 시내에서 걸어서 닿습니다.',
+      en: 'Both lakes and the fort are on foot from town.',
+    },
+    apps: [
+    ],
+  },
+  metkovic: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 비드와 삼각주는 차나 투어로 갑니다.',
+      en: 'Walk the town; Vid and the delta need a car or a tour.',
+    },
+    apps: [
+    ],
+  },
+  crikvenica: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '시내와 해변은 걸어서 다닙니다.',
+      en: 'Walk the town and the beach.',
+    },
+    apps: [
+    ],
+  },
+  cres: {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 루베니체와 벨리는 차가 편합니다.',
+      en: 'Walk the town; Lubenice and Beli are easiest by car.',
+    },
+    apps: [
+    ],
+  },
+  cakovec: {
+    modes: ['walk', 'bus', 'train'],
+    howTo: {
+      ko: '시내와 성은 걸어서 다닙니다.',
+      en: 'Walk the town and the castle.',
+    },
+    apps: [
+    ],
+  },
   // —— si ——
   samobor: {
     modes: ['walk', 'bus', 'taxi'],

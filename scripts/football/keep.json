@@ -15605,5 +15605,50 @@
   ],
   "homepage": "https://nkistra.com/",
   "tour": null
+ },
+ {
+  "league": "hr-hnl",
+  "qid": "Q368909",
+  "title": "NK Slaven Belupo",
+  "en": "NK Slaven Belupo",
+  "ko": "NK 슬라벤 벨루포",
+  "kowiki": "NK 슬라벤 벨루포",
+  "inception": "1907",
+  "site": "https://nk-slaven-belupo.hr/",
+  "wdVenues": [
+   "Q3442471"
+  ],
+  "wpVenues": [
+   "Gradski stadion Koprivnica"
+  ],
+  "loc": "koprivnica",
+  "cap": "4000",
+  "venueQ": "Q3442471",
+  "venueAgree": true,
+  "venue": {
+   "en": "Gradski stadion Koprivnica",
+   "ko": null,
+   "kowiki": null,
+   "cap": 4000,
+   "coord": [
+    46.166111,
+    16.834722
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    0.7,
+    "koprivnica"
+   ]
+  ],
+  "city": "koprivnica",
+  "dist": 0.7,
+  "suburb": false,
+  "infoboxGround": [
+   "Gradski stadion Koprivnica"
+  ],
+  "homepage": "https://nk-slaven-belupo.hr/",
+  "tour": null
  }
 ]

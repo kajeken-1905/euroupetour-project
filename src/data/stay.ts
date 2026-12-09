@@ -3793,6 +3793,49 @@ export const STAY: Record<string, StayArea[]> = {
     a('스톤에서 묵기', 'In Ston', 'Ston', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
     a('두브로브니크에서 다녀오기', 'Base in Dubrovnik', 'Dubrovnik', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간 15분입니다.|About 1 hr 15 by bus.'),
   ],
+  sisak: [
+    a('시사크에서 묵기', 'In Sisak', 'Sisak', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('자그레브에서 다녀오기', 'Base in Zagreb', 'Zagreb', '거점에서 다녀오기|Day trip from a base', '기차로 약 1시간입니다.|About 1 hr by train.'),
+  ],
+  koprivnica: [
+    a('시내 중심', 'Town centre', 'Zrinski trg Koprivnica', '처음 가는 여행에 추천|Best for a first visit', '광장과 박물관, 역이 모두 걸어서 닿습니다.|The square, the museum and the station are all on foot.'),
+  ],
+  pozega: [
+    a('시내 중심', 'Town centre', 'Trg Svetog Trojstva Požega', '처음 가는 여행에 추천|Best for a first visit', '광장과 대성당이 모두 걸어서 닿습니다.|The square and the cathedral are both on foot.'),
+  ],
+  'slavonski-brod': [
+    a('시내 중심', 'Town centre', 'Trg Ivane Brlić-Mažuranić Slavonski Brod', '처음 가는 여행에 추천|Best for a first visit', '요새와 광장, 강변이 모두 걸어서 닿습니다.|The fortress, the square and the riverside are all on foot.'),
+  ],
+  djakovo: [
+    a('자코보에서 묵기', 'In Đakovo', 'Đakovo', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('오시예크에서 다녀오기', 'Base in Osijek', 'Osijek', '거점에서 다녀오기|Day trip from a base', '버스나 기차로 약 45분입니다.|About 45 min by bus or train.'),
+  ],
+  knin: [
+    a('크닌에서 묵기', 'In Knin', 'Knin', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('시베니크에서 다녀오기', 'Base in Šibenik', 'Šibenik', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간입니다.|About 1 hr by bus.'),
+  ],
+  sinj: [
+    a('시니에서 묵기', 'In Sinj', 'Sinj', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('스플리트에서 다녀오기', 'Base in Split', 'Split', '거점에서 다녀오기|Day trip from a base', '버스로 약 45분입니다.|About 45 min by bus.'),
+  ],
+  imotski: [
+    a('이모츠키에서 묵기', 'In Imotski', 'Imotski', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('마카르스카에서 다녀오기', 'Base in Makarska', 'Makarska', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간입니다.|About 1 hr by bus.'),
+  ],
+  metkovic: [
+    a('메트코비치에서 묵기', 'In Metković', 'Metković', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('두브로브니크에서 다녀오기', 'Base in Dubrovnik', 'Dubrovnik', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간 45분입니다.|About 1 hr 45 by bus.'),
+  ],
+  crikvenica: [
+    a('바닷가', 'Seafront', 'Gradsko kupalište Crikvenica', '처음 가는 여행에 추천|Best for a first visit', '해변과 산책로, 호텔이 모여 있습니다.|The beach, the promenade and the hotels are all here.'),
+  ],
+  cres: [
+    a('항구 주변', 'Around the harbour', 'Gradska loža Cres', '처음 가는 여행에 추천|Best for a first visit', '옛 시가지와 쾌속선 부두가 걸어서 닿습니다.|The old town and the catamaran pier are on foot.'),
+  ],
+  cakovec: [
+    a('차코베츠에서 묵기', 'In Čakovec', 'Čakovec', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('바라주딘에서 다녀오기', 'Base in Varaždin', 'Varaždin', '거점에서 다녀오기|Day trip from a base', '기차로 약 15분입니다.|About 15 min by train.'),
+  ],
   akureyri: [
     a('시내 중심', 'Town centre', 'Akureyri town centre', '걸어서 다니기|Walkable', '작은 도시라 교회와 식당, 상점, 항구를 걸어서 다닙니다.|A compact town where the church, restaurants, shops and harbour are all walkable.'),
   ],

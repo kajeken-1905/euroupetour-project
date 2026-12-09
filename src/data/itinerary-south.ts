@@ -159,6 +159,18 @@ export const itinerarySouth: Record<string, RawItinerary> = {
   ilok: {"days": [["", 1, 4, 3, 2]]},
   'stari-grad': {"days": [["", 1, 2, 4], ["", 3]]},
   ston: {"days": [["", 1, 2, 3]]},
+  sisak: {"days": [["", 1, 2]], "trips": [["\uce58\uace0\uce58 \ud669\uc0c8 \ub9c8\uc744|\u010cigo\u0107", 3]]},
+  koprivnica: {"days": [["", 1], ["", 2]]},
+  pozega: {"days": [["", 1, 2]], "trips": [["\ucfe0\ud2b8\uc608\ubcf4|Kutjevo", 3]]},
+  'slavonski-brod': {"days": [["", 3, 1, 2]]},
+  djakovo: {"days": [["", 1, 3, 2]]},
+  knin: {"days": [["", 1, 2]]},
+  sinj: {"days": [["", 2, 1, 3]]},
+  imotski: {"days": [["", 1, 3, 2]]},
+  metkovic: {"days": [["", 1, 3]], "trips": [["\ub124\ub808\ud2b8\ubc14 \uc0bc\uac01\uc8fc|Neretva delta", 2]]},
+  crikvenica: {"days": [["", 1]]},
+  cres: {"days": [["", 1], ["", 2]], "trips": [["\ubca8\ub9ac|Beli", 3]]},
+  cakovec: {"days": [["", 1, 2]], "trips": [["\uc288\ud2b8\ub9ac\uace0\ubc14|\u0160trigova", 3]]},
   istanbul: {
     days: [
       ['술탄아흐메트|Sultanahmet', 8, 1, 2, 7, 6],

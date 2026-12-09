@@ -1604,6 +1604,14 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'primosten',
       tip: '버스로 약 1시간. 반도 마을과 돌담 포도밭, 해변을 봅니다.|About 1 hr by bus: the peninsula town, the stone-walled vineyards and its beaches.',
     },
+    {
+      to: 'sinj',
+      tip: '버스로 약 45분. 기마 대회 알카의 박물관과 성모 성지를 봅니다.|About 45 min by bus: the Alka tournament museum and the shrine of Our Lady.',
+    },
+    {
+      to: 'imotski',
+      tip: '버스로 약 1시간 30분. 싱크홀 속 붉은 호수와 푸른 호수를 봅니다.|About 1 hr 30 by bus: the Red and Blue Lakes in their sinkholes.',
+    },
   ],
   dubrovnik: [
     {
@@ -2175,6 +2183,14 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'ljubljana',
       tip: '류블랴나성과 트로모스토비예 다리, 용의 다리를 봅니다.|Ljubljana Castle, the Triple Bridge and the Dragon Bridge.',
+    },
+    {
+      to: 'sisak',
+      tip: '기차로 약 1시간. 강가의 세모꼴 요새를 보고, 봄~여름엔 치고치 황새 마을까지 갑니다.|About 1 hr by train: the triangular river fortress, and from spring to summer the stork village of Čigoć.',
+    },
+    {
+      to: 'koprivnica',
+      tip: '기차로 약 1시간 15분. 포드라비나의 중심 도시와 흘레비네 나이브 아트를 봅니다.|About 1 hr 15 by train: the Podravina town and Hlebine’s naïve art.',
     },
   ],
   sofia: [
@@ -2969,6 +2985,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'primosten',
       tip: '버스로 약 30분. 둑길로 이어진 반도 마을과 언덕 위 성당, 돌담 포도밭을 봅니다.|About 30 min by bus: the causeway town, its hilltop church and the stone-walled vineyards.',
     },
+    {
+      to: 'knin',
+      tip: '버스로 약 1시간. 언덕 위의 거대한 요새와 크르카강 수원을 봅니다.|About 1 hr by bus: the huge hilltop fortress and the source of the Krka.',
+    },
   ],
   vukovar: [
     {
@@ -2981,11 +3001,33 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'ilok',
       tip: '버스로 약 1시간 40분. 크로아티아 동쪽 끝 와인 도시입니다.|About 1 hr 40 by bus: the wine town at Croatia’s eastern tip.',
     },
+    {
+      to: 'djakovo',
+      tip: '버스로 약 45분. 붉은 벽돌 대성당과 리피자너 종마장을 봅니다.|About 45 min by bus: the red-brick cathedral and the Lipizzaner stud.',
+    },
   ],
   hvar: [
     {
       to: 'stari-grad',
       tip: '버스로 약 30분. 유네스코 평야와 헥토로비치의 트브르달 성을 봅니다.|About 30 min by bus: the UNESCO plain and Hektorović’s Tvrdalj.',
+    },
+  ],
+  'slavonski-brod': [
+    {
+      to: 'pozega',
+      tip: '버스로 약 1시간. 바로크 광장과 쿠트예보 와인 산지를 봅니다.|About 1 hr by bus: the Baroque square and the Kutjevo wine area.',
+    },
+  ],
+  rijeka: [
+    {
+      to: 'crikvenica',
+      tip: '버스로 약 40분. 바닷가 휴양 도시의 해변과 산책로를 걷습니다.|About 40 min by bus: the seaside resort’s beach and promenade.',
+    },
+  ],
+  varazdin: [
+    {
+      to: 'cakovec',
+      tip: '기차로 약 15분. 해자로 둘러싸인 즈린스키 성과 메지무례 박물관을 봅니다.|About 15 min by train: the moated Zrinski castle and the Museum of Međimurje.',
     },
   ],
 }

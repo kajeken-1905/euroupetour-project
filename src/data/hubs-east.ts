@@ -588,6 +588,61 @@ export const hubsEast: Record<string, RawCityHubs> = {
     air: [DBV()],
     bus: [['Ston', '스톤 버스 정류장', '두브로브니크·오레비치행 버스|buses to Dubrovnik and Orebić']],
   },
+  sisak: {
+    air: [ZAG()],
+    rail: [['Sisak', '시사크역']],
+    bus: [['Autobusni kolodvor Sisak', '시사크 버스터미널']],
+  },
+  koprivnica: {
+    air: [ZAG()],
+    rail: [['Koprivnica', '코프리브니차역']],
+    bus: [['Autobusni kolodvor Koprivnica', '코프리브니차 버스터미널']],
+  },
+  pozega: {
+    air: [['Osijek (OSI)', '오시예크 공항 (OSI)', '오시예크|Osijek'], ZAG()],
+    bus: [['Autobusni kolodvor Požega', '포제가 버스터미널']],
+  },
+  'slavonski-brod': {
+    air: [['Osijek (OSI)', '오시예크 공항 (OSI)', '오시예크|Osijek'], ZAG()],
+    rail: [['Slavonski Brod', '슬라본스키브로드역']],
+    bus: [['Autobusni kolodvor Slavonski Brod', '슬라본스키브로드 버스터미널']],
+  },
+  djakovo: {
+    air: [['Osijek (OSI)', '오시예크 공항 (OSI)', '오시예크|Osijek'], ZAG()],
+    rail: [['Đakovo', '자코보역']],
+    bus: [['Autobusni kolodvor Đakovo', '자코보 버스터미널']],
+  },
+  knin: {
+    air: [SPU(), ['Zadar (ZAD)', '자다르 공항 (ZAD)', '자다르|Zadar']],
+    rail: [['Knin', '크닌역']],
+    bus: [['Autobusni kolodvor Knin', '크닌 버스터미널']],
+  },
+  sinj: {
+    air: [SPU()],
+    bus: [['Autobusni kolodvor Sinj', '시니 버스터미널']],
+  },
+  imotski: {
+    air: [SPU()],
+    bus: [['Autobusni kolodvor Imotski', '이모츠키 버스터미널']],
+  },
+  metkovic: {
+    air: [DBV(), SPU()],
+    bus: [['Autobusni kolodvor Metković', '메트코비치 버스터미널']],
+  },
+  crikvenica: {
+    air: [['Rijeka (RJK)', '리예카 공항 (RJK)', '크르크섬|Krk island'], ZAG()],
+    bus: [['Autobusni kolodvor Crikvenica', '츠리크베니차 버스 정류장']],
+  },
+  cres: {
+    air: [['Rijeka (RJK)', '리예카 공항 (RJK)', '크르크섬|Krk island']],
+    bus: [['Cres', '츠레스 버스 정류장', '리예카·자그레브행 버스|buses to Rijeka and Zagreb']],
+    port: [['Luka Cres', '츠레스 항구', '리예카행 쾌속선|catamaran to Rijeka']],
+  },
+  cakovec: {
+    air: [ZAG()],
+    rail: [['Čakovec', '차코베츠역']],
+    bus: [['Autobusni kolodvor Čakovec', '차코베츠 버스터미널']],
+  },
 
   // —— si ——
   ljubljana: {

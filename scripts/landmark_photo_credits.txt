@@ -8534,3 +8534,47 @@ cities/ston.jpg | https://commons.wikimedia.org/wiki/File:Mali_Ston-04.jpg | Pub
 highlights/ston-1.jpg | https://commons.wikimedia.org/wiki/File:Ston-Fort-04.jpg | Public domain | László Szalai (Beyond silence)
 highlights/ston-2.jpg | https://commons.wikimedia.org/wiki/File:Ston_i_solana_sa_zidina_9280664.JPG | CC BY-SA 3.0 | Quahadi Añtó 10:37, 1 October 2014 (UTC)
 highlights/ston-3.jpg | https://commons.wikimedia.org/wiki/File:Mali_ston_9280672.JPG | CC BY-SA 3.0 | Quahadi Añtó 10:26, 1 October 2014 (UTC)
+cities/sisak.jpg | https://commons.wikimedia.org/wiki/File:Sisak_Fortress.jpg | CC BY-SA 2.5 | Darko Tepert Donatus
+highlights/sisak-1.jpg | https://commons.wikimedia.org/wiki/File:Sisak,_pevnost_a_%C5%99eka_Kupa.jpg | CC BY 3.0 | I would appreciate being notified if you use my work outside
+highlights/sisak-2.jpg | https://commons.wikimedia.org/wiki/File:4_Aurei,_Constantine_I,_two_emperors_holding_a_globe,_Siscia,_305-306_AD_-_Bode-Museum_-_DSC02725.JPG | Public domain | Daderot
+highlights/sisak-3.jpg | https://commons.wikimedia.org/wiki/File:Cigoc_rode.jpg | CC BY-SA 4.0 | Fraxinus
+cities/koprivnica.jpg | https://commons.wikimedia.org/wiki/File:Koprivnica,_Krsko_DP_2016-05-07.jpg | CC BY-SA 4.0 | Eleassar
+highlights/koprivnica-1.jpg | https://commons.wikimedia.org/wiki/File:Glavni.trg.koprivnica.JPG | CC BY-SA 3.0 | Mihovilhrgovic
+cities/pozega.jpg | https://commons.wikimedia.org/wiki/File:Turisti%C4%8Dko_obele%C5%BEje_Po%C5%BEega.jpg | CC BY-SA 4.0 | BrankaVV
+highlights/pozega-1.jpg | https://commons.wikimedia.org/wiki/File:Z-410_Ku%C5%BEni_pil_sv_Trojstvo_-_Po%C5%BEega.jpg | CC BY-SA 4.0 | Zveber2
+highlights/pozega-2.jpg | https://commons.wikimedia.org/wiki/File:Katedrala_Sv._Terezije_Avilske_02.jpg | CC BY-SA 4.0 | SMESNJAKphotoZ
+highlights/pozega-3.jpg | https://www.flickr.com/photos/22822922@N00/22508986262 | CC BY-SA 2.0 | Dr Korom
+cities/slavonski-brod.jpg | https://commons.wikimedia.org/wiki/File:Slavonski_Brod_(%D0%A1%D0%BB%D0%B0%D0%B2%D0%BE%D0%BD%D1%81%D0%BA%D0%B8_%D0%91%D1%80%D0%BE%D0%B4,_%D0%A5%D1%80%D0%B2%D0%B0%D1%82%D1%81%D0%BA%D0%B0).jpg | CC BY-SA 4.0 | Petar Milošević
+highlights/slavonski-brod-1.jpg | https://commons.wikimedia.org/wiki/File:Tvr%C4%91ava_Brod_(Brod_Fortress,_Slavonski_Brod,_Croatia).jpg | CC BY-SA 4.0 | Petar Milošević
+highlights/slavonski-brod-2.jpg | https://commons.wikimedia.org/wiki/File:Franjeva%C4%8Dki_samostan.jpg | CC BY 3.0 | Frka
+highlights/slavonski-brod-3.jpg | https://commons.wikimedia.org/wiki/File:Kip_Ivane_Brli%C4%87_Ma%C5%BEurani%C4%87_prekriven_snijegom.jpg | CC BY-SA 4.0 | AVISEP
+cities/djakovo.jpg | https://commons.wikimedia.org/wiki/File:State_Stud_Farm_in_%C4%90akovo_(Croatia),_location_Ivandvor,_2015-05-01_(1243).JPG | CC BY-SA 4.0 | Tromber
+highlights/djakovo-1.jpg | https://commons.wikimedia.org/wiki/File:Cathedral_of_%C4%90akovo,_Croatia_(interior).jpg | CC BY-SA 4.0 | Pudelek
+highlights/djakovo-2.jpg | https://commons.wikimedia.org/wiki/File:State_Stud_Farm_in_%C4%90akovo_(Croatia),_location_Ivandvor,_2015-05-01_(1248).JPG | CC BY-SA 4.0 | Tromber
+highlights/djakovo-3.jpg | https://commons.wikimedia.org/wiki/File:Macedonian_memorial_and_Strossmayer_statue_in_the_crypt_of_the_%C4%90akovo_Cathedral.jpg | CC BY-SA 4.0 | MirkoS18
+cities/knin.jpg | https://commons.wikimedia.org/wiki/File:Knin_24.jpg | CC BY-SA 4.0 | CroatianPalpatine
+highlights/knin-1.jpg | https://commons.wikimedia.org/wiki/File:Kninska_tvr%C4%91ava_16.jpg | CC BY-SA 4.0 | CroatianPalpatine
+highlights/knin-2.jpg | https://commons.wikimedia.org/wiki/File:Izvor_rijeke_Krke_-_panoramio.jpg | CC BY-SA 3.0 | kolerambo
+cities/sinj.jpg | https://commons.wikimedia.org/wiki/File:Sinj_-_ca._2010-_kulturnadobra.hr_Z-5117.jpg | CC BY-SA 3.0 hr | Unknown authorUnknown author
+highlights/sinj-1.jpg | https://commons.wikimedia.org/wiki/File:Museum_of_The_Alka_of_Sinj_18_40_51_548000.jpeg | CC BY-SA 4.0 | Zblace
+highlights/sinj-2.jpg | https://commons.wikimedia.org/wiki/File:Basilica_of_the_Miraculous_Madonna_of_Sinj.jpg | CC BY-SA 4.0 | JialiangGao
+highlights/sinj-3.jpg | https://commons.wikimedia.org/wiki/File:Tvr%C4%91ava_Kami%C4%8Dak.JPG | CC BY-SA 4.0 | Silverije
+cities/imotski.jpg | https://commons.wikimedia.org/wiki/File:Red_Lake_Imotski_002.jpg | CC BY-SA 4.0 | Modro jezero
+highlights/imotski-1.jpg | https://commons.wikimedia.org/wiki/File:Blue_Lake_in_Mount_Cook_National_Park.jpg | CC BY-SA 4.0 | Krzysztof Golik
+highlights/imotski-2.jpg | https://commons.wikimedia.org/wiki/File:Red_Lake_Imotski_002.jpg | CC BY-SA 4.0 | Modro jezero
+highlights/imotski-3.jpg | https://commons.wikimedia.org/wiki/File:Topana_overlooking_the_Blue_Lake_in_Imotski,_2021.jpg | CC BY-SA 4.0 | Saxum
+cities/metkovic.jpg | https://www.flickr.com/photos/64079936@N08/28825143511 | CC BY-SA 2.0 | Miroslav Vajdić
+highlights/metkovic-1.jpg | https://commons.wikimedia.org/wiki/File:Muzej_narona.jpg | CC BY-SA 3.0 | MaGa
+highlights/metkovic-2.jpg | https://commons.wikimedia.org/wiki/File:Dubrova%C4%8Dko-neretvanska_(30221528926).jpg | CC BY 2.0 | Miguel Mendez
+highlights/metkovic-3.jpg | https://commons.wikimedia.org/wiki/File:Vaga_Metkovic.JPG | CC BY 3.0 | Ma▀▄Ga
+cities/crikvenica.jpg | https://commons.wikimedia.org/wiki/File:Crikvenica_view_of_town_from_Harbour.jpg | CC BY-SA 4.0 | Foobian
+highlights/crikvenica-1.jpg | https://commons.wikimedia.org/wiki/File:Crikvenica_096_(5152094260).jpg | CC BY-SA 2.0 | János Korom Dr.  &gt;14 Million views from Wien, Austria
+cities/cres.jpg | https://commons.wikimedia.org/wiki/File:Cres_croatia_.jpg | CC BY-SA 3.0 de | Arne Müseler
+highlights/cres-1.jpg | https://commons.wikimedia.org/wiki/File:Cres-Cres1.jpg | Public domain | Sl-Ziga
+highlights/cres-2.jpg | https://commons.wikimedia.org/wiki/File:Lubenice-Cres1.jpg | Public domain | Sl-Ziga
+highlights/cres-3.jpg | https://commons.wikimedia.org/wiki/File:Beli-Cres_02.jpg | CC BY-SA 4.0 | Alexander Leisser
+cities/cakovec.jpg | https://commons.wikimedia.org/wiki/File:Upregnuti_lipicanci_(%C4%8Cakovec,_Croatia).jpg | CC BY-SA 3.0 | Silverije
+highlights/cakovec-1.jpg | https://commons.wikimedia.org/wiki/File:Muzej_Me%C4%91imurja,_%C4%8Cakovec_-_portreti_i_odje%C4%87a_Zrinskih.jpg | CC0 | Silverije
+highlights/cakovec-2.jpg | https://commons.wikimedia.org/wiki/File:Z-907_Crkva_sv._Nikole_s_franjeva%C4%8Dkim_samostanom.jpg | CC BY-SA 4.0 | Jmcck2017
+highlights/cakovec-3.jpg | https://commons.wikimedia.org/wiki/File:Crkva_sv._Jeronima,_%C5%A0trigova_(Croatia)_-_sjeverozapad.jpg | CC BY-SA 3.0 | Silverije
+highlights/koprivnica-2.jpg | https://commons.wikimedia.org/wiki/File:Museum_Hlebine.jpg | CC BY-SA 3.0 | Croq

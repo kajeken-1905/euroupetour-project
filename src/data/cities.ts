@@ -56564,8 +56564,8 @@ export const cities: City[] = [
       },
       {
         id: "zagreb-h2",
-        name: { ko: "금지된 촬영 박물관", en: "Museum of Broken Relationships" },
-        description: { ko: "독특한 콘셉트 박물관입니다.", en: "Unique concept museum." },
+        name: { ko: "실연 박물관", en: "Museum of Broken Relationships" },
+        description: { ko: "헤어진 연인들이 세계 곳곳에서 보내온 물건과 사연을 전시하는 박물관입니다.", en: "A museum of objects and stories sent in from around the world by people whose relationships have ended." },
         image: "/highlights/zagreb-2.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Museum%20of%20Broken%20Relationships",
         group: { ko: "윗마을(고르니 그라드)", en: "Upper Town (Gornji grad)" },
@@ -56765,6 +56765,42 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "sisak",
+    countryId: "hr",
+    lat: 45.4872,
+    lng: 16.3761,
+    signatureImage: "/cities/sisak.jpg",
+    name: { ko: "시사크", en: "Sisak" },
+    nativeName: "Sisak",
+    blurb: {
+      ko: "쿠파강과 사바강이 만나는 곳의 도시. 로마 시대 시스키아에서 시작했고, 1593년 오스만 군대를 막아 낸 세모꼴 요새가 강가에 남아 있습니다. 근처 론스코폴레 습지는 황새 마을로 유명합니다.",
+      en: "A town where the Kupa meets the Sava, founded as Roman Siscia; the triangular fortress where an Ottoman army was beaten in 1593 still stands on the riverbank, and the nearby Lonjsko Polje wetlands are known for their stork villages.",
+    },
+    highlights: [
+      {
+        id: "sisak-h1",
+        name: { ko: "시사크 요새", en: "Sisak Fortress" },
+        description: { ko: "쿠파강 가에 선 16세기 세모꼴 요새로, 1593년 시사크 전투에서 오스만 군대를 막아 냈습니다.", en: "A triangular 16th-century fortress on the Kupa, where an Ottoman army was defeated at the Battle of Sisak in 1593." },
+        image: "/highlights/sisak-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Stari%20grad%20Sisak",
+      },
+      {
+        id: "sisak-h2",
+        name: { ko: "시사크 시립 박물관", en: "Sisak Town Museum" },
+        description: { ko: "로마 도시 시스키아의 유물과 시사크의 역사를 보여 주는 박물관입니다.", en: "A museum of finds from Roman Siscia and the history of Sisak." },
+        image: "/highlights/sisak-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gradski%20muzej%20Sisak",
+      },
+      {
+        id: "sisak-h3",
+        name: { ko: "치고치 황새 마을", en: "Čigoć stork village" },
+        description: { ko: "론스코폴레 자연공원 안의 마을로, 지붕마다 황새 둥지가 있어 ‘유럽 황새 마을’로 뽑혔습니다. 목조 전통 가옥이 늘어서 있습니다.", en: "A village in Lonjsko Polje Nature Park with a stork’s nest on nearly every roof, named a European Stork Village, lined with traditional wooden houses." },
+        image: "/highlights/sisak-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C4%8Cigo%C4%87",
+      }
+    ],
+  },
+  {
     id: "karlovac",
     countryId: "hr",
     lat: 45.487,
@@ -56848,6 +56884,35 @@ export const cities: City[] = [
         image: "/highlights/varazdin-4.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dvorac%20Trako%C5%A1%C4%87an",
         group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
+    id: "koprivnica",
+    countryId: "hr",
+    lat: 46.1628,
+    lng: 16.8275,
+    signatureImage: "/cities/koprivnica.jpg",
+    name: { ko: "코프리브니차", en: "Koprivnica" },
+    nativeName: "Koprivnica",
+    blurb: {
+      ko: "드라바강 가까운 포드라비나 지방의 중심 도시. 근처 흘레비네 마을은 농부 화가들이 유리 뒷면에 그린 ‘흘레비네 화파’ 나이브 아트의 고향입니다.",
+      en: "The main town of the Podravina region near the Drava; the nearby village of Hlebine is the home of the Hlebine School of naïve art, painted by farmers on the back of glass.",
+    },
+    highlights: [
+      {
+        id: "koprivnica-h1",
+        name: { ko: "즈린스키 광장", en: "Zrinski Square" },
+        description: { ko: "바로크 건물과 카페가 둘러싼 코프리브니차의 중앙 광장입니다.", en: "Koprivnica’s main square, ringed by Baroque buildings and cafés." },
+        image: "/highlights/koprivnica-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=City%20of%20Koprivnica%20-%20Government&query_place_id=ChIJ0fH-fgMnZkcRbK8qq9wHu8M",
+      },
+      {
+        id: "koprivnica-h2",
+        name: { ko: "흘레비네 나이브 아트 갤러리", en: "Gallery of Naïve Art, Hlebine" },
+        description: { ko: "1930년대 농부 화가들이 시작한 흘레비네 화파의 유리화와 유화를 모은 갤러리입니다.", en: "A gallery of glass paintings and oils by the Hlebine School, begun by farmer-painters in the 1930s." },
+        image: "/highlights/koprivnica-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Galerija%20naivne%20umjetnosti%20Hlebine",
       }
     ],
   },
@@ -56938,6 +57003,28 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "crikvenica",
+    countryId: "hr",
+    lat: 45.1772,
+    lng: 14.6928,
+    signatureImage: "/cities/crikvenica.jpg",
+    name: { ko: "츠리크베니차", en: "Crikvenica" },
+    nativeName: "Crikvenica",
+    blurb: {
+      ko: "리예카 남쪽 바닷가의 휴양 도시. 19세기 말부터 해수욕장으로 이름났고, 긴 모래·자갈 해변과 바닷가 산책로가 이어집니다.",
+      en: "A seaside resort south of Rijeka, known for sea bathing since the late 19th century, with long sand-and-pebble beaches and a seafront promenade.",
+    },
+    highlights: [
+      {
+        id: "crikvenica-h1",
+        name: { ko: "츠리크베니차 해변과 산책로", en: "Crikvenica beach & promenade" },
+        description: { ko: "시내 앞으로 길게 이어진 해변과 야자수 산책로로, 크르크섬이 건너다보입니다.", en: "The long town beach and palm-lined promenade, looking across to the island of Krk." },
+        image: "/highlights/crikvenica-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gradsko%20kupali%C5%A1te%20Crikvenica",
+      }
+    ],
+  },
+  {
     id: "krk",
     countryId: "hr",
     lat: 45.0262,
@@ -57023,6 +57110,42 @@ export const cities: City[] = [
         image: "/highlights/rab-4.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rajska%20pla%C5%BEa%20Lopar",
         group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
+    id: "cres",
+    countryId: "hr",
+    lat: 44.9606,
+    lng: 14.4078,
+    signatureImage: "/cities/cres.jpg",
+    name: { ko: "츠레스", en: "Cres" },
+    nativeName: "Cres",
+    blurb: {
+      ko: "크바르네르만의 긴 섬 츠레스의 중심 마을. 베네치아풍 항구 마을이고, 섬 북쪽에선 멸종 위기의 흰목대머리수리를 보호하며, 절벽 위 마을 루베니체가 유명합니다.",
+      en: "The main town of the long Kvarner island of Cres, a Venetian-style harbour town; the island’s north protects the endangered griffon vulture, and the clifftop village of Lubenice is famous.",
+    },
+    highlights: [
+      {
+        id: "cres-h1",
+        name: { ko: "츠레스 옛 시가지와 로자", en: "Cres old town & loggia" },
+        description: { ko: "항구를 둘러싼 베네치아풍 골목과 15세기 로자(회랑)가 있는 옛 시가지입니다.", en: "Venetian-style lanes around the harbour and a 15th-century loggia." },
+        image: "/highlights/cres-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gradska%20vrata%20Cres",
+      },
+      {
+        id: "cres-h2",
+        name: { ko: "루베니체", en: "Lubenice" },
+        description: { ko: "바다 위 378m 절벽 꼭대기의 돌집 마을로, 아래 만의 해변까지 가파른 길이 이어집니다.", en: "A stone village on a clifftop 378 m above the sea, with a steep path down to a beach in the bay below." },
+        image: "/highlights/cres-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lubenice",
+      },
+      {
+        id: "cres-h3",
+        name: { ko: "벨리 흰목대머리수리 센터", en: "Beli griffon vulture centre" },
+        description: { ko: "섬 북쪽 벨리 마을의 방문자 센터로, 흰목대머리수리 보호와 섬의 자연을 소개합니다.", en: "A visitor centre in the village of Beli on the island’s north, devoted to protecting the griffon vulture and to the island’s nature." },
+        image: "/highlights/cres-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Beli%20Visitor%20Centre%20Cres",
       }
     ],
   },
@@ -57814,6 +57937,35 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "knin",
+    countryId: "hr",
+    lat: 44.0406,
+    lng: 16.1997,
+    signatureImage: "/cities/knin.jpg",
+    name: { ko: "크닌", en: "Knin" },
+    nativeName: "Knin",
+    blurb: {
+      ko: "크르카강 상류 스피치산 위에 거대한 요새가 선 도시. 중세 크로아티아 왕국의 수도였고, 근처에 크르카강 수원과 폭포가 있습니다.",
+      en: "A town under a huge fortress on Spas hill near the source of the Krka; it was a capital of the medieval Croatian kingdom, and the Krka spring and waterfalls are close by.",
+    },
+    highlights: [
+      {
+        id: "knin-h1",
+        name: { ko: "크닌 요새", en: "Knin Fortress" },
+        description: { ko: "언덕 위로 길게 이어진 크로아티아 최대급 요새로, 중세 왕국 시대부터 여러 번 고쳐 쌓았습니다. 안에 크닌 박물관이 있습니다.", en: "One of the largest fortresses in Croatia, stretching along the hilltop and rebuilt many times since the medieval kingdom, with the Knin Museum inside." },
+        image: "/highlights/knin-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kninska%20tvr%C4%91ava",
+      },
+      {
+        id: "knin-h2",
+        name: { ko: "크르카 수원과 크르치치 폭포", en: "Krka spring & Krčić waterfall" },
+        description: { ko: "크르카강이 시작되는 샘으로, 겨울~봄엔 바로 위 크르치치 개울이 20m 폭포가 되어 떨어집니다.", en: "The spring where the Krka begins; in winter and spring the Krčić stream above it falls 20 m as a waterfall." },
+        image: "/highlights/knin-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Izvor%20Krke%20Knin&query_place_id=ChIJqRggxsc9YEcRxXGeM2fTOIA",
+      }
+    ],
+  },
+  {
     id: "rovinj",
     countryId: "hr",
     lat: 45.0811,
@@ -58444,6 +58596,78 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "metkovic",
+    countryId: "hr",
+    lat: 43.0539,
+    lng: 17.6483,
+    signatureImage: "/cities/metkovic.jpg",
+    name: { ko: "메트코비치", en: "Metković" },
+    nativeName: "Metković",
+    blurb: {
+      ko: "네레트바강 하구 삼각주의 도시. 운하와 귤밭이 이어지는 삼각주를 전통 나룻배로 돌고, 근처 비드 마을에서는 로마 도시 나로나의 유적을 그 자리에서 봅니다.",
+      en: "A town on the Neretva delta, where you tour the canals and mandarin orchards in traditional flat boats; in nearby Vid the Roman city of Narona can be seen where it was found.",
+    },
+    highlights: [
+      {
+        id: "metkovic-h1",
+        name: { ko: "나로나 고고학 박물관", en: "Narona Archaeological Museum" },
+        description: { ko: "로마 신전 터 위에 지은 박물관으로, 발굴된 황제 조각상들을 원래 자리에서 보여 줍니다.", en: "A museum built over a Roman temple, showing the excavated imperial statues where they were found." },
+        image: "/highlights/metkovic-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Arheolo%C5%A1ki%20muzej%20Narona",
+      },
+      {
+        id: "metkovic-h2",
+        name: { ko: "네레트바 삼각주 나룻배 투어", en: "Neretva delta boat tour" },
+        description: { ko: "전통 나룻배를 타고 갈대숲 운하와 귤밭 사이를 도는 투어입니다.", en: "A ride in a traditional flat boat through reed-lined canals and mandarin orchards." },
+        image: "/highlights/metkovic-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Neretva%20delta%20boat%20safari",
+      },
+      {
+        id: "metkovic-h3",
+        name: { ko: "조류 박물관", en: "Ornithological Collection" },
+        description: { ko: "네레트바 삼각주에 사는 새 수백 종의 표본을 모은 전시관입니다.", en: "A collection of hundreds of bird species of the Neretva delta." },
+        image: "/highlights/metkovic-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ornitolo%C5%A1ka%20zbirka%20Metkovi%C4%87",
+      }
+    ],
+  },
+  {
+    id: "cakovec",
+    countryId: "hr",
+    lat: 46.3897,
+    lng: 16.4339,
+    signatureImage: "/cities/cakovec.jpg",
+    name: { ko: "차코베츠", en: "Čakovec" },
+    nativeName: "Čakovec",
+    blurb: {
+      ko: "크로아티아 최북단 메지무례 지방의 중심 도시. 즈린스키 가문의 성이 공원 한가운데 남아 있고, 주변 언덕은 화이트 와인 산지입니다.",
+      en: "The main town of Međimurje, Croatia’s northernmost region, with the Zrinski family’s castle in the middle of a park; the hills around it grow white wine.",
+    },
+    highlights: [
+      {
+        id: "cakovec-h1",
+        name: { ko: "즈린스키 성과 메지무례 박물관", en: "Zrinski Castle & Museum of Međimurje" },
+        description: { ko: "해자로 둘러싸인 즈린스키 가문의 성으로, 메지무례 지방의 역사와 민속을 보여 주는 박물관이 들어 있습니다.", en: "The moated castle of the Zrinski family, housing the Museum of Međimurje with the region’s history and folk life." },
+        image: "/highlights/cakovec-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muzej%20Me%C4%91imurja%20%C4%8Cakovec",
+      },
+      {
+        id: "cakovec-h2",
+        name: { ko: "성 니콜라 성당", en: "St Nicholas’ Church" },
+        description: { ko: "시내 중심의 프란치스코회 바로크 성당입니다.", en: "The Franciscan Baroque church in the town centre." },
+        image: "/highlights/cakovec-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Crkva%20sv.%20Nikole%20%C4%8Cakovec",
+      },
+      {
+        id: "cakovec-h3",
+        name: { ko: "슈트리고바 성 히에로니무스 성당", en: "St Jerome’s Church, Štrigova" },
+        description: { ko: "와인 언덕 위의 18세기 바로크 성당으로, 이반 랑거의 벽화가 있습니다.", en: "An 18th-century Baroque church on the wine hills, with frescoes by Ivan Ranger." },
+        image: "/highlights/cakovec-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Crkva%20sv.%20Jeronima%20%C5%A0trigova",
+      }
+    ],
+  },
+  {
     id: "trogir",
     countryId: "hr",
     lat: 43.5147,
@@ -58550,6 +58774,42 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "sinj",
+    countryId: "hr",
+    lat: 43.7036,
+    lng: 16.6394,
+    signatureImage: "/cities/sinj.jpg",
+    name: { ko: "시니", en: "Sinj" },
+    nativeName: "Sinj",
+    blurb: {
+      ko: "스플리트 내륙 체티나 들판의 도시. 1715년 오스만 군대를 물리친 것을 기념해 해마다 8월 기사들이 말을 달려 고리를 창으로 찌르는 ‘시니 알카’가 열리며, 유네스코 무형유산입니다.",
+      en: "A town on the Cetina plain inland from Split; every August its knights gallop to spear a ring in the Sinjska Alka, held since a 1715 victory over the Ottomans and inscribed by UNESCO as intangible heritage.",
+    },
+    highlights: [
+      {
+        id: "sinj-h1",
+        name: { ko: "시니 알카 박물관", en: "Museum of the Sinjska Alka" },
+        description: { ko: "300년 넘게 이어 온 기마 대회 알카의 의상과 무기, 역사를 보여 주는 박물관입니다.", en: "A museum of the costumes, weapons and history of the Alka tournament, held for over 300 years." },
+        image: "/highlights/sinj-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muzej%20Sinjske%20alke",
+      },
+      {
+        id: "sinj-h2",
+        name: { ko: "시니 성모 성지", en: "Shrine of Our Lady of Sinj" },
+        description: { ko: "1715년 승리를 성모의 기적으로 여기는 순례 성당으로, 성모 그림이 모셔져 있습니다.", en: "A pilgrimage church honouring the Virgin, credited with the 1715 victory, home to her revered painting." },
+        image: "/highlights/sinj-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sveti%C5%A1te%20%C4%8Cudotvorne%20Gospe%20Sinjske",
+      },
+      {
+        id: "sinj-h3",
+        name: { ko: "카미차크 요새", en: "Kamičak Fortress" },
+        description: { ko: "시내 위 언덕의 18세기 요새로, 체티나 들판이 내려다보입니다.", en: "An 18th-century fort on the hill above town, looking over the Cetina plain." },
+        image: "/highlights/sinj-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tvr%C4%91ava%20Kami%C4%8Dak%20Sinj",
+      }
+    ],
+  },
+  {
     id: "makarska",
     countryId: "hr",
     lat: 43.2969,
@@ -58590,6 +58850,42 @@ export const cities: City[] = [
         image: "/highlights/makarska-4.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Punta%20Rata%20Brela",
         group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
+    id: "imotski",
+    countryId: "hr",
+    lat: 43.4456,
+    lng: 17.2156,
+    signatureImage: "/cities/imotski.jpg",
+    name: { ko: "이모츠키", en: "Imotski" },
+    nativeName: "Imotski",
+    blurb: {
+      ko: "헤르체고비나 국경 가까운 내륙 도시. 석회암 땅이 무너져 생긴 깊은 싱크홀 호수 두 곳, 붉은 호수와 푸른 호수가 시내 바로 옆에 있습니다.",
+      en: "An inland town near the Herzegovina border with two lakes in deep limestone sinkholes, the Red Lake and the Blue Lake, right beside the town.",
+    },
+    highlights: [
+      {
+        id: "imotski-h1",
+        name: { ko: "푸른 호수", en: "Blue Lake" },
+        description: { ko: "시내 바로 아래의 싱크홀 호수로, 여름엔 물이 줄어 바닥까지 걸어 내려가 수영을 하기도 합니다.", en: "A sinkhole lake just below the town; in summer the water drops and people walk down to swim." },
+        image: "/highlights/imotski-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Modro%20jezero%20Imotski",
+      },
+      {
+        id: "imotski-h2",
+        name: { ko: "붉은 호수", en: "Red Lake" },
+        description: { ko: "깊이 500m가 넘는 싱크홀 속 호수로, 붉은 절벽에 둘러싸여 있습니다. 위에서 내려다봅니다.", en: "A lake in a sinkhole over 500 m deep, ringed by red cliffs and seen from the rim." },
+        image: "/highlights/imotski-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Crveno%20jezero%20Imotski",
+      },
+      {
+        id: "imotski-h3",
+        name: { ko: "토파나 요새", en: "Topana Fortress" },
+        description: { ko: "푸른 호수 위 절벽에 선 옛 요새 터로, 호수와 시내가 내려다보입니다.", en: "The remains of a fort on the cliff above the Blue Lake, looking over the lake and the town." },
+        image: "/highlights/imotski-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Topana%20Imotski",
       }
     ],
   },
@@ -58657,6 +58953,78 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "pozega",
+    countryId: "hr",
+    lat: 45.3403,
+    lng: 17.6853,
+    signatureImage: "/cities/pozega.jpg",
+    name: { ko: "포제가", en: "Požega" },
+    nativeName: "Požega",
+    blurb: {
+      ko: "슬라보니아 산들로 둘러싸인 ‘황금 계곡’의 옛 도시. 바로크 삼위일체 광장이 아름답고, 근처 쿠트예보는 13세기 수도원 와인 저장고로 이름난 와인 산지입니다.",
+      en: "An old town in the “Golden Valley” ringed by the Slavonian hills, with a beautiful Baroque Holy Trinity Square; nearby Kutjevo is a wine area famous for its 13th-century monastic cellar.",
+    },
+    highlights: [
+      {
+        id: "pozega-h1",
+        name: { ko: "성 삼위일체 광장", en: "Holy Trinity Square" },
+        description: { ko: "1749년 흑사병이 끝난 것을 기념한 삼위일체 기둥이 서 있는 바로크 광장입니다.", en: "A Baroque square around a Holy Trinity column put up in 1749 when the plague ended." },
+        image: "/highlights/pozega-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Holy%20Trinity%20square%20Po%C5%BEega",
+      },
+      {
+        id: "pozega-h2",
+        name: { ko: "포제가 대성당", en: "Požega Cathedral" },
+        description: { ko: "18세기 말에 지은 아빌라의 성 테레사 대성당으로, 크로아티아 화가들의 벽화가 있습니다.", en: "The late-18th-century Cathedral of St Teresa of Ávila, with murals by Croatian painters." },
+        image: "/highlights/pozega-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C5%BDupa%20Svete%20Terezije%20Avilske%20Po%C5%BEega&query_place_id=ChIJZX7vbwCFXUcRL1W5CO3l3_I",
+      },
+      {
+        id: "pozega-h3",
+        name: { ko: "쿠트예보 와인 저장고", en: "Kutjevo wine cellar" },
+        description: { ko: "1232년 시토회 수도원이 만든 와인 저장고로, 지금도 와인을 숙성하고 시음을 합니다.", en: "A wine cellar founded by Cistercian monks in 1232, still ageing wine and offering tastings." },
+        image: "/highlights/pozega-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kutjeva%C4%8Dki%20podrum&query_place_id=ChIJURYPKe91XUcR85qD3YVOJSA",
+      }
+    ],
+  },
+  {
+    id: "slavonski-brod",
+    countryId: "hr",
+    lat: 45.1603,
+    lng: 18.0156,
+    signatureImage: "/cities/slavonski-brod.jpg",
+    name: { ko: "슬라본스키브로드", en: "Slavonski Brod" },
+    nativeName: "Slavonski Brod",
+    blurb: {
+      ko: "사바강 건너 보스니아를 마주한 슬라보니아의 도시. 18세기 오스트리아가 쌓은 거대한 별 모양 요새가 남아 있고, 동화 작가 이바나 브를리치마주라니치가 살았던 곳입니다.",
+      en: "A Slavonian town facing Bosnia across the Sava, with a huge star-shaped fortress built by the Austrians in the 18th century; the children’s author Ivana Brlić-Mažuranić lived here.",
+    },
+    highlights: [
+      {
+        id: "slavonski-brod-h1",
+        name: { ko: "브로드 요새", en: "Brod Fortress" },
+        description: { ko: "18세기 오스만 국경을 지키려고 쌓은 별 모양 요새로, 크로아티아에서 손꼽히게 큰 바로크 요새입니다. 안에 미술관과 박물관이 있습니다.", en: "A star-shaped fortress built in the 18th century to guard the Ottoman border, one of the largest Baroque forts in Croatia, with galleries and a museum inside." },
+        image: "/highlights/slavonski-brod-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tvr%C4%91ava%20Brod",
+      },
+      {
+        id: "slavonski-brod-h2",
+        name: { ko: "프란치스코회 수도원", en: "Franciscan monastery" },
+        description: { ko: "18세기에 지은 바로크 수도원과 성 삼위일체 성당으로, 회랑이 아름답습니다.", en: "An 18th-century Baroque friary and Holy Trinity church with a fine cloister." },
+        image: "/highlights/slavonski-brod-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Franjeva%C4%8Dki%20samostan%20Slavonski%20Brod",
+      },
+      {
+        id: "slavonski-brod-h3",
+        name: { ko: "이바나 브를리치마주라니치 광장", en: "Ivana Brlić-Mažuranić Square" },
+        description: { ko: "시내 중심 광장으로, 작가의 동상과 옛 집이 있습니다. 사바강 산책로로 이어집니다.", en: "The main square, with a statue of the author and her old house, leading down to the Sava promenade." },
+        image: "/highlights/slavonski-brod-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Monument%20of%20Ivana%20Brli%C4%87-Ma%C5%BEurani%C4%87&query_place_id=ChIJ5xAVN-i5XUcR07dHPEkph7s",
+      }
+    ],
+  },
+  {
     id: "osijek",
     countryId: "hr",
     lat: 45.555,
@@ -58697,6 +59065,42 @@ export const cities: City[] = [
         image: "/highlights/osijek-4.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Nature%20Park%20Kopa%C4%8Dki%20Rit&query_place_id=ChIJbZGcXSXdXEcRcg01wR2INGc",
         group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
+    id: "djakovo",
+    countryId: "hr",
+    lat: 45.31,
+    lng: 18.41,
+    signatureImage: "/cities/djakovo.jpg",
+    name: { ko: "자코보", en: "Đakovo" },
+    nativeName: "Đakovo",
+    blurb: {
+      ko: "슬라보니아 평원의 주교 도시. 19세기 슈트로스마예르 주교가 지은 붉은 벽돌 대성당이 평원 멀리서도 보이고, 1506년부터 이어 온 리피자너 국립 종마장이 있습니다.",
+      en: "A bishop’s town on the Slavonian plain, whose red-brick cathedral, built by Bishop Strossmayer in the 19th century, can be seen far across the fields; it also has a state Lipizzaner stud dating back to 1506.",
+    },
+    highlights: [
+      {
+        id: "djakovo-h1",
+        name: { ko: "자코보 대성당", en: "Đakovo Cathedral" },
+        description: { ko: "1866~1882년에 지은 성 베드로 대성당으로, 높이 84m의 두 탑과 성경 이야기 벽화가 있습니다.", en: "St Peter’s Cathedral, built 1866–1882, with two 84 m towers and murals of Bible stories." },
+        image: "/highlights/djakovo-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Katedrala%20sv.%20Petra%20%C4%90akovo",
+      },
+      {
+        id: "djakovo-h2",
+        name: { ko: "자코보 국립 종마장", en: "Đakovo State Stud" },
+        description: { ko: "1506년 기록이 남은 리피자너 종마장으로, 시내 마구간에서 말을 보고 근처 이반다르 목장에서 말들이 뛰노는 모습을 봅니다.", en: "A Lipizzaner stud recorded since 1506; see the horses in the town stables and running free at the nearby Ivandvor farm." },
+        image: "/highlights/djakovo-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dr%C5%BEavna%20ergela%20%C4%90akovo",
+      },
+      {
+        id: "djakovo-h3",
+        name: { ko: "슈트로스마예르 박물관", en: "Strossmayer Museum" },
+        description: { ko: "대성당을 지은 슈트로스마예르 주교의 삶과 자코보의 역사를 보여 주는 박물관입니다.", en: "A museum of Bishop Strossmayer, who built the cathedral, and of Đakovo’s history." },
+        image: "/highlights/djakovo-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Spomen-muzej%20biskupa%20Josipa%20Jurja%20Strossmayera",
       }
     ],
   },
