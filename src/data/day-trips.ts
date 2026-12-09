@@ -1600,6 +1600,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'sibenik',
       tip: '버스로 약 1시간 30분. 돌로만 지은 대성당을 보고 크르카 폭포까지 묶으면 하루가 꽉 찹니다.|About 1 hr 30 by bus: the all-stone cathedral, and adding the Krka falls fills the day.',
     },
+    {
+      to: 'primosten',
+      tip: '버스로 약 1시간. 반도 마을과 돌담 포도밭, 해변을 봅니다.|About 1 hr by bus: the peninsula town, the stone-walled vineyards and its beaches.',
+    },
   ],
   dubrovnik: [
     {
@@ -1618,6 +1622,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'trebinje',
       tip: '버스로 약 1시간 15분(국경 포함). 플라타너스 광장과 오스만 다리, 수도원 와인 저장고를 봅니다.|About 1 hr 15 by bus including the border: the plane-tree square, the Ottoman bridge and the monastery wine cellar.',
     },
+    {
+      to: 'ston',
+      tip: '버스로 약 1시간 15분. 유럽에서 가장 긴 성벽을 걷고 말리스톤에서 굴을 맛봅니다.|About 1 hr 15 by bus: walk Europe’s longest walls and eat oysters in Mali Ston.',
+    },
   ],
   zadar: [
     {
@@ -1627,6 +1635,18 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'sibenik',
       tip: '버스로 약 1시간 25분. 대성당과 요새를 보고 크르카 국립공원도 함께 다녀올 수 있습니다.|About 1 hr 25 by bus: the cathedral and fortresses, and you can add Krka National Park.',
+    },
+    {
+      to: 'nin',
+      tip: '버스로 약 30분. 세계에서 가장 작은 대성당과 소금밭, 모래 해변을 봅니다.|About 30 min by bus: the smallest cathedral, the salt pans and a sandy beach.',
+    },
+    {
+      to: 'pag',
+      tip: '버스로 약 1시간. 바위섬의 계획도시와 레이스, 양젖 치즈를 맛봅니다.|About 1 hr by bus: the planned town on the rocky island, its lace and sheep’s cheese.',
+    },
+    {
+      to: 'starigrad-paklenica',
+      tip: '버스로 약 1시간. 파클레니차 국립공원의 석회암 협곡을 걷습니다.|About 1 hr by bus: hike the limestone canyons of Paklenica National Park.',
     },
   ],
   dublin: [
@@ -2922,6 +2942,50 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'zirc',
       tip: '버스로 약 35분. 시토회 수도원과 역사 도서관을 봅니다.|About 35 min by bus: the Cistercian abbey and its historic library.',
+    },
+  ],
+  porec: [
+    {
+      to: 'motovun',
+      tip: '차로 약 40분. 언덕 위 성벽 마을과 송로버섯 숲을 봅니다(버스 적음).|About 40 min by car: the walled hilltop town and the truffle forest (few buses).',
+    },
+    {
+      to: 'groznjan',
+      tip: '차로 약 45분. 갤러리가 모인 예술가 마을로, 모토분과 묶어 다녀오기 좋습니다.|About 45 min by car: the artists’ village, easy to pair with Motovun.',
+    },
+  ],
+  pula: [
+    {
+      to: 'labin',
+      tip: '버스로 약 1시간. 언덕 위 옛 시가지와 바닷가 라바츠를 봅니다.|About 1 hr by bus: the hilltop old town and seaside Rabac.',
+    },
+  ],
+  sibenik: [
+    {
+      to: 'skradin',
+      tip: '버스로 약 30분. 봄~가을엔 배를 타고 크르카 국립공원 폭포로 들어갑니다.|About 30 min by bus; from spring to autumn take the park boat up to the Krka falls.',
+    },
+    {
+      to: 'primosten',
+      tip: '버스로 약 30분. 둑길로 이어진 반도 마을과 언덕 위 성당, 돌담 포도밭을 봅니다.|About 30 min by bus: the causeway town, its hilltop church and the stone-walled vineyards.',
+    },
+  ],
+  vukovar: [
+    {
+      to: 'ilok',
+      tip: '버스로 약 45분. 도나우강 위 성과 15세기 와인 저장고를 봅니다.|About 45 min by bus: the castle above the Danube and the 15th-century wine cellars.',
+    },
+  ],
+  osijek: [
+    {
+      to: 'ilok',
+      tip: '버스로 약 1시간 40분. 크로아티아 동쪽 끝 와인 도시입니다.|About 1 hr 40 by bus: the wine town at Croatia’s eastern tip.',
+    },
+  ],
+  hvar: [
+    {
+      to: 'stari-grad',
+      tip: '버스로 약 30분. 유네스코 평야와 헥토로비치의 트브르달 성을 봅니다.|About 30 min by bus: the UNESCO plain and Hektorović’s Tvrdalj.',
     },
   ],
 }

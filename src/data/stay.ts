@@ -3747,6 +3747,52 @@ export const STAY: Record<string, StayArea[]> = {
     a('플리트비차 셀로 마을', 'Plitvica Selo village', 'Plitvica Selo', '조용한 마을|A quiet village', '3번 입구까지 걸어서 15~20분입니다. 이 입구에서는 표를 팔지 않으니 온라인으로 미리 사세요.|15–20 minutes’ walk to Entrance 3, which sells no tickets, so buy online in advance.'),
     a('라코비차·라스토케', 'Rakovica and Rastoke', 'Rakovica, Croatia', '차 여행·가성비|By car, better value', '공원 북쪽 마을들로 더 싸고 라스토케 마을이 예쁩니다. 차가 있어야 합니다.|Villages north of the park, cheaper, with pretty Rastoke; you need a car.'),
   ],
+  motovun: [
+    a('모토분에서 묵기', 'In Motovun', 'Motovun', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('포레치에서 다녀오기', 'Base in Poreč', 'Poreč', '거점에서 다녀오기|Day trip from a base', '차로 약 40분입니다. 버스가 적습니다.|About 40 min by car; buses are few.'),
+  ],
+  groznjan: [
+    a('그로즈냔에서 묵기', 'In Grožnjan', 'Grožnjan', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('포레치에서 다녀오기', 'Base in Poreč', 'Poreč', '거점에서 다녀오기|Day trip from a base', '차로 약 45분입니다. 정기 버스가 거의 없습니다.|About 45 min by car; almost no scheduled buses.'),
+  ],
+  labin: [
+    a('라바츠', 'Rabac', 'Rabac', '처음 가는 여행에 추천|Best for a first visit', '해변 호텔이 모여 있고 옛 시가지까지 버스로 약 10분입니다.|Beach hotels, about 10 min by bus from the old town.'),
+  ],
+  'mali-losinj': [
+    a('항구 주변', 'Around the harbour', 'Riva Mali Lošinj', '처음 가는 여행에 추천|Best for a first visit', '박물관과 식당, 쾌속선 부두가 모두 걸어서 닿습니다.|The museum, restaurants and the catamaran pier are all on foot.'),
+  ],
+  nin: [
+    a('닌에서 묵기', 'In Nin', 'Nin', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('자다르에서 다녀오기', 'Base in Zadar', 'Zadar', '거점에서 다녀오기|Day trip from a base', '버스로 약 30분입니다.|About 30 min by bus.'),
+  ],
+  pag: [
+    a('파그에서 묵기', 'In Pag', 'Pag', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('자다르에서 다녀오기', 'Base in Zadar', 'Zadar', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간입니다.|About 1 hr by bus.'),
+  ],
+  'starigrad-paklenica': [
+    a('스타리그라드에서 묵기', 'In Starigrad', 'Starigrad', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('자다르에서 다녀오기', 'Base in Zadar', 'Zadar', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간입니다.|About 1 hr by bus.'),
+  ],
+  skradin: [
+    a('스크라딘에서 묵기', 'In Skradin', 'Skradin', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('시베니크에서 다녀오기', 'Base in Šibenik', 'Šibenik', '거점에서 다녀오기|Day trip from a base', '버스로 약 30분입니다.|About 30 min by bus.'),
+  ],
+  primosten: [
+    a('프리모슈텐에서 묵기', 'In Primošten', 'Primošten', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('시베니크에서 다녀오기', 'Base in Šibenik', 'Šibenik', '거점에서 다녀오기|Day trip from a base', '버스로 약 30분입니다.|About 30 min by bus.'),
+  ],
+  ilok: [
+    a('일로크에서 묵기', 'In Ilok', 'Ilok', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('부코바르에서 다녀오기', 'Base in Vukovar', 'Vukovar', '거점에서 다녀오기|Day trip from a base', '버스로 약 45분입니다.|About 45 min by bus.'),
+  ],
+  'stari-grad': [
+    a('스타리그라드에서 묵기', 'In Stari Grad', 'Stari Grad', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('흐바르에서 다녀오기', 'Base in Hvar', 'Hvar', '거점에서 다녀오기|Day trip from a base', '버스로 약 30분입니다.|About 30 min by bus.'),
+  ],
+  ston: [
+    a('스톤에서 묵기', 'In Ston', 'Ston', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('두브로브니크에서 다녀오기', 'Base in Dubrovnik', 'Dubrovnik', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간 15분입니다.|About 1 hr 15 by bus.'),
+  ],
   akureyri: [
     a('시내 중심', 'Town centre', 'Akureyri town centre', '걸어서 다니기|Walkable', '작은 도시라 교회와 식당, 상점, 항구를 걸어서 다닙니다.|A compact town where the church, restaurants, shops and harbour are all walkable.'),
   ],

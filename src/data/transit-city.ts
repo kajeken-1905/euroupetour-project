@@ -12186,6 +12186,114 @@ export const cityTransitById: Record<string, CityTransit> = {
       ta('uber'),
     ],
   },
+  motovun: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 주차장에서 성문까지 오르막입니다.',
+      en: 'Walk the town; it is uphill from the car park to the gate.',
+    },
+    apps: [
+    ],
+  },
+  groznjan: {
+    modes: ['walk'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 차가 있어야 닿기 쉽습니다.',
+      en: 'Walk the village; it is easiest to reach by car.',
+    },
+    apps: [
+    ],
+  },
+  labin: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '옛 시가지는 걸어서 다니고, 라바츠는 버스로 갑니다.',
+      en: 'Walk the old town; take the bus down to Rabac.',
+    },
+    apps: [
+    ],
+  },
+  'mali-losinj': {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '시내와 항구는 걸어서 다니고, 벨리로시니는 버스로 갑니다.',
+      en: 'Walk the town and harbour; take the bus to Veli Lošinj.',
+    },
+    apps: [
+    ],
+  },
+  nin: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 섬 마을이라 다리 두 개로 들어갑니다.',
+      en: 'Walk the town, reached over two small bridges.',
+    },
+    apps: [
+    ],
+  },
+  pag: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '옛 시가지는 걸어서 다닙니다.',
+      en: 'Walk the old town.',
+    },
+    apps: [
+    ],
+  },
+  'starigrad-paklenica': {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을에서 국립공원 입구까지 걸어서 약 30분입니다.',
+      en: 'About 30 min on foot from the village to the park entrance.',
+    },
+    apps: [
+    ],
+  },
+  skradin: {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 폭포까지는 국립공원 배(봄~가을)로 갑니다.',
+      en: 'Walk the town; take the park boat to the falls (spring to autumn).',
+    },
+    apps: [
+    ],
+  },
+  primosten: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the town.',
+    },
+    apps: [
+    ],
+  },
+  ilok: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '언덕 위 옛 시가지는 걸어서 다닙니다.',
+      en: 'Walk the upper town.',
+    },
+    apps: [
+    ],
+  },
+  'stari-grad': {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 페리항과 흐바르 시내는 버스로 갑니다.',
+      en: 'Walk the town; buses go to the ferry port and Hvar town.',
+    },
+    apps: [
+    ],
+  },
+  ston: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을과 성벽, 말리스톤은 걸어서 다닙니다.',
+      en: 'Walk the town, the walls and Mali Ston.',
+    },
+    apps: [
+    ],
+  },
   // —— si ——
   samobor: {
     modes: ['walk', 'bus', 'taxi'],

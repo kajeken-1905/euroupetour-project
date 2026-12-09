@@ -538,6 +538,56 @@ export const hubsEast: Record<string, RawCityHubs> = {
     air: [SPU('트로기르에서 가까움|close to Trogir')],
     bus: [['Autobusni kolodvor Trogir', '트로기르 버스터미널']],
   },
+  motovun: {
+    air: [['Pula (PUY)', '풀라 공항 (PUY)', '풀라|Pula']],
+    bus: [['Motovun', '모토분 버스 정류장', '파진·포레치행 버스 적음|few buses to Pazin and Poreč']],
+  },
+  groznjan: {
+    air: [['Pula (PUY)', '풀라 공항 (PUY)', '풀라|Pula']],
+    bus: [['Grožnjan', '그로즈냔', '정기 버스 거의 없음|almost no scheduled buses']],
+  },
+  labin: {
+    air: [['Pula (PUY)', '풀라 공항 (PUY)', '풀라|Pula'], ['Rijeka (RJK)', '리예카 공항 (RJK)', '크르크섬|Krk island']],
+    bus: [['Autobusni kolodvor Labin', '라빈 버스터미널']],
+  },
+  'mali-losinj': {
+    air: [['Rijeka (RJK)', '리예카 공항 (RJK)', '크르크섬|Krk island'], ZAG()],
+    bus: [['Mali Lošinj', '말리로시니 버스 정류장', '리예카·자그레브행 버스|buses to Rijeka and Zagreb']],
+    port: [['Luka Mali Lošinj', '말리로시니 항구', '리예카행 쾌속선|catamaran to Rijeka']],
+  },
+  nin: {
+    air: [['Zadar (ZAD)', '자다르 공항 (ZAD)', '자다르|Zadar']],
+    bus: [['Nin', '닌 버스 정류장', '자다르행 버스|buses to Zadar']],
+  },
+  pag: {
+    air: [['Zadar (ZAD)', '자다르 공항 (ZAD)', '자다르|Zadar']],
+    bus: [['Pag', '파그 버스 정류장', '자다르·리예카·자그레브행 버스|buses to Zadar, Rijeka and Zagreb']],
+  },
+  'starigrad-paklenica': {
+    air: [['Zadar (ZAD)', '자다르 공항 (ZAD)', '자다르|Zadar']],
+    bus: [['Starigrad', '스타리그라드 버스 정류장', '자다르·리예카행 버스|buses to Zadar and Rijeka']],
+  },
+  skradin: {
+    air: [SPU(), ['Zadar (ZAD)', '자다르 공항 (ZAD)', '자다르|Zadar']],
+    bus: [['Skradin', '스크라딘 버스 정류장', '시베니크행 버스|buses to Šibenik']],
+  },
+  primosten: {
+    air: [SPU()],
+    bus: [['Primošten', '프리모슈텐 버스 정류장', '시베니크·스플리트행 버스|buses to Šibenik and Split']],
+  },
+  ilok: {
+    air: [['Osijek (OSI)', '오시예크 공항 (OSI)', '오시예크|Osijek'], ['Belgrade Nikola Tesla (BEG)', '베오그라드 공항 (BEG)', '세르비아 베오그라드|Belgrade, Serbia']],
+    bus: [['Ilok', '일로크 버스 정류장', '부코바르·오시예크행 버스|buses to Vukovar and Osijek']],
+  },
+  'stari-grad': {
+    air: [SPU()],
+    bus: [['Stari Grad', '스타리그라드 버스 정류장', '흐바르 시내행 버스|buses to Hvar town']],
+    port: [['Trajektna luka Stari Grad', '스타리그라드 페리항', '스플리트행 카페리|car ferry to Split']],
+  },
+  ston: {
+    air: [DBV()],
+    bus: [['Ston', '스톤 버스 정류장', '두브로브니크·오레비치행 버스|buses to Dubrovnik and Orebić']],
+  },
 
   // —— si ——
   ljubljana: {

@@ -82,7 +82,7 @@ export const itinerarySouth: Record<string, RawItinerary> = {
     ],
     trips: [
       ['로크룸 섬|Lokrum', 5],
-      ['스톤|Ston', 20, 14],
+      ['펠레샤츠 다리|Pelješac Bridge', 20],
     ],
   },
   split: {
@@ -92,13 +92,11 @@ export const itinerarySouth: Record<string, RawItinerary> = {
       ['클리스와 살로나|Klis & Salona', 13, 14],
     ],
   },
-  zadar: { days: [['', 7, 8, 5, 4, 3, 12, 11, 6, 9, 1, 2]], trips: [['닌|Nin', 10]] },
+  zadar: { days: [['', 7, 8, 5, 4, 3, 12, 11, 6, 9, 1, 2]] },
   sibenik: {
     days: [['', 1, 2, 3, 4]],
     trips: [
       ['성 니콜라 요새|St Nicholas Fortress', 5],
-      ['크르카 국립공원|Krka National Park', 6],
-      ['프리모슈텐|Primošten', 7],
       ['코르나티 국립공원|Kornati National Park', 8],
     ],
   },
@@ -116,12 +114,12 @@ export const itinerarySouth: Record<string, RawItinerary> = {
       ['카메냐크 곶|Cape Kamenjak', 7],
     ],
   },
-  porec: { days: [['', 2, 1, 3, 4]], trips: [['모토분|Motovun', 5], ['바레디네 동굴과 브르사르|Baredine Cave & Vrsar', 6, 7]] },
+  porec: { days: [['', 2, 1, 3, 4]], trips: [['바레디네 동굴과 브르사르|Baredine Cave & Vrsar', 6, 7]] },
   hvar: {
     days: [['', 2, 6, 8, 7, 1]],
     trips: [
       ['파클레니 제도|Pakleni Islands', 3],
-      ['스타리그라드와 라벤더 밭|Stari Grad & lavender fields', 5, 4],
+      ['라벤더 밭|Lavender fields', 4],
     ],
   },
   korcula: {
@@ -149,6 +147,18 @@ export const itinerarySouth: Record<string, RawItinerary> = {
   mljet: {"days": [["", 1, 2, 3]], "trips": [["오디세우스 동굴|Odysseus Cave", 4]]},
   trogir: [5, 4, 1, 7, 6, 3, 2],
   plitvice: { days: [['', 7, 1, 5, 6, 3, 2]], trips: [['라스토케|Rastoke', 4]] },
+  motovun: {"days": [["", 1, 2], ["", 3]]},
+  groznjan: {"days": [["", 3, 1, 2]]},
+  labin: {"days": [["", 1, 3, 2], ["", 4]]},
+  'mali-losinj': {"days": [["", 2, 1, 3], ["", 4]]},
+  nin: {"days": [["", 1, 2, 5, 3], ["", 4]]},
+  pag: {"days": [["", 1, 2, 3]]},
+  'starigrad-paklenica': {"days": [["", 1], ["", 3]], "trips": [["\ub9c8\ub2c8\ud0c0 \ud398\uce58 \ub3d9\uad74|Manita pe\u0107", 2]]},
+  skradin: {"days": [["", 2, 3, 1]], "trips": [["\ube44\uc18c\ubc14\uce20\uc12c|Visovac", 4]]},
+  primosten: { days: [['', 1, 2], ['', 4]] },
+  ilok: {"days": [["", 1, 4, 3, 2]]},
+  'stari-grad': {"days": [["", 1, 2, 4], ["", 3]]},
+  ston: {"days": [["", 1, 2, 3]]},
   istanbul: {
     days: [
       ['술탄아흐메트|Sultanahmet', 8, 1, 2, 7, 6],

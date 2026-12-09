@@ -366,11 +366,6 @@
     18.11149,
     "Google Maps place page 2026-11-04: Dubrovnik City Walls"
   ],
-  "dubrovnik-h14": [
-    42.83839,
-    17.69372,
-    "Google Maps place page 2026-11-04: Stonske zidine"
-  ],
   "split-h9": [
     43.50943,
     16.44084,
@@ -426,11 +421,6 @@
     15.22931,
     "Google Maps place page 2026-11-04: Museum of Ancient Glass"
   ],
-  "zadar-h10": [
-    44.24282,
-    15.18447,
-    "Google Maps place page 2026-11-04: Church of the Holy Cross, Nin"
-  ],
   "rovinj-h3": [
     45.08049,
     13.6364,
@@ -485,11 +475,6 @@
     43.17064,
     16.52193,
     "Google Maps place page 2026-11-04: Velo Grablje"
-  ],
-  "hvar-h5": [
-    43.184,
-    16.5992,
-    "Google Maps place page 2026-11-04: Stari Grad"
   ],
   "trogir-h5": [
     43.5176,
@@ -555,11 +540,6 @@
     43.73765,
     15.88976,
     "Google Maps place page 2026-11-04: St. Michael's Fortress"
-  ],
-  "sibenik-h6": [
-    43.81764,
-    15.92325,
-    "Google Maps place page 2026-11-04: Skradinski Buk waterfall"
   ],
   "pula-h2": [
     44.86829,
@@ -14116,11 +14096,6 @@
     16.0124,
     "OSM Nominatim: Park Maksimir, Mjesni odbor Ružmarinka, Gradska četvrt Maksi"
   ],
-  "sibenik-h7": [
-    43.58633,
-    15.92278,
-    "OSM Nominatim: Primošten, Općina Primošten, Šibensko-kninska županija, 2220 (Wikipedia 319m)"
-  ],
   "sibenik-h8": [
     43.80544,
     15.32207,
@@ -23029,5 +23004,39 @@
     47.95218,
     21.71358,
     "OSM Nominatim: Jósa András múzeum, Széchenyi utca, Belváros, Nyíregyháza, N (Wikipedia 34m)"
+  ],
+  "motovun-h1": [
+    45.33671,
+    13.82828
+  ],
+  "ston-h1": [
+    42.83839,
+    17.69372
+  ],
+  "skradin-h1": [
+    43.81764,
+    15.92325
+  ],
+  "primosten-h1": [
+    43.58633,
+    15.92278
+  ],
+  "nin-h1": [
+    44.24282,
+    15.18447
+  ],
+  "stari-grad-h1": [
+    43.184,
+    16.5992
+  ],
+  "skradin-h4": [
+    43.86114,
+    15.97329,
+    "OSM Nominatim: Visovac, Brištani, Grad Drniš, Šibensko-kninska županija, Hr (Wikipedia 5m)"
+  ],
+  "mali-losinj-h4": [
+    44.52107,
+    14.50172,
+    "OSM Nominatim: Veli Lošinj, Grad Mali Lošinj, Primorsko-goranska županija,  (Wikipedia 47m)"
   ]
 }

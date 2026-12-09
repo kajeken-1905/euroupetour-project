@@ -1670,7 +1670,6 @@ highlights/dubrovnik-10.jpg | https://commons.wikimedia.org/wiki/File:Pile_Gate,
 highlights/dubrovnik-11.jpg | https://commons.wikimedia.org/wiki/File:Dubrovnik_-_Old_harbour.jpg | CC BY 4.0 | Tiia Monto
 highlights/dubrovnik-12.jpg | https://commons.wikimedia.org/wiki/File:Dominican_Monastery_Dubrovnik.JPG | CC BY-SA 3.0 | IoannesII
 highlights/dubrovnik-13.jpg | https://commons.wikimedia.org/wiki/File:2011_Dubrownik,_Pla%C5%BCa_Banje.jpg | CC BY-SA 4.0 | Marcin Konsek
-highlights/dubrovnik-14.jpg | https://commons.wikimedia.org/wiki/File:Ston-Fort-04.jpg | Public domain | László Szalai (Beyond silence)
 highlights/split-7.jpg | https://commons.wikimedia.org/wiki/File:Peristyle_of_Diocletian%27s_Palace_-_Split_-_51387487617.jpg | CC BY 2.0 | TimeTravelRome
 highlights/split-9.jpg | https://commons.wikimedia.org/wiki/File:Split_-_Grgur_Ninski_(49019337717).jpg | CC BY 2.0 | Fred Romero from Paris, France
 highlights/split-10.jpg | https://commons.wikimedia.org/wiki/File:Narodni_Trg_(Pjaca)_Split.jpg | CC BY-SA 4.0 | Liilia Moroz
@@ -1681,7 +1680,6 @@ highlights/zadar-6.jpg | https://commons.wikimedia.org/wiki/File:Kathedrale_St._
 highlights/zadar-7.jpg | https://commons.wikimedia.org/wiki/File:Kopnena_Vrata_(Zadar)_01.jpg | CC BY-SA 4.0 | Bernard Gagnon
 highlights/zadar-8.jpg | https://commons.wikimedia.org/wiki/File:Five_Wells_Square_-_panoramio.jpg | CC BY 3.0 | lienyuan lee
 highlights/zadar-9.jpg | https://commons.wikimedia.org/wiki/File:Zadar_Museum_of_Ancient_Glass_57.jpg | CC BY 2.0 | TimeTravelRome
-highlights/zadar-10.jpg | https://commons.wikimedia.org/wiki/File:Lower_City_Gate,_Nin_02.jpg | CC BY-SA 4.0 | Bernard Gagnon
 highlights/rovinj-6.jpg | https://commons.wikimedia.org/wiki/File:Rovigno_-_Balbi%27s_Arch_-_Balbijev_luk_-_panoramio.jpg | CC BY-SA 3.0 | Andrea Albini
 highlights/rovinj-7.jpg | https://commons.wikimedia.org/wiki/File:Rovinj_Old_Town.jpg | CC BY-SA 4.0 | Einaz80
 highlights/rovinj-8.jpg | https://commons.wikimedia.org/wiki/File:Batana_Rovinj_kolovoz_2008_2.jpg | CC BY-SA 3.0 | Roberta F.
@@ -1710,13 +1708,11 @@ highlights/porec-1.jpg | https://commons.wikimedia.org/wiki/File:Euphrasian_Basi
 highlights/porec-2.jpg | https://commons.wikimedia.org/wiki/File:Pore%C4%8D,_die_Stra%C3%9Fe_Ulica_Decumanus,_Ostteil.JPG | CC BY 3.0 | Dguendel
 highlights/porec-3.jpg | https://commons.wikimedia.org/wiki/File:Pore%C4%8D%E2%80%93Trg_Marafor-01.jpg | CC0 | Maesi64
 highlights/porec-4.jpg | https://commons.wikimedia.org/wiki/File:Pore%C4%8D%E2%80%93Obrambena_kula-01.jpg | CC0 | Maesi64
-highlights/porec-5.jpg | https://commons.wikimedia.org/wiki/File:Aerial_view_to_Motovun.jpg | CC BY-SA 4.0 | Ekaterina Polischuk
 highlights/sibenik-1.jpg | https://commons.wikimedia.org/wiki/File:Cathedral_of_St._James,_%C5%A0ibenik_01.jpg | CC BY-SA 4.0 | Bernard Gagnon
 highlights/sibenik-2.jpg | https://commons.wikimedia.org/wiki/File:Sibenik_13.jpg | CC BY-SA 4.0 | LBM1948
 highlights/sibenik-3.jpg | https://commons.wikimedia.org/wiki/File:Aerial_image_of_St._Michael%27s_Fortress,_%C5%A0ibenik_(view_from_the_west).jpg | CC BY-SA 4.0 | Carsten Steger
 highlights/sibenik-4.jpg | https://commons.wikimedia.org/wiki/File:Barone_izgradnja-43.jpg | CC BY-SA 4.0 | Lady Ivy
 highlights/sibenik-5.jpg | https://commons.wikimedia.org/wiki/File:Aerial_image_of_St._Nicholas_Fortress_(view_from_the_southeast).jpg | CC BY-SA 4.0 | Carsten Steger
-highlights/sibenik-6.jpg | https://commons.wikimedia.org/wiki/File:Skradinski_buk_waterfall_%E2%80%93_NP_Krka_%E2%80%93_2016.jpg | CC BY-SA 4.0 | Skot
 highlights/korcula-1.jpg | https://commons.wikimedia.org/wiki/File:Kor%C4%8Dula,_Croatia.jpg | CC BY 4.0 | Quintin Soloviev
 highlights/korcula-2.jpg | https://commons.wikimedia.org/wiki/File:Katedrala_sv._Marka.jpg | CC BY-SA 4.0 | Kireeva Veronika
 highlights/korcula-3.jpg | https://commons.wikimedia.org/wiki/File:Kor%C4%8Dula_06719-_St._Peter%27s_Church_and_Marco_Polo_birthplace.jpg | Public domain | Anto (talk) 13:18, 10 March 2009 (UTC)
@@ -5154,7 +5150,6 @@ highlights/llangollen-6.jpg | https://commons.wikimedia.org/wiki/File:Horseshoe_
 highlights/llangollen-7.jpg | https://commons.wikimedia.org/wiki/File:Castell_y_Waun,_y_Waun,_Sir_Wrecsam_-_Chirk_Castle,_Wrexham_Borough,_Wales_07.jpg | CC BY-SA 4.0 | Llywelyn2000
 highlights/zagreb-15.jpg | https://commons.wikimedia.org/wiki/File:Croatian_Museum_of_Na%C3%AFve_Art_05.jpg | CC BY-SA 4.0 | Gveret Tered
 highlights/zagreb-16.jpg | https://commons.wikimedia.org/wiki/File:HR-ZG-Maksimir-Park-Entrance_01.jpg | CC BY-SA 4.0 | DutchTreat
-highlights/sibenik-7.jpg | https://commons.wikimedia.org/wiki/File:Aerial_image_of_Primo%C5%A1ten_(view_from_the_southeast).jpg | CC BY-SA 4.0 | Carsten Steger
 highlights/sibenik-8.jpg | https://commons.wikimedia.org/wiki/File:Island_in_NP_Kornati,_Croatia.jpg | CC BY-SA 4.0 | Ajnudelim
 highlights/porec-6.jpg | https://commons.wikimedia.org/wiki/File:Baredine-010_(36570682564).jpg | CC BY 2.0 | Bernhard Wintersperger from Graz, Austria
 highlights/porec-7.jpg | https://commons.wikimedia.org/wiki/File:Vrsar_-_panoramio_(3).jpg | CC BY 3.0 | Tanya Dedyukhina
@@ -8483,3 +8478,59 @@ highlights/nyiregyhaza-1.jpg | https://commons.wikimedia.org/wiki/File:Sosto_ZOO
 highlights/nyiregyhaza-2.jpg | https://commons.wikimedia.org/wiki/File:Ny%C3%ADregyh%C3%A1za,_S%C3%B3st%C3%B3i_M%C3%BAzeumfalu,_D%C3%A9l-Ny%C3%ADrs%C3%A9gi_porta_-_panoramio.jpg | CC BY-SA 3.0 | Szemes Elek
 highlights/nyiregyhaza-3.jpg | https://commons.wikimedia.org/wiki/File:Ny%C3%ADregyh%C3%A1za_1968,_Kossuth_t%C3%A9r,_az_%C3%A1ruh%C3%A1z_el%C5%91tt_a_Luther_utca_van._Fortepan_31113.jpg | CC BY-SA 3.0 | FOTO:Fortepan — ID 21905: Adományozó/Donor: Lechner Nonprofi
 highlights/nyiregyhaza-5.jpg | https://commons.wikimedia.org/wiki/File:A_sziget_%C3%A9s_az_Aquarius_%C3%89lm%C3%A9nyf%C3%BCrd%C5%91,_2017_S%C3%B3st%C3%B3gy%C3%B3gyf%C3%BCrd%C5%91.jpg | CC BY-SA 3.0 | Globetrotter19
+cities/motovun.jpg | https://commons.wikimedia.org/wiki/File:Aerial_view_to_Motovun.jpg | CC BY-SA 4.0 | Ekaterina Polischuk
+highlights/motovun-1.jpg | https://commons.wikimedia.org/wiki/File:Aerial_view_to_Motovun.jpg | CC BY-SA 4.0 | Ekaterina Polischuk
+highlights/motovun-2.jpg | https://commons.wikimedia.org/wiki/File:Kroatien_Motovun_St._Stephanskirche.jpg | CC BY-SA 4.0 | Georg Karl Ell
+highlights/motovun-3.jpg | https://commons.wikimedia.org/wiki/File:HR-IS-Motovun80.jpg | CC BY-SA 4.0 | Szeder László
+cities/groznjan.jpg | https://commons.wikimedia.org/wiki/File:Groznjan_Istria.jpg | CC BY-SA 3.0 | Aconcagua (talk)
+highlights/groznjan-1.jpg | https://commons.wikimedia.org/wiki/File:Groznjan_von_S%C3%BCdosten.jpg | CC BY-SA 4.0 | Niki.L
+highlights/groznjan-2.jpg | https://commons.wikimedia.org/wiki/File:Groznjan%E2%80%93Zupna_crkva_Sveti_Vida-03.jpg | CC0 | Maesi64
+highlights/groznjan-3.jpg | https://commons.wikimedia.org/wiki/File:Gro%C5%BEnjan%E2%80%93Fonticus_with_loggia-01.jpg | CC0 | Maesi64
+cities/labin.jpg | https://commons.wikimedia.org/wiki/File:Labin_StariGrad_veduta.jpg | CC BY-SA 3.0 | Alessandro Vecchi
+highlights/labin-1.jpg | https://commons.wikimedia.org/wiki/File:Church_Tower_And_Old_Town_Of_Labin_(31385681027).jpg | CC BY 2.0 | Jernej Furman from Slovenia
+highlights/labin-2.jpg | https://commons.wikimedia.org/wiki/File:Labin_muzej.JPG | Public domain | Oktav at Serbo-Croatian Wikipedia
+highlights/labin-3.jpg | https://commons.wikimedia.org/wiki/File:PANOrama_Labina_135650.jpg | CC BY-SA 3.0 | Quahadi Añtó 09:27, 26 September 2014 (UTC)
+highlights/labin-4.jpg | https://commons.wikimedia.org/wiki/File:Rabac.JPG | CC BY-SA 4.0 | Orlovic
+cities/mali-losinj.jpg | https://commons.wikimedia.org/wiki/File:Mali_Lo%C5%A1inj_croatia.jpg | CC BY-SA 3.0 de | Arne Müseler
+highlights/mali-losinj-1.jpg | https://commons.wikimedia.org/wiki/File:Zagreb_Apoxyomenos_-_figure.JPG | Public domain | User:Zmaj
+highlights/mali-losinj-2.jpg | https://commons.wikimedia.org/wiki/File:Mali_Losinj_01.jpg | Public domain | K. Korlevic
+highlights/mali-losinj-3.jpg | https://commons.wikimedia.org/wiki/File:%C4%8Cikat_Bay_beach.jpg | CC BY-SA 3.0 de | Arne Müseler
+highlights/mali-losinj-4.jpg | https://commons.wikimedia.org/wiki/File:J32_223_Veli_Lo%C5%A1inj,_Hafenbucht_mit_Sv._Antuna_Opata_Pustinjaka.jpg | CC BY-SA 4.0 | Falk2
+cities/nin.jpg | https://www.flickr.com/photos/41523983@N08/11903521116 | CC BY-SA 2.0 | Following Hadrian
+highlights/nin-1.jpg | https://commons.wikimedia.org/wiki/File:Lower_City_Gate,_Nin_02.jpg | CC BY-SA 4.0 | Bernard Gagnon
+highlights/nin-2.jpg | https://commons.wikimedia.org/wiki/File:Nin_-_Church_of_St._Cross.jpg | CC BY-SA 3.0 | Pudelek (Marcin Szala)
+highlights/nin-3.jpg | https://www.flickr.com/photos/64079936@N08/25906695832 | CC BY-SA 2.0 | Miroslav Vajdić
+highlights/nin-4.jpg | https://commons.wikimedia.org/wiki/File:Kralji%C4%8Dina_beach_in_Nin_(2).jpg | CC BY-SA 3.0 | Przemek Pietrak
+highlights/nin-5.jpg | https://commons.wikimedia.org/wiki/File:1._Grgur_Ninski.jpg | CC BY 4.0 | Croatia879Bird
+cities/pag.jpg | https://commons.wikimedia.org/wiki/File:Pag_Ansichten_07.jpg | CC BY-SA 4.0 | H.Helmlechner
+highlights/pag-1.jpg | https://commons.wikimedia.org/wiki/File:Basilica_of_the_Assumption_of_Mary,_Pag_01.jpg | CC BY-SA 4.0 | Bernard Gagnon
+highlights/pag-2.jpg | https://commons.wikimedia.org/wiki/File:Galerija_pa%C5%A1ke_%C4%8Dipke_-_ulaz.JPG | CC BY-SA 4.0 | Silverije
+highlights/pag-3.jpg | https://commons.wikimedia.org/wiki/File:Solana_Pag_(6).jpg | CC BY-SA 4.0 | Marko Jukić -Majkl
+cities/starigrad-paklenica.jpg | https://www.flickr.com/photos/33143388@N04/19049666438 | CC BY 2.0 | NH53
+highlights/starigrad-paklenica-1.jpg | https://commons.wikimedia.org/wiki/File:CRO_Paklenica_NP.jpg | CC BY-SA 3.0 | Tadam
+highlights/starigrad-paklenica-2.jpg | https://commons.wikimedia.org/wiki/File:Manita_pe%C4%87.jpg | CC BY-SA 3.0 | optimatyi
+highlights/starigrad-paklenica-3.jpg | https://commons.wikimedia.org/wiki/File:Parco_nazionale_di_Paklenica_banner.jpg | CC BY-SA 3.0 | Mala_Paklenica_-_entrance.JPG: Pudelek (Marcin Szala)
+deriva
+cities/skradin.jpg | https://commons.wikimedia.org/wiki/File:Skradin_BW_2024-09-30_13-53-44.jpg | CC BY-SA 4.0 | Berthold Werner
+highlights/skradin-1.jpg | https://commons.wikimedia.org/wiki/File:Skradinski_buk_waterfall_%E2%80%93_NP_Krka_%E2%80%93_2016.jpg | CC BY-SA 4.0 | Skot
+highlights/skradin-2.jpg | https://commons.wikimedia.org/wiki/File:Skradin_BW_2024-09-30_13-52-23.jpg | CC BY-SA 4.0 | Berthold Werner
+highlights/skradin-3.jpg | https://commons.wikimedia.org/wiki/File:Turina_Castle.jpg | CC BY-SA 4.0 | Alicia Fagerving
+highlights/skradin-4.jpg | https://commons.wikimedia.org/wiki/File:Visovac_2.jpg | CC BY-SA 4.0 | CroatianPalpatine
+cities/primosten.jpg | https://commons.wikimedia.org/wiki/File:Primosten_peninsula.jpg | CC BY-SA 3.0 | Roman Klementschitz, Wien
+highlights/primosten-1.jpg | https://commons.wikimedia.org/wiki/File:Aerial_image_of_Primo%C5%A1ten_(view_from_the_southeast).jpg | CC BY-SA 4.0 | Carsten Steger
+highlights/primosten-2.jpg | https://commons.wikimedia.org/wiki/File:Primo%C5%A1ten-vue_du_large.JPG | CC BY-SA 3.0 | Hegor
+highlights/primosten-4.jpg | https://commons.wikimedia.org/wiki/File:Primo%C5%A1ten_-_pla%C5%BEa_kod_hotela_Zora.jpg | CC BY-SA 4.0 | Silverije
+cities/ilok.jpg | https://commons.wikimedia.org/wiki/File:Ilok_view.jpg | CC BY-SA 2.5 | No machine-readable author provided. Goran.Smith2~commonswik
+highlights/ilok-1.jpg | https://commons.wikimedia.org/wiki/File:Ilok_castle.jpg | CC BY-SA 4.0 | Shabicht
+highlights/ilok-2.jpg | https://commons.wikimedia.org/wiki/File:Ilo%C4%8Dki_podrumi.jpg | CC BY-SA 4.0 | August Dominus
+highlights/ilok-3.jpg | https://commons.wikimedia.org/wiki/File:Crkva_sv_Ivana_Kapistrana_Ilok_221208.jpg | CC BY-SA 3.0 | Roberta F.
+highlights/ilok-4.jpg | https://commons.wikimedia.org/wiki/File:Utvrda_Ilok_pano_221208.jpg | CC BY-SA 3.0 | Roberta F.
+cities/stari-grad.jpg | https://commons.wikimedia.org/wiki/File:Aerial_image_of_Stari_Grad,_island_of_Hvar_(view_from_the_south).jpg | CC BY-SA 4.0 | Carsten Steger
+highlights/stari-grad-1.jpg | https://www.flickr.com/photos/42201095@N03/41666347684 | CC BY-SA 2.0 | Jocelyn777 Love Europe
+highlights/stari-grad-2.jpg | https://commons.wikimedia.org/wiki/File:Tvrdalj_(9548).jpg | CC BY-SA 4.0 | Gampe
+highlights/stari-grad-3.jpg | https://commons.wikimedia.org/wiki/File:Stari_Grad_Plain_20250920_04.jpg | CC BY-SA 4.0 | Argo Navis
+highlights/stari-grad-4.jpg | https://commons.wikimedia.org/wiki/File:Dominikanski_samostan,_Stari_Grad,_Hvar.jpg | CC BY-SA 4.0 | Marinas002
+cities/ston.jpg | https://commons.wikimedia.org/wiki/File:Mali_Ston-04.jpg | Public domain | László Szalai (Beyond silence)
+highlights/ston-1.jpg | https://commons.wikimedia.org/wiki/File:Ston-Fort-04.jpg | Public domain | László Szalai (Beyond silence)
+highlights/ston-2.jpg | https://commons.wikimedia.org/wiki/File:Ston_i_solana_sa_zidina_9280664.JPG | CC BY-SA 3.0 | Quahadi Añtó 10:37, 1 October 2014 (UTC)
+highlights/ston-3.jpg | https://commons.wikimedia.org/wiki/File:Mali_ston_9280672.JPG | CC BY-SA 3.0 | Quahadi Añtó 10:26, 1 October 2014 (UTC)
