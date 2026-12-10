@@ -40508,7 +40508,7 @@ export const cities: City[] = [
         name: { ko: "산히네스 초콜라테리아", en: "Chocolatería San Ginés" },
         description: { ko: "1894년부터 영업한 가게로, 진한 핫초코에 추로스를 찍어 먹습니다.", en: "Serving since 1894—dunk churros into thick hot chocolate." },
         image: "/highlights/madrid-21.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Chocolater%C3%ADa%20San%20Gin%C3%A9s",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Chocolater%C3%ADa%20San%20Gin%C3%A9s&query_place_id=ChIJHeRevn4oQg0R1cMSLDTWlWg",
         group: { ko: "합스부르크 마드리드 (구시가)", en: "Habsburg Madrid (old town)" },
       },
       {
@@ -40516,7 +40516,7 @@ export const cities: City[] = [
         name: { ko: "마요르 광장", en: "Plaza Mayor" },
         description: { ko: "붉은 4층 건물이 사방을 둘러싼 17세기 광장으로, 아치 회랑 아래 카페와 오징어 샌드위치 가게가 많습니다.", en: "The 17th-century square enclosed by red four-storey buildings, with cafés and calamari-sandwich bars under its arcades." },
         image: "/highlights/madrid-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plaza%20Mayor%20Madrid",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plaza%20Mayor%20Madrid&query_place_id=ChIJZX56134oQg0RHBgRAVQ8pkk",
         group: { ko: "합스부르크 마드리드 (구시가)", en: "Habsburg Madrid (old town)" },
       },
       {
@@ -40524,7 +40524,7 @@ export const cities: City[] = [
         name: { ko: "산 미겔 시장", en: "Mercado de San Miguel" },
         description: { ko: "1916년 철골 시장을 고친 미식 시장으로, 하몬·굴·타파스를 서서 맛봅니다.", en: "A 1916 iron market turned food hall—stand and graze on jamón, oysters and tapas." },
         image: "/highlights/madrid-11.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mercado%20de%20San%20Miguel%20Madrid",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mercado%20de%20San%20Miguel&query_place_id=ChIJLW4ZIXkoQg0R6JDRTdPmLxY",
         group: { ko: "합스부르크 마드리드 (구시가)", en: "Habsburg Madrid (old town)" },
       },
       {
@@ -40564,7 +40564,7 @@ export const cities: City[] = [
         name: { ko: "엘 라스트로 벼룩시장", en: "El Rastro" },
         description: { ko: "라 라티나 비탈길에 노점 1,000여 개가 서는 마드리드 최대 벼룩시장입니다.", en: "Madrid’s biggest flea market, with around 1,000 stalls down the slopes of La Latina." },
         image: "/highlights/madrid-22.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=El%20Rastro%20Madrid",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rastro%20de%20Madrid&query_place_id=ChIJf6DpUQAnQg0RKe9h6aDjw-c",
         group: { ko: "합스부르크 마드리드 (구시가)", en: "Habsburg Madrid (old town)" },
       },
       {
@@ -40596,7 +40596,7 @@ export const cities: City[] = [
         name: { ko: "BBVA 빌딩 (옛 빌바오 은행)", en: "BBVA Building (former Banco de Bilbao)" },
         description: { ko: "1920~1923년 알칼라 거리에 지은 은행 건물로, 두 탑 위에 청동 4두 마차 조각이 올라 있습니다. 메트로폴리스 빌딩 바로 옆입니다.", en: "A bank building raised on Calle de Alcalá in 1920–1923, its two towers crowned by bronze four-horse chariots—right next to the Metropolis Building." },
         image: "/highlights/madrid-25.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Edificio%20BBVA%20Calle%20de%20Alcal%C3%A1%2016%20Madrid",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Antiguo%20Banco%20Bilbao%20Vizcaya%20Madrid&query_place_id=ChIJ2W0fP50pQg0RiCMibC440DI",
         group: { ko: "예술의 거리 · 대로", en: "The Art Walk & boulevards" },
       },
       {
@@ -40612,7 +40612,7 @@ export const cities: City[] = [
         name: { ko: "그란비아", en: "Gran Vía" },
         description: { ko: "20세기 초에 낸 대로로, 극장과 백화점, 고층 건물 옥상 테라스가 이어집니다.", en: "The early-20th-century boulevard of theatres, department stores and rooftop terraces." },
         image: "/highlights/madrid-20.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gran%20V%C3%ADa%20Madrid",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Edificio%20Telef%C3%B3nica%20Gran%20V%C3%ADa%2028%20Madrid",
         group: { ko: "예술의 거리 · 대로", en: "The Art Walk & boulevards" },
       },
       {
@@ -40620,7 +40620,7 @@ export const cities: City[] = [
         name: { ko: "카야오 광장", en: "Plaza del Callao" },
         description: { ko: "그란비아 중간의 광장으로, 대형 전광판과 영화관, 백화점이 둘러싸 ‘마드리드의 타임스스퀘어’로 불립니다.", en: "The square midway along Gran Vía, ringed by giant screens, cinemas and a department store—“Madrid’s Times Square”." },
         image: "/highlights/madrid-28.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plaza%20del%20Callao%20Madrid",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Palacio%20de%20la%20Prensa%20Madrid",
         group: { ko: "예술의 거리 · 대로", en: "The Art Walk & boulevards" },
       },
       {
@@ -40628,7 +40628,7 @@ export const cities: City[] = [
         name: { ko: "프라도 미술관", en: "Prado Museum" },
         description: { ko: "벨라스케스의 ‘시녀들’, 고야의 ‘1808년 5월 3일’, 보스의 ‘쾌락의 정원’이 있는 세계 3대 미술관 가운데 하나입니다.", en: "One of the world’s great art museums—Velázquez’s Las Meninas, Goya’s Third of May 1808 and Bosch’s Garden of Earthly Delights." },
         image: "/highlights/madrid-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Prado%20Museum%20Madrid",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Museo%20Nacional%20del%20Prado",
         group: { ko: "예술의 거리 · 대로", en: "The Art Walk & boulevards" },
       },
       {
@@ -40644,7 +40644,7 @@ export const cities: City[] = [
         name: { ko: "레이나 소피아 미술관", en: "Museo Reina Sofía" },
         description: { ko: "피카소의 ‘게르니카’와 달리·미로를 볼 수 있는 국립 현대 미술관입니다.", en: "Spain’s national modern-art museum, home of Picasso’s Guernica plus Dalí and Miró." },
         image: "/highlights/madrid-18.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Museo%20Reina%20Sof%C3%ADa",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Museo%20Nacional%20Centro%20de%20Arte%20Reina%20Sof%C3%ADa",
         group: { ko: "예술의 거리 · 대로", en: "The Art Walk & boulevards" },
       },
       {
@@ -40684,7 +40684,7 @@ export const cities: City[] = [
         name: { ko: "데보드 신전", en: "Temple of Debod" },
         description: { ko: "아스완 댐 공사로 물에 잠길 뻔한 기원전 2세기 이집트 신전을 옮겨 왔습니다. 해 질 녘 왕궁 쪽 전망이 좋습니다.", en: "A 2nd-century BC Egyptian temple saved from the Aswan Dam floods and rebuilt here; lovely at sunset with palace views." },
         image: "/highlights/madrid-9.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Templo%20de%20Debod%20Madrid",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Templo%20de%20Debod",
         group: { ko: "데보드 · 에스파냐 광장", en: "Temple of Debod & Plaza de España" },
       },
       {
@@ -40755,7 +40755,7 @@ export const cities: City[] = [
         name: { ko: "카탈루냐 광장", en: "Plaça de Catalunya" },
         description: { ko: "구시가와 신시가를 잇는 중심 광장입니다.", en: "Central square linking old and new town." },
         image: "/highlights/barcelona-9.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pla%C3%A7a%20de%20Catalunya",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pla%C3%A7a%20de%20Catalunya&query_place_id=ChIJGUgrYPGipBIRS9ZgHK_C7B4",
         group: { ko: "고딕 지구 · 엘 본 · 항구", en: "Gothic Quarter, El Born & the Port" },
       },
       {
@@ -40787,7 +40787,7 @@ export const cities: City[] = [
         name: { ko: "팔라우 구엘", en: "Palau Güell" },
         description: { ko: "가우디가 지은 초기 저택입니다.", en: "One of Gaudí's early mansions." },
         image: "/highlights/barcelona-18.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Palau%20G%C3%BCell",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Palau%20G%C3%BCell%2C%20Barcelona",
         group: { ko: "고딕 지구 · 엘 본 · 항구", en: "Gothic Quarter, El Born & the Port" },
       },
       {
@@ -40827,7 +40827,7 @@ export const cities: City[] = [
         name: { ko: "고딕 지구", en: "Gothic Quarter" },
         description: { ko: "로마 성벽 안쪽에 생긴 중세 골목 미로로, 광장과 고딕 성당이 숨어 있습니다.", en: "The medieval maze within the Roman walls, hiding squares and Gothic churches." },
         image: "/highlights/barcelona-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Barri%20G%C3%B2tic%20Barcelona",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gothic%20Quarter%20Barcelona",
         group: { ko: "고딕 지구 · 엘 본 · 항구", en: "Gothic Quarter, El Born & the Port" },
       },
       {
@@ -40955,7 +40955,7 @@ export const cities: City[] = [
         name: { ko: "카르멜 벙커", en: "Bunkers del Carmel" },
         description: { ko: "스페인 내전 때 대공포 진지였던 언덕으로, 바르셀로나 전경이 360도로 보입니다.", en: "A Civil War anti-aircraft battery on a hilltop, with a 360° view of Barcelona." },
         image: "/highlights/barcelona-28.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bunkers%20del%20Carmel",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bunkers%20del%20Carmel&query_place_id=ChIJiSzN40yjpBIR4_-V-VnA7ng",
         group: { ko: "가우디 · 모더니즘", en: "Gaudí & Modernisme" },
       },
       {
@@ -41003,7 +41003,7 @@ export const cities: City[] = [
         name: { ko: "티비다보", en: "Tibidabo" },
         description: { ko: "시내 뒤 가장 높은 산으로, 100년 넘은 놀이공원과 성당 위에서 시내와 바다가 보입니다.", en: "The highest hill behind the city, with a century-old funfair and a basilica overlooking the city and sea." },
         image: "/highlights/barcelona-29.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tibidabo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tibidabo&query_place_id=ChIJRdvzz4mXpBIRYypOS8brkts",
         group: { ko: "그 외", en: "Further afield" },
       },
       {
@@ -41019,7 +41019,7 @@ export const cities: City[] = [
         name: { ko: "코도르니우 카바 셀러", en: "Codorníu cava cellars" },
         description: { ko: "스페인 스파클링 와인 카바의 본고장 산트 사두르니에서 모더니즘 셀러를 둘러보고 시음합니다.", en: "Tour the Modernista cellars in Sant Sadurní, home of Spanish sparkling cava, and taste." },
         image: "/highlights/barcelona-30.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Codorn%C3%ADu%20Sant%20Sadurn%C3%AD%20d%27Anoia",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Caves%20Codorniu&query_place_id=ChIJB_PGmdJ8pBIRtTLI6z_81rg",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
 ],
@@ -41058,7 +41058,7 @@ export const cities: City[] = [
         name: { ko: "인디아스 고문서관", en: "Archivo de Indias" },
         description: { ko: "신대륙 식민지 기록을 보관하는 르네상스 건물입니다.", en: "Renaissance building housing the archives of Spain's American empire." },
         image: "/highlights/seville-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Archivo%20de%20Indias%20Sevilla",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Archivo%20General%20de%20Indias",
         group: { ko: "대성당 지구 (산타 크루스)", en: "The cathedral quarter (Santa Cruz)" },
       },
       {
@@ -41106,7 +41106,7 @@ export const cities: City[] = [
         name: { ko: "세비야 시청", en: "Seville City Hall" },
         description: { ko: "플라테레스크 양식 파사드가 돋보이는 16세기 시청입니다.", en: "16th-century town hall with a richly carved Plateresque façade." },
         image: "/highlights/seville-9.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ayuntamiento%20de%20Sevilla",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ayuntamiento%20de%20Sevilla&query_place_id=ChIJ40oAihBsEg0R0S3uDp5m10o",
         group: { ko: "센트로 (시청 · 메트로폴)", en: "El Centro" },
       },
       {
@@ -41216,7 +41216,7 @@ export const cities: City[] = [
         name: { ko: "타비라 탑", en: "Torre Tavira" },
         description: { ko: "옛 망루에 카메라 옵스큐라를 설치해 도시 전경을 비춰 보여 줍니다.", en: "An old watchtower with a camera obscura projecting the city below." },
         image: "/highlights/cadiz-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Torre%20Tavira%20C%C3%A1diz",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Torre%20Tavira&query_place_id=ChIJS_l5q2HRDQ0RMD_0Gvf23WM",
       },
       {
         id: "cadiz-h3",
@@ -41230,7 +41230,7 @@ export const cities: City[] = [
         name: { ko: "산타 카탈리나 성", en: "Castillo de Santa Catalina" },
         description: { ko: "라 칼레타 해변 옆 별 모양 요새로 전시와 바다 전망이 있습니다.", en: "The star-shaped fort beside La Caleta, with exhibitions and sea views." },
         image: "/highlights/cadiz-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Castillo%20de%20Santa%20Catalina%20C%C3%A1diz",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Castillo%20de%20Santa%20Catalina%20C%C3%A1diz&query_place_id=ChIJU5MdFFnRDQ0R4JORtfxkPLI",
       },
       {
         id: "cadiz-h5",
@@ -41330,14 +41330,14 @@ export const cities: City[] = [
         name: { ko: "로스 란세스 해변", en: "Playa de Los Lances" },
         description: { ko: "바람이 센 긴 모래 해변으로, 카이트서핑과 윈드서핑의 성지입니다.", en: "A long, windy sandy beach and a mecca for kite- and windsurfing." },
         image: "/highlights/tarifa-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Playa%20de%20Los%20Lances",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Playa%20de%20los%20Lances%20Tarifa",
       },
       {
         id: "tarifa-h4",
         name: { ko: "지브롤터 해협 고래 관찰", en: "Strait whale watching" },
         description: { ko: "배를 타고 해협에서 돌고래와 고래를 봅니다.", en: "Boat trips into the strait to see dolphins and whales." },
         image: "/highlights/tarifa-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Puerto%20de%20Tarifa",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Port%20of%20Tarifa&query_place_id=ChIJk49Zy1eODA0ROOqxxzMf134",
       },
       {
         id: "tarifa-h5",
@@ -41367,7 +41367,7 @@ export const cities: City[] = [
         name: { ko: "알함브라", en: "Alhambra" },
         description: { ko: "나스르 왕조 궁전의 섬세한 회벽 조각과 사자의 안뜰을 봅니다. 나스르 궁전은 시간 지정 예매가 필수입니다.", en: "The Nasrid Palaces’ delicate stucco and the Court of the Lions—timed tickets for the palaces are essential." },
         image: "/highlights/granada-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Alhambra%20Granada",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Alhambra&query_place_id=ChIJO7l_l7f8cQ0Rf6IhEu_RjYA",
         group: { ko: "알함브라", en: "The Alhambra" },
       },
       {
@@ -41423,7 +41423,7 @@ export const cities: City[] = [
         name: { ko: "알카이세리아", en: "Alcaicería" },
         description: { ko: "대성당 옆 나스르 왕조 시대 비단 시장 자리의 좁은 골목 시장으로, 1843년 불탄 뒤 다시 지어 지금은 기념품 가게가 늘어서 있습니다.", en: "The narrow market lanes beside the cathedral on the site of the Nasrid silk bazaar, rebuilt after an 1843 fire and now full of souvenir stalls." },
         image: "/highlights/granada-14.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Alcaicer%C3%ADa%20Granada",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Alcaicer%C3%ADa%20Granada&query_place_id=ChIJW23h-L78cQ0RtYqZXQZiCUw",
         group: { ko: "구시가 · 대성당", en: "Old town & Cathedral" },
       },
       {
@@ -41455,7 +41455,7 @@ export const cities: City[] = [
         name: { ko: "카레라 델 다로", en: "Carrera del Darro" },
         description: { ko: "다로 강을 따라 이어지는 그라나다에서 가장 아름다운 옛길입니다.", en: "Granada's prettiest old street, running along the Darro river below the Alhambra." },
         image: "/highlights/granada-8.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Calle%20Carrera%20del%20Darro%209%2C%2018009%20Granada",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Iglesia%20de%20San%20Pedro%20y%20San%20Pablo%20Granada",
         group: { ko: "알바이신 · 다로강 · 사크로몬테", en: "Albaicín, the Darro & Sacromonte" },
       },
       {
@@ -41479,7 +41479,7 @@ export const cities: City[] = [
         name: { ko: "산 니콜라스 전망대", en: "Mirador de San Nicolás" },
         description: { ko: "알바이신 꼭대기 교회 앞 광장으로, 시에라 네바다를 배경으로 한 알함브라가 정면으로 보입니다. 해 질 녘이 유명합니다.", en: "The square by the church atop the Albaicín, facing the Alhambra with the Sierra Nevada behind—famous at sunset." },
         image: "/highlights/granada-13.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mirador%20de%20San%20Nicol%C3%A1s",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mirador%20de%20San%20Nicol%C3%A1s&query_place_id=ChIJlc_oycf8cQ0RmGSbIT5svlk",
         group: { ko: "알바이신 · 다로강 · 사크로몬테", en: "Albaicín, the Darro & Sacromonte" },
       },
       {
@@ -41562,14 +41562,14 @@ export const cities: City[] = [
         name: { ko: "세라노스 탑", en: "Torres de Serranos" },
         description: { ko: "14세기 성문 탑으로, 꼭대기에 오르면 구시가와 투리아 정원이 보입니다.", en: "The 14th-century gate towers—climb them for views over the old town and Turia Gardens." },
         image: "/highlights/valencia-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Torres%20de%20Serranos",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Torres%20de%20Serranos&query_place_id=ChIJJ5T9FVNPYA0RRavjAQjSpS4",
       },
       {
         id: "valencia-h10",
         name: { ko: "비르헨 광장", en: "Plaza de la Virgen" },
         description: { ko: "대성당과 수호성인 성당 사이의 광장으로, 투리아강을 상징하는 분수가 있습니다. 목요일 정오엔 천 년 넘은 물 재판소가 대성당 문 앞에서 열립니다.", en: "The square between the cathedral and the basilica of the city’s patroness, with a fountain for the River Turia; at noon on Thursdays the centuries-old Water Tribunal meets at the cathedral door." },
         image: "/highlights/valencia-10.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20la%20Virgen%20Valencia",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bas%C3%ADlica%20de%20la%20Virgen%20de%20los%20Desamparados&query_place_id=ChIJo_w6u1JPYA0REtm_CXpaS60",
       },
       {
         id: "valencia-h3",
@@ -41611,7 +41611,7 @@ export const cities: City[] = [
         name: { ko: "북역", en: "Estació del Nord" },
         description: { ko: "오렌지 모자이크와 타일로 꾸민 20세기 초 모더니즘 기차역으로, 대합실 장식이 아름답습니다.", en: "The early-20th-century Modernisme station decorated with orange mosaics and tiles, with a beautiful hall." },
         image: "/highlights/valencia-12.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Estaci%C3%B3n%20del%20Norte%20Valencia",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Estaci%C3%B3n%20del%20Norte%20Valencia&query_place_id=ChIJ2UFk9SdPYA0RhN6oWaEthxs",
       },
       {
         id: "valencia-h11",
@@ -41639,14 +41639,14 @@ export const cities: City[] = [
         name: { ko: "말라바로사 해변", en: "Malvarrosa Beach" },
         description: { ko: "시내에서 트램으로 가는 넓은 모래 해변으로, 산책로를 따라 파에야 식당이 줄지어 있습니다.", en: "The broad sandy city beach reached by tram, with paella restaurants along the promenade." },
         image: "/highlights/valencia-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Malvarrosa%20Beach",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Platja%20de%20la%20Malvarrosa&query_place_id=ChIJeySUfUtPYA0RtJcf_Yc5d48",
       },
       {
         id: "valencia-h8",
         name: { ko: "알부페라", en: "L’Albufera" },
         description: { ko: "논과 석호가 펼쳐진 파에야의 고향으로, 엘팔마르 마을에서 배를 타고 노을을 본 뒤 파에야를 먹습니다.", en: "The lagoon and rice fields where paella was born—take a boat at El Palmar at sunset, then eat paella." },
         image: "/highlights/valencia-8.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=El%20Palmar%20Valencia",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Parque%20Natural%20de%20la%20Albufera&query_place_id=ChIJUzc2ueNLYA0RRLxHKT6vonM",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -41676,7 +41676,7 @@ export const cities: City[] = [
         name: { ko: "성벽 안 구시가", en: "Old town inside the walls" },
         description: { ko: "바위 위 하얀 집과 계단 골목이 성까지 이어지는 성채 마을입니다.", en: "White houses and stepped lanes climbing the rock to the castle." },
         image: "/highlights/peniscola-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Casco%20Antiguo%20Pe%C3%B1%C3%ADscola",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Portal%20Fosc%20Pen%C3%ADscola&query_place_id=ChIJr5d4DfpGoBIRL_9JwG84QpI",
       },
       {
         id: "peniscola-h3",
@@ -41719,14 +41719,14 @@ export const cities: City[] = [
         name: { ko: "산타 바르바라 성", en: "Santa Bárbara Castle" },
         description: { ko: "해발 166m 바위산 꼭대기의 성으로, 해변 쪽 터널 엘리베이터로 오릅니다.", en: "The castle atop a 166 m rock, reached by a lift through the mountain from the beach side." },
         image: "/highlights/alicante-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Castillo%20de%20Santa%20B%C3%A1rbara",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Castillo%20de%20Santa%20B%C3%A1rbara%20Alicante&query_place_id=ChIJeYPtbaU3Yg0R1TxmlEzPqZw",
       },
       {
         id: "alicante-h2",
         name: { ko: "에스플라나다 데 에스파냐", en: "Explanada de España" },
         description: { ko: "650만 개 대리석 타일이 물결무늬를 이루는 야자수 해변 산책로입니다.", en: "The palm-lined promenade paved with some 6.5 million marble tiles in a wave pattern." },
         image: "/highlights/alicante-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Explanada%20de%20Espa%C3%B1a",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Casa%20Carbonell%20Alicante",
       },
       {
         id: "alicante-h3",
@@ -41791,14 +41791,14 @@ export const cities: City[] = [
         name: { ko: "살시요 박물관", en: "Museo Salzillo" },
         description: { ko: "18세기 조각가 프란시스코 살시요가 만든 성주간 행렬 조각상과 수백 개 인형으로 된 성탄 구유를 전시합니다.", en: "The museum of the 18th-century sculptor Francisco Salzillo, with his Holy Week processional figures and a nativity scene of hundreds of figures." },
         image: "/highlights/murcia-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Museo%20Salzillo%20Murcia",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Museo%20Salzillo",
       },
       {
         id: "murcia-h4",
         name: { ko: "플로레스 광장", en: "Plaza de las Flores" },
         description: { ko: "꽃집과 타파스 바가 모인 광장으로, 저녁이면 테라스가 사람으로 가득합니다.", en: "A square of flower stalls and tapas bars whose terraces fill up in the evenings." },
         image: "/highlights/murcia-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20las%20Flores%20Murcia",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Iglesia%20de%20Santa%20Catalina%20Murcia",
       },
       {
         id: "murcia-h5",
@@ -41848,7 +41848,7 @@ export const cities: City[] = [
         name: { ko: "마요르 거리와 모더니즘 건물", en: "Calle Mayor & Modernisme buildings" },
         description: { ko: "20세기 초 광산 붐 때 지은 모더니즘 저택과 카지노가 늘어선 보행자 중심가입니다.", en: "The pedestrian main street lined with Modernisme mansions and a casino from the early-20th-century mining boom." },
         image: "/highlights/cartagena-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Calle%20Mayor%20Cartagena",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Casino%20de%20Cartagena",
       },
       {
         id: "cartagena-h5",
@@ -41884,7 +41884,7 @@ export const cities: City[] = [
         name: { ko: "라리오스 거리", en: "Calle Larios" },
         description: { ko: "1891년에 낸 대리석 바닥의 보행자 거리로, 말라가 구시가의 중심 쇼핑가입니다. 성탄절 조명이 유명합니다.", en: "The marble-paved pedestrian street opened in 1891, the main shopping street of the old town, famous for its Christmas lights." },
         image: "/highlights/malaga-11.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Calle%20Larios%20M%C3%A1laga",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fuente%20de%20G%C3%A9nova%20M%C3%A1laga",
       },
       {
         id: "malaga-h13",
@@ -41898,7 +41898,7 @@ export const cities: City[] = [
         name: { ko: "피카소 미술관", en: "Picasso Museum" },
         description: { ko: "피카소가 태어난 도시의 미술관으로, 가족이 기증한 작품 200여 점을 봅니다.", en: "The museum in Picasso’s birthplace, with some 200 works donated by his family." },
         image: "/highlights/malaga-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Picasso%20Museum%20M%C3%A1laga",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Museo%20Picasso%20M%C3%A1laga&query_place_id=ChIJt3AqVJX3cg0RuStMhenHghw",
       },
       {
         id: "malaga-h12",
@@ -41986,7 +41986,7 @@ export const cities: City[] = [
         name: { ko: "안테케라 고인돌 유적", en: "Antequera Dolmens" },
         description: { ko: "메냐·비에라 고인돌과 엘 로메랄 무덤으로 이뤄진 거석 유적으로, 2016년 세계유산이 됐습니다.", en: "The megalithic site of the Menga and Viera dolmens and the El Romeral tomb, a World Heritage Site since 2016." },
         image: "/highlights/antequera-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=D%C3%B3lmenes%20de%20Antequera",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Archaeological%20Dolmens%20of%20Antequera&query_place_id=ChIJHx4cru6Pcg0RnprvyTOl8K0",
       },
       {
         id: "antequera-h2",
@@ -42087,7 +42087,7 @@ export const cities: City[] = [
         name: { ko: "아르찬다 푸니쿨라", en: "Artxanda Funicular" },
         description: { ko: "1915년부터 다니는 푸니쿨라로 언덕에 올라 빌바오 시내와 구겐하임을 내려다봅니다.", en: "The funicular running since 1915 up to a hilltop view over Bilbao and the Guggenheim." },
         image: "/highlights/bilbao-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Funicular%20de%20Artxanda",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Artxanda%20Funicular&query_place_id=ChIJKSoCYOpPTg0REYBCBMoACak",
       },
       {
         id: "bilbao-h4",
@@ -42181,7 +42181,7 @@ export const cities: City[] = [
         name: { ko: "산 후안 데 로스 레예스", en: "San Juan de los Reyes" },
         description: { ko: "가톨릭 공동왕이 세운 15세기 수도원으로, 화려한 이사벨 양식 회랑이 있습니다.", en: "The 15th-century monastery founded by the Catholic Monarchs, with a lavish Isabelline cloister." },
         image: "/highlights/toledo-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=San%20Juan%20de%20los%20Reyes",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Monasterio%20de%20San%20Juan%20de%20los%20Reyes&query_place_id=ChIJI4RrqwkLag0R0KAwh1clmGg",
         group: { ko: "유대인 지구 · 서쪽 강변", en: "Jewish quarter & the western riverside" },
       },
       {
@@ -42197,7 +42197,7 @@ export const cities: City[] = [
         name: { ko: "타호 강 전망", en: "Tagus viewpoints" },
         description: { ko: "타호강 건너 순환 도로의 전망대로, 강에 둘러싸인 톨레도 전경을 봅니다. 해 질 녘이 좋습니다.", en: "Viewpoints on the road across the Tagus, looking back at the river-wrapped city—best at sunset." },
         image: "/highlights/toledo-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mirador%20del%20Valle%20Toledo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mirador%20del%20Valle%20Toledo&query_place_id=ChIJjwBCLXULag0ROgG9H5zXdUc",
         group: { ko: "강 건너 전망 · 도착", en: "River views & getting in" },
       },
       {
@@ -42213,7 +42213,7 @@ export const cities: City[] = [
         name: { ko: "갈리아나 궁전", en: "Palacio de Galiana" },
         description: { ko: "타호강변 정원에 선 이슬람·무데하르 양식의 옛 왕궁입니다.", en: "Old Moorish-Mudéjar royal palace set in gardens by the Tagus." },
         image: "/highlights/toledo-9.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Palacio%20de%20Galiana%20Toledo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Palacio%20de%20Galiana&query_place_id=ChIJFXY6ZckLag0REYyAe7rwhWE",
         group: { ko: "강 건너 전망 · 도착", en: "River views & getting in" },
       },
       {
@@ -42258,7 +42258,7 @@ export const cities: City[] = [
         name: { ko: "마요르 광장", en: "Plaza Mayor" },
         description: { ko: "알록달록한 건물이 둘러싼 구시가 중심 광장입니다.", en: "The old town’s main square, ringed by colourful façades." },
         image: "/highlights/cuenca-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plaza%20Mayor%20Cuenca",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ayuntamiento%20de%20Cuenca",
       },
       {
         id: "cuenca-h3",
@@ -42309,7 +42309,7 @@ export const cities: City[] = [
         name: { ko: "마요르 광장", en: "Plaza Mayor" },
         description: { ko: "초록 창틀의 유리 회랑 건물이 양쪽으로 늘어선 길쭉한 광장입니다.", en: "The long square lined on both sides by buildings with green-framed glazed galleries." },
         image: "/highlights/almagro-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plaza%20Mayor%20Almagro",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ayuntamiento%20de%20Almagro",
       },
       {
         id: "almagro-h3",
@@ -42360,14 +42360,14 @@ export const cities: City[] = [
         name: { ko: "마요르 광장", en: "Plaza Mayor" },
         description: { ko: "대성당 옆 르네상스 아케이드 광장입니다.", en: "The Renaissance arcaded square beside the cathedral." },
         image: "/highlights/siguenza-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plaza%20Mayor%20Sig%C3%BCenza",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ayuntamiento%20de%20Sig%C3%BCenza",
       },
       {
         id: "siguenza-h4",
         name: { ko: "중세 골목 (트라베사냐 알타)", en: "Travesaña Alta" },
         description: { ko: "대성당과 성을 잇는 비탈길로, 중세 집과 로마네스크 성당이 늘어서 있습니다.", en: "The sloping street linking cathedral and castle, lined with medieval houses and Romanesque churches." },
         image: "/highlights/siguenza-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Travesa%C3%B1a%20Alta%20Sig%C3%BCenza",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Casa%20del%20Doncel%20Sig%C3%BCenza",
       }
     ],
   },
@@ -42410,7 +42410,7 @@ export const cities: City[] = [
         name: { ko: "꽃길 골목", en: "Calleja de las Flores" },
         description: { ko: "꽃 화분이 걸린 좁은 골목 끝에 메스키타 종탑이 액자처럼 보입니다.", en: "A narrow flower-pot lane framing the Mezquita’s bell tower at its end." },
         image: "/highlights/cordoba-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Calleja%20de%20las%20Flores%20C%C3%B3rdoba",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Calleja%20de%20las%20Flores%20mirador%20C%C3%B3rdoba",
       },
       {
         id: "cordoba-h2",
@@ -42445,7 +42445,7 @@ export const cities: City[] = [
         name: { ko: "코레데라 광장", en: "Plaza de la Corredera" },
         description: { ko: "사방을 아케이드 건물이 둘러싼 네모난 광장으로, 코르도바에서 드문 카스티야식 큰 광장입니다. 테라스 바가 늘어서 있습니다.", en: "A square entirely enclosed by arcaded buildings, a rare Castilian-style main square in Córdoba, lined with terrace bars." },
         image: "/highlights/cordoba-9.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20la%20Corredera%20C%C3%B3rdoba",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mercado%20de%20la%20Corredera%20C%C3%B3rdoba",
       },
       {
         id: "cordoba-h7",
@@ -42475,7 +42475,7 @@ export const cities: City[] = [
         name: { ko: "바스케스 데 몰리나 광장", en: "Plaza Vázquez de Molina" },
         description: { ko: "르네상스 궁전과 성당이 둘러싼 우베다의 중심 광장입니다.", en: "Úbeda’s centrepiece, ringed by Renaissance palaces and churches." },
         image: "/highlights/ubeda-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plaza%20V%C3%A1zquez%20de%20Molina%20%C3%9Abeda",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Palacio%20de%20las%20Cadenas%20%C3%9Abeda",
       },
       {
         id: "ubeda-h2",
@@ -42503,7 +42503,7 @@ export const cities: City[] = [
         name: { ko: "바에사", en: "Baeza" },
         description: { ko: "대성당과 포풀로 광장, 옛 대학이 있는 이웃 르네상스 마을로, 시인 마차도가 살았습니다.", en: "The neighbouring Renaissance town of the cathedral, Plaza del Pópulo and the old university, where the poet Machado lived." },
         image: "/highlights/ubeda-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plaza%20del%20P%C3%B3pulo%20Baeza",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fuente%20de%20los%20Leones%20Baeza&query_place_id=ChIJUQ-98JeLbg0RhjX3mdKN5Pg",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -42533,14 +42533,14 @@ export const cities: City[] = [
         name: { ko: "바람의 빗", en: "Peine del Viento" },
         description: { ko: "해안 바위에 박힌 칠리다의 철 조각으로, 파도가 치면 바닥 구멍에서 바닷물이 솟습니다.", en: "Chillida’s iron sculptures embedded in the seaside rocks, where waves blast spray through blowholes." },
         image: "/highlights/san-sebastian-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Peine%20del%20Viento",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Peine%20del%20Viento%2C%20Donostia",
       },
       {
         id: "san-sebastian-h6",
         name: { ko: "이겔도 산", en: "Monte Igueldo" },
         description: { ko: "1912년 개통한 푸니쿨라로 올라 콘차만 전경을 보는 산으로, 옛 놀이공원이 있습니다.", en: "Ride the 1912 funicular up for the classic view of La Concha bay, with a vintage funfair at the top." },
         image: "/highlights/san-sebastian-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Monte%20Igueldo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Monte%20Igueldo&query_place_id=ChIJu3DxX4S6UQ0R1WV8rZQlqMg",
       },
       {
         id: "san-sebastian-h1",
@@ -42626,7 +42626,7 @@ export const cities: City[] = [
         name: { ko: "중세 구시가", en: "Medieval old town" },
         description: { ko: "언덕을 따라 동심원처럼 골목이 이어진 아몬드 모양의 구시가로, 오르막엔 에스컬레이터가 있습니다.", en: "The almond-shaped old town of concentric lanes on the hill, with outdoor escalators on the climbs." },
         image: "/highlights/vitoria-gasteiz-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Casco%20Medieval%20Vitoria-Gasteiz",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Casco%20Viejo%20Vitoria-Gasteiz&query_place_id=ChIJq0-VDGnCTw0RsyhdcXEI3sU",
       },
       {
         id: "vitoria-gasteiz-h4",
@@ -42676,7 +42676,7 @@ export const cities: City[] = [
         name: { ko: "엔시에로 길", en: "Encierro route" },
         description: { ko: "산 페르민 때 황소가 달리는 약 850m 길로, 에스타페타 거리를 지나 투우장까지 이어집니다.", en: "The roughly 850 m bull-run route of San Fermín, along Calle Estafeta to the bullring." },
         image: "/highlights/pamplona-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Calle%20Estafeta%20Pamplona",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20Toros%20de%20Pamplona",
       },
       {
         id: "pamplona-h6",
@@ -42711,7 +42711,7 @@ export const cities: City[] = [
         name: { ko: "올리테 왕궁", en: "Royal Palace of Olite" },
         description: { ko: "나바라 왕들이 살던 탑과 성벽이 많은 성 궁전으로, 나바라에서 가장 많은 사람이 찾는 명소입니다.", en: "The castle-palace of the kings of Navarre, bristling with towers and battlements; the most visited sight in Navarre." },
         image: "/highlights/pamplona-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Palacio%20Real%20de%20Olite",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Royal%20Palace%20of%20Olite&query_place_id=ChIJjRySgxZ3Wg0RFqSetARJziU",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -42757,7 +42757,7 @@ export const cities: City[] = [
         name: { ko: "사르디네로 해변", en: "El Sardinero" },
         description: { ko: "벨 에포크 카지노와 호텔이 늘어선 넓은 모래 해변입니다.", en: "The broad sandy beach lined with a Belle Époque casino and hotels." },
         image: "/highlights/santander-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Playa%20del%20Sardinero",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Primera%20Playa%20del%20Sardinero&query_place_id=ChIJgafqlglLSQ0Rtxb8wY0NIS4",
       },
       {
         id: "santander-h3",
@@ -42872,7 +42872,7 @@ export const cities: City[] = [
         name: { ko: "산 페드로 엘 비에호", en: "San Pedro el Viejo" },
         description: { ko: "로마네스크 회랑이 남은 옛 수도원 성당으로, 아라곤 왕 두 명이 묻혀 있습니다.", en: "A former monastery church with a Romanesque cloister, burial place of two kings of Aragon." },
         image: "/highlights/huesca-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=San%20Pedro%20el%20Viejo%20Huesca",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Abbey%20of%20San%20Pedro%20el%20Viejo&query_place_id=ChIJY4_ybzZEWA0R7S60WsuxGM4",
       },
       {
         id: "huesca-h3",
@@ -42895,7 +42895,7 @@ export const cities: City[] = [
         name: { ko: "오르데사 이 몬테 페르디도 국립공원", en: "Ordesa y Monte Perdido National Park" },
         description: { ko: "피레네의 깊은 빙하 계곡 국립공원으로, 프랑스 쪽과 함께 세계유산입니다. 폭포를 따라 걷는 계곡 길이 인기입니다.", en: "The Pyrenean national park of deep glacial valleys, a World Heritage Site together with the French side; the valley path past its waterfalls is popular." },
         image: "/highlights/huesca-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pradera%20de%20Ordesa",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pradera%20de%20Ordesa%20Torla",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -42918,7 +42918,7 @@ export const cities: City[] = [
         name: { ko: "라우렐 거리", en: "Calle Laurel" },
         description: { ko: "좁은 골목에 핀초 바가 빽빽하고, 가게마다 대표 메뉴 하나씩을 리오하 와인과 곁들여 먹습니다.", en: "A narrow lane packed with pintxo bars, each with its signature bite to go with a glass of Rioja." },
         image: "/highlights/logrono-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Calle%20Laurel%20Logro%C3%B1o",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bar%20Soriano%20Logro%C3%B1o",
       },
       {
         id: "logrono-h2",
@@ -42932,7 +42932,7 @@ export const cities: City[] = [
         name: { ko: "프랑코 에스파뇰라스 와이너리", en: "Bodegas Franco-Españolas" },
         description: { ko: "에브로강 건너 시내에 있는 1890년 와이너리로, 셀러 투어 뒤 리오하 와인을 시음합니다.", en: "An 1890 winery just across the Ebro in town—cellar tour, then a Rioja tasting." },
         image: "/highlights/logrono-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bodegas%20Franco-Espa%C3%B1olas%20Logro%C3%B1o",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bodegas%20Franco%20Espa%C3%B1olas",
       },
       {
         id: "logrono-h4",
@@ -42947,7 +42947,7 @@ export const cities: City[] = [
         name: { ko: "마르케스 데 리스칼", en: "Marqués de Riscal" },
         description: { ko: "프랭크 게리의 티타늄 호텔이 포도밭 위에 선 엘시에고의 와이너리입니다.", en: "The Elciego winery crowned by Frank Gehry’s titanium hotel above the vines." },
         image: "/highlights/logrono-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Marqu%C3%A9s%20de%20Riscal%20Elciego",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bodegas%20Marqu%C3%A9s%20de%20Riscal&query_place_id=ChIJL6xx3VZZRQ0RBX7GFaDEi0M",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -42977,14 +42977,14 @@ export const cities: City[] = [
         name: { ko: "구시가와 성벽", en: "Old town & walls" },
         description: { ko: "순례길이 가로지르는 중세 마을로, 성벽 일부와 순례자 숙소가 남아 있습니다.", en: "The medieval town crossed by the Camino, with stretches of wall and pilgrim hostels." },
         image: "/highlights/santo-domingo-de-la-calzada-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Calle%20Mayor%20Santo%20Domingo%20de%20la%20Calzada",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Parador%20de%20Santo%20Domingo%20de%20la%20Calzada",
       },
       {
         id: "santo-domingo-de-la-calzada-h3",
         name: { ko: "유소·수소 수도원", en: "Monasteries of Yuso and Suso" },
         description: { ko: "산 미얀 데 라 코고야의 두 수도원으로, 스페인어로 쓴 가장 오래된 글이 이곳에서 나와 ‘스페인어의 요람’이라 불립니다. 유네스코 세계유산입니다.", en: "The twin monasteries of San Millán de la Cogolla, where some of the earliest written Spanish was found, hence “the cradle of Spanish”; a UNESCO World Heritage Site." },
         image: "/highlights/santo-domingo-de-la-calzada-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Monasterio%20de%20Yuso",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Monasterio%20de%20Yuso&query_place_id=ChIJobeyey9vRQ0Rh9Hb6QyWtj4",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -43007,7 +43007,7 @@ export const cities: City[] = [
         name: { ko: "엘 살바도르 탑", en: "Torre de El Salvador" },
         description: { ko: "도자기 타일로 장식한 13세기 무데하르 탑으로, 안의 계단으로 꼭대기까지 오릅니다.", en: "A 13th-century Mudéjar tower studded with glazed tiles—climb its inner stairs to the top." },
         image: "/highlights/teruel-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Torre%20de%20El%20Salvador%20Teruel",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Torre%20de%20El%20Salvador%20Teruel&query_place_id=ChIJjYnsXghzXg0RTJU6Yv5EUvY",
       },
       {
         id: "teruel-h2",
@@ -43143,7 +43143,7 @@ export const cities: City[] = [
         name: { ko: "산 이시도로 성당과 왕실 판테온", en: "Basilica of San Isidoro & Royal Pantheon" },
         description: { ko: "레온 왕들의 묘소 천장을 12세기 로마네스크 벽화가 덮어 ‘로마네스크의 시스티나 성당’이라 불립니다.", en: "The tombs of León’s kings under 12th-century Romanesque frescoes, called the “Sistine Chapel of Romanesque art”." },
         image: "/highlights/leon-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Real%20Colegiata%20de%20San%20Isidoro%20Le%C3%B3n",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bas%C3%ADlica%20de%20San%20Isidoro%20Le%C3%B3n&query_place_id=ChIJKSlX6pqaNw0Rq9lJ1kVNSwI",
       },
       {
         id: "leon-h3",
@@ -43186,7 +43186,7 @@ export const cities: City[] = [
         name: { ko: "가우디 주교관", en: "Episcopal Palace (Gaudí)" },
         description: { ko: "가우디가 설계한 하얀 화강암의 신고딕 궁전으로, 지금은 순례길 박물관입니다.", en: "Gaudí’s Neo-Gothic palace of white granite, now a museum of the pilgrim routes." },
         image: "/highlights/astorga-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Palacio%20de%20Gaud%C3%AD%20Astorga",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Palacio%20Gaud%C3%AD%20Astorga&query_place_id=ChIJZ58M57pgNw0R3sHxJtH2EA8",
       },
       {
         id: "astorga-h2",
@@ -43200,7 +43200,7 @@ export const cities: City[] = [
         name: { ko: "초콜릿 박물관", en: "Chocolate Museum" },
         description: { ko: "18~19세기 초콜릿 공장이 많았던 아스토르가의 초콜릿 역사를 보여 주는 박물관입니다.", en: "A museum of Astorga’s chocolate-making history, a big local trade in the 18th and 19th centuries." },
         image: "/highlights/astorga-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Museo%20del%20Chocolate%20Astorga",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Museo%20del%20Chocolate%20Astorga&query_place_id=ChIJ9fwblLtgNw0RYvixW7ubOUY",
       },
       {
         id: "astorga-h4",
@@ -43214,7 +43214,7 @@ export const cities: City[] = [
         name: { ko: "마요르 광장", en: "Plaza Mayor" },
         description: { ko: "시청 시계탑에서 마라가토 전통 의상 인형 둘이 종을 치는 광장입니다.", en: "The main square, where two figures in traditional Maragato dress strike the bell on the town-hall clock." },
         image: "/highlights/astorga-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plaza%20Mayor%20Astorga",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ayuntamiento%20de%20Astorga",
       }
     ],
   },
@@ -43330,7 +43330,7 @@ export const cities: City[] = [
         name: { ko: "국립 조각 박물관", en: "National Museum of Sculpture" },
         description: { ko: "이사벨 양식 정면이 화려한 산 그레고리오 학교 건물에 스페인 목조 조각을 모은 박물관입니다.", en: "Spain’s museum of polychrome wood sculpture in the Colegio de San Gregorio, behind its ornate Isabelline façade." },
         image: "/highlights/valladolid-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Museo%20Nacional%20de%20Escultura%20Valladolid",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Museo%20Nacional%20de%20Escultura&query_place_id=ChIJiwE3OKwSRw0RL_-om4iqNRs",
       },
       {
         id: "valladolid-h2",
@@ -43344,7 +43344,7 @@ export const cities: City[] = [
         name: { ko: "마요르 광장", en: "Plaza Mayor" },
         description: { ko: "붉은 건물이 둘러싼 큰 네모 광장으로, 스페인 여러 마요르 광장의 본보기가 됐다고 합니다.", en: "The great square of red buildings, said to have served as a model for other Spanish main squares." },
         image: "/highlights/valladolid-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plaza%20Mayor%20Valladolid",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plaza%20Mayor%20de%20Valladolid&query_place_id=ChIJkx9RNQBtRw0R5wpqOkCmba0",
       },
       {
         id: "valladolid-h4",
@@ -43365,7 +43365,7 @@ export const cities: City[] = [
         name: { ko: "캄포 그란데 공원", en: "Campo Grande" },
         description: { ko: "도심의 큰 삼각형 공원으로, 공작이 돌아다니는 산책로와 연못이 있습니다.", en: "The big triangular park in the centre, with peacocks wandering its paths and a pond." },
         image: "/highlights/valladolid-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Campo%20Grande%20Valladolid",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Parque%20Campo%20Grande%20Valladolid&query_place_id=ChIJm2wHAkttRw0RLdGssP_qYp0",
       }
     ],
   },
@@ -43415,7 +43415,7 @@ export const cities: City[] = [
         name: { ko: "트루히요", en: "Trujillo" },
         description: { ko: "정복자 피사로의 고향으로, 언덕 위 성과 큰 광장이 있는 마을입니다.", en: "The hometown of the conquistador Pizarro, with a hilltop castle and grand square." },
         image: "/highlights/caceres-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plaza%20Mayor%20Trujillo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Estatua%20ecuestre%20de%20Francisco%20Pizarro%20Trujillo%20C%C3%A1ceres",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -43523,21 +43523,21 @@ export const cities: City[] = [
         name: { ko: "산 마르틴 피나리오 수도원", en: "Monastery of San Martiño Pinario" },
         description: { ko: "대성당 북쪽의 거대한 베네딕토회 수도원으로, 엘에스코리알 다음으로 스페인에서 큰 수도원이었습니다. 성당과 성가대석, 박물관을 봅니다.", en: "The vast Benedictine monastery north of the cathedral, once the second-largest in Spain after El Escorial; see its church, choir stalls and museum." },
         image: "/highlights/santiago-8.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=San%20Marti%C3%B1o%20Pinario%20Santiago",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mosteiro%20de%20San%20Marti%C3%B1o%20Pinario&query_place_id=ChIJN02meET-Lg0RlGhqMFllo34",
       },
       {
         id: "santiago-h4",
         name: { ko: "퀸타나 광장", en: "Praza da Quintana" },
         description: { ko: "대성당 동쪽의 계단 광장으로, 성년에만 여는 ‘거룩한 문’이 있습니다.", en: "The stepped square east of the cathedral, with the Holy Door opened only in Holy Years." },
         image: "/highlights/santiago-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Praza%20da%20Quintana",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Praza%20da%20Quintana%20de%20Vivos&query_place_id=ChIJRbZfGkT-Lg0R0vtUcnF2-mQ",
       },
       {
         id: "santiago-h6",
         name: { ko: "아바스토스 시장", en: "Mercado de Abastos" },
         description: { ko: "돌로 지은 시장으로, 해산물을 사면 옆 식당에서 바로 요리해 줍니다.", en: "The stone market where you can buy seafood and have it cooked at the stalls next door." },
         image: "/highlights/santiago-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mercado%20de%20Abastos%20Santiago%20de%20Compostela",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mercado%20de%20Abastos%20Santiago&query_place_id=ChIJDQnKeEb-Lg0RQmySx66ASVU",
       },
       {
         id: "santiago-h9",
@@ -43581,14 +43581,14 @@ export const cities: City[] = [
         name: { ko: "마리나 거리 유리 발코니", en: "Avenida da Mariña galleries" },
         description: { ko: "항구를 따라 하얀 틀의 유리 발코니가 이어진 건물들로, ‘유리의 도시’라는 별명이 여기서 나왔습니다.", en: "The harbourfront row of white-framed glazed balconies that gave the city its nickname, “city of glass”." },
         image: "/highlights/a-coruna-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Avenida%20da%20Mari%C3%B1a%20A%20Coru%C3%B1a",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Galer%C3%ADas%20de%20la%20Marina&query_place_id=ChIJdUP2cQB9Lg0RTdJex51UaMk",
       },
       {
         id: "a-coruna-h3",
         name: { ko: "마리아 피타 광장", en: "Praza de María Pita" },
         description: { ko: "16세기 영국 함대에 맞선 여성 영웅의 이름을 딴 시청 앞 광장입니다.", en: "The square before the city hall, named for the heroine who fought off the English fleet in the 16th century." },
         image: "/highlights/a-coruna-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Praza%20de%20Mar%C3%ADa%20Pita%20A%20Coru%C3%B1a",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Concello%20da%20Coru%C3%B1a",
       },
       {
         id: "a-coruna-h4",
@@ -43638,14 +43638,14 @@ export const cities: City[] = [
         name: { ko: "마요르 광장", en: "Praza Maior" },
         description: { ko: "시청 앞 구시가 중심 광장으로, 카페 테라스가 둘러싸고 있습니다.", en: "The old town’s main square before the city hall, ringed by café terraces." },
         image: "/highlights/lugo-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Praza%20Maior%20Lugo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Concello%20de%20Lugo",
       },
       {
         id: "lugo-h4",
         name: { ko: "타파스 골목", en: "Tapas lanes (Rúa Nova)" },
         description: { ko: "음료를 시키면 작은 타파스가 함께 나오는 바가 모인 구시가 골목입니다.", en: "Old-town lanes of bars where a small tapa comes free with each drink." },
         image: "/highlights/lugo-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=R%C3%BAa%20Nova%20Lugo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Porta%20Nova%20Lugo",
       },
       {
         id: "lugo-h5",
@@ -43674,14 +43674,14 @@ export const cities: City[] = [
         name: { ko: "마요르 거리", en: "Rúa Maior" },
         description: { ko: "언덕을 오르는 순례길 옛 거리로, 순례자 숙소와 카페가 늘어서 있습니다.", en: "The old Camino street climbing the hill, lined with pilgrim hostels and cafés." },
         image: "/highlights/sarria-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=R%C3%BAa%20Maior%20Sarria",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Igrexa%20de%20Santa%20Mari%C3%B1a%20Sarria",
       },
       {
         id: "sarria-h2",
         name: { ko: "엘 살바도르 성당", en: "Church of El Salvador" },
         description: { ko: "마요르 거리 위쪽의 로마네스크·고딕 성당입니다.", en: "A Romanesque-Gothic church at the top of the Rúa Maior." },
         image: "/highlights/sarria-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Igrexa%20do%20Salvador%20Sarria",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Iglesia%20de%20San%20Salvador%20Sarria&query_place_id=ChIJK7L1jOBHMA0RC7A6xuj8aqM",
       },
       {
         id: "sarria-h3",
@@ -43733,7 +43733,7 @@ export const cities: City[] = [
         name: { ko: "구시가와 굴 거리", en: "Casco Vello & oyster street" },
         description: { ko: "항구 위 옛 어부 동네로, 페드라 시장 옆 거리에서 굴 파는 아주머니들이 즉석에서 굴을 까 줍니다.", en: "The old fishermen’s quarter above the port, where oyster sellers shuck them for you on the street by the Pedra market." },
         image: "/highlights/vigo-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=R%C3%BAa%20da%20Pescader%C3%ADa%20Vigo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mercado%20da%20Pedra%20Vigo",
       },
       {
         id: "vigo-h3",
@@ -43747,7 +43747,7 @@ export const cities: City[] = [
         name: { ko: "마르코 현대 미술관", en: "MARCO Vigo" },
         description: { ko: "옛 법원·감옥 건물에 있는 현대 미술관입니다.", en: "The contemporary art museum in the former courthouse and prison." },
         image: "/highlights/vigo-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=MARCO%20Vigo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=MARCO%20Vigo&query_place_id=ChIJSVd6Z2piLw0RyaDKWcvt8ys",
       },
       {
         id: "vigo-h5",
@@ -43776,14 +43776,14 @@ export const cities: City[] = [
         name: { ko: "순례자 성모 성당", en: "Sanctuary of the Pilgrim Virgin" },
         description: { ko: "가리비 껍데기 모양 평면으로 지은 18세기 바로크 성당으로, 순례자의 수호 성모를 모십니다.", en: "The 18th-century Baroque church built on a scallop-shell plan, dedicated to the Virgin as patroness of pilgrims." },
         image: "/highlights/pontevedra-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Santuario%20da%20Peregrina%20Pontevedra",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Santuario%20da%20Peregrina&query_place_id=ChIJIT6nCQBxLw0RbSiOEmahds8",
       },
       {
         id: "pontevedra-h2",
         name: { ko: "차 없는 구시가", en: "Car-free old town" },
         description: { ko: "차를 없앤 화강암 골목과 레냐 광장 등 작은 광장들이 이어진 구시가입니다.", en: "The granite lanes of the car-free old town, linking little squares such as the Praza da Leña." },
         image: "/highlights/pontevedra-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Praza%20da%20Le%C3%B1a%20Pontevedra",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Edificio%20Castro%20Monteagudo%20Pontevedra",
       },
       {
         id: "pontevedra-h3",
@@ -43833,21 +43833,21 @@ export const cities: City[] = [
         name: { ko: "산타 마리아 델 나랑코", en: "Santa María del Naranco" },
         description: { ko: "9세기 왕의 별궁이던 프레로마네스크 건물로, 옆 산 미겔 데 리요와 함께 세계유산입니다.", en: "A 9th-century pre-Romanesque royal hall on the hillside, a World Heritage site with neighbouring San Miguel de Lillo." },
         image: "/highlights/oviedo-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Santa%20Mar%C3%ADa%20del%20Naranco",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Iglesia%20de%20Santa%20Mar%C3%ADa%20del%20Naranco&query_place_id=ChIJvSQiW-SMNg0RBDESxvlDC2w",
       },
       {
         id: "oviedo-h3",
         name: { ko: "가스코나 거리 시드레리아", en: "Calle Gascona cider bars" },
         description: { ko: "‘시드라 거리’라 불리는 길로, 종업원이 병을 머리 위로 들어 사과주를 따라 줍니다.", en: "The “Cider Boulevard”, where waiters pour sidra from a bottle held high above their heads." },
         image: "/highlights/oviedo-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Calle%20Gascona%20Oviedo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sidrer%C3%ADa%20Tierra%20Astur%20Gascona&query_place_id=ChIJs6gyJPCMNg0R4xx3L8WrCy0",
       },
       {
         id: "oviedo-h4",
         name: { ko: "아스투리아스 미술관", en: "Museum of Fine Arts of Asturias" },
         description: { ko: "엘 그레코·고야·피카소 등을 무료로 보는 미술관입니다.", en: "A free museum with El Greco, Goya, Picasso and more." },
         image: "/highlights/oviedo-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Museo%20de%20Bellas%20Artes%20de%20Asturias",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Museo%20de%20Bellas%20Artes%20de%20Asturias%2C%20Oviedo",
       },
       {
         id: "oviedo-h5",
@@ -43898,7 +43898,7 @@ export const cities: City[] = [
         name: { ko: "라보랄 문화 도시", en: "Laboral Ciudad de la Cultura" },
         description: { ko: "20세기 중반에 지은 거대한 옛 노동 대학 건물로, 높은 탑에 올라 시내를 내려다봅니다.", en: "The vast mid-20th-century former workers’ university, with a tall tower to climb for views." },
         image: "/highlights/gijon-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Laboral%20Ciudad%20de%20la%20Cultura%20Gij%C3%B3n",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Laboral%20Ciudad%20de%20la%20Cultura&query_place_id=ChIJD9ULIBp7Ng0RMgVeJzYWcYg",
       },
       {
         id: "gijon-h5",
@@ -43927,7 +43927,7 @@ export const cities: City[] = [
         name: { ko: "로마 수도교", en: "Aqueduct of Segovia" },
         description: { ko: "2세기 초 모르타르 없이 화강암을 쌓아 올린 로마 수도교로, 아치 167개가 최고 28m 높이로 도심을 가로지릅니다.", en: "The early-2nd-century Roman aqueduct of mortarless granite, its 167 arches up to 28 m high striding across the town." },
         image: "/highlights/segovia-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Acueducto%20de%20Segovia",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Aqueduct%20of%20Segovia",
         group: { ko: "수도교 · 초입", en: "The aqueduct & the entrance" },
       },
       {
@@ -43943,7 +43943,7 @@ export const cities: City[] = [
         name: { ko: "산 밀란 교회", en: "Church of San Millán" },
         description: { ko: "외부 회랑이 특징인 12세기 로마네스크 교회입니다.", en: "12th-century Romanesque church with distinctive exterior galleries." },
         image: "/highlights/segovia-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Iglesia%20de%20San%20Mill%C3%A1n%20Segovia",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Iglesia%20de%20San%20Mill%C3%A1n%2C%20Segovia",
         group: { ko: "수도교 · 초입", en: "The aqueduct & the entrance" },
       },
       {
@@ -43967,7 +43967,7 @@ export const cities: City[] = [
         name: { ko: "후디에리아", en: "Jewish Quarter" },
         description: { ko: "15세기 말 추방 전까지 유대인이 살던 골목으로, 옛 회당 자리와 유대인 묘지가 남아 있습니다.", en: "The lanes where Segovia’s Jews lived until the 1492 expulsion, with a former synagogue and the old Jewish cemetery." },
         image: "/highlights/segovia-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Juder%C3%ADa%20Segovia",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Centro%20Did%C3%A1ctico%20de%20la%20Juder%C3%ADa%20Segovia",
         group: { ko: "유대인 지구 · 알카사르", en: "Jewish quarter & the Alcázar" },
       },
       {
@@ -43991,7 +43991,7 @@ export const cities: City[] = [
         name: { ko: "라 그랑하 왕궁", en: "Royal Palace of La Granja" },
         description: { ko: "펠리페 5세가 베르사유를 본떠 지은 여름 궁전으로, 정원 분수가 유명합니다.", en: "Philip V’s Versailles-inspired summer palace, famous for its garden fountains." },
         image: "/highlights/segovia-9.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Palacio%20Real%20de%20La%20Granja%20de%20San%20Ildefonso",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Palacio%20Real%20de%20La%20Granja&query_place_id=ChIJJQhfDOhBQQ0Rz-ag-KXghz4",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -44014,14 +44014,14 @@ export const cities: City[] = [
         name: { ko: "아빌라 성벽", en: "Walls of Ávila" },
         description: { ko: "탑 87개가 이어진 11~12세기 성벽으로, 일부 구간을 걸으며 구시가를 내려다볼 수 있습니다.", en: "Eleventh- and twelfth-century walls with 87 towers; walk sections of the top over the old town." },
         image: "/highlights/avila-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muralla%20de%20%C3%81vila",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Walls%20of%20%C3%81vila&query_place_id=ChIJYdQEbxzzQA0RpskV25srZ5A",
       },
       {
         id: "avila-h2",
         name: { ko: "아빌라 대성당", en: "Ávila Cathedral" },
         description: { ko: "후진이 성벽의 일부를 이루는 요새 같은 고딕 대성당입니다.", en: "A fortress-like Gothic cathedral whose apse forms part of the city wall." },
         image: "/highlights/avila-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Catedral%20de%20%C3%81vila",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Catedral%20de%20%C3%81vila%2C%20%C3%81vila",
       },
       {
         id: "avila-h3",
@@ -44035,14 +44035,14 @@ export const cities: City[] = [
         name: { ko: "산타 테레사 수녀원", en: "Convent of St Teresa" },
         description: { ko: "성녀 테레사가 태어난 집 터에 세운 수녀원과 작은 박물관입니다.", en: "The convent built on St Teresa’s birthplace, with a small museum." },
         image: "/highlights/avila-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Convento%20de%20Santa%20Teresa%20%C3%81vila",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Convento%20de%20Santa%20Teresa%20%C3%81vila&query_place_id=ChIJgcuTRhnzQA0R2WaLOIijbJU",
       },
       {
         id: "avila-h5",
         name: { ko: "로스 쿠아트로 포스테스", en: "Los Cuatro Postes" },
         description: { ko: "강 건너 언덕의 네 기둥 전망대로, 성벽 전체가 한눈에 들어옵니다. 해 질 녘이 좋습니다.", en: "The four-pillar viewpoint across the river, with the whole wall in view; best at sunset." },
         image: "/highlights/avila-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Los%20Cuatro%20Postes%20%C3%81vila",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mirador%20de%20los%20Cuatro%20Postes%2C%20%C3%81vila",
       },
       {
         id: "avila-h6",
@@ -44085,14 +44085,14 @@ export const cities: City[] = [
         name: { ko: "누에보 다리", en: "Puente Nuevo" },
         description: { ko: "98m 깊이 협곡 위에 18세기에 놓은 다리로, 아래 전망로에서 올려다보는 모습이 압권입니다.", en: "The 18th-century bridge over the 98 m-deep gorge—best seen from the paths below." },
         image: "/highlights/ronda-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Puente%20Nuevo%20Ronda",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Puente%20Nuevo%20Ronda&query_place_id=ChIJVWnnfgAxDQ0Rg8NXWLl7PwQ",
       },
       {
         id: "ronda-h2",
         name: { ko: "엘타호 협곡", en: "El Tajo gorge" },
         description: { ko: "도시를 둘로 가르는 깊은 협곡입니다.", en: "Deep gorge splitting the town." },
         image: "/highlights/ronda-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=El%20Tajo%20Ronda",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=El%20Tajo%20de%20Ronda&query_place_id=ChIJUSkcxjgxDQ0R3bBS6WPCP40",
       },
       {
         id: "ronda-h4",
@@ -44129,14 +44129,14 @@ export const cities: City[] = [
         name: { ko: "오냐르 강변", en: "Onyar river houses" },
         description: { ko: "오냐르강을 따라 노랑·주황 집들이 물에 비치는 지로나 대표 풍경으로, 에펠 다리에서 잘 보입니다.", en: "Girona’s signature view of yellow and orange houses reflected in the Onyar, best from the Eiffel bridge." },
         image: "/highlights/girona-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Cases%20de%20l%27Onyar",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pont%20de%20les%20Peixateries%20Velles%2C%20Girona",
       },
       {
         id: "girona-h2",
         name: { ko: "유대인 지구", en: "Call Jueu" },
         description: { ko: "좁은 돌계단 골목이 얽힌 중세 유대인 지구로, 유대 역사 박물관이 있습니다.", en: "The medieval Jewish quarter of narrow stepped lanes, with the Museum of Jewish History." },
         image: "/highlights/girona-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Call%20Jueu%20Girona",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=El%20Call%20Girona&query_place_id=ChIJK7tbpufmuhIR9P4v4W9kF0w",
       },
       {
         id: "girona-h1",
@@ -44245,7 +44245,7 @@ export const cities: City[] = [
         name: { ko: "고고학 산책로", en: "Archaeological Promenade" },
         description: { ko: "구시가를 감싼 로마 성벽을 따라 걷는 산책로입니다.", en: "A walk along the Roman walls around the old town." },
         image: "/highlights/tarragona-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Passeig%20Arqueol%C3%B2gic%20Tarragona",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Passeig%20Arqueol%C3%B2gic%20Tarragona&query_place_id=ChIJBaIOsC79oxIRR1fJzD2HKPY",
       },
       {
         id: "tarragona-h4",
@@ -44266,7 +44266,7 @@ export const cities: City[] = [
         name: { ko: "지중해 발코니", en: "Balcony of the Mediterranean" },
         description: { ko: "람블라 노바 끝 절벽 위 전망대로 바다가 내려다보입니다.", en: "A clifftop viewpoint at the end of the Rambla Nova." },
         image: "/highlights/tarragona-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Balc%C3%B3%20del%20Mediterrani%20Tarragona",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Balc%C3%B3%20del%20Mediterrani&query_place_id=ChIJFSNmSNP8oxIRQbxevE88M1s",
       },
       {
         id: "tarragona-h6",
@@ -44303,7 +44303,7 @@ export const cities: City[] = [
         name: { ko: "해변과 해안 산책로", en: "Beaches and seafront" },
         description: { ko: "야자수가 늘어선 해안 산책로를 따라 작은 해변이 이어집니다.", en: "A palm-lined promenade linking a string of small beaches." },
         image: "/highlights/sitges-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Passeig%20Mar%C3%ADtim%20Sitges",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Platja%20de%20la%20Fragata%20Sitges",
       },
       {
         id: "sitges-h3",
@@ -44324,7 +44324,7 @@ export const cities: City[] = [
         name: { ko: "구시가 골목", en: "Old town lanes" },
         description: { ko: "하얀 집과 꽃 화분이 이어지는 좁은 골목입니다.", en: "Narrow lanes of white houses and flowerpots." },
         image: "/highlights/sitges-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Carrer%20de%20Sant%20Pau%20Sitges",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ajuntament%20de%20Sitges",
       }
     ],
   },
@@ -44366,7 +44366,7 @@ export const cities: City[] = [
         name: { ko: "산타 코바 길", en: "Santa Cova path" },
         description: { ko: "성모상이 발견됐다는 동굴 예배당까지 절벽을 따라 걷는 순례길로, 길가에 모더니즘 조각이 서 있습니다.", en: "The cliffside pilgrim path to the cave chapel where the Madonna was said to be found, lined with Modernista sculptures." },
         image: "/highlights/montserrat-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Santa%20Cova%20Montserrat",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Santa%20Cova%20de%20Montserrat&query_place_id=ChIJzxcd40z1pBIRdV-JcYXeNWs",
       },
       {
         id: "montserrat-h3",
@@ -44402,7 +44402,7 @@ export const cities: City[] = [
         name: { ko: "유럽 발코니", en: "Balcón de Europa" },
         description: { ko: "옛 성채 자리의 바다 위 전망 테라스로, 해안 절벽과 작은 만들이 보입니다.", en: "The sea terrace on the site of an old fort, overlooking cliffs and coves." },
         image: "/highlights/nerja-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Balc%C3%B3n%20de%20Europa%20Nerja",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Balc%C3%B3n%20de%20Europa&query_place_id=ChIJiXQwt8olcg0Rflgvmm3nmTM",
       },
       {
         id: "nerja-h2",
@@ -49601,7 +49601,7 @@ export const cities: City[] = [
         name: { ko: "팔라우 마르치", en: "Palau March" },
         description: { ko: "대성당 맞은편 저택의 미술관으로, 테라스에 로댕·헨리 무어 등의 조각이 놓여 있습니다.", en: "The mansion-museum opposite the cathedral, with sculptures by Rodin, Henry Moore and others on its terrace." },
         image: "/highlights/palma-10.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Palau%20March%20Palma",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fundaci%C3%B3%20Bartolom%C3%A9%20March%20Palma&query_place_id=ChIJawpLFUWSlxIRhw66JjWD0sE",
       },
       {
         id: "palma-h3",
@@ -49615,7 +49615,7 @@ export const cities: City[] = [
         name: { ko: "구시가 골목", en: "Old Town Palma" },
         description: { ko: "중세 골목과 파티오 저택입니다.", en: "Medieval lanes and courtyard mansions." },
         image: "/highlights/palma-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Old%20Town%20Palma%20de%20Mallorca",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ajuntament%20de%20Palma",
       },
       {
         id: "palma-h2",
@@ -49643,7 +49643,7 @@ export const cities: City[] = [
         name: { ko: "포르토피 해변", en: "Portixol / city beaches" },
         description: { ko: "시내에서 가까운 해변·마리나입니다.", en: "Nearby city beach and marina." },
         image: "/highlights/palma-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Playa%20de%20Portixol",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Platja%20des%20Portitxol%2C%20Palma",
       },
       {
         id: "palma-h7",
@@ -49658,7 +49658,7 @@ export const cities: City[] = [
         name: { ko: "소예르 기차", en: "Sóller train" },
         description: { ko: "1912년부터 다니는 나무 객차 기차로 산을 넘어 오렌지 마을 소예르에 가고, 트램으로 항구까지 갑니다.", en: "The wooden train running since 1912 over the mountains to orange-growing Sóller, then a tram to the port." },
         image: "/highlights/palma-8.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ferrocarril%20de%20S%C3%B3ller",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ferrocarril%20de%20S%C3%B3ller%20Palma%20station&query_place_id=ChIJpflxoFaSlxIRTW9HTELbRic",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -49688,14 +49688,14 @@ export const cities: City[] = [
         name: { ko: "이비사 대성당", en: "Ibiza Cathedral" },
         description: { ko: "달트 빌라 꼭대기의 대성당으로, 항구와 바다가 내려다보입니다.", en: "The cathedral at the top of Dalt Vila, overlooking the harbour and sea." },
         image: "/highlights/ibiza-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Catedral%20de%20Ibiza",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Catedral%20de%20Ibiza&query_place_id=ChIJdQ_YCilHmRIR5oGBuvSQXNs",
       },
       {
         id: "ibiza-h3",
         name: { ko: "세스 살리네스 자연공원", en: "Ses Salines Natural Park" },
         description: { ko: "분홍빛 염전과 플라밍고, 섬 남쪽 끝의 모래 해변이 있는 자연공원입니다.", en: "A natural park of pink salt pans, flamingos and the island’s southern beaches." },
         image: "/highlights/ibiza-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ses%20Salines%20Ibiza",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Platja%20de%20ses%20Salines&query_place_id=ChIJI8OUxhJFmRIRY9_8Shwa2kM",
       },
       {
         id: "ibiza-h4",
@@ -49709,7 +49709,7 @@ export const cities: City[] = [
         name: { ko: "에스 베드라 전망", en: "Es Vedrà viewpoint" },
         description: { ko: "바다에 솟은 신비로운 바위섬 에스 베드라를 칼라 도르트 위에서 봅니다.", en: "View the mysterious rock islet of Es Vedrà from above Cala d’Hort." },
         image: "/highlights/ibiza-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mirador%20Es%20Vedr%C3%A0",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mirador%20Es%20Vedr%C3%A0&query_place_id=ChIJiQzNNQBNmRIRtifJkmY4Gyw",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -49739,7 +49739,7 @@ export const cities: City[] = [
         name: { ko: "수리게르 진 증류소", en: "Xoriguer Gin Distillery" },
         description: { ko: "영국 지배 시절부터 이어진 메노르카 진을 항구 앞 증류소에서 맛봅니다.", en: "Taste Menorcan gin, a legacy of British rule, at the harbourfront distillery." },
         image: "/highlights/menorca-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Destiler%C3%ADas%20Xoriguer%20Mah%C3%B3n",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Destiler%C3%ADa%20Xoriguer&query_place_id=ChIJjSJ0SZCHlRIRlLhB7ZqA1no",
       },
       {
         id: "menorca-h3",
@@ -49754,7 +49754,7 @@ export const cities: City[] = [
         name: { ko: "나베타 데스 투돈스", en: "Naveta d’Es Tudons" },
         description: { ko: "뒤집힌 배 모양의 약 3,000년 전 돌무덤으로, 섬의 탈라요트 유적은 세계유산입니다.", en: "A 3,000-year-old stone tomb shaped like an upturned boat; Menorca’s Talayotic sites are World Heritage." },
         image: "/highlights/menorca-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Naveta%20des%20Tudons",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Naveta%20des%20Tudons&query_place_id=ChIJaQovpqYEvhIR__YLaHYnZ00",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -49785,7 +49785,7 @@ export const cities: City[] = [
         name: { ko: "테이데 국립공원", en: "Teide National Park" },
         description: { ko: "스페인 최고봉(3,715m) 테이데 화산과 달 표면 같은 용암 평원으로, 케이블카로 높이 3,555m까지 오릅니다.", en: "Spain’s highest peak (3,715 m) and its moonscape of lava fields; the cable car climbs to 3,555 m." },
         image: "/highlights/tenerife-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Telef%C3%A9rico%20del%20Teide",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Teide%20Cable%20Car&query_place_id=ChIJlWuv_oaDagwRMwYVkXS5kIo",
       },
       {
         id: "tenerife-h2",
@@ -49814,7 +49814,7 @@ export const cities: City[] = [
         name: { ko: "로스 히간테스 절벽", en: "Los Gigantes cliffs" },
         description: { ko: "바다에서 수백 m 솟은 절벽으로, 배를 타고 고래와 돌고래도 봅니다.", en: "Cliffs rising hundreds of metres from the sea, with boat trips to see whales and dolphins." },
         image: "/highlights/tenerife-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Acantilados%20de%20Los%20Gigantes",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mirador%20Archipenque%20Los%20Gigantes",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -49924,7 +49924,7 @@ export const cities: City[] = [
         name: { ko: "세사르 만리케 재단", en: "Fundación César Manrique" },
         description: { ko: "용암 거품 다섯 개 위에 지은 만리케의 옛 집으로, 지금은 그의 작품을 전시하는 재단입니다.", en: "Manrique’s former home built over five lava bubbles, now a foundation showing his work." },
         image: "/highlights/lanzarote-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fundaci%C3%B3n%20C%C3%A9sar%20Manrique",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fundaci%C3%B3n%20C%C3%A9sar%20Manrique&query_place_id=ChIJtcmmKwCfQAwRpiSZEtHk7T0",
       },
       {
         id: "lanzarote-h6",

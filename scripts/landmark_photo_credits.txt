@@ -307,7 +307,6 @@ places/malaga-fine_dining-3.jpg | https://commons.wikimedia.org/wiki/File:Mes%C3
 places/malaga-fine_dining-4.jpg | https://commons.wikimedia.org/wiki/File:Restaurante_Cortijo_de_Pepe,_M%C3%A1laga.jpg | CC BY-SA 4.0 | Mentxuwiki
 places/malaga-bakery-1.jpg | https://commons.wikimedia.org/wiki/File:M%C3%A1laga_-_La_Mallorquina.jpg | CC0 | Zarateman
 places/ronda-fine_dining-1.jpg | https://www.flickr.com/photos/27454212@N00/51994610919 | BY-SA 2.0 | Kent Wang
-places/ronda-fine_dining-5.jpg | https://www.flickr.com/photos/81669195@N00/38515341274 | BY-SA 2.0 | Wolf Gang
 places/nerja-fine_dining-1.jpg | https://www.flickr.com/photos/54549113@N00/8633347125 | BY-SA 2.0 | Haydn Blackey
 places/nerja-fine_dining-4.jpg | https://www.flickr.com/photos/54549113@N00/53635003954 | BY-SA 2.0 | Haydn Blackey
 places/nerja-bakery-3.jpg | https://www.flickr.com/photos/54549113@N00/25718493963 | BY-SA 2.0 | Haydn Blackey
