@@ -4,7 +4,7 @@ and confirmed by title and address in gmESc/gmESc2/gmESc3). Streets and squares 
 now open a landmark on them (Gran Vía the Telefónica building, Plaza del Callao the Palacio de la Prensa, Carrera del
 Darro the church of San Pedro y San Pablo, Girona's Onyar houses the Pont de les Peixateries Velles, Plaza Mayor of
 Cuenca, Almagro, Sigüenza and Astorga their town halls). Trujillo's Plaza Mayor was opening a square in Peru. Safe to re-run from the repository root (part 2 added
-shops from Logroño to Tenerife)."""
+shops from Logroño to Tenerife, part 3 the rest)."""
 import base64, re, struct, urllib.parse
 
 B = 'https://www.google.com/maps/search/?api=1&query='
@@ -119,6 +119,18 @@ for _k, (_q, _h) in {'bilbao-cafe-4': ('Panadería Bertiz Colón de Larreátegui
     if _h:
         PLH[_k] = (_q, _h)
 for _k, (_q, _h) in {'caceres-fine_dining-1': ('Atrio Restaurante Hotel Cáceres', None), 'caceres-cafe-1': ('Zeri’s Specialty Coffee Cáceres', '0xd15df71769b3103:0xd3ac37915815c355'), 'ubeda-fine_dining-3': ('Vandelvira Restaurante Baeza', '0xd6e8be6f58d84b7:0x86533819f374b9cb'), 'jerez-bakery-2': ('La Rosa de Oro Jerez', '0xd0dc6ecc8e315ef:0xcf4135a52386dc89'), 'almeria-bakery-2': ('Days Cakes Almería', '0xd707700475b9d47:0x79f19cf4278b77f7'), 'alicante-fine_dining-3': ('Restaurant La Ereta Alicante', '0xd6237b1ad66986b:0x6be792f97091fad8'), 'ibiza-fine_dining-2': ('Brula Ibiza Gran Hotel', '0x129946ca8dbf2957:0xa5a30ef607a3f016'), 'tenerife-cafe-2': ('coffeeURBANroasters La Laguna', None)}.items():
+    PL[_k] = _q
+    if _h:
+        PLH[_k] = (_q, _h)
+for _k, (_q, _h) in {'murcia-fine_dining-1': ('Cabaña Buenavista Murcia', '0xd637f1b5ef0520f:0xae0c224d7bbe128a'), 'murcia-fine_dining-2': ('Almo Juan Guillamón Murcia', None), 'sarria-fine_dining-3': ('Restaurante dpCristal Sarria', '0xd3047859e073671:0x2b4164f20d67668e'), 'sarria-fine_dining-5': ('Matías Locanda Sarria', '0xd3047e08875e9f5:0x94e16052ea9ce4ef'), 'sarria-cafe-1': ('Guayoyo Roasters Sarria', None)}.items():
+    PL[_k] = _q
+    if _h:
+        PLH[_k] = (_q, _h)
+for _k, (_q, _h) in {'vigo-bakery-2': ('Framenti 42 Vigo', '0xd2f632545143023:0xddfd4e0a432dbb29'), 'las-palmas-cafe-1': ('Kafema specialty coffee Las Palmas', '0xc4095d4b2952f37:0x4596416eb8200fcb'), 'lanzarote-fine_dining-1': ('Kamezí Restaurant Playa Blanca', '0xc463744cadd3547:0xf6d1eee802d3d866')}.items():
+    PL[_k] = _q
+    if _h:
+        PLH[_k] = (_q, _h)
+for _k, (_q, _h) in {'lanzarote-bakery-3': ('La Guinda Arrecife panadería', None), 'valladolid-fine_dining-3': ('Restaurante Refectorio Abadía Retuerta', '0xd471d3a9f3282f1:0xa808eeb4cb274e37'), 'valladolid-bakery-1': ('Masa Madre panadería Valladolid Duque de Lerma', None), 'siguenza-fine_dining-2': ('El Restaurante del Molino de Alcuneza', '0xd4351069d450d51:0x890f4ef46550f416'), 'antequera-fine_dining-2': ('Restaurante A Mi Manera Antequera', None)}.items():
     PL[_k] = _q
     if _h:
         PLH[_k] = (_q, _h)
