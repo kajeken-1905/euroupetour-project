@@ -7241,6 +7241,159 @@ export const cityTransitById: Record<string, CityTransit> = {
       en: 'British territory often planned with Andalusia—check border queues and roaming.',
     },
   },
+  'el-escorial': {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을과 수도원은 걸어서 다닙니다. 역에서 수도원까지는 오르막이라 버스도 다닙니다.',
+      en: 'Walk the town and the monastery; it is uphill from the station, and a local bus runs.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  'alcala-de-henares': {
+    modes: ['walk'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다.',
+      en: 'Walk the old town.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  aranjuez: {
+    modes: ['walk'],
+    howTo: {
+      ko: '왕궁과 정원은 걸어서 다닙니다.',
+      en: 'Walk between the palace and the gardens.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  chinchon: {
+    modes: ['walk'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 언덕길이 가파릅니다.',
+      en: 'Walk the village; the lanes are steep.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  baeza: {
+    modes: ['walk'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다.',
+      en: 'Walk the old town.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  'arcos-de-la-frontera': {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다. 터미널에서 꼭대기까지 가파른 오르막이라 시내버스나 택시가 편합니다.',
+      en: 'Walk the old town; it is a steep climb from the bus station, so a town bus or taxi helps.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  albarracin: {
+    modes: ['walk'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the village.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  'cangas-de-onis': {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 코바동가와 호수는 버스나 셔틀로 갑니다.',
+      en: 'Walk the village; take the bus or shuttle to Covadonga and the lakes.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  valldemossa: {
+    modes: ['walk'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the village.',
+    },
+    apps: [
+      ta('tib-mallorca', { ko: '노선·실시간', en: 'Routes, live times' }),
+    ],
+  },
+  'santillana-del-mar': {
+    modes: ['walk'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 알타미라 박물관까지 걸어서 약 20분입니다.',
+      en: 'Walk the village; the Altamira Museum is about 20 min on foot.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  figueres: {
+    modes: ['walk'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다.',
+      en: 'Walk the town.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  trujillo: {
+    modes: ['walk'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다. 성까지 가파른 오르막입니다.',
+      en: 'Walk the old town; it is a steep climb to the castle.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  olite: {
+    modes: ['walk'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the town.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  hondarribia: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '구시가와 라 마리나는 걸어서 다닙니다. 프랑스 앙다이까지 배로 건넙니다.',
+      en: 'Walk the old town and La Marina; a small boat crosses to Hendaye in France.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
   // —— pt ——
   lisbon: {
     modes: ['metro', 'tram', 'bus', 'train', 'rideshare', 'taxi', 'walk'],

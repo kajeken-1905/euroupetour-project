@@ -1018,7 +1018,6 @@ highlights/nimes-4.jpg | https://commons.wikimedia.org/wiki/File:Jardins_de_la_F
 highlights/nimes-5.jpg | https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg | CC BY-SA 3.0 | Benh LIEU SONG (Flickr)
 highlights/rome-12.jpg | https://commons.wikimedia.org/wiki/File:Gardens_and_fountains_in_Villa_d%27Este_(Tivoli)_(6).jpg | CC BY-SA 4.0 | Cruz.croce
 highlights/rome-13.jpg | https://commons.wikimedia.org/wiki/File:Panoramica_Teatro_di_Ostia.jpg | CC BY-SA 3.0 | Livioandronico2013
-highlights/madrid-15.jpg | https://commons.wikimedia.org/wiki/File:Monasterio_de_El_Escorial_en_Madrid.jpg | CC BY-SA 4.0 | Zvonimir Stamenov
 cities/avila.jpg | https://commons.wikimedia.org/wiki/File:%C3%81vila._Murallas_1.JPG | Public domain | Elena F D
 highlights/avila-1.jpg | https://commons.wikimedia.org/wiki/File:Muralla_de_%C3%81vila_01.jpg | CC BY 2.0 | Manuel M. Vicente from Spain
 highlights/avila-2.jpg | https://commons.wikimedia.org/wiki/File:Catedral_de_%C3%81vila_en_mayo_de_2022_09.jpg | CC BY-SA 4.0 | Emilio J. Rodríguez Posada
@@ -1103,9 +1102,6 @@ highlights/bamberg-3.jpg | https://commons.wikimedia.org/wiki/File:Bamberg-Rosen
 highlights/cochem-2.jpg | https://commons.wikimedia.org/wiki/File:Mosel_promenade_Cochem.jpg | CC BY-SA 3.0 | Sjokolade
 highlights/cochem-3.jpg | https://commons.wikimedia.org/wiki/File:GER_Cochem,_Pinnerkreuz,_Aussicht_016.jpg | CC BY 4.0 | -wuppertaler
 highlights/amsterdam-11.jpg | https://commons.wikimedia.org/wiki/File:Keukenhof_tulips_(17591078720).jpg | CC BY 2.0 | Willem van Valkenburg from Delft, Netherlands
-highlights/madrid-16.jpg | https://commons.wikimedia.org/wiki/File:Alcal%C3%A1_de_Henares_(RPS_08-08-2015)_Colegio_Mayor_de_San_Ildefonso,_fachada.png | CC BY-SA 4.0 | Raimundo Pastor
-highlights/madrid-17.jpg | https://commons.wikimedia.org/wiki/File:Royal_Palace_in_Aranjuez_Spain.jpg | CC BY-SA 3.0 | Ввласенко
-highlights/barcelona-25.jpg | https://commons.wikimedia.org/wiki/File:Teatre-Museu_Dal%C3%AD_(Figueres)_01.jpg | CC BY-SA 4.0 | Maksim Sokolov (maxergon.com)
 highlights/malaga-6.jpg | https://commons.wikimedia.org/wiki/File:Mijas_10.jpg | CC BY 3.0 | Olaf Tausch
 highlights/lisbon-18.jpg | https://commons.wikimedia.org/wiki/File:Mafra_May_2013-2.jpg | CC BY-SA 3.0 | Alvesgaspar
 highlights/fatima-6.jpg | https://commons.wikimedia.org/wiki/File:Batalha_September_2021-53.jpg | CC BY-SA 4.0 | Alvesgaspar
@@ -2687,7 +2683,6 @@ highlights/zaragoza-6.jpg | https://commons.wikimedia.org/wiki/File:Museo_del_Te
 highlights/valencia-6.jpg | https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_del_Turia_2010.jpg | CC BY 2.0 | 16:9clue
 highlights/valencia-7.jpg | https://commons.wikimedia.org/wiki/File:Torres_de_Serranos_in_Ciutat_Vella,_Valencia,_Spain.jpg | CC0 | MCAE Consulting
 highlights/valencia-8.jpg | https://commons.wikimedia.org/wiki/File:Albuferenc,_parque_natural_de_la_Albufera,_Valencia,_Espa%C3%B1a,_2022-12-18,_DD_25-27_HDR.jpg | CC BY-SA 4.0 | Diego Delso
-highlights/palma-7.jpg | https://commons.wikimedia.org/wiki/File:Valldemossa_view.jpg | CC BY-SA 3.0 | Abrget47j
 highlights/palma-8.jpg | https://commons.wikimedia.org/wiki/File:S%C3%B3ller_Tren_de_S%C3%B3ller-4334.jpg | CC BY-SA 4.0 | Isiwal
 highlights/seville-11.jpg | https://commons.wikimedia.org/wiki/File:1483_wurde_mit_dem_Bau_de_Casa_de_Pilatos_begonnen._15.jpg | CC BY-SA 4.0 | Holger Uwe Schmitt
 highlights/seville-12.jpg | https://commons.wikimedia.org/wiki/File:Iglesia_de_Santa_Cruz_de_Sevilla.jpg | CC BY-SA 3.0 | Gpedro
@@ -2740,22 +2735,18 @@ cities/santander.jpg | https://commons.wikimedia.org/wiki/File:Isla_de_Corbera,_
 highlights/santander-1.jpg | https://commons.wikimedia.org/wiki/File:El_Palacio_de_la_Magdalena_(2).jpg | CC BY-SA 3.0 | Noreenlam
 highlights/santander-2.jpg | https://commons.wikimedia.org/wiki/File:Playa_Sardinero,_Santander,_Spain_(2).jpg | CC BY 2.0 | Pedro Lopez from Ottawa, Canada
 highlights/santander-3.jpg | https://commons.wikimedia.org/wiki/File:Centro_Bot%C3%ADn_(37578627575).jpg | CC BY-SA 2.0 | Angel  de los Rios from Valladolid, Spain
-highlights/santander-5.jpg | https://commons.wikimedia.org/wiki/File:Entrada_al_Museo_de_Altamira.jpg | CC BY-SA 4.0 | Alonso de Mendoza
 cities/oviedo.jpg | https://commons.wikimedia.org/wiki/File:Catedral_de_Oviedo_en_2023.jpg | CC0 | Aarón-ulpgc
 highlights/oviedo-1.jpg | https://commons.wikimedia.org/wiki/File:Cathedral_of_Oviedo_2021_-_exterior.jpg | CC BY-SA 4.0 | Fernando
 highlights/oviedo-3.jpg | https://commons.wikimedia.org/wiki/File:Gascona_(4163640865).jpg | CC BY 2.0 | amaianos from Galicia
 highlights/oviedo-4.jpg | https://commons.wikimedia.org/wiki/File:Museo-de-Bellas-Artes-de-Asturias-Oviedo.jpg | CC BY 4.0 | Acediscovery
-highlights/oviedo-5.jpg | https://commons.wikimedia.org/wiki/File:Lagos_de_Covadonga,2.jpg | CC BY-SA 4.0 | JavierOlivares
 cities/teruel.jpg | https://commons.wikimedia.org/wiki/File:Museo_de_Arte_Sacro,_Teruel,_Espa%C3%B1a,_2014-01-10,_DD_44.jpg | CC BY-SA 3.0 | Diego Delso
 highlights/teruel-1.jpg | https://commons.wikimedia.org/wiki/File:Torre_de_El_Salvador._Teruel_cropped.jpg | CC BY-SA 4.0 | Tagarino
 highlights/teruel-2.jpg | https://commons.wikimedia.org/wiki/File:Catedral,_Teruel,_Espa%C3%B1a,_2014-01-10,_DD_67.JPG | CC BY-SA 3.0 | Diego Delso
 highlights/teruel-4.jpg | https://commons.wikimedia.org/wiki/File:Plaza_del_Torico_junio_2024.jpg | CC BY-SA 4.0 | 19Tarrestnom65
-highlights/teruel-5.jpg | https://commons.wikimedia.org/wiki/File:Albarrac%C3%ADn,_Teruel,_Espa%C3%B1a,_2014-01-10,_DD_035.JPG | CC BY-SA 3.0 | Diego Delso
 cities/caceres.jpg | https://commons.wikimedia.org/wiki/File:Old_Town_of_C%C3%A1ceres-111096.jpg | CC BY-SA 3.0 igo | Yvon Fruneau
 highlights/caceres-1.jpg | https://commons.wikimedia.org/wiki/File:C%C3%A1ceres-Arco_de_la_Estrella_12.jpg | CC BY-SA 4.0 | Leyendasdesevilla
 highlights/caceres-2.jpg | https://commons.wikimedia.org/wiki/File:Ermita_de_la_Paz_y_torre_de_Bujaco_3.JPG | CC BY-SA 3.0 | Lancastermerrin88
 highlights/caceres-4.jpg | https://commons.wikimedia.org/wiki/File:University_of_Nueva_Caceres_Museum_signage.jpg | CC BY-SA 4.0 | Irvin (PH-WC)
-highlights/caceres-5.jpg | https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_Trujillo_-_05.jpg | CC BY-SA 4.0 | Carlos Delgado
 cities/merida.jpg | https://commons.wikimedia.org/wiki/File:Teatro_romano_de_M%C3%A9rida._Espa%C3%B1a-2.jpg | CC BY-SA 4.0 | Lmbuga (Luis Miguel Bugallo Sánchez)
 highlights/merida-1.jpg | https://commons.wikimedia.org/wiki/File:Teatro_romano_de_M%C3%A9rida._Espa%C3%B1a-2.jpg | CC BY-SA 4.0 | Lmbuga (Luis Miguel Bugallo Sánchez)
 highlights/merida-2.jpg | https://commons.wikimedia.org/wiki/File:Museo_internacional_de_arte_romana._M%C3%A9rida._eue-101.jpg | CC BY-SA 4.0 | Lmbuga (Luis Miguel Bugallo Sánchez)
@@ -2764,7 +2755,6 @@ highlights/merida-4.jpg | https://commons.wikimedia.org/wiki/File:Temple_of_Dian
 highlights/merida-5.jpg | https://commons.wikimedia.org/wiki/File:Acueducto_de_Los_Milagros_(6804059108).jpg | CC BY-SA 2.0 | Ángel M. Felicísimo from Mérida, España
 cities/ubeda.jpg | https://commons.wikimedia.org/wiki/File:Museo_Arqueol%C3%B3gico_de_%C3%9Abeda_09.jpg | CC BY-SA 4.0 | Carlosjvives
 highlights/ubeda-2.jpg | https://commons.wikimedia.org/wiki/File:%C3%9Abeda_Spain_Church-of-El-Salvador-01.jpg | CC BY-SA 3.0 | CEphoto, Uwe Aranas
-highlights/ubeda-5.jpg | https://commons.wikimedia.org/wiki/File:Baeza_-_Plaza_del_P%C3%B3pulo_-_1.jpg | CC BY-SA 4.0 | Benjamin Smith
 cities/jerez.jpg | https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Miguel,_Jerez_de_la_Frontera,_Espa%C3%B1a,_2015-12-07,_DD_105-107_HDR.JPG | CC BY-SA 4.0 | Diego Delso
 highlights/jerez-1.jpg | https://commons.wikimedia.org/wiki/File:Bodegas_T%C3%ADo_Pepe_IMG_20230214_175224.jpg | CC BY-SA 4.0 | El Pantera
 highlights/jerez-3.jpg | https://commons.wikimedia.org/wiki/File:Alc%C3%A1zar,_Jerez_de_la_Frontera,_Espa%C3%B1a,_2015-12-07,_DD_66-71_PAN.JPG | CC BY-SA 4.0 | Diego Delso
@@ -5430,7 +5420,6 @@ highlights/santiago-9.jpg | https://commons.wikimedia.org/wiki/File:Biblioteca_d
 highlights/santiago-10.jpg | https://commons.wikimedia.org/wiki/File:Am_Kap_Finisterre_(Cabo_de_Finisterre)_in_Galizien_13.jpg | CC BY-SA 4.0 | JensKunstfreund
 highlights/pamplona-5.jpg | https://commons.wikimedia.org/wiki/File:Souvenir_City_%26_Shark_Museum,_Navarre,_Florida_-_Chomp.jpg | CC BY-SA 2.0 | Mike Towber
 highlights/pamplona-6.jpg | https://commons.wikimedia.org/wiki/File:Pamplona_-_Iglesia_de_San_Cern%C3%ADn_o_San_Saturnino,_retablo_mayor_03.jpg | CC0 | Zarateman
-highlights/pamplona-7.jpg | https://commons.wikimedia.org/wiki/File:Palacio_de_Olite.JPG | CC BY 3.0 | Jorab
 highlights/pamplona-9.jpg | https://commons.wikimedia.org/wiki/File:Puente_la_reina.jpg | CC BY-SA 3.0 | Piotr Tysarczyk
 highlights/salamanca-8.jpg | https://commons.wikimedia.org/wiki/File:Iglesia_San_Esteban_Salamanca.jpg | CC BY-SA 3.0 | Rafaelji
 highlights/salamanca-9.jpg | https://commons.wikimedia.org/wiki/File:Huerto_de_Calixto_y_Melibea_1.jpg | Public domain | Shaoron88
@@ -8577,3 +8566,60 @@ highlights/cakovec-1.jpg | https://commons.wikimedia.org/wiki/File:Muzej_Me%C4%9
 highlights/cakovec-2.jpg | https://commons.wikimedia.org/wiki/File:Z-907_Crkva_sv._Nikole_s_franjeva%C4%8Dkim_samostanom.jpg | CC BY-SA 4.0 | Jmcck2017
 highlights/cakovec-3.jpg | https://commons.wikimedia.org/wiki/File:Crkva_sv._Jeronima,_%C5%A0trigova_(Croatia)_-_sjeverozapad.jpg | CC BY-SA 3.0 | Silverije
 highlights/koprivnica-2.jpg | https://commons.wikimedia.org/wiki/File:Museum_Hlebine.jpg | CC BY-SA 3.0 | Croq
+cities/el-escorial.jpg | https://www.flickr.com/photos/9905778@N05/5776510131 | CC BY-SA 2.0 | armk
+highlights/el-escorial-1.jpg | https://commons.wikimedia.org/wiki/File:Monasterio_de_El_Escorial_en_Madrid.jpg | CC BY-SA 4.0 | Zvonimir Stamenov
+highlights/el-escorial-2.jpg | https://commons.wikimedia.org/wiki/File:El_Escorial_-_Casa_del_Pr%C3%ADncipe_Don_Carlos_(Casita_del_Pr%C3%ADncipe)_05.jpg | CC0 | Zarateman
+highlights/el-escorial-3.jpg | https://commons.wikimedia.org/wiki/File:Silla_de_Felipe_II.jpg | CC BY-SA 3.0 | Esetena
+cities/alcala-de-henares.jpg | https://commons.wikimedia.org/wiki/File:Alcal%C3%A1_de_Henares_(RPS_08-11-2014)_Plaza_de_Cervantes.png | CC BY-SA 4.0 | Raimundo Pastor
+highlights/alcala-de-henares-1.jpg | https://commons.wikimedia.org/wiki/File:Alcal%C3%A1_de_Henares_(RPS_08-08-2015)_Colegio_Mayor_de_San_Ildefonso,_fachada.png | CC BY-SA 4.0 | Raimundo Pastor
+highlights/alcala-de-henares-2.jpg | https://commons.wikimedia.org/wiki/File:Casa-natal-de-cervantes-alcala-de-henares-2021.jpg | CC BY 4.0 | MottaW
+highlights/alcala-de-henares-3.jpg | https://commons.wikimedia.org/wiki/File:Alcal%C3%A1_de_Henares_Cathedral_back_view.jpg | CC BY-SA 4.0 | NekroixCH
+cities/aranjuez.jpg | https://commons.wikimedia.org/wiki/File:Aranjuez_PalacioReal_PlazaToros.jpg | CC BY-SA 3.0 | 
+highlights/aranjuez-1.jpg | https://www.flickr.com/photos/22717926@N00/9884533516 | CC BY-SA 2.0 | Barcex
+highlights/aranjuez-2.jpg | https://www.flickr.com/photos/32179778@N00/53182668080 | CC0 1.0 | M. Martin Vicente
+highlights/aranjuez-3.jpg | https://commons.wikimedia.org/wiki/File:Fuente_de_H%C3%A9rcules,_Jard%C3%ADn_de_la_Isla_(Aranjuez).jpg | CC BY-SA 4.0 | Jl FilpoC
+cities/chinchon.jpg | https://commons.wikimedia.org/wiki/File:Madrid-Chinchon-Plaza_Mayor_01.jpg | CC BY-SA 4.0 | Javier Perez Montes
+highlights/chinchon-1.jpg | https://commons.wikimedia.org/wiki/File:Panorama_de_la_plaza_mayor_de_chinch%C3%B3n.jpg | CC BY-SA 3.0 | Jespa
+highlights/chinchon-2.jpg | https://commons.wikimedia.org/wiki/File:Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n,_Almonte,_Huelva,_Espa%C3%B1a,_2015-12-07,_DD_02.JPG | CC BY-SA 4.0 | Diego Delso
+highlights/chinchon-3.jpg | https://commons.wikimedia.org/wiki/File:Chinch%C3%B3n_-_Castillo_de_los_Condes.JPG | CC0 | Zarateman
+cities/baeza.jpg | https://commons.wikimedia.org/wiki/File:Baeza_-_View_from_cathedral%27s_tower.jpg | CC BY-SA 4.0 | Benjamin Smith
+highlights/baeza-1.jpg | https://commons.wikimedia.org/wiki/File:Baeza_Fuente_Leones_Puerta_Ja%C3%A9n.jpg | CC BY-SA 4.0 | Josefo Ludovico
+highlights/baeza-2.jpg | https://commons.wikimedia.org/wiki/File:Fachada_de_la_Catedral_de_Baeza_01.jpg | CC BY-SA 4.0 | Axel Cotón Gutiérrez
+highlights/baeza-3.jpg | https://commons.wikimedia.org/wiki/File:Palacio_de_Jabalquinto,_Baeza_2023.jpg | CC BY-SA 4.0 | Fernando
+highlights/baeza-4.jpg | https://commons.wikimedia.org/wiki/File:Baeza_-_Antigua_Universidad_19.JPG | CC0 | Zarateman
+cities/arcos-de-la-frontera.jpg | https://commons.wikimedia.org/wiki/File:Vista_de_Arcos_de_la_Frontera_desde_el_Balc%C3%B3n_de_la_Pe%C3%B1a_Nueva,_C%C3%A1diz,_Espa%C3%B1a,_2015-12-08,_DD_02.jpg | CC BY-SA 4.0 | Diego Delso
+highlights/arcos-de-la-frontera-1.jpg | https://commons.wikimedia.org/wiki/File:La_Iglesia_de_San_Pedro_desde_el_Mirador_de_la_Pe%C3%B1a_Nueva,_Arcos_de_la_Frontera.jpg | CC BY 4.0 | Jl FilpoC
+highlights/arcos-de-la-frontera-2.jpg | https://commons.wikimedia.org/wiki/File:Coro_de_la_Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_la_Asunci%C3%B3n_(Arcos_de_la_Frontera).jpg | CC BY-SA 4.0 | Jl FilpoC
+highlights/arcos-de-la-frontera-3.jpg | https://commons.wikimedia.org/wiki/File:La_Iglesia_de_San_Pedro_desde_el_Mirador_de_la_Pe%C3%B1a_Nueva,_Arcos_de_la_Frontera.jpg | CC BY 4.0 | Jl FilpoC
+cities/albarracin.jpg | https://commons.wikimedia.org/wiki/File:Albarrac%C3%ADn,_Teruel,_Espa%C3%B1a,_2014-01-10,_DD_051.JPG | CC BY-SA 3.0 | Diego Delso
+highlights/albarracin-1.jpg | https://commons.wikimedia.org/wiki/File:Albarrac%C3%ADn,_Teruel,_Espa%C3%B1a,_2014-01-10,_DD_051.JPG | CC BY-SA 3.0 | Diego Delso
+highlights/albarracin-2.jpg | https://commons.wikimedia.org/wiki/File:Albarrac%C3%ADn,_Teruel,_Espa%C3%B1a,_2014-01-10,_DD_035.JPG | CC BY-SA 3.0 | Diego Delso
+highlights/albarracin-3.jpg | https://commons.wikimedia.org/wiki/File:Albarrac%C3%ADn,_Teruel,_Espa%C3%B1a,_2014-01-10,_DD_088.JPG | CC BY-SA 3.0 | Diego Delso
+cities/cangas-de-onis.jpg | https://commons.wikimedia.org/wiki/File:Puente_Romano_de_Cangas_de_On%C3%ADs.tif | CC BY-SA 4.0 | Javier Montes
+highlights/cangas-de-onis-1.jpg | https://commons.wikimedia.org/wiki/File:Lagos_de_Covadonga,2.jpg | CC BY-SA 4.0 | JavierOlivares
+highlights/cangas-de-onis-2.jpg | https://commons.wikimedia.org/wiki/File:Santuario_de_Covadonga_santa_cueva.jpg | CC BY-SA 4.0 | Txo
+highlights/cangas-de-onis-3.jpg | https://commons.wikimedia.org/wiki/File:Puente_romano_Cangas_de_On%C3%ADs_-_panoramio.jpg | CC BY 3.0 | ferdee2
+cities/valldemossa.jpg | https://commons.wikimedia.org/wiki/File:Valldemossa,_Mallorca_-_panoramio.jpg | CC BY-SA 3.0 | cesar.ruiz
+highlights/valldemossa-1.jpg | https://commons.wikimedia.org/wiki/File:Valldemossa_view.jpg | CC BY-SA 3.0 | Abrget47j
+highlights/valldemossa-2.jpg | https://commons.wikimedia.org/wiki/File:Royal_Charterhouse_of_Jesus_of_Nazareth_in_Valldemossa_(la_Cartuja)_in_Mallorca,_Spain_(48001684642).jpg | CC BY 2.0 | dronepicr
+highlights/valldemossa-3.jpg | https://commons.wikimedia.org/wiki/File:Valldemossa._Miramar._Jard%C3%AD.jpg | CC BY-SA 4.0 | Joan Gené
+cities/santillana-del-mar.jpg | https://commons.wikimedia.org/wiki/File:Santillana_del_Mar_nucleo.jpg | CC BY-SA 4.0 | Luis Fermín TURIEL PEREDO
+highlights/santillana-del-mar-1.jpg | https://commons.wikimedia.org/wiki/File:Altamira-barlang_belseje,_ny%C3%ADlv%C3%A1nos_kamra.jpg | CC BY-SA 3.0 | Rapilor
+highlights/santillana-del-mar-2.jpg | https://commons.wikimedia.org/wiki/File:Plaza_de_la_Colegiata,_Santillana_del_Mar.jpg | CC BY 3.0 | José Luis Filpo Cabana
+highlights/santillana-del-mar-3.jpg | https://commons.wikimedia.org/wiki/File:Colegiata_de_Santa_Juliana._Fachada.jpg | CC BY 3.0 | José Luis Filpo Cabana
+cities/figueres.jpg | https://commons.wikimedia.org/wiki/File:Figueres_vista_des_de_Vilamalla_-_P1130453.jpg | CC BY-SA 4.0 | Pere López Brosa
+highlights/figueres-1.jpg | https://commons.wikimedia.org/wiki/File:Teatre-Museu_Dal%C3%AD_(Figueres)_01.jpg | CC BY-SA 4.0 | Maksim Sokolov (maxergon.com)
+highlights/figueres-2.jpg | https://commons.wikimedia.org/wiki/File:Castell_de_Sant_Ferran,_Figueres_23.jpg | CC BY-SA 3.0 | Doronenko
+highlights/figueres-3.jpg | https://commons.wikimedia.org/wiki/File:Figueres_-_Museu_del_Joguet_de_Catalunya_33.jpg | CC0 | Zarateman
+cities/trujillo.jpg | https://commons.wikimedia.org/wiki/File:Vista_de_Trujillo,_C%C3%A1ceres,_Espa%C3%B1a,_2023-07-22,_DD_09.jpg | CC BY-SA 4.0 | Diego Delso
+highlights/trujillo-1.jpg | https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_Trujillo_-_05.jpg | CC BY-SA 4.0 | Carlos Delgado
+highlights/trujillo-2.jpg | https://commons.wikimedia.org/wiki/File:Castillo_de_Trujillo,_C%C3%A1ceres,_Espa%C3%B1a,_2023-07-22,_DD_10.jpg | CC BY-SA 4.0 | Diego Delso
+highlights/trujillo-3.jpg | https://commons.wikimedia.org/wiki/File:Trujillo_-_View_from_Santa_Mar%C3%ADa_la_Mayor_-_1.jpg | CC BY-SA 4.0 | Benjamin Smith
+cities/olite.jpg | https://www.flickr.com/photos/59170444@N05/49168868456 | CC0 1.0 | Txemai Argazki
+highlights/olite-1.jpg | https://commons.wikimedia.org/wiki/File:Palacio_de_Olite.JPG | CC BY 3.0 | Jorab
+highlights/olite-2.jpg | https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_de_Olite._Atrio_(1432).jpg | CC BY 3.0 | José Luis Filpo Cabana
+highlights/olite-3.jpg | https://commons.wikimedia.org/wiki/File:Olite_-_Galerias_subterr%C3%A1neas_1.jpg | CC0 | Zarateman
+cities/hondarribia.jpg | https://commons.wikimedia.org/wiki/File:Cape_Higuer_-_Hondarribia,_Spain_-_July_16,_2024_04.jpg | CC BY-SA 4.0 | Giorgio Galeotti
+highlights/hondarribia-1.jpg | https://commons.wikimedia.org/wiki/File:Puerta_de_Santa_Maria.jpg | CC BY 3.0 | Alberto-g-rovi
+highlights/hondarribia-2.jpg | https://commons.wikimedia.org/wiki/File:Parador_de_Hondarribia_1.jpg | CC BY-SA 4.0 | Paradores
+highlights/hondarribia-3.jpg | https://commons.wikimedia.org/wiki/File:Barrio_de_la_Marina_(2).jpg | CC BY 3.0 | Alberto-g-rovi

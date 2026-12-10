@@ -3836,6 +3836,59 @@ export const STAY: Record<string, StayArea[]> = {
     a('차코베츠에서 묵기', 'In Čakovec', 'Čakovec', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
     a('바라주딘에서 다녀오기', 'Base in Varaždin', 'Varaždin', '거점에서 다녀오기|Day trip from a base', '기차로 약 15분입니다.|About 15 min by train.'),
   ],
+  'el-escorial': [
+    a('엘에스코리알에서 묵기', 'In El Escorial', 'San Lorenzo de El Escorial', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('마드리드에서 다녀오기', 'Base in Madrid', 'Madrid', '거점에서 다녀오기|Day trip from a base', '세르카니아스 기차나 버스로 약 1시간입니다.|About 1 hr by Cercanías train or bus.'),
+  ],
+  'alcala-de-henares': [
+    a('알칼라에서 묵기', 'In Alcalá', 'Alcalá de Henares', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('마드리드에서 다녀오기', 'Base in Madrid', 'Madrid', '거점에서 다녀오기|Day trip from a base', '세르카니아스로 약 35분입니다.|About 35 min by Cercanías.'),
+  ],
+  aranjuez: [
+    a('아랑후에스에서 묵기', 'In Aranjuez', 'Aranjuez', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('마드리드에서 다녀오기', 'Base in Madrid', 'Madrid', '거점에서 다녀오기|Day trip from a base', '세르카니아스로 약 45분입니다.|About 45 min by Cercanías.'),
+  ],
+  chinchon: [
+    a('친촌에서 묵기', 'In Chinchón', 'Chinchón', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('마드리드에서 다녀오기', 'Base in Madrid', 'Madrid', '거점에서 다녀오기|Day trip from a base', '337번 버스로 약 50분입니다.|About 50 min by bus 337.'),
+  ],
+  baeza: [
+    a('구시가', 'Old town', 'Plaza del Pópulo Baeza', '처음 가는 여행에 추천|Best for a first visit', '광장과 대성당이 걸어서 닿고, 우베다까지 버스로 약 15분입니다.|The squares and cathedral on foot, about 15 min by bus from Úbeda.'),
+  ],
+  'arcos-de-la-frontera': [
+    a('아르코스에서 묵기', 'In Arcos', 'Arcos de la Frontera', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('헤레스에서 다녀오기', 'Base in Jerez', 'Jerez de la Frontera', '거점에서 다녀오기|Day trip from a base', '버스로 약 40분입니다.|About 40 min by bus.'),
+  ],
+  albarracin: [
+    a('알바라신에서 묵기', 'In Albarracín', 'Albarracín', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('테루엘에서 다녀오기', 'Base in Teruel', 'Teruel', '거점에서 다녀오기|Day trip from a base', '차로 약 40분입니다. 버스가 하루 한두 편뿐입니다.|About 40 min by car; only one or two buses a day.'),
+  ],
+  'cangas-de-onis': [
+    a('캉가스데오니스 시내', 'Cangas de Onís centre', 'Puente Romano de Cangas de Onís', '처음 가는 여행에 추천|Best for a first visit', '호수 셔틀과 코바동가행 버스가 여기서 출발합니다.|The lake shuttles and Covadonga buses leave from here.'),
+  ],
+  valldemossa: [
+    a('바야데모사에서 묵기', 'In Valldemossa', 'Valldemossa', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('팔마에서 다녀오기', 'Base in Palma', 'Palma de Mallorca', '거점에서 다녀오기|Day trip from a base', '버스로 약 30분입니다.|About 30 min by bus.'),
+  ],
+  'santillana-del-mar': [
+    a('산티야나에서 묵기', 'In Santillana', 'Santillana del Mar', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('산탄데르에서 다녀오기', 'Base in Santander', 'Santander', '거점에서 다녀오기|Day trip from a base', '버스로 약 40분입니다.|About 40 min by bus.'),
+  ],
+  figueres: [
+    a('람블라 주변', 'Around the Rambla', 'Rambla de Figueres', '처음 가는 여행에 추천|Best for a first visit', '달리 박물관과 역이 걸어서 닿습니다.|The Dalí museum and the station on foot.'),
+  ],
+  trujillo: [
+    a('트루히요에서 묵기', 'In Trujillo', 'Trujillo', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('카세레스에서 다녀오기', 'Base in Cáceres', 'Cáceres', '거점에서 다녀오기|Day trip from a base', '버스로 약 45분입니다.|About 45 min by bus.'),
+  ],
+  olite: [
+    a('올리테에서 묵기', 'In Olite', 'Olite / Erriberri', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('팜플로나에서 다녀오기', 'Base in Pamplona', 'Pamplona', '거점에서 다녀오기|Day trip from a base', '버스로 약 40분입니다.|About 40 min by bus.'),
+  ],
+  hondarribia: [
+    a('온다리비아에서 묵기', 'In Hondarribia', 'Hondarribia', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('산세바스티안에서 다녀오기', 'Base in San Sebastián', 'Donostia-San Sebastián', '거점에서 다녀오기|Day trip from a base', '버스로 약 45분입니다.|About 45 min by bus.'),
+  ],
   akureyri: [
     a('시내 중심', 'Town centre', 'Akureyri town centre', '걸어서 다니기|Walkable', '작은 도시라 교회와 식당, 상점, 항구를 걸어서 다닙니다.|A compact town where the church, restaurants, shops and harbour are all walkable.'),
   ],

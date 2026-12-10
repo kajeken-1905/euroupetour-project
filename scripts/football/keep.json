@@ -15650,5 +15650,230 @@
   ],
   "homepage": "https://nk-slaven-belupo.hr/",
   "tour": null
+ },
+ {
+  "league": "es-laliga",
+  "qid": "Q223620",
+  "title": "Deportivo Alavés",
+  "en": "Deportivo Alavés",
+  "ko": "데포르티보 알라베스",
+  "kowiki": "데포르티보 알라베스",
+  "inception": "1921",
+  "site": "https://www.deportivoalaves.com/",
+  "wdVenues": [
+   "Q1369390"
+  ],
+  "wpVenues": [
+   "Mendizorrotza Stadium"
+  ],
+  "loc": "",
+  "cap": "19840",
+  "venueQ": "Q1369390",
+  "venueAgree": true,
+  "venue": {
+   "en": "Mendizorrotza Stadium",
+   "ko": "에스타디오 데 멘디소로차",
+   "kowiki": "에스타디오 데 멘디소로차",
+   "cap": 19840,
+   "coord": [
+    42.837111,
+    -2.688044
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    1.7,
+    "vitoria-gasteiz"
+   ]
+  ],
+  "city": "vitoria-gasteiz",
+  "dist": 1.7,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.deportivoalaves.com/",
+  "tour": null
+ },
+ {
+  "league": "es-laliga",
+  "qid": "Q8749",
+  "title": "RC Celta de Vigo",
+  "en": "RC Celta de Vigo",
+  "ko": "셀타 비고",
+  "kowiki": "셀타 비고",
+  "inception": "1923",
+  "site": "https://www.rccelta.es/",
+  "wdVenues": [
+   "Q1326578"
+  ],
+  "wpVenues": [
+   "Balaídos Stadium"
+  ],
+  "loc": "",
+  "cap": "24870",
+  "venueQ": "Q1326578",
+  "venueAgree": true,
+  "venue": {
+   "en": "Balaídos Stadium",
+   "ko": "에스타디오 데 발라이도스",
+   "kowiki": "에스타디오 데 발라이도스",
+   "cap": 24870,
+   "coord": [
+    42.211861,
+    -8.740328
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    3.6,
+    "vigo"
+   ]
+  ],
+  "city": "vigo",
+  "dist": 3.6,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.rccelta.es/",
+  "tour": null
+ },
+ {
+  "league": "es-laliga",
+  "qid": "Q10286",
+  "title": "CA Osasuna",
+  "en": "CA Osasuna",
+  "ko": "CA 오사수나",
+  "kowiki": "CA 오사수나",
+  "inception": "1920",
+  "site": "https://www.osasuna.es/",
+  "wdVenues": [
+   "Q735783"
+  ],
+  "wpVenues": [
+   "El Sadar Stadium"
+  ],
+  "loc": "",
+  "cap": "23576",
+  "venueQ": "Q735783",
+  "venueAgree": true,
+  "venue": {
+   "en": "El Sadar Stadium",
+   "ko": "에스타디오 엘 사다르",
+   "kowiki": "에스타디오 엘 사다르",
+   "cap": 23576,
+   "coord": [
+    42.796667,
+    -1.636944
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    1.9,
+    "pamplona"
+   ]
+  ],
+  "city": "pamplona",
+  "dist": 1.9,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.osasuna.es/",
+  "tour": null
+ },
+ {
+  "league": "es-laliga",
+  "qid": "Q12236",
+  "title": "Racing de Santander",
+  "en": "Racing de Santander",
+  "ko": "라싱 산탄데르",
+  "kowiki": "라싱 산탄데르",
+  "inception": "1913",
+  "site": "https://www.realracingclub.es/",
+  "wdVenues": [
+   "Q195391"
+  ],
+  "wpVenues": [
+   "Campos de Sport de El Sardinero"
+  ],
+  "loc": "",
+  "cap": "22900",
+  "venueQ": "Q195391",
+  "venueAgree": true,
+  "venue": {
+   "en": "Campos de Sport de El Sardinero",
+   "ko": "캄포스 데 스포르트 데 엘 사르디네로",
+   "kowiki": "캄포스 데 스포르트 데 엘 사르디네로",
+   "cap": 22900,
+   "coord": [
+    43.476389,
+    -3.793333
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    2.1,
+    "santander"
+   ]
+  ],
+  "city": "santander",
+  "dist": 2.1,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.realracingclub.es/",
+  "tour": null
+ },
+ {
+  "league": "es-laliga",
+  "qid": "Q8760",
+  "title": "Deportivo de A Coruña",
+  "en": "Deportivo de A Coruña",
+  "ko": "데포르티보 라코루냐",
+  "kowiki": "데포르티보 라코루냐",
+  "inception": "1906",
+  "site": "https://www.rcdeportivo.es/",
+  "wdVenues": [
+   "Q22130"
+  ],
+  "wpVenues": [
+   "Estadio Riazor"
+  ],
+  "loc": "",
+  "cap": "32490",
+  "venueQ": "Q22130",
+  "venueAgree": true,
+  "venue": {
+   "en": "Estadio Riazor",
+   "ko": "에스타디오 데 리아소르",
+   "kowiki": "에스타디오 데 리아소르",
+   "cap": 32490,
+   "coord": [
+    43.368667,
+    -8.417372
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    0.9,
+    "a-coruna"
+   ]
+  ],
+  "city": "a-coruna",
+  "dist": 0.9,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.rcdeportivo.es/",
+  "tour": null
  }
 ]

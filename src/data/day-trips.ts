@@ -1029,6 +1029,22 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'siguenza',
       tip: '기차로 약 1시간 40분. 요새 같은 대성당과 언덕 위 성이 있는 중세 도시입니다.|About 1 hr 40 by train: a medieval hill town with a fortress-like cathedral and castle.',
     },
+    {
+      to: 'el-escorial',
+      tip: '세르카니아스나 버스로 약 1시간. 펠리페 2세의 수도원 겸 궁전과 왕실 묘소를 봅니다(월요일 휴관).|About 1 hr by Cercanías or bus: Philip II’s monastery-palace and the royal pantheon (closed Mondays).',
+    },
+    {
+      to: 'alcala-de-henares',
+      tip: '세르카니아스로 약 35분. 유네스코 대학과 세르반테스 생가를 봅니다.|About 35 min by Cercanías: the UNESCO university and Cervantes’s birthplace.',
+    },
+    {
+      to: 'aranjuez',
+      tip: '세르카니아스로 약 45분. 왕실의 봄 궁전과 타호강 정원을 봅니다(왕궁 월요일 휴관).|About 45 min by Cercanías: the royal spring palace and the Tagus gardens (palace closed Mondays).',
+    },
+    {
+      to: 'chinchon',
+      tip: '버스로 약 50분. 나무 발코니가 둘러싼 중세 광장에서 점심을 먹습니다.|About 50 min by bus: lunch on the medieval square ringed by wooden balconies.',
+    },
   ],
   barcelona: [
     {
@@ -1047,6 +1063,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'sitges',
       tip: '바다 위 곶의 성당과 해변 산책로, 루시뇰의 카우 페라트 미술관을 봅니다. 여름엔 해수욕을 더합니다.|The headland church, the seafront and Rusiñol’s Cau Ferrat Museum; add a swim in summer.',
     },
+    {
+      to: 'figueres',
+      tip: '고속열차로 약 55분. 달리가 꾸민 극장 박물관과 별 모양 요새를 봅니다.|About 55 min by high-speed train: the Theatre-Museum Dalí designed and the star fort.',
+    },
   ],
   seville: [
     {
@@ -1064,6 +1084,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'jerez',
       tip: '기차로 약 1시간. 셰리 보데가와 승마학교 공연(정해진 요일), 알카사르를 봅니다.|About 1 hr by train: a sherry bodega, the equestrian show (set days only) and the Alcázar.',
+    },
+    {
+      to: 'arcos-de-la-frontera',
+      tip: '버스로 약 2시간. ‘하얀 마을 길’의 첫 마을로, 절벽 위 광장에서 들판을 내려다봅니다.|About 2 hr by bus: the first of the White Towns, with a clifftop square over the fields.',
     },
   ],
   malaga: [
@@ -2264,6 +2288,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'pamplona',
       tip: '버스로 약 1시간 20분. 구시가 성벽과 엔시에로 길을 걷고 카페 이루냐에 들릅니다.|About 1 hr 20 by bus: the walls, the bull-run route and Café Iruña.',
     },
+    {
+      to: 'hondarribia',
+      tip: '버스로 약 45분. 국경의 성벽 도시와 어부 동네의 핀초 바를 찾습니다.|About 45 min by bus: the walled border town and the pintxo bars of the fishermen’s quarter.',
+    },
   ],
   cordoba: [
     {
@@ -3028,6 +3056,54 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'cakovec',
       tip: '기차로 약 15분. 해자로 둘러싸인 즈린스키 성과 메지무례 박물관을 봅니다.|About 15 min by train: the moated Zrinski castle and the Museum of Međimurje.',
+    },
+  ],
+  ubeda: [
+    {
+      to: 'baeza',
+      tip: '버스로 약 15분. 함께 세계유산인 이웃 르네상스 도시로, 대성당과 사자 분수를 봅니다.|About 15 min by bus: the neighbouring Renaissance town, a World Heritage Site with Úbeda.',
+    },
+  ],
+  jerez: [
+    {
+      to: 'arcos-de-la-frontera',
+      tip: '버스로 약 40분. 절벽 위 하얀 마을과 전망대를 봅니다.|About 40 min by bus: the white town on its cliff and the lookout.',
+    },
+  ],
+  teruel: [
+    {
+      to: 'albarracin',
+      tip: '차로 약 40분. 협곡 위 붉은 중세 마을과 성벽을 봅니다(버스 적음).|About 40 min by car: the rust-pink medieval village and its walls (few buses).',
+    },
+  ],
+  oviedo: [
+    {
+      to: 'cangas-de-onis',
+      tip: '버스로 약 1시간 20분. 코바동가 성지와 산속 빙하 호수를 봅니다.|About 1 hr 20 by bus: the Covadonga shrine and the glacial lakes in the mountains.',
+    },
+  ],
+  palma: [
+    {
+      to: 'valldemossa',
+      tip: '버스로 약 30분. 산속 돌집 마을과 쇼팽이 머문 수도원을 봅니다.|About 30 min by bus: the stone mountain village and the charterhouse where Chopin stayed.',
+    },
+  ],
+  santander: [
+    {
+      to: 'santillana-del-mar',
+      tip: '버스로 약 40분. 중세 돌길 마을과 알타미라 동굴 벽화 박물관을 봅니다(박물관 월요일 휴관).|About 40 min by bus: the medieval village and the Altamira cave-art museum (museum closed Mondays).',
+    },
+  ],
+  caceres: [
+    {
+      to: 'trujillo',
+      tip: '버스로 약 45분. 피사로 기마상이 선 광장과 언덕 위 무어인 성을 봅니다.|About 45 min by bus: the square with Pizarro’s statue and the Moorish castle on the hill.',
+    },
+  ],
+  pamplona: [
+    {
+      to: 'olite',
+      tip: '버스로 약 40분. 동화 같은 탑이 솟은 나바라 왕궁을 봅니다.|About 40 min by bus: the fairy-tale towers of the Navarrese royal palace.',
     },
   ],
 }

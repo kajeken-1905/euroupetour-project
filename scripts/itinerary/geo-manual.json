@@ -5871,16 +5871,6 @@
     -3.70742,
     "manual 2026-11-08: Plaza Mayor"
   ],
-  "madrid-h15": [
-    40.58907,
-    -4.14739,
-    "OSM Nominatim: Real Monasterio de San Lorenzo de El Escorial, Patio de Masc (Wikipedia 243m)"
-  ],
-  "madrid-h17": [
-    40.03634,
-    -3.60826,
-    "OSM Nominatim: Palacio Real de Aranjuez, Plaza de Parejas, Palacio, Aranjue (Wikipedia 57m)"
-  ],
   "madrid-h18": [
     40.40805,
     -3.69442,
@@ -6010,11 +6000,6 @@
     41.38517,
     2.17481,
     "OSM Nominatim: El món neix en cada besada, Carrer dels Capellans, la Catedr"
-  ],
-  "barcelona-h25": [
-    42.26802,
-    2.95965,
-    "OSM Nominatim: Teatre-Museu Dalí, 5, Plaça de Gala i Salvador Dalí, Figuere (Wikipedia 18m)"
   ],
   "barcelona-h27": [
     41.38711,
@@ -6160,11 +6145,6 @@
     39.56307,
     2.6722,
     "OSM Nominatim: Cases del Portixol II, es Molinar, Districte de Platja de Pa"
-  ],
-  "palma-h7": [
-    39.70876,
-    2.62161,
-    "OSM Nominatim: Cartoixa de Valldemossa, Plaça Cartoixa, es Nogueral, Vallde (Wikipedia 32m)"
   ],
   "palma-h8": [
     39.76494,
@@ -6336,11 +6316,6 @@
     -8.54463,
     "OSM Nominatim: Catedral de Santiago de Compostela, Praza do Obradoiro, Cida (Wikipedia 23m)"
   ],
-  "madrid-h16": [
-    40.48262,
-    -3.36308,
-    "manual 2026-11-08: Colegio de San Ildefonso, Alcalá"
-  ],
   "barcelona-h26": [
     41.4115,
     2.1745,
@@ -6466,11 +6441,6 @@
     -3.80731,
     "OSM Nominatim: Catedral de Nuestra Señora de la Asunción, Calle de los Azog (Wikipedia 19m)"
   ],
-  "santander-h5": [
-    43.37741,
-    -4.1224,
-    "OSM Nominatim: Museo Nacional y Centro de Investigación de Altamira, Acceso (Wikipedia 592m)"
-  ],
   "oviedo-h1": [
     43.36252,
     -5.84329,
@@ -6490,11 +6460,6 @@
     43.3619,
     -5.84438,
     "OSM Nominatim: Museo de Bellas Artes de Asturias, Calle Rúa, Trascorrales,  (Wikipedia 57m)"
-  ],
-  "oviedo-h5": [
-    43.30697,
-    -5.05387,
-    "OSM Nominatim: Santa Cueva, Fonte de Cuadonga, Cuadonga / Covadonga, Cangas"
   ],
   "teruel-h1": [
     40.34201,
@@ -6516,11 +6481,6 @@
     -1.10697,
     "OSM Nominatim: Plaza de Carlos Castel, Teruel, Comunidad de Teruel, Teruel,"
   ],
-  "teruel-h5": [
-    40.40728,
-    -1.44428,
-    "OSM Nominatim: Albarracín, Sierra de Albarracín, Teruel, Aragón, España (Wikipedia 426m)"
-  ],
   "caceres-h1": [
     39.47491,
     -6.37098,
@@ -6535,11 +6495,6 @@
     39.47275,
     -6.37034,
     "OSM Nominatim: Museo de Cáceres, Plaza de las Veletas, Ciudad Monumental, C"
-  ],
-  "caceres-h5": [
-    39.46059,
-    -5.88159,
-    "OSM Nominatim: Plaza Mayor, Trujillo, Cáceres, Extremadura, España (Wikipedia 570m)"
   ],
   "merida-h1": [
     38.91531,
@@ -6580,11 +6535,6 @@
     38.01148,
     -3.36917,
     "OSM Nominatim: Centro de Interpretación Olivar y Aceite, 32, Calle de la Co"
-  ],
-  "ubeda-h5": [
-    37.99162,
-    -3.47042,
-    "OSM Nominatim: Plaza de los Leones, Barrio Poetas de la Hispanidad, Baeza, "
   ],
   "jerez-h1": [
     36.68007,
@@ -15311,11 +15261,6 @@
     -1.64493,
     "OSM Nominatim: Iglesia de San Saturnino, San Saturnino kalea, Nabarreria, C"
   ],
-  "pamplona-h7": [
-    42.48173,
-    -1.64934,
-    "OSM Nominatim: Palacio Real de Olite, Paseo de Doña Leonor, Olite / Erriber (Wikipedia 11m)"
-  ],
   "pamplona-h8": [
     43.00917,
     -1.32017,
@@ -23063,5 +23008,129 @@
     44.88798,
     14.33155,
     "OSM Nominatim: Lubenice, Grad Cres, Primorsko-goranska županija, Hrvatska (Wikipedia 16m)"
+  ],
+  "el-escorial-h1": [
+    40.58907,
+    -4.14739
+  ],
+  "alcala-de-henares-h1": [
+    40.48262,
+    -3.36308
+  ],
+  "aranjuez-h1": [
+    40.03634,
+    -3.60826
+  ],
+  "figueres-h1": [
+    42.26802,
+    2.95965
+  ],
+  "baeza-h1": [
+    37.99162,
+    -3.47042
+  ],
+  "albarracin-h1": [
+    40.40728,
+    -1.44428
+  ],
+  "santillana-del-mar-h1": [
+    43.37741,
+    -4.1224
+  ],
+  "valldemossa-h1": [
+    39.70876,
+    2.62161
+  ],
+  "trujillo-h1": [
+    39.46059,
+    -5.88159
+  ],
+  "olite-h1": [
+    42.48173,
+    -1.64934
+  ],
+  "cangas-de-onis-h1": [
+    43.30697,
+    -5.05387
+  ],
+  "el-escorial-h2": [
+    40.58437,
+    -4.13652,
+    "OSM Nominatim: Casita del Príncipe, Paseo del Vivero, Urbanización Parque R (Wikipedia 1m)"
+  ],
+  "alcala-de-henares-h2": [
+    40.48229,
+    -3.36712,
+    "OSM Nominatim: Museo Casa Natal de Cervantes, 48, Calle Mayor, San Isidro,  (Wikipedia 20m)"
+  ],
+  "alcala-de-henares-h3": [
+    40.48041,
+    -3.36898,
+    "OSM Nominatim: Catedral-Magistral Santos Niños Justo y Pastor, Calle del Em (Wikipedia 27m)"
+  ],
+  "aranjuez-h2": [
+    40.03846,
+    -3.58901,
+    "OSM Nominatim: Urbanización Jardín del Principe, Colonia Aviación Norte, Va (Wikipedia 298m)"
+  ],
+  "aranjuez-h3": [
+    40.03895,
+    -3.6105,
+    "OSM Nominatim: Jardín de la Isla, Aranjuez, Comunidad de Madrid, España (Wikipedia 96m)"
+  ],
+  "chinchon-h2": [
+    40.14108,
+    -3.42226,
+    "OSM Nominatim: Iglesia de Nuestra Señora de la Asunción, Plaza del Palacio, (Wikipedia 16m)"
+  ],
+  "baeza-h3": [
+    37.99128,
+    -3.46889,
+    "OSM Nominatim: Palacio de Jabalquinto, Cuesta de San Felipe Neri, Barrio Po (Wikipedia 16m)"
+  ],
+  "arcos-de-la-frontera-h2": [
+    36.74834,
+    -5.80637,
+    "OSM Nominatim: Basílica Menor de Santa María de la Asunción, Plaza del Cabi (Wikipedia 1m)"
+  ],
+  "arcos-de-la-frontera-h3": [
+    36.74698,
+    -5.80419,
+    "OSM Nominatim: Iglesia de San Pedro, Calle San Pedro, Arcos de la Frontera, (Wikipedia 4m)"
+  ],
+  "albarracin-h3": [
+    40.40675,
+    -1.44455,
+    "OSM Nominatim: Catedral del Salvador, Calle de la Catedral, Albarracín, Sie (Wikipedia 21m)"
+  ],
+  "cangas-de-onis-h3": [
+    43.35018,
+    -5.13215,
+    "OSM Nominatim: Puente romano de Cangas de Onís, Camino de Covadonga, El Pue (Wikipedia 11m)"
+  ],
+  "santillana-del-mar-h2": [
+    43.39065,
+    -4.10805,
+    "OSM Nominatim: Santillana del Mar, Cantabria, España (Wikipedia 401m)"
+  ],
+  "figueres-h2": [
+    42.27399,
+    2.94613,
+    "OSM Nominatim: Castell de Sant Ferran, Carrer d'Enric Granados, Figueres, A (Wikipedia 47m)"
+  ],
+  "figueres-h3": [
+    42.26668,
+    2.96057,
+    "OSM Nominatim: Museu del Joguet de Catalunya, Carrer de les Lloses, Figuere (Wikipedia 8m)"
+  ],
+  "trujillo-h2": [
+    39.46241,
+    -5.88225,
+    "OSM Nominatim: Castillo de Trujillo, Calle de la Victoria, Trujillo, Cácere (Wikipedia 20m)"
+  ],
+  "trujillo-h3": [
+    39.46069,
+    -5.88435,
+    "OSM Nominatim: Iglesia de Santa María la Mayor, Calle Alhamar, Trujillo, Cá (Wikipedia 6m)"
   ]
 }

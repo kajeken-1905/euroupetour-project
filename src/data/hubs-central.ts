@@ -1376,6 +1376,69 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     rail: [['Santiago de Compostela', '산티아고 데 콤포스텔라역']],
     bus: [['Estación Intermodal de Santiago', '산티아고 인테르모달 버스터미널']],
   },
+  'el-escorial': {
+    air: [MAD()],
+    rail: [['El Escorial', '엘에스코리알역', '세르카니아스 C-8 · 수도원까지 오르막 걸어서 약 20분|Cercanías C-8; about 20 min uphill on foot to the monastery']],
+    bus: [['Estación de Autobuses de San Lorenzo de El Escorial', '엘에스코리알 버스터미널', '마드리드 몬클로아행 661·664번|buses 661 and 664 to Moncloa, Madrid']],
+  },
+  'alcala-de-henares': {
+    air: [MAD()],
+    rail: [['Alcalá de Henares', '알칼라데에나레스역', '세르카니아스 C-2·C-7 · 구시가까지 걸어서 약 15분|Cercanías C-2 and C-7; about 15 min walk to the old town']],
+    bus: [['Estación de Autobuses de Alcalá de Henares', '알칼라 버스터미널']],
+  },
+  aranjuez: {
+    air: [MAD()],
+    rail: [['Aranjuez', '아랑후에스역', '세르카니아스 C-3 · 왕궁까지 걸어서 약 15분|Cercanías C-3; about 15 min walk to the palace']],
+    bus: [['Estación de Autobuses de Aranjuez', '아랑후에스 버스터미널']],
+  },
+  chinchon: {
+    air: [MAD()],
+    bus: [['Chinchón', '친촌 버스 정류장', '마드리드 콘데 데 카살행 337번|bus 337 to Conde de Casal, Madrid']],
+  },
+  baeza: {
+    air: [['Granada (GRX)', '그라나다 공항 (GRX)', '그라나다|Granada'], AGP()],
+    rail: [['Linares-Baeza', '리나레스 바에사역', '시내에서 약 13km · 버스나 택시|about 13 km out; bus or taxi']],
+    bus: [['Estación de Autobuses de Baeza', '바에사 버스터미널', '우베다·하엔·그라나다행|buses to Úbeda, Jaén and Granada']],
+  },
+  'arcos-de-la-frontera': {
+    air: [['Jerez (XRY)', '헤레스 공항 (XRY)', '헤레스|Jerez'], ['Sevilla (SVQ)', '세비야 공항 (SVQ)', '세비야|Seville']],
+    bus: [['Estación de Autobuses de Arcos de la Frontera', '아르코스 버스터미널', '헤레스·세비야·론다행|buses to Jerez, Seville and Ronda']],
+  },
+  albarracin: {
+    air: [['Valencia (VLC)', '발렌시아 공항 (VLC)', '발렌시아|Valencia']],
+    bus: [['Albarracín', '알바라신 버스 정류장', '테루엘행 버스 하루 한두 편|one or two buses a day to Teruel']],
+  },
+  'cangas-de-onis': {
+    air: [['Asturias (OVD)', '아스투리아스 공항 (OVD)', '아빌레스 근처|near Avilés']],
+    bus: [['Estación de Autobuses de Cangas de Onís', '캉가스데오니스 버스터미널', '오비에도·코바동가행 알사 버스|ALSA buses to Oviedo and Covadonga']],
+  },
+  valldemossa: {
+    air: [['Palma de Mallorca (PMI)', '팔마 공항 (PMI)', '팔마|Palma']],
+    bus: [['Valldemossa', '바야데모사 버스 정류장', '팔마행 TIB 203번|TIB bus 203 to Palma']],
+  },
+  'santillana-del-mar': {
+    air: [['Santander Seve Ballesteros (SDR)', '산탄데르 공항 (SDR)', '산탄데르|Santander']],
+    bus: [['Santillana del Mar', '산티야나 버스 정류장', '산탄데르·코미야스행 버스|buses to Santander and Comillas']],
+  },
+  figueres: {
+    air: [['Girona–Costa Brava (GRO)', '지로나 공항 (GRO)', '지로나|Girona'], BCN()],
+    rail: [['Figueres Vilafant', '피게레스 빌라판트역', '고속열차 · 시내까지 걸어서 약 20분|high-speed trains; about 20 min walk to the centre'], ['Figueres', '피게레스역', '로달리에스 R11 · 시내|Rodalies R11; in town']],
+    bus: [['Estació d’Autobusos de Figueres', '피게레스 버스터미널']],
+  },
+  trujillo: {
+    air: [['Badajoz (BJZ)', '바다호스 공항 (BJZ)', '바다호스|Badajoz'], MAD()],
+    bus: [['Estación de Autobuses de Trujillo', '트루히요 버스터미널', '카세레스·마드리드행|buses to Cáceres and Madrid']],
+  },
+  olite: {
+    air: [['Pamplona (PNA)', '팜플로나 공항 (PNA)', '팜플로나|Pamplona']],
+    rail: [['Olite/Erriberri', '올리테역', '팜플로나·사라고사 방면 열차|trains toward Pamplona and Zaragoza']],
+    bus: [['Olite', '올리테 버스 정류장', '팜플로나행 버스|buses to Pamplona']],
+  },
+  hondarribia: {
+    air: [['San Sebastián (EAS)', '산세바스티안 공항 (EAS)', '온다리비아 바로 옆|right beside Hondarribia'], ['Biarritz (BIQ)', '비아리츠 공항 (BIQ)', '프랑스 비아리츠|Biarritz, France']],
+    bus: [['Hondarribia', '온다리비아 버스 정류장', '산세바스티안·이룬행 버스|buses to San Sebastián and Irun']],
+    port: [['Hondarribia', '온다리비아 선착장', '프랑스 앙다이행 작은 배|small boat to Hendaye, France']],
+  },
 
   // —— ad ——
   'andorra-la-vella': {

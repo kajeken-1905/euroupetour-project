@@ -87,3 +87,5 @@ SUBURB.update({'SC Rheindorf Altach':('알타흐','Altach')})
 
 VENUE_KO.update({'Stadion Rujevica':'스타디온 루예비차','Opus Arena':'오푸스 아레나','Stadion Varteks':'스타디온 바르테크스','Stadion Aldo Drosina':'스타디온 알도 드로시나'})
 VENUE_KO.update({'Gradski stadion Koprivnica':'코프리브니차 시립 경기장'})
+# 2026-12-10: LaLiga 2026-27 (relegated Oviedo, Girona, Mallorca; promoted Racing, Deportivo, Málaga) — clubs in app cities
+VENUE_KO.update({'Mendizorrotza Stadium':'멘디소로사 경기장','Balaídos Stadium':'발라이도스 경기장','El Sadar Stadium':'엘 사다르 경기장','Campos de Sport de El Sardinero':'엘 사르디네로 경기장','Estadio Riazor':'리아소르 경기장'})
