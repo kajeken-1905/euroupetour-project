@@ -5797,7 +5797,6 @@ export const HIGHLIGHT_GEO: Record<string, [number, number]> = {
   'sombor-h4': [45.77232, 19.11217],
   'vrsac-h1': [45.12281, 21.32565],
   'vrsac-h2': [45.11892, 21.29638],
-  'vrsac-h3': [45.1223, 21.297],
   'vrsac-h4': [45.10414, 21.39233],
   'nis-h1': [43.32577, 21.89545],
   'nis-h2': [43.3121, 21.9238],

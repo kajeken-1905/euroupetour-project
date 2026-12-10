@@ -8681,3 +8681,16 @@ highlights/getaria-1.jpg | https://commons.wikimedia.org/wiki/File:Getaria,_Eusk
 highlights/getaria-2.jpg | https://commons.wikimedia.org/wiki/File:Getaria_-_Palacio_de_Aldamar-Cristobal_Balenciaga_Museoa_2.JPG | CC BY-SA 4.0 | Zarateman
 highlights/getaria-3.jpg | https://commons.wikimedia.org/wiki/File:Getaria_(Guip%C3%BAzcoa)-San_Salvador_y_el_rat%C3%B3n_de_Getaria.jpg | CC BY-SA 4.0 | Javi Guerra Hernando
 highlights/getaria-4.jpg | https://commons.wikimedia.org/wiki/File:Getaria,_Euskal_Herria..jpg | CC BY 3.0 es | Mikel Arrazola
+highlights/radovljica-2.jpg | https://commons.wikimedia.org/wiki/File:Radovljica_Linhartov_trg_Pfarrkirche_Sankt_Peter_19032015_0942.jpg | CC BY-SA 4.0 | Johann Jaritz
+highlights/tolmin-3.jpg | https://commons.wikimedia.org/wiki/File:Freilichtmuseum_am_Kolovrat_(1114_m)_beim_%22Pot_Miru%22,_Friedensweg_in_Tolmin,_Slowenien,_EU.jpg | CC BY 4.0 | Naturpuur
+highlights/slovenj-gradec-2.jpg | https://commons.wikimedia.org/wiki/File:Slovenj_Gradec,_Carinthian_regional_museum_building.jpg | CC BY-SA 4.0 | Ajznponar
+highlights/celje-2.jpg | https://commons.wikimedia.org/wiki/File:Ducal_Court_in_Celje_(1).jpg | CC BY-SA 4.0 | Krzysztof Golik
+highlights/celje-4.jpg | https://commons.wikimedia.org/wiki/File:Celje_(11)_(3599169272).jpg | CC BY-SA 2.0 | TijsB from Den Haag (The Hague), The Netherlands
+highlights/velenje-2.jpg | https://commons.wikimedia.org/wiki/File:Rudnik_Velenje_1958_(3).jpg | Public domain | Unknown authorUnknown author
+highlights/brezice-1.jpg | https://commons.wikimedia.org/wiki/File:Brezice_(12)_(3981867866).jpg | CC BY-SA 2.0 | János Korom Dr. from Wien, Austria
+highlights/murska-sobota-1.jpg | https://commons.wikimedia.org/wiki/File:Murska_Sobota_(14)_(5355058134).jpg | CC BY-SA 2.0 | János Korom Dr. from Wien, Austria
+highlights/murska-sobota-2.jpg | https://commons.wikimedia.org/wiki/File:Stane_Jer%C5%A1i%C4%8D,_Bogojina_(Jo%C5%BEe_Ple%C4%8Dnik).jpg | CC BY-SA 4.0 | Heba Artemis
+highlights/murska-sobota-4.jpg | https://commons.wikimedia.org/wiki/File:Moravske_Toplice.jpg | CC BY-SA 3.0 | Yerpo
+highlights/idrija-2.jpg | https://commons.wikimedia.org/wiki/File:Grad_Gewerkenegg.jpg | CC BY 4.0 | Jani Peternelj
+cities/slovenj-gradec.jpg | https://commons.wikimedia.org/wiki/File:SlovenjGradec.JPG | Public domain | No machine-readable author provided. Žiga assumed (based on 
+cities/nova-gorica.jpg | https://commons.wikimedia.org/wiki/File:Sveta_Gora_-_Nova_Gorica.jpg | CC BY-SA 3.0 | T137

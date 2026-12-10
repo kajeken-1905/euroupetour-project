@@ -71187,10 +71187,10 @@ export const cities: City[] = [
       },
       {
         id: "tolmin-h3",
-        name: { ko: "톨민 박물관", en: "Tolmin Museum" },
-        description: { ko: "시내 코로니니 저택에 있는 박물관으로, 소차강 상류의 고고학·민속·역사를 보여 줍니다.", en: "In the Coronini mansion in town, on the archaeology, folk life and history of the upper Soča." },
+        name: { ko: "콜로브라트 야외 박물관", en: "Kolovrat Outdoor Museum" },
+        description: { ko: "톨민 남서쪽 콜로브라트 능선(해발 1,114m)에 복원한 1차 세계대전 이탈리아군 참호·진지로, '평화의 길'의 일부이며 소차 계곡과 율리안 알프스가 내려다보입니다.", en: "Restored First World War Italian trenches and positions on the Kolovrat ridge (1,114 m) south-west of Tolmin, part of the Walk of Peace, looking over the Soča valley and the Julian Alps." },
         image: "/highlights/tolmin-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tolminski%20muzej",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Outdoor%20Museum%20Kolovrat",
       },
       {
         id: "tolmin-h4",
@@ -74646,13 +74646,6 @@ export const cities: City[] = [
         description: { ko: "세르비아 정교회 주교 궁 가운데 가장 오래되고, 바로크 시대에 지은 유일한 궁입니다. 바로 옆에 대성당이 있습니다.", en: "The oldest bishop’s palace of the Serbian Church and its only one from the Baroque age, beside the cathedral." },
         image: "/highlights/vrsac-2.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vladi%C4%8Danski%20dvor%20Vr%C5%A1ac",
-      },
-      {
-        id: "vrsac-h3",
-        name: { ko: "계단 위의 약국", en: "Pharmacy on the Steps" },
-        description: { ko: "18세기 중반에 지은 건물로, 1784년에 브르샤츠의 첫 약국이 문을 열었습니다.", en: "A mid-18th-century house where the town’s first pharmacy opened in 1784." },
-        image: "/highlights/vrsac-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Apoteka%20na%20stepenicama%20Vr%C5%A1ac",
       },
       {
         id: "vrsac-h4",

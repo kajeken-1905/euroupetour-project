@@ -387,7 +387,7 @@ export const visitBalkan: Record<string, HighlightVisit> = {
   'vipava-h4': v(45, 60, { b: 'no', n: '차로 가는 편이 좋습니다.|Best reached by car.' }),
   'tolmin-h1': v(90, 120, { n: '입장권이 필요합니다. 대체로 봄~가을에 엽니다.|A ticket is needed; usually open spring to autumn.' }),
   'tolmin-h2': v(60, 90, { n: '차로 가는 편이 좋습니다.|Best reached by car.' }),
-  'tolmin-h3': v(45, 60, { n: '유료입니다. 운영 시간은 현지에서 확인하세요.|Ticketed; check opening times locally.' }),
+  'tolmin-h3': v(60, 120, { n: '야외 유적이라 무료이며 언제든 걸어볼 수 있습니다. 차로 가야 하고 겨울엔 길이 눈에 막힐 수 있습니다.|Free open-air site you can walk at any time; reached by car, and the road can be snowbound in winter.' }),
   'tolmin-h4': v(60, 90, { b: 'no', n: '무료입니다.|Free.' }),
   'nova-gorica-h1': v(45, 60, { n: '유료입니다. 운영 시간은 현지에서 확인하세요.|Ticketed; check opening times locally.' }),
   'nova-gorica-h2': v(20, 30, { b: 'no', n: '무료입니다.|Free.' }),
@@ -728,7 +728,6 @@ export const visitBalkan: Record<string, HighlightVisit> = {
   'sombor-h4': v(15, 20, { b: 'no', n: '겉모습은 무료로 볼 수 있습니다. 공연은 유료입니다.|The exterior is free to see; performances are ticketed.' }),
   'vrsac-h1': v(60, 90, { n: '시내에서 오르막길입니다. 차로도 오를 수 있습니다.|Uphill from the centre; also reached by car.' }),
   'vrsac-h2': v(20, 30, { b: 'no', n: '겉모습은 무료로 볼 수 있습니다.|The exterior is free to see.' }),
-  'vrsac-h3': v(30, 45, { n: '유료입니다. 운영 시간은 현지에서 확인하세요.|Ticketed; check opening times locally.' }),
   'vrsac-h4': v(45, 60, { b: 'no', n: '차나 택시로 갑니다. 단정한 옷을 입으세요.|Go by car or taxi; dress modestly.' }),
   // Subotica
   'subotica-h1': v(30, 60, { s: 'https://visitsubotica.rs/en/', n: '내부와 탑은 정해진 시간의 가이드 투어로 봅니다.|The interior and tower are seen on guided tours at set times.' }),
