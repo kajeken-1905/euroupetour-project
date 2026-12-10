@@ -6056,11 +6056,6 @@
     2.8257,
     "OSM Nominatim: Banys Àrabs, Passeig de la Reina Joana, Barri Vell, Girona, "
   ],
-  "girona-h6": [
-    42.19933,
-    2.70121,
-    "OSM Nominatim: Pont de Besalú, Mas Bellsolà, Besalú, Garrotxa, Girona, Cata"
-  ],
   "tarragona-h1": [
     41.11444,
     1.25881,
@@ -6231,11 +6226,6 @@
     -4.6377,
     "manual 2026-11-08: Mijas Pueblo"
   ],
-  "malaga-h7": [
-    36.79091,
-    -3.89539,
-    "OSM Nominatim: Frigiliana, La Axarquía, Málaga, Andalucía, 29788, España (Wikipedia 937m)"
-  ],
   "malaga-h8": [
     36.72127,
     -4.41683,
@@ -6255,11 +6245,6 @@
     36.73984,
     -5.1643,
     "OSM Nominatim: Casa del Rey Moro, 9, Calle Santo Domingo, Ronda, Serranía d"
-  ],
-  "ronda-h6": [
-    36.86218,
-    -5.1787,
-    "OSM Nominatim: Setenil de las Bodegas, Sierra de Cádiz, Cádiz, Andalucía, 1 (Wikipedia 242m)"
   ],
   "bilbao-h4": [
     43.32321,
@@ -6300,11 +6285,6 @@
     43.32169,
     -2.00555,
     "OSM Nominatim: Haizearen orrazia, Haizearen Orrazia, Ondarreta, Antiguo-Ond"
-  ],
-  "san-sebastian-h8": [
-    43.3037,
-    -2.2046,
-    "manual 2026-11-08: Getaria"
   ],
   "santiago-h6": [
     42.8806,
@@ -23132,5 +23112,116 @@
     39.46069,
     -5.88435,
     "OSM Nominatim: Iglesia de Santa María la Mayor, Calle Alhamar, Trujillo, Cá (Wikipedia 6m)"
+  ],
+  "setenil-de-las-bodegas-h1": [
+    36.86218,
+    -5.1787
+  ],
+  "frigiliana-h1": [
+    36.79091,
+    -3.89539
+  ],
+  "besalu-h1": [
+    42.19933,
+    2.70121
+  ],
+  "getaria-h1": [
+    43.3037,
+    -2.2046
+  ],
+  "vejer-de-la-frontera-h2": [
+    36.25279,
+    -5.96354,
+    "OSM Nominatim: Castillo de Vejer, Calle Castillo, Vejer de la Frontera, Urb (Wikipedia 42m)"
+  ],
+  "vejer-de-la-frontera-h3": [
+    36.25399,
+    -5.96442,
+    "OSM Nominatim: Iglesia del Divino Salvador, Calle del Piostigo, Vejer de la (Wikipedia 6m)"
+  ],
+  "frigiliana-h3": [
+    36.79145,
+    -3.89481,
+    "OSM Nominatim: El Ingenio, Calle Real, Frigiliana, La Axarquía, Málaga, And (Wikipedia 10m)"
+  ],
+  "besalu-h2": [
+    42.19933,
+    2.70121,
+    "OSM Nominatim: Pont de Besalú, Mas Bellsolà, Besalú, Garrotxa, Girona, Cata (Wikipedia 27m)"
+  ],
+  "xativa-h1": [
+    38.98281,
+    -0.51857,
+    "OSM Nominatim: Castell de Xàtiva, Carretera del Castell, Xàtiva, la Costera (Wikipedia 19m)"
+  ],
+  "plasencia-h1": [
+    40.02778,
+    -6.09089,
+    "OSM Nominatim: Catedral de Plasencia, Plaza de la Catedral, La Ribera - San (Wikipedia 29m)"
+  ],
+  "guadalupe-h1": [
+    39.45257,
+    -5.32723,
+    "OSM Nominatim: Real Monasterio de Santa María de Guadalupe, Calle Marqués d (Wikipedia 33m)"
+  ],
+  "zamora-h1": [
+    41.49912,
+    -5.75467,
+    "OSM Nominatim: Catedral de San Salvador, Plaza de la Catedral, Olivares, Za (Wikipedia 15m)"
+  ],
+  "zamora-h2": [
+    41.4998,
+    -5.75639,
+    "OSM Nominatim: Castillo de Zamora, Calle de Trascastillo, Olivares, Zamora, (Wikipedia 24m)"
+  ],
+  "zamora-h3": [
+    41.4991,
+    -5.74811,
+    "OSM Nominatim: Puente de Piedra, Cabañales, Zamora, Castilla y León, 49002, (Wikipedia 31m)"
+  ],
+  "zamora-h4": [
+    41.50129,
+    -5.75037,
+    "OSM Nominatim: Iglesia de Santa María Magdalena, 20D, Rúa de los Francos, C (Wikipedia 1m)"
+  ],
+  "soria-h3": [
+    41.76662,
+    -2.46667,
+    "OSM Nominatim: Iglesia de Santo Domingo, Calle Santo Tomé, Soria, Castilla  (Wikipedia 9m)"
+  ],
+  "soria-h4": [
+    41.76481,
+    -2.47023,
+    "OSM Nominatim: Museo Numantino, Paseo del Espolón, Soria, Castilla y León,  (Wikipedia 1m)"
+  ],
+  "cambados-h1": [
+    42.51909,
+    -8.81319,
+    "OSM Nominatim: Pazo de Fefiñáns, Praza de Fefiñáns, O Pombal, Fefiñáns, Cam (Wikipedia 37m)"
+  ],
+  "ourense-h1": [
+    42.33461,
+    -7.86493,
+    "OSM Nominatim: Piscina termal de As Burgas, Rúa das Burgas, Casco Vello, Ou (Wikipedia 12m)"
+  ],
+  "ourense-h2": [
+    42.33641,
+    -7.86316,
+    "OSM Nominatim: Catedral de San Martiño de Ourense, Rúa de Juan de Austria,  (Wikipedia 25m)"
+  ],
+  "getaria-h2": [
+    43.30146,
+    -2.20485,
+    "OSM Nominatim: Cristóbal Balenciaga museoa, Erruera kalea, Akerregi, Eitzag (Wikipedia 6m)"
+  ],
+  "getaria-h3": [
+    43.30447,
+    -2.20345,
+    "OSM Nominatim: Salbatore Deunaren Eliza, 39, Kale Nagusia, Akerregi, Eitzag (Wikipedia 2m)"
+  ],
+  "xativa-h3": [
+    38.99002,
+    -0.51936,
+    "OSM Nominatim: Font del Lleó, Avinguda de Selgas, el Carme, Xàtiva, la Cost (Wikipedia 2m)"
   ]
 }

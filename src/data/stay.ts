@@ -3889,6 +3889,57 @@ export const STAY: Record<string, StayArea[]> = {
     a('온다리비아에서 묵기', 'In Hondarribia', 'Hondarribia', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
     a('산세바스티안에서 다녀오기', 'Base in San Sebastián', 'Donostia-San Sebastián', '거점에서 다녀오기|Day trip from a base', '버스로 약 45분입니다.|About 45 min by bus.'),
   ],
+  'vejer-de-la-frontera': [
+    a('베헤르에서 묵기', 'In Vejer', 'Vejer de la Frontera', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('카디스에서 다녀오기', 'Base in Cádiz', 'Cádiz', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간입니다.|About 1 hr by bus.'),
+  ],
+  'setenil-de-las-bodegas': [
+    a('세테닐에서 묵기', 'In Setenil', 'Setenil de las Bodegas', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('론다에서 다녀오기', 'Base in Ronda', 'Ronda', '거점에서 다녀오기|Day trip from a base', '차로 약 20분입니다. 버스가 적습니다.|About 20 min by car; buses are few.'),
+  ],
+  frigiliana: [
+    a('프리힐리아나에서 묵기', 'In Frigiliana', 'Frigiliana', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('네르하에서 다녀오기', 'Base in Nerja', 'Nerja', '거점에서 다녀오기|Day trip from a base', '버스로 약 15분입니다.|About 15 min by bus.'),
+  ],
+  jaen: [
+    a('대성당 주변', 'Around the cathedral', 'Catedral de Jaén', '처음 가는 여행에 추천|Best for a first visit', '대성당과 아랍 목욕탕이 걸어서 닿습니다.|The cathedral and Arab baths on foot.'),
+  ],
+  besalu: [
+    a('베살루에서 묵기', 'In Besalú', 'Besalú', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('지로나에서 다녀오기', 'Base in Girona', 'Girona', '거점에서 다녀오기|Day trip from a base', '버스로 약 45분입니다.|About 45 min by bus.'),
+  ],
+  xativa: [
+    a('샤티바에서 묵기', 'In Xàtiva', 'Xàtiva', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('발렌시아에서 다녀오기', 'Base in Valencia', 'Valencia', '거점에서 다녀오기|Day trip from a base', '기차로 약 1시간입니다.|About 1 hr by train.'),
+  ],
+  morella: [
+    a('모레야에서 묵기', 'In Morella', 'Morella', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('페니스콜라에서 다녀오기', 'Base in Peñíscola', 'Peñíscola', '거점에서 다녀오기|Day trip from a base', '차로 약 1시간입니다. 버스가 적습니다.|About 1 hr by car; buses are few.'),
+  ],
+  plasencia: [
+    a('마요르 광장 주변', 'Around the Plaza Mayor', 'Plaza Mayor de Plasencia', '처음 가는 여행에 추천|Best for a first visit', '대성당과 성벽이 걸어서 닿습니다.|The cathedrals and walls on foot.'),
+  ],
+  guadalupe: [
+    a('과달루페에서 묵기', 'In Guadalupe', 'Guadalupe', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('트루히요에서 다녀오기', 'Base in Trujillo', 'Trujillo', '거점에서 다녀오기|Day trip from a base', '차로 약 1시간 10분입니다. 버스가 적습니다.|About 1 hr 10 by car; buses are few.'),
+  ],
+  zamora: [
+    a('구시가', 'Old town', 'Plaza Mayor de Zamora', '처음 가는 여행에 추천|Best for a first visit', '대성당과 성당 거리가 걸어서 닿습니다.|The cathedral and Romanesque churches on foot.'),
+  ],
+  soria: [
+    a('시내 중심', 'Town centre', 'Plaza Mayor de Soria', '처음 가는 여행에 추천|Best for a first visit', '성당과 박물관이 걸어서 닿고, 강변까지 걸어서 약 15분입니다.|The churches and museum on foot, about 15 min’s walk to the river.'),
+  ],
+  cambados: [
+    a('캄바도스에서 묵기', 'In Cambados', 'Cambados', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('폰테베드라에서 다녀오기', 'Base in Pontevedra', 'Pontevedra', '거점에서 다녀오기|Day trip from a base', '버스로 약 45분입니다.|About 45 min by bus.'),
+  ],
+  ourense: [
+    a('구시가', 'Old town', 'Praza Maior Ourense', '처음 가는 여행에 추천|Best for a first visit', '대성당과 아스 부르가스가 걸어서 닿습니다.|The cathedral and As Burgas on foot.'),
+  ],
+  getaria: [
+    a('게타리아에서 묵기', 'In Getaria', 'Getaria', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('산세바스티안에서 다녀오기', 'Base in San Sebastián', 'Donostia-San Sebastián', '거점에서 다녀오기|Day trip from a base', '버스로 약 45분입니다.|About 45 min by bus.'),
+  ],
   akureyri: [
     a('시내 중심', 'Town centre', 'Akureyri town centre', '걸어서 다니기|Walkable', '작은 도시라 교회와 식당, 상점, 항구를 걸어서 다닙니다.|A compact town where the church, restaurants, shops and harbour are all walkable.'),
   ],

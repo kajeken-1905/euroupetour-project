@@ -1439,6 +1439,68 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     bus: [['Hondarribia', '온다리비아 버스 정류장', '산세바스티안·이룬행 버스|buses to San Sebastián and Irun']],
     port: [['Hondarribia', '온다리비아 선착장', '프랑스 앙다이행 작은 배|small boat to Hendaye, France']],
   },
+  'vejer-de-la-frontera': {
+    air: [['Jerez (XRY)', '헤레스 공항 (XRY)', '헤레스|Jerez'], ['Sevilla (SVQ)', '세비야 공항 (SVQ)', '세비야|Seville']],
+    bus: [['La Barca de Vejer', '라 바르카 데 베헤르 버스 정류장', '언덕 아래 국도변 · 카디스·타리파행|on the main road below the hill; buses to Cádiz and Tarifa']],
+  },
+  'setenil-de-las-bodegas': {
+    air: [AGP(), ['Sevilla (SVQ)', '세비야 공항 (SVQ)', '세비야|Seville']],
+    bus: [['Setenil de las Bodegas', '세테닐 버스 정류장', '론다행 버스 적음|few buses to Ronda']],
+  },
+  frigiliana: {
+    air: [AGP()],
+    bus: [['Frigiliana', '프리힐리아나 버스 정류장', '네르하행 버스|buses to Nerja']],
+  },
+  jaen: {
+    air: [['Granada (GRX)', '그라나다 공항 (GRX)', '그라나다|Granada']],
+    rail: [['Jaén', '하엔역', '마드리드행 열차|trains to Madrid']],
+    bus: [['Estación de Autobuses de Jaén', '하엔 버스터미널', '그라나다·우베다·바에사행|buses to Granada, Úbeda and Baeza']],
+  },
+  besalu: {
+    air: [['Girona–Costa Brava (GRO)', '지로나 공항 (GRO)', '지로나|Girona']],
+    bus: [['Besalú', '베살루 버스 정류장', '지로나·올로트행 버스|buses to Girona and Olot']],
+  },
+  xativa: {
+    air: [['Valencia (VLC)', '발렌시아 공항 (VLC)', '발렌시아|Valencia']],
+    rail: [['Xàtiva', '샤티바역', '발렌시아 로달리아 C-2·지역 열차|Valencia Rodalia C-2 and regional trains']],
+    bus: [['Estació d’Autobusos de Xàtiva', '샤티바 버스터미널']],
+  },
+  morella: {
+    air: [['Castellón (CDT)', '카스테욘 공항 (CDT)', '카스테욘|Castellón'], ['Valencia (VLC)', '발렌시아 공항 (VLC)', '발렌시아|Valencia']],
+    bus: [['Morella', '모레야 버스 정류장', '비나로스·카스테욘행 버스 적음|few buses to Vinaròs and Castellón']],
+  },
+  plasencia: {
+    air: [['Badajoz (BJZ)', '바다호스 공항 (BJZ)', '바다호스|Badajoz'], MAD()],
+    rail: [['Plasencia', '플라센시아역', '시내까지 버스나 택시|bus or taxi to the centre']],
+    bus: [['Estación de Autobuses de Plasencia', '플라센시아 버스터미널', '카세레스·마드리드·살라망카행|buses to Cáceres, Madrid and Salamanca']],
+  },
+  guadalupe: {
+    air: [['Badajoz (BJZ)', '바다호스 공항 (BJZ)', '바다호스|Badajoz'], MAD()],
+    bus: [['Guadalupe', '과달루페 버스 정류장', '마드리드·카세레스행 버스 적음|few buses to Madrid and Cáceres']],
+  },
+  zamora: {
+    air: [MAD(), ['Valladolid (VLL)', '바야돌리드 공항 (VLL)', '바야돌리드|Valladolid']],
+    rail: [['Zamora', '사모라역', '마드리드행 고속열차 · 구시가까지 걸어서 약 25분|high-speed trains to Madrid; about 25 min walk to the old town']],
+    bus: [['Estación de Autobuses de Zamora', '사모라 버스터미널', '살라망카·바야돌리드행|buses to Salamanca and Valladolid']],
+  },
+  soria: {
+    air: [MAD()],
+    rail: [['Soria', '소리아역', '마드리드행 열차 적음|few trains to Madrid']],
+    bus: [['Estación de Autobuses de Soria', '소리아 버스터미널', '마드리드·사라고사행|buses to Madrid and Zaragoza']],
+  },
+  cambados: {
+    air: [['Vigo (VGO)', '비고 공항 (VGO)', '비고|Vigo'], ['Santiago–Rosalía de Castro (SCQ)', '산티아고 공항 (SCQ)', '산티아고 데 콤포스텔라|Santiago de Compostela']],
+    bus: [['Estación de Autobuses de Cambados', '캄바도스 버스터미널', '폰테베드라·산티아고행|buses to Pontevedra and Santiago']],
+  },
+  ourense: {
+    air: [['Vigo (VGO)', '비고 공항 (VGO)', '비고|Vigo'], ['Santiago–Rosalía de Castro (SCQ)', '산티아고 공항 (SCQ)', '산티아고 데 콤포스텔라|Santiago de Compostela']],
+    rail: [['Ourense', '오우렌세역', '마드리드·산티아고행 고속열차 · 시내까지 버스|high-speed trains to Madrid and Santiago; bus to the centre']],
+    bus: [['Estación de Autobuses de Ourense', '오우렌세 버스터미널']],
+  },
+  getaria: {
+    air: [['San Sebastián (EAS)', '산세바스티안 공항 (EAS)', '온다리비아 바로 옆|right beside Hondarribia'], ['Bilbao (BIO)', '빌바오 공항 (BIO)', '빌바오|Bilbao']],
+    bus: [['Getaria', '게타리아 버스 정류장', '산세바스티안·사라우츠행 버스|buses to San Sebastián and Zarautz']],
+  },
 
   // —— ad ——
   'andorra-la-vella': {

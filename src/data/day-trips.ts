@@ -1111,6 +1111,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'antequera',
       tip: '버스로 약 1시간. 세계유산 고인돌과 알카사바를 보고, 차가 있으면 엘 토르칼에 들릅니다.|About 1 hr by bus: the World Heritage dolmens and the Alcazaba, plus El Torcal if you have a car.',
     },
+    {
+      to: 'frigiliana',
+      tip: '버스로 약 1시간 30분(네르하 갈아타기). 꽃 화분이 걸린 하얀 계단 골목 마을입니다.|About 1 hr 30 by bus via Nerja: a white village of stepped lanes hung with flowerpots.',
+    },
   ],
   granada: [
     {
@@ -1120,6 +1124,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'ubeda',
       tip: '버스로 약 2시간 20분. 우베다와 바에사의 르네상스 광장을 보고 올리브유를 맛봅니다.|About 2 hr 20 by bus: the Renaissance squares of Úbeda and Baeza, and an olive-oil tasting.',
+    },
+    {
+      to: 'jaen',
+      tip: '버스로 약 1시간 10분. 르네상스 대성당과 아랍 목욕탕, 산 위의 성을 봅니다.|About 1 hr 10 by bus: the Renaissance cathedral, the Arab baths and the mountaintop castle.',
     },
   ],
   bilbao: [
@@ -2292,6 +2300,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'hondarribia',
       tip: '버스로 약 45분. 국경의 성벽 도시와 어부 동네의 핀초 바를 찾습니다.|About 45 min by bus: the walled border town and the pintxo bars of the fishermen’s quarter.',
     },
+    {
+      to: 'getaria',
+      tip: '버스로 약 45분. 생선 숯불구이와 차콜리 와인의 어촌, 발렌시아가 박물관을 봅니다.|About 45 min by bus: the fishing village of grilled fish and txakoli, and the Balenciaga museum.',
+    },
   ],
   cordoba: [
     {
@@ -3099,11 +3111,75 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'trujillo',
       tip: '버스로 약 45분. 피사로 기마상이 선 광장과 언덕 위 무어인 성을 봅니다.|About 45 min by bus: the square with Pizarro’s statue and the Moorish castle on the hill.',
     },
+    {
+      to: 'plasencia',
+      tip: '버스로 약 1시간. 두 대성당이 붙은 성벽 도시입니다. 봄엔 헤르테 계곡 벚꽃과 함께 보기 좋습니다.|About 1 hr by bus: the walled town with its twin cathedrals, best paired with the Jerte cherry blossom in spring.',
+    },
   ],
   pamplona: [
     {
       to: 'olite',
       tip: '버스로 약 40분. 동화 같은 탑이 솟은 나바라 왕궁을 봅니다.|About 40 min by bus: the fairy-tale towers of the Navarrese royal palace.',
+    },
+  ],
+  cadiz: [
+    {
+      to: 'vejer-de-la-frontera',
+      tip: '버스로 약 1시간. 대서양이 내려다보이는 언덕 위 하얀 마을입니다.|About 1 hr by bus: a white hill town looking over the Atlantic.',
+    },
+  ],
+  ronda: [
+    {
+      to: 'setenil-de-las-bodegas',
+      tip: '차로 약 20분. 바위 아래 지은 하얀 마을을 봅니다(버스 적음).|About 20 min by car: the white village built under the rock (few buses).',
+    },
+  ],
+  nerja: [
+    {
+      to: 'frigiliana',
+      tip: '버스로 약 15분. 산기슭의 하얀 계단 골목 마을입니다.|About 15 min by bus: the white hillside village of stepped lanes.',
+    },
+  ],
+  girona: [
+    {
+      to: 'besalu',
+      tip: '버스로 약 45분. 강 위의 중세 돌다리와 유대인 목욕탕이 남은 마을입니다.|About 45 min by bus: the medieval bridge over the river and the Jewish ritual bath.',
+    },
+  ],
+  valencia: [
+    {
+      to: 'xativa',
+      tip: '기차로 약 1시간. 산등성이의 긴 성과 보르자 교황의 고향을 봅니다.|About 1 hr by train: the long castle on the ridge and the Borja popes’ home town.',
+    },
+  ],
+  peniscola: [
+    {
+      to: 'morella',
+      tip: '차로 약 1시간. 성벽이 통째로 두른 산속 요새 마을입니다(버스 적음).|About 1 hr by car: the walled fortress town in the mountains (few buses).',
+    },
+  ],
+  trujillo: [
+    {
+      to: 'guadalupe',
+      tip: '차로 약 1시간 10분. 산속 순례 마을의 왕립 수도원을 봅니다(버스 적음).|About 1 hr 10 by car: the royal monastery of the mountain pilgrimage village (few buses).',
+    },
+  ],
+  salamanca: [
+    {
+      to: 'zamora',
+      tip: '버스로 약 1시간. 두에로강 위 로마네스크 성당의 도시입니다.|About 1 hr by bus: the city of Romanesque churches above the Duero.',
+    },
+  ],
+  pontevedra: [
+    {
+      to: 'cambados',
+      tip: '버스로 약 45분. 알바리뇨 와인의 고향으로, 돌 저택 와이너리를 찾습니다.|About 45 min by bus: the home of Albariño wine, with a winery in a stone manor house.',
+    },
+  ],
+  santiago: [
+    {
+      to: 'ourense',
+      tip: '고속열차로 약 40분. 시내에 온천이 솟는 도시로, 강변 노천 온천을 즐깁니다.|About 40 min by high-speed train: a city with hot springs in its centre and open-air pools by the river.',
     },
   ],
 }

@@ -41361,6 +41361,49 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "vejer-de-la-frontera",
+    countryId: "es",
+    lat: 36.2523,
+    lng: -5.9665,
+    signatureImage: "/cities/vejer-de-la-frontera.jpg",
+    name: { ko: "베헤르데라프론테라", en: "Vejer de la Frontera" },
+    nativeName: "Vejer de la Frontera",
+    blurb: {
+      ko: "카디스 남쪽 대서양 해안 가까운 언덕 위 하얀 마을. 무어 시대 골목과 성문이 남아 있고, 언덕 아래로 대서양과 해변이 보입니다.",
+      en: "A white hill town near the Atlantic coast south of Cádiz, with Moorish lanes and gates and views down to the ocean and its beaches.",
+    },
+    highlights: [
+      {
+        id: "vejer-de-la-frontera-h1",
+        name: { ko: "에스파냐 광장", en: "Plaza de España" },
+        description: { ko: "야자수와 타일 장식 분수가 있는 마을 중심 광장으로, 하얀 집들이 둘러쌉니다.", en: "The village’s main square, with palm trees and a tiled fountain amid white houses." },
+        image: "/highlights/vejer-de-la-frontera-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plaza%20de%20los%20Pesca%C3%ADtos%20Vejer%20de%20la%20Frontera",
+      },
+      {
+        id: "vejer-de-la-frontera-h2",
+        name: { ko: "베헤르 성", en: "Vejer Castle" },
+        description: { ko: "마을 꼭대기의 무어 시대 성으로, 성벽 위에서 하얀 지붕들과 대서양이 보입니다.", en: "The Moorish castle at the top of the village; from its walls you see the white rooftops and the Atlantic." },
+        image: "/highlights/vejer-de-la-frontera-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Castillo%20de%20Vejer%20de%20la%20Frontera",
+      },
+      {
+        id: "vejer-de-la-frontera-h3",
+        name: { ko: "디비노 살바도르 성당", en: "Church of the Divine Saviour" },
+        description: { ko: "옛 모스크 자리에 선 성당으로, 무데하르와 고딕 양식이 섞여 있습니다.", en: "A church on the site of the old mosque, mixing Mudéjar and Gothic styles." },
+        image: "/highlights/vejer-de-la-frontera-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Iglesia%20del%20Divino%20Salvador%20Vejer",
+      },
+      {
+        id: "vejer-de-la-frontera-h4",
+        name: { ko: "세구르 문", en: "Arco de la Segur" },
+        description: { ko: "마을을 둘러싼 옛 성벽의 성문 가운데 하나로, 15세기 모습이 남아 있습니다.", en: "One of the gates in the old town walls, kept from the 15th century." },
+        image: "/highlights/vejer-de-la-frontera-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Arco%20de%20la%20Segur%20Vejer",
+      }
+    ],
+  },
+  {
     id: "jerez",
     countryId: "es",
     lat: 36.6866,
@@ -41800,6 +41843,42 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "xativa",
+    countryId: "es",
+    lat: 38.9897,
+    lng: -0.5186,
+    signatureImage: "/cities/xativa.jpg",
+    name: { ko: "샤티바", en: "Xàtiva" },
+    nativeName: "Xàtiva",
+    blurb: {
+      ko: "발렌시아 남쪽 산등성이 위 긴 성 아래의 옛 도시. 교황 두 명을 낸 보르자 가문의 고향이고, 유럽 최초의 종이 공장이 있던 곳으로 전해집니다.",
+      en: "An old town below a long castle on a ridge south of Valencia, home of the Borja (Borgia) family that gave two popes, and said to have had Europe’s first paper mill.",
+    },
+    highlights: [
+      {
+        id: "xativa-h1",
+        name: { ko: "샤티바 성", en: "Xàtiva Castle" },
+        description: { ko: "산등성이를 따라 길게 이어진 성으로, 두 성채와 성벽 위에서 발렌시아 평야가 내려다보입니다.", en: "A castle stretched along the ridge, with two keeps; from its walls you look over the Valencian plain." },
+        image: "/highlights/xativa-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Castell%20de%20X%C3%A0tiva",
+      },
+      {
+        id: "xativa-h2",
+        name: { ko: "샤티바 참사회 성당", en: "Collegiate Basilica of Xàtiva" },
+        description: { ko: "구시가의 큰 르네상스 성당으로, 앞 광장에 보르자 교황 칼릭스투스 3세와 알렉산데르 6세의 동상이 서 있습니다.", en: "The great Renaissance church of the old town, with statues of the Borja popes Callixtus III and Alexander VI in front." },
+        image: "/highlights/xativa-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Colegiata%20de%20X%C3%A0tiva&query_place_id=ChIJX5QwKAGiYQ0RIOXnkApK3Vg",
+      },
+      {
+        id: "xativa-h3",
+        name: { ko: "사자 분수", en: "Font del Lleó" },
+        description: { ko: "시청 근처 시내 중심의 19세기 초 분수로, 꼭대기 사자상과 아래 두 물줄기가 둥근 수반으로 물을 쏟습니다.", en: "An early-19th-century fountain in the centre near the town hall, where a lion on top and two spouts below pour into a round basin." },
+        image: "/highlights/xativa-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Font%20del%20Lle%C3%B3%20X%C3%A0tiva",
+      }
+    ],
+  },
+  {
     id: "peniscola",
     countryId: "es",
     lat: 40.3593,
@@ -41846,6 +41925,42 @@ export const cities: City[] = [
         description: { ko: "개발되지 않은 해안 산책로가 이어진 자연공원으로, 작은 만과 망루가 있습니다.", en: "A natural park with an undeveloped coastal path, small coves and watchtowers." },
         image: "/highlights/peniscola-5.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Serra%20d%E2%80%99Irta",
+      }
+    ],
+  },
+  {
+    id: "morella",
+    countryId: "es",
+    lat: 40.6197,
+    lng: -0.0997,
+    signatureImage: "/cities/morella.jpg",
+    name: { ko: "모레야", en: "Morella" },
+    nativeName: "Morella",
+    blurb: {
+      ko: "발렌시아 지방 북쪽 내륙 산지에서 바위산 꼭대기 성 아래로 성벽이 마을을 통째로 두른 요새 마을.",
+      en: "A fortress town in the mountains of the northern Valencian interior, wholly ringed by walls below a castle on a rocky peak.",
+    },
+    highlights: [
+      {
+        id: "morella-h1",
+        name: { ko: "모레야 성", en: "Morella Castle" },
+        description: { ko: "마을 꼭대기 바위산 위의 성으로, 오르는 길에 옛 수도원을 지나고 정상에서 주변 산지가 내려다보입니다.", en: "The castle on the rock above the town; the climb passes an old convent, and the top looks over the surrounding mountains." },
+        image: "/highlights/morella-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Castell%20de%20Morella",
+      },
+      {
+        id: "morella-h2",
+        name: { ko: "산타마리아 라 마요르 대성당", en: "Basilica of Santa María la Mayor" },
+        description: { ko: "고딕 성당으로, 신자석 위로 나선 계단이 오르는 독특한 성가대석이 있습니다.", en: "A Gothic church with an unusual raised choir reached by a spiral staircase." },
+        image: "/highlights/morella-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bas%C3%ADlica%20de%20Santa%20Mar%C3%ADa%20la%20Mayor%20Morella",
+      },
+      {
+        id: "morella-h3",
+        name: { ko: "모레야 성벽", en: "Morella walls" },
+        description: { ko: "마을을 2km 넘게 두른 14세기 성벽으로, 성문 여섯 개가 남아 있습니다.", en: "The 14th-century walls running over 2 km round the town, with six gates." },
+        image: "/highlights/morella-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Porta%20de%20Sant%20Miquel%20Morella&query_place_id=ChIJqz3Jj26CXw0RqrmG_2EwdMI",
       }
     ],
   },
@@ -42096,14 +42211,6 @@ export const cities: City[] = [
         description: { ko: "코스타 델 솔 위 산비탈의 하얀 마을로 바다가 내려다보이는 골목이 이어집니다.", en: "A white village on the hillside above the Costa del Sol, its lanes looking down to the sea." },
         image: "/highlights/malaga-6.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mijas%20Pueblo",
-        group: { ko: "근교 당일치기", en: "Day trip" },
-      },
-      {
-        id: "malaga-h7",
-        name: { ko: "프리힐리아나", en: "Frigiliana" },
-        description: { ko: "네르하 위 언덕의 하얀 마을로 무어 시대 골목과 타일 이야기판이 남아 있습니다.", en: "A white village on the hill above Nerja, with Moorish-era lanes and tiled story panels." },
-        image: "/highlights/malaga-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Frigiliana",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -42692,6 +42799,49 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "jaen",
+    countryId: "es",
+    lat: 37.7796,
+    lng: -3.7849,
+    signatureImage: "/cities/jaen.jpg",
+    name: { ko: "하엔", en: "Jaén" },
+    nativeName: "Jaén",
+    blurb: {
+      ko: "끝없는 올리브 숲에 둘러싸인 안달루시아 북부의 주도. 산 위의 산타카탈리나 성 아래로 르네상스 대성당이 서 있고, 스페인에서 가장 큰 아랍 목욕탕 유적이 남아 있습니다.",
+      en: "The provincial capital of northern Andalusia, ringed by endless olive groves, with a Renaissance cathedral below the Santa Catalina castle on the mountain and the largest surviving Arab baths in Spain.",
+    },
+    highlights: [
+      {
+        id: "jaen-h1",
+        name: { ko: "하엔 대성당", en: "Jaén Cathedral" },
+        description: { ko: "건축가 반델비라가 설계한 르네상스 대성당으로, 예수의 얼굴이 찍혔다는 ‘성스러운 얼굴’ 천을 모십니다.", en: "The Renaissance cathedral designed by Andrés de Vandelvira, keeping the Santo Rostro, a cloth said to bear the face of Christ." },
+        image: "/highlights/jaen-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Catedral%20de%20Ja%C3%A9n",
+      },
+      {
+        id: "jaen-h2",
+        name: { ko: "산타카탈리나 성", en: "Santa Catalina Castle" },
+        description: { ko: "시내 위 산꼭대기의 성으로, 일부는 국영 호텔 파라도르입니다. 십자가 전망대에서 올리브 숲 평원이 끝없이 보입니다.", en: "The mountaintop castle above the city, part of it a parador hotel; from the cross lookout the olive-grove plain stretches to the horizon." },
+        image: "/highlights/jaen-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Castillo%20de%20Santa%20Catalina%20Ja%C3%A9n",
+      },
+      {
+        id: "jaen-h3",
+        name: { ko: "아랍 목욕탕", en: "Arab Baths" },
+        description: { ko: "빌라르돔파르도 궁전 지하에 남은 11세기 아랍 목욕탕으로, 스페인에서 가장 큰 규모입니다.", en: "The 11th-century Arab baths beneath the Villardompardo palace, the largest in Spain." },
+        image: "/highlights/jaen-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ba%C3%B1os%20%C3%81rabes%20de%20Ja%C3%A9n",
+      },
+      {
+        id: "jaen-h4",
+        name: { ko: "하엔 박물관", en: "Museum of Jaén" },
+        description: { ko: "이베리아 시대 조각을 모은 박물관으로, 기원전 조각상 군상 ‘포르쿠나의 전사들’이 유명합니다.", en: "A museum of Iberian-era sculpture, famous for the pre-Roman group of warriors from Porcuna." },
+        image: "/highlights/jaen-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Museo%20de%20Ja%C3%A9n",
+      }
+    ],
+  },
+  {
     id: "san-sebastian",
     countryId: "es",
     lat: 43.3183,
@@ -42767,14 +42917,6 @@ export const cities: City[] = [
         image: "/highlights/san-sebastian-4.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Santa%20Clara%20Island",
       },
-      {
-        id: "san-sebastian-h8",
-        name: { ko: "게타리아", en: "Getaria" },
-        description: { ko: "바스크 화이트 와인 차콜리 포도밭이 바다 언덕에 펼쳐진 어촌으로, 숯불 생선구이와 발렌시아가 박물관이 있습니다.", en: "A fishing village amid seaside txakoli vineyards, known for grilled fish and the Balenciaga Museum." },
-        image: "/highlights/san-sebastian-8.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Getaria",
-        group: { ko: "근교 당일치기", en: "Day trip" },
-      },
     ],
   },
   {
@@ -42810,6 +42952,49 @@ export const cities: City[] = [
         description: { ko: "성벽 밖 옛 어부 동네로, 초록·빨강·파랑 발코니 집 아래 핀초 바가 모여 있습니다.", en: "The old fishermen’s quarter outside the walls, with pintxo bars beneath houses with green, red and blue balconies." },
         image: "/highlights/hondarribia-3.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Cofrad%C3%ADa%20de%20Pescadores%20San%20Pedro%20Hondarribia&query_place_id=ChIJES0HDPgJUQ0RZ1Ww4FLvFt0",
+      }
+    ],
+  },
+  {
+    id: "getaria",
+    countryId: "es",
+    lat: 43.3036,
+    lng: -2.2042,
+    signatureImage: "/cities/getaria.jpg",
+    name: { ko: "게타리아", en: "Getaria" },
+    nativeName: "Getaria",
+    blurb: {
+      ko: "바스크 해안의 어항 마을. 쥐 모양 섬 ‘게타리아의 쥐’가 항구를 막아 주고, 디자이너 크리스토발 발렌시아가의 고향이자 차콜리 와인과 생선 숯불구이로 유명합니다.",
+      en: "A fishing village on the Basque coast sheltered by the mouse-shaped island known as the “Mouse of Getaria”, home of the designer Cristóbal Balenciaga and famous for txakoli wine and grilled fish.",
+    },
+    highlights: [
+      {
+        id: "getaria-h1",
+        name: { ko: "게타리아 마을과 항구", en: "Getaria village & harbour" },
+        description: { ko: "돌길 골목과 항구를 따라 생선을 숯불에 굽는 식당이 모인 어촌 마을입니다.", en: "A fishing village of stone lanes and a harbour lined with restaurants grilling fish over charcoal." },
+        image: "/highlights/getaria-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Getaria",
+      },
+      {
+        id: "getaria-h2",
+        name: { ko: "크리스토발 발렌시아가 박물관", en: "Cristóbal Balenciaga Museum" },
+        description: { ko: "고향 마을에 세운 발렌시아가 박물관으로, 그의 드레스와 디자인을 모았습니다.", en: "The museum in his home village devoted to Balenciaga, with his dresses and designs." },
+        image: "/highlights/getaria-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Crist%C3%B3bal%20Balenciaga%20Museoa",
+      },
+      {
+        id: "getaria-h3",
+        name: { ko: "산살바도르 성당", en: "Church of San Salvador" },
+        description: { ko: "바닥이 비탈진 독특한 고딕 성당으로, 아래로 골목이 지나갑니다.", en: "An unusual Gothic church with a sloping floor and a lane passing beneath it." },
+        image: "/highlights/getaria-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Parroquia%20de%20San%20Salvador%20Getaria",
+      },
+      {
+        id: "getaria-h4",
+        name: { ko: "산안톤산(게타리아의 쥐)", en: "Monte San Antón" },
+        description: { ko: "항구 앞 쥐 모양 섬으로, 방파제로 이어져 등대까지 걸어 오를 수 있습니다.", en: "The mouse-shaped island in front of the harbour, joined by a breakwater; walk up to the lighthouse." },
+        image: "/highlights/getaria-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Monte%20San%20Ant%C3%B3n%20Getaria",
       }
     ],
   },
@@ -43422,6 +43607,49 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "zamora",
+    countryId: "es",
+    lat: 41.5034,
+    lng: -5.7467,
+    signatureImage: "/cities/zamora.jpg",
+    name: { ko: "사모라", en: "Zamora" },
+    nativeName: "Zamora",
+    blurb: {
+      ko: "두에로강 위 바위 언덕의 성벽 도시. 로마네스크 성당이 스무 곳 넘게 남아 ‘로마네스크의 도시’라 불리며, 성주간 행렬이 엄숙하기로 유명합니다.",
+      en: "A walled town on a rocky rise above the Duero, called the “city of the Romanesque” for its more than twenty Romanesque churches and famous for its solemn Holy Week processions.",
+    },
+    highlights: [
+      {
+        id: "zamora-h1",
+        name: { ko: "사모라 대성당", en: "Zamora Cathedral" },
+        description: { ko: "비늘 무늬 돔이 얹힌 12세기 로마네스크 대성당으로, 박물관에 플랑드르 태피스트리가 있습니다.", en: "A 12th-century Romanesque cathedral crowned by a scale-patterned dome, with Flemish tapestries in its museum." },
+        image: "/highlights/zamora-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Catedral%20de%20Zamora",
+      },
+      {
+        id: "zamora-h2",
+        name: { ko: "사모라 성", en: "Zamora Castle" },
+        description: { ko: "대성당 옆 언덕 끝의 성으로, 성벽 위에서 두에로강과 돌다리가 보입니다.", en: "The castle at the end of the rise beside the cathedral; from its walls you see the Duero and the stone bridge." },
+        image: "/highlights/zamora-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Castillo%20de%20Zamora",
+      },
+      {
+        id: "zamora-h3",
+        name: { ko: "사모라 돌다리", en: "Puente de Piedra" },
+        description: { ko: "두에로강을 건너는 중세 돌다리로, 강 건너에서 보는 구시가 풍경이 좋습니다.", en: "The medieval stone bridge over the Duero; the view of the old town from the far bank is the best." },
+        image: "/highlights/zamora-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Puente%20de%20Piedra%20Zamora",
+      },
+      {
+        id: "zamora-h4",
+        name: { ko: "막달레나 성당", en: "Church of La Magdalena" },
+        description: { ko: "구시가 중심 거리의 로마네스크 성당으로, 장식이 화려한 남쪽 정문이 유명합니다.", en: "A Romanesque church on the old town’s main street, famous for its richly carved south portal." },
+        image: "/highlights/zamora-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Iglesia%20de%20la%20Magdalena%20Zamora",
+      }
+    ],
+  },
+  {
     id: "leon",
     countryId: "es",
     lat: 42.5987,
@@ -43673,6 +43901,49 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "soria",
+    countryId: "es",
+    lat: 41.7636,
+    lng: -2.4649,
+    signatureImage: "/cities/soria.jpg",
+    name: { ko: "소리아", en: "Soria" },
+    nativeName: "Soria",
+    blurb: {
+      ko: "두에로강 상류의 조용한 고원 도시. 아라비아풍 아치 회랑의 산후안 데 두에로 수도원과 강변 절벽 위 은수자 성당이 있고, 시인 안토니오 마차도가 사랑한 곳입니다.",
+      en: "A quiet upland town on the upper Duero, with the Moorish-style arched cloister of San Juan de Duero and a hermitage on the riverside cliff; the poet Antonio Machado loved it.",
+    },
+    highlights: [
+      {
+        id: "soria-h1",
+        name: { ko: "산후안 데 두에로 수도원", en: "San Juan de Duero" },
+        description: { ko: "두에로강 건너 템플 기사단과 관련된 수도원 터로, 서로 다른 아치가 얽힌 독특한 회랑이 남아 있습니다.", en: "The remains of a monastery across the Duero linked to the military orders, with a unique cloister of interlaced arches." },
+        image: "/highlights/soria-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Monasterio%20de%20San%20Juan%20de%20Duero",
+      },
+      {
+        id: "soria-h2",
+        name: { ko: "산사투리오 은수자 성당", en: "Hermitage of San Saturio" },
+        description: { ko: "두에로 강변 절벽 동굴 위에 지은 바로크 은수자 성당으로, 강변 산책로로 걸어갑니다.", en: "A Baroque hermitage built over a cave in the cliff by the Duero, reached along the riverside path." },
+        image: "/highlights/soria-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ermita%20de%20San%20Saturio&query_place_id=ChIJKey5MjQtWw0R_XR3W3dDCEU",
+      },
+      {
+        id: "soria-h3",
+        name: { ko: "산토도밍고 성당", en: "Church of Santo Domingo" },
+        description: { ko: "정면 전체를 성경 조각으로 덮은 로마네스크 성당입니다.", en: "A Romanesque church whose whole façade is carved with biblical scenes." },
+        image: "/highlights/soria-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Iglesia%20de%20Santo%20Domingo%20Soria",
+      },
+      {
+        id: "soria-h4",
+        name: { ko: "누만티노 박물관", en: "Numantine Museum" },
+        description: { ko: "로마에 맞서 싸운 켈티베리아 도시 누만시아의 유물을 모은 박물관입니다.", en: "A museum of finds from Numantia, the Celtiberian town that held out against Rome." },
+        image: "/highlights/soria-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Museo%20Numantino",
+      }
+    ],
+  },
+  {
     id: "caceres",
     countryId: "es",
     lat: 39.4753,
@@ -43748,6 +44019,71 @@ export const cities: City[] = [
         description: { ko: "구시가 위쪽의 로마네스크·고딕 성당으로, 종탑에 오르면 광장과 성이 함께 보입니다.", en: "A Romanesque-Gothic church in the upper town; climb the bell tower to see the square and the castle together." },
         image: "/highlights/trujillo-3.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Iglesia%20de%20Santa%20Mar%C3%ADa%20la%20Mayor%20Trujillo",
+      }
+    ],
+  },
+  {
+    id: "plasencia",
+    countryId: "es",
+    lat: 40.03,
+    lng: -6.088,
+    signatureImage: "/cities/plasencia.jpg",
+    name: { ko: "플라센시아", en: "Plasencia" },
+    nativeName: "Plasencia",
+    blurb: {
+      ko: "헤르테 강변의 성벽 도시. 옛 대성당과 새 대성당이 한 몸으로 붙어 있고, 봄이면 벚꽃으로 하얗게 덮이는 헤르테 계곡의 관문입니다.",
+      en: "A walled town on the Jerte river, where the old and new cathedrals are joined as one building, and the gateway to the Jerte valley, white with cherry blossom in spring.",
+    },
+    highlights: [
+      {
+        id: "plasencia-h1",
+        name: { ko: "플라센시아 대성당", en: "Plasencia Cathedrals" },
+        description: { ko: "로마네스크 옛 대성당과 짓다 만 고딕·르네상스 새 대성당이 한 건물로 붙어 있습니다.", en: "The Romanesque old cathedral and the unfinished Gothic-Renaissance new one, joined in a single building." },
+        image: "/highlights/plasencia-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Catedral%20de%20Plasencia",
+      },
+      {
+        id: "plasencia-h2",
+        name: { ko: "플라센시아 마요르 광장", en: "Plaza Mayor of Plasencia" },
+        description: { ko: "아케이드가 둘러싼 광장으로, 시청 시계탑의 종 치는 인형 ‘아부엘로 마요르가’이 유명합니다.", en: "An arcaded square, known for the bell-striking figure “Abuelo Mayorga” on the town-hall clock." },
+        image: "/highlights/plasencia-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plaza%20Mayor%20de%20Plasencia",
+      },
+      {
+        id: "plasencia-h3",
+        name: { ko: "플라센시아 성벽", en: "Plasencia walls" },
+        description: { ko: "12세기에 쌓은 성벽으로, 상당 부분과 여러 성문이 남아 있습니다.", en: "The 12th-century walls, much of them and several gates still standing." },
+        image: "/highlights/plasencia-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muralla%20de%20Plasencia",
+      }
+    ],
+  },
+  {
+    id: "guadalupe",
+    countryId: "es",
+    lat: 39.4517,
+    lng: -5.3275,
+    signatureImage: "/cities/guadalupe.jpg",
+    name: { ko: "과달루페", en: "Guadalupe" },
+    nativeName: "Guadalupe",
+    blurb: {
+      ko: "비요카스 산지 속 순례 마을. 14세기부터 스페인 왕실이 아낀 과달루페 성모 수도원이 마을 한가운데 서 있으며 유네스코 세계유산입니다.",
+      en: "A pilgrimage village in the Villuercas mountains, centred on the Royal Monastery of Our Lady of Guadalupe, favoured by Spanish kings since the 14th century and a UNESCO World Heritage Site.",
+    },
+    highlights: [
+      {
+        id: "guadalupe-h1",
+        name: { ko: "과달루페 왕립 수도원", en: "Royal Monastery of Santa María de Guadalupe" },
+        description: { ko: "무데하르 회랑과 성물실의 수르바란 연작, 검은 성모상이 있는 수도원으로, 콜럼버스도 다녀갔습니다.", en: "A monastery with a Mudéjar cloister, Zurbarán’s series in the sacristy and the black Virgin; Columbus came here too." },
+        image: "/highlights/guadalupe-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Real%20Monasterio%20de%20Santa%20Mar%C3%ADa%20de%20Guadalupe",
+      },
+      {
+        id: "guadalupe-h2",
+        name: { ko: "산타마리아 광장", en: "Plaza de Santa María" },
+        description: { ko: "수도원 정면 앞 광장으로, 계단과 분수, 아케이드 집이 둘러쌉니다.", en: "The square before the monastery’s façade, with steps, a fountain and arcaded houses." },
+        image: "/highlights/guadalupe-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plaza%20Mayor%20de%20Guadalupe%20C%C3%A1ceres",
       }
     ],
   },
@@ -44140,6 +44476,85 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "cambados",
+    countryId: "es",
+    lat: 42.5143,
+    lng: -8.8133,
+    signatureImage: "/cities/cambados.jpg",
+    name: { ko: "캄바도스", en: "Cambados" },
+    nativeName: "Cambados",
+    blurb: {
+      ko: "아로사만 해안의 알바리뇨 와인 수도. 돌 저택이 늘어선 구시가와 바닷가 폐허 성당이 있고, 8월 첫 주말엔 알바리뇨 축제가 열립니다.",
+      en: "The Albariño wine capital on the Arousa estuary, with an old quarter of stone manor houses and a ruined church by the sea; the Albariño festival fills the first weekend of August.",
+    },
+    highlights: [
+      {
+        id: "cambados-h1",
+        name: { ko: "페피냔스 광장과 저택", en: "Pazo de Fefiñáns" },
+        description: { ko: "아치로 이어진 광장 옆의 16세기 귀족 저택으로, 안에 알바리뇨 와이너리가 있습니다.", en: "A 16th-century manor house by an arcaded square, with an Albariño winery inside." },
+        image: "/highlights/cambados-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pazo%20de%20Fefi%C3%B1%C3%A1ns&query_place_id=ChIJXTWM88lqLw0Rua9cVz3tAS0",
+      },
+      {
+        id: "cambados-h2",
+        name: { ko: "산타 마리냐 도소 유적", en: "Ruins of Santa Mariña Dozo" },
+        description: { ko: "지붕이 무너진 고딕 성당 유적으로, 둘레는 묘지입니다.", en: "The roofless ruins of a Gothic church, surrounded by a cemetery." },
+        image: "/highlights/cambados-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ruinas%20de%20Santa%20Mari%C3%B1a%20Dozo",
+      },
+      {
+        id: "cambados-h3",
+        name: { ko: "산사두르니뇨 탑", en: "Tower of San Sadurniño" },
+        description: { ko: "바닷가 작은 섬에 남은 옛 요새 탑의 폐허입니다.", en: "The ruins of an old fort tower on a tiny islet by the shore." },
+        image: "/highlights/cambados-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Torre%20de%20San%20Sadurni%C3%B1o%20Cambados",
+      }
+    ],
+  },
+  {
+    id: "ourense",
+    countryId: "es",
+    lat: 42.3358,
+    lng: -7.8639,
+    signatureImage: "/cities/ourense.jpg",
+    name: { ko: "오우렌세", en: "Ourense" },
+    nativeName: "Ourense",
+    blurb: {
+      ko: "미뇨강 변의 온천 도시. 시내 광장에서 뜨거운 샘물이 솟고, 강을 따라 무료 노천 온천이 이어집니다.",
+      en: "A hot-spring city on the Miño, where hot water rises in a square in the centre and free open-air pools line the river.",
+    },
+    highlights: [
+      {
+        id: "ourense-h1",
+        name: { ko: "아스 부르가스", en: "As Burgas" },
+        description: { ko: "시내 한가운데에서 60도가 넘는 온천수가 솟는 샘으로, 옆에 노천 온천탕이 있습니다.", en: "Springs in the city centre where water above 60 °C rises, with open-air pools beside them." },
+        image: "/highlights/ourense-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=As%20Burgas%20Ourense&query_place_id=ChIJz9WW18j-Lw0R24sydcVUMu8",
+      },
+      {
+        id: "ourense-h2",
+        name: { ko: "산마르티뇨 대성당", en: "Ourense Cathedral" },
+        description: { ko: "12~13세기 대성당으로, 산티아고 대성당 영광의 문을 본뜬 ‘낙원의 문’이 있습니다.", en: "The 12th–13th-century cathedral, with the Pórtico do Paraíso modelled on Santiago’s Portico of Glory." },
+        image: "/highlights/ourense-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Catedral%20de%20Ourense",
+      },
+      {
+        id: "ourense-h3",
+        name: { ko: "로마 다리", en: "Roman Bridge" },
+        description: { ko: "미뇨강을 건너는 다리로, 로마 시대 기초 위에 중세에 다시 지었습니다.", en: "The bridge over the Miño, rebuilt in the Middle Ages on Roman foundations." },
+        image: "/highlights/ourense-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ponte%20Vella%20de%20Ourense&query_place_id=ChIJxYJ4kLP-Lw0Ra4fDeW54CoI",
+      },
+      {
+        id: "ourense-h4",
+        name: { ko: "아우타리스 온천", en: "Termas de Outariz" },
+        description: { ko: "미뇨 강변의 노천 온천 단지로, 무료 탕과 유료 일본식 온천이 함께 있습니다.", en: "An open-air thermal complex on the Miño, with free pools and a paid Japanese-style spa." },
+        image: "/highlights/ourense-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Termas%20Outariz%20e%20Canedo&query_place_id=ChIJH8jZvHn5Lw0RmBQ5TC-MMVY",
+      }
+    ],
+  },
+  {
     id: "oviedo",
     countryId: "es",
     lat: 43.3614,
@@ -44460,14 +44875,42 @@ export const cities: City[] = [
         image: "/highlights/ronda-4.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Casa%20del%20Rey%20Moro%20Ronda",
       },
+    ],
+  },
+  {
+    id: "setenil-de-las-bodegas",
+    countryId: "es",
+    lat: 36.8636,
+    lng: -5.1803,
+    signatureImage: "/cities/setenil-de-las-bodegas.jpg",
+    name: { ko: "세테닐데라스보데가스", en: "Setenil de las Bodegas" },
+    nativeName: "Setenil de las Bodegas",
+    blurb: {
+      ko: "트레호강이 깎아 낸 협곡 바위 아래에 집을 지은 하얀 마을. 거대한 바위가 지붕처럼 골목을 덮고 있습니다.",
+      en: "A white village built into the rock walls of the gorge cut by the Trejo river, where huge overhangs roof the streets.",
+    },
+    highlights: [
       {
-        id: "ronda-h6",
-        name: { ko: "세테닐 데 라스 보데가스", en: "Setenil de las Bodegas" },
-        description: { ko: "집들이 바위 처마 아래 파고들어 지어진 하얀 마을입니다.", en: "The white village whose houses are built into overhanging rock." },
-        image: "/highlights/ronda-6.jpg",
+        id: "setenil-de-las-bodegas-h1",
+        name: { ko: "세테닐데라스보데가스", en: "Setenil de las Bodegas" },
+        description: { ko: "바위 처마 아래로 하얀 집과 바가 늘어선 마을로, ‘해의 동굴’과 ‘그늘의 동굴’ 거리가 대표적입니다.", en: "A village of white houses and bars beneath rock overhangs; the streets Cuevas del Sol and Cuevas de la Sombra are the best known." },
+        image: "/highlights/setenil-de-las-bodegas-1.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Setenil%20de%20las%20Bodegas",
-        group: { ko: "근교 당일치기", en: "Day trip" },
       },
+      {
+        id: "setenil-de-las-bodegas-h2",
+        name: { ko: "그늘의 동굴 거리", en: "Calle Cuevas de la Sombra" },
+        description: { ko: "강을 따라 거대한 바위가 거리 전체를 덮어 낮에도 그늘이 지는 골목입니다.", en: "A lane by the river roofed over entirely by an enormous overhang, shaded even at noon." },
+        image: "/highlights/setenil-de-las-bodegas-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Cuevas%20de%20la%20Sombra",
+      },
+      {
+        id: "setenil-de-las-bodegas-h3",
+        name: { ko: "나스르 왕조 성탑", en: "Nasrid castle keep" },
+        description: { ko: "마을 꼭대기에 남은 무어 시대 성의 탑으로, 바위 마을 전체가 내려다보입니다.", en: "The surviving tower of the Moorish castle at the top of the village, looking down over the rock-built houses." },
+        image: "/highlights/setenil-de-las-bodegas-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Torre%20del%20Homenaje%20Setenil%20de%20las%20Bodegas",
+      }
     ],
   },
   {
@@ -44518,14 +44961,6 @@ export const cities: City[] = [
         image: "/highlights/girona-3.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muralles%20de%20Girona",
       },
-      {
-        id: "girona-h6",
-        name: { ko: "베살루", en: "Besalú" },
-        description: { ko: "로마네스크 요새 다리가 강을 건너는 중세 마을로, 유대인 목욕탕 미크베가 남아 있습니다.", en: "A medieval village entered over a fortified Romanesque bridge, with a surviving Jewish mikveh." },
-        image: "/highlights/girona-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Besal%C3%BA",
-        group: { ko: "근교 당일치기", en: "Day trip" },
-      },
     ],
   },
   {
@@ -44561,6 +44996,49 @@ export const cities: City[] = [
         description: { ko: "람블라 거리의 옛 호텔 건물에 자리한 박물관으로, 달리와 미로가 갖고 놀던 장난감도 있습니다.", en: "A museum in an old hotel on the Rambla, including toys that belonged to Dalí and Miró." },
         image: "/highlights/figueres-3.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Museu%20del%20Joguet%20de%20Catalunya",
+      }
+    ],
+  },
+  {
+    id: "besalu",
+    countryId: "es",
+    lat: 42.199,
+    lng: 2.6988,
+    signatureImage: "/cities/besalu.jpg",
+    name: { ko: "베살루", en: "Besalú" },
+    nativeName: "Besalú",
+    blurb: {
+      ko: "플루비아강 위 중세 돌다리로 들어가는 가로차 지방의 중세 마을. 중세 유대인 공동체의 의식용 목욕탕 미크베가 남아 있습니다.",
+      en: "A medieval town in the Garrotxa entered across a fortified bridge over the Fluvià, with the mikveh, the ritual bath of its medieval Jewish community.",
+    },
+    highlights: [
+      {
+        id: "besalu-h1",
+        name: { ko: "베살루 중세 마을", en: "Besalú medieval town" },
+        description: { ko: "돌길과 아치가 이어진 중세 마을로, 광장과 성당이 작게 모여 있습니다.", en: "A medieval town of stone lanes and arches, with its squares and churches close together." },
+        image: "/highlights/besalu-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Besal%C3%BA",
+      },
+      {
+        id: "besalu-h2",
+        name: { ko: "베살루 다리", en: "Besalú Bridge" },
+        description: { ko: "플루비아강을 꺾어지며 건너는 11~12세기 돌다리로, 가운데 성문 탑이 서 있습니다.", en: "An 11th–12th-century stone bridge that crosses the Fluvià at an angle, with a gate tower in the middle." },
+        image: "/highlights/besalu-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pont%20de%20Besal%C3%BA",
+      },
+      {
+        id: "besalu-h3",
+        name: { ko: "미크베", en: "Mikveh" },
+        description: { ko: "중세 유대인 지구에 남은 12세기 의식용 목욕탕으로, 스페인에 남은 몇 안 되는 예입니다.", en: "A 12th-century ritual bath in the medieval Jewish quarter, one of the few left in Spain." },
+        image: "/highlights/besalu-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sinagoga%20y%20ba%C3%B1os%20jud%C3%ADos%20de%20Besal%C3%BA&query_place_id=ChIJCxZ6j6zAuhIRxC30UNIGG_0",
+      },
+      {
+        id: "besalu-h4",
+        name: { ko: "산페레 수도원 성당", en: "Monastery church of Sant Pere" },
+        description: { ko: "10세기에 세운 베네딕토회 수도원의 로마네스크 성당입니다.", en: "The Romanesque church of a Benedictine monastery founded in the 10th century." },
+        image: "/highlights/besalu-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Monestir%20de%20Sant%20Pere%20de%20Besal%C3%BA",
       }
     ],
   },
@@ -44826,6 +45304,42 @@ export const cities: City[] = [
         description: { ko: "아치형 역사 수도교입니다.", en: "Historic arched aqueduct." },
         image: "/highlights/nerja-5.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Acueducto%20del%20%C3%81guila%20Nerja",
+      }
+    ],
+  },
+  {
+    id: "frigiliana",
+    countryId: "es",
+    lat: 36.7917,
+    lng: -3.8958,
+    signatureImage: "/cities/frigiliana.jpg",
+    name: { ko: "프리힐리아나", en: "Frigiliana" },
+    nativeName: "Frigiliana",
+    blurb: {
+      ko: "네르하 뒤 산기슭의 하얀 마을. 무어인 거주지였던 옛 동네의 계단 골목이 꽃 화분으로 덮여 있고, 해안이 내려다보입니다.",
+      en: "A white village on the hillside behind Nerja, whose old Moorish quarter of stepped lanes is hung with flowerpots, looking down to the coast.",
+    },
+    highlights: [
+      {
+        id: "frigiliana-h1",
+        name: { ko: "프리힐리아나 옛 마을", en: "Frigiliana old village" },
+        description: { ko: "무데하르 시대의 좁은 계단 골목이 이어진 하얀 마을로, 벽마다 마을 역사를 그린 타일이 붙어 있습니다.", en: "A white village of narrow Mudéjar-era stepped lanes, with tiles on the walls telling the village’s history." },
+        image: "/highlights/frigiliana-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Frigiliana",
+      },
+      {
+        id: "frigiliana-h2",
+        name: { ko: "산안토니오 데 파두아 성당", en: "Church of San Antonio de Padua" },
+        description: { ko: "17세기 르네상스 성당으로, 마을 위쪽 계단 골목 가운데에 있습니다.", en: "A 17th-century Renaissance church in the middle of the stepped lanes of the upper village." },
+        image: "/highlights/frigiliana-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Iglesia%20de%20San%20Antonio%20de%20Padua%20Frigiliana",
+      },
+      {
+        id: "frigiliana-h3",
+        name: { ko: "엘 잉헤니오", en: "El Ingenio" },
+        description: { ko: "16세기 귀족 저택을 고친 사탕수수 꿀 공장으로, 지금도 꿀을 만듭니다. 외관만 볼 수 있습니다.", en: "A 16th-century palace turned into a cane-molasses factory that still makes molasses; seen from outside." },
+        image: "/highlights/frigiliana-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=El%20Ingenio%20Casa%20Solariega%20Frigiliana&query_place_id=ChIJNQkDNwAlcg0ROeeBR7ERWkU",
       }
     ],
   },

@@ -7394,6 +7394,160 @@ export const cityTransitById: Record<string, CityTransit> = {
       ta('alsa'),
     ],
   },
+  'vejer-de-la-frontera': {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 국도변 정류장에서 마을까지 가파른 오르막입니다.',
+      en: 'Walk the village; it is a steep climb from the bus stop on the main road.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  'setenil-de-las-bodegas': {
+    modes: ['walk'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the village.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  frigiliana: {
+    modes: ['walk'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 계단이 많습니다.',
+      en: 'Walk the village; there are many steps.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  jaen: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 성은 차나 택시로 오릅니다.',
+      en: 'Walk the centre; take a car or taxi up to the castle.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  besalu: {
+    modes: ['walk'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the town.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  xativa: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '구시가는 걸어서 다니고, 성까지는 오르막이거나 관광 열차를 탑니다.',
+      en: 'Walk the old town; climb or take the tourist train to the castle.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  morella: {
+    modes: ['walk'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 오르막이 많습니다.',
+      en: 'Walk the town; it is hilly.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  plasencia: {
+    modes: ['walk'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다.',
+      en: 'Walk the old town.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  guadalupe: {
+    modes: ['walk'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the village.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  zamora: {
+    modes: ['walk'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다.',
+      en: 'Walk the old town.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  soria: {
+    modes: ['walk'],
+    howTo: {
+      ko: '시내와 강변은 걸어서 다닙니다.',
+      en: 'Walk the town and the river.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  cambados: {
+    modes: ['walk'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the town.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  ourense: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '구시가는 걸어서 다니고, 강변 온천은 관광 열차나 버스로 갑니다.',
+      en: 'Walk the old town; take the tourist train or bus to the riverside spas.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
+  getaria: {
+    modes: ['walk'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 사라우츠까지 해안 산책로가 이어집니다.',
+      en: 'Walk the village; a coastal path runs to Zarautz.',
+    },
+    apps: [
+      ta('renfe'),
+      ta('alsa'),
+    ],
+  },
   // —— pt ——
   lisbon: {
     modes: ['metro', 'tram', 'bus', 'train', 'rideshare', 'taxi', 'walk'],
