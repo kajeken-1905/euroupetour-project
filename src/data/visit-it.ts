@@ -204,7 +204,7 @@ export const visitIt: Record<string, HighlightVisit> = {
   'merano-h2': v(120, 180),
   'merano-h3': v(30, 45),
   'merano-h4': v(60, 90),
-  'merano-h5': v(90, 120, { c: 'mon', n: '메라노에서 버스로 티롤 마을까지 약 15분 뒤 걸어서 약 20분입니다.|About 15 min by bus to Dorf Tirol, then a 20-minute walk.' }),
+  'merano-h5': v(90, 120, { c: 'mon', s: 'https://www.schlosstirol.it/en/?p=15220', n: '메라노에서 버스로 티롤 마을까지 약 15분 뒤 걸어서 약 20분입니다. 겨울에는 휴관하며, 2026년 시즌은 3월 15일~11월 8일이었습니다(2027년도 3월 중순 개관 예정).|About 15 min by bus to Dorf Tirol, then a 20-minute walk. Closed in winter; the 2026 season ran 15 March to 8 November, and 2027 is due to open in mid-March.', k: '2026-12' }),
   'ortisei-h1': v(180, 300, { n: '케이블카는 대략 5~6월부터 10월까지와 겨울 스키철에 다닙니다.|The cable car runs roughly May/June to October and in the winter ski season.' }),
   'ortisei-h2': v(180, 300, { n: '오르티세이에서 케이블카로 약 10분 올라갑니다.|About 10 min up by cable car from Ortisei.' }),
   'ortisei-h3': v(60, 90),

@@ -24139,7 +24139,7 @@ export const cities: City[] = [
         name: { ko: "자니콜로 언덕", en: "Janiculum (Gianicolo) terrace" },
         description: { ko: "트라스테베레 뒤 테베레강 서쪽 언덕으로, 가리발디 광장 테라스에서 로마 시내의 돔들이 한눈에 내려다보입니다.", en: "The hill west of the Tiber behind Trastevere; from the terrace on Piazza Garibaldi the domes of Rome spread out below." },
         image: "/highlights/rome-38.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Terrazza%20del%20Gianicolo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Terrazza%20del%20Gianicolo%20Roma&query_place_id=ChIJ-Z2cHUBgLxMRz8Wfw_RW_Qw",
         group: { ko: "트라스테베레", en: "Trastevere" },
       },
       {
@@ -24194,7 +24194,7 @@ export const cities: City[] = [
         name: { ko: "두오모", en: "Duomo di Milano" },
         description: { ko: "600년 가까이 걸려 완성한 고딕 대성당으로, 첨탑 숲 사이 대리석 옥상 테라스를 걸을 수 있습니다.", en: "The Gothic cathedral that took nearly 600 years to finish—walk its marble rooftop terraces among a forest of spires." },
         image: "/highlights/milan-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Duomo%20Milan",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Duomo%20di%20Milano&query_place_id=ChIJoTZGw67GhkcREy4aECdOf6s",
         group: { ko: "두오모 주변", en: "Around the Duomo" },
       },
       {
@@ -24338,7 +24338,7 @@ export const cities: City[] = [
         name: { ko: "산 로렌초 기둥", en: "Columns of San Lorenzo" },
         description: { ko: "로마 신전에서 옮겨 온 16개의 대리석 기둥이 산 로렌초 성당 앞에 늘어선 곳으로, 저녁이면 젊은이들이 모입니다.", en: "Sixteen marble columns moved from a Roman temple, lined up in front of San Lorenzo; a gathering place in the evenings." },
         image: "/highlights/milan-14.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Colonne%20di%20San%20Lorenzo%20Milano",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Colonne%20di%20San%20Lorenzo&query_place_id=ChIJpQh7KgDDhkcRMFvvPUBrAF0",
         group: { ko: "티치네세와 나빌리", en: "Ticinese & the Navigli" },
       },
       {
@@ -24346,7 +24346,7 @@ export const cities: City[] = [
         name: { ko: "코르소 디 포르타 티치네세", en: "Corso di Porta Ticinese" },
         description: { ko: "빈티지 가게와 카페가 늘어선 옛 남쪽 대로로, 1920년대 노면전차가 지금도 지나갑니다.", en: "The old southern high street lined with vintage shops and cafés, still run by 1920s trams." },
         image: "/highlights/milan-10.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Corso%20di%20Porta%20Ticinese%20Milano",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Basilica%20di%20Sant%27Eustorgio%20Milano",
         group: { ko: "티치네세와 나빌리", en: "Ticinese & the Navigli" },
       },
       {
@@ -24362,7 +24362,7 @@ export const cities: City[] = [
         name: { ko: "나빌리 운하", en: "Navigli" },
         description: { ko: "운하변 아페리티보 지구입니다.", en: "Canal-side aperitivo district." },
         image: "/highlights/milan-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Navigli%20Milan",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Darsena%20Milano",
         group: { ko: "티치네세와 나빌리", en: "Ticinese & the Navigli" },
       },
       {
@@ -24386,7 +24386,7 @@ export const cities: City[] = [
         name: { ko: "폰다치오네 프라다", en: "Fondazione Prada" },
         description: { ko: "옛 증류주 공장을 렘 콜하스가 현대 미술관으로 바꾼 곳으로, 금박을 입힌 ‘유령의 집’과 9층 탑, 웨스 앤더슨이 꾸민 바 루체가 있습니다.", en: "A former distillery turned into a contemporary art centre by Rem Koolhaas, with the gold-leafed Haunted House, a nine-storey tower and Bar Luce designed by Wes Anderson." },
         image: "/highlights/milan-19.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fondazione%20Prada%20Milano",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fondazione%20Prada&query_place_id=ChIJ16AE-J7GhkcRnxchwJ_WRRU",
         group: { ko: "포르타 로마나", en: "Porta Romana" },
       },
       {
@@ -24481,7 +24481,7 @@ export const cities: City[] = [
         name: { ko: "산타 마리아 노벨라 성당", en: "Basilica of Santa Maria Novella" },
         description: { ko: "기하학무늬 대리석 파사드의 성당입니다.", en: "Church with a geometric marble-patterned facade." },
         image: "/highlights/florence-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Santa%20Maria%20Novella%20Florence",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Basilica%20di%20Santa%20Maria%20Novella&query_place_id=ChIJYZMhdalWKhMRsm6GSXl05YU",
         group: { ko: "두오모와 산 로렌초", en: "Duomo & San Lorenzo" },
       },
       {
@@ -24690,7 +24690,7 @@ export const cities: City[] = [
         name: { ko: "산마르코 광장", en: "St Mark’s Square" },
         description: { ko: "대성당과 종탑, 회랑 건물이 둘러싼 베네치아의 중심 광장으로, 나폴레옹이 ‘유럽의 응접실’이라 불렀습니다.", en: "Venice’s great square framed by the basilica, campanile and arcaded buildings—Napoleon’s “drawing room of Europe”." },
         image: "/highlights/venice-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Piazza%20San%20Marco",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Piazza%20San%20Marco&query_place_id=ChIJiYRBbtexfkcRG_b_RJa70AI",
         group: { ko: "기차역에서 산마르코 광장까지", en: "From the station to St Mark’s" },
       },
       {
@@ -24738,7 +24738,7 @@ export const cities: City[] = [
         name: { ko: "산조르조 마조레 성당", en: "San Giorgio Maggiore" },
         description: { ko: "산마르코 광장 맞은편 섬에 선 팔라디오의 하얀 성당입니다.", en: "Palladio’s white church on its own island facing St Mark’s Square." },
         image: "/highlights/venice-14.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=San%20Giorgio%20Maggiore%20Venezia",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=San%20Giorgio%20Maggiore&query_place_id=ChIJqTo_liuufkcReyfjNGX85P8",
         group: { ko: "기차역에서 산마르코 광장까지", en: "From the station to St Mark’s" },
       },
       {
@@ -24770,7 +24770,7 @@ export const cities: City[] = [
         name: { ko: "베네치아 가면", en: "Venetian Carnival Masks" },
         description: { ko: "정교하게 장식된 전통 카니발 가면 상점입니다.", en: "Shop window of ornate traditional carnival masks." },
         image: "/highlights/venice-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ca%27%20Macana%20Venice",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ca%27%20Macana%20Original&query_place_id=ChIJ8YkN5s6xfkcRBV1T3sUg6B0",
         minor: true,
         group: { ko: "대운하 건너편 산폴로·도르소두로", en: "Across the Grand Canal: San Polo & Dorsoduro" },
       },
@@ -24867,7 +24867,7 @@ export const cities: City[] = [
         name: { ko: "스파카나폴리", en: "Spaccanapoli" },
         description: { ko: "구시가를 일직선으로 가르는 좁은 옛길로, 성당과 빨래 걸린 골목, 크리스마스 인형 공방 거리(산 그레고리오 아르메노)가 이어집니다.", en: "The narrow old street slicing straight through the historic centre, past churches, laundry-hung lanes and the nativity-workshop street of San Gregorio Armeno." },
         image: "/highlights/naples-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Spaccanapoli%20Naples",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Spaccanapoli&query_place_id=ChIJl8kMVgAJOxMR4f2WCe2j9lw",
         group: { ko: "역사 지구", en: "Historic centre" },
       },
       {
@@ -24899,7 +24899,7 @@ export const cities: City[] = [
         name: { ko: "나폴리 지하 세계", en: "Napoli Sotterranea" },
         description: { ko: "그리스·로마 시대 채석장과 수로, 2차 대전 방공호로 쓰인 지하 40m를 안내 투어로 걷습니다.", en: "A guided walk 40 m below the streets through Greek and Roman quarries, aqueducts and WWII shelters." },
         image: "/highlights/naples-10.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Napoli%20Sotterranea",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Napoli%20Sotterranea&query_place_id=ChIJQcLh8EEIOxMRaFoJF9rRld8",
         group: { ko: "역사 지구", en: "Historic centre" },
       },
       {
@@ -24915,7 +24915,7 @@ export const cities: City[] = [
         name: { ko: "톨레도 지하철역", en: "Toledo metro station" },
         description: { ko: "2012년 문을 연 지하철 1호선 역으로, 바닷속처럼 푸른 빛의 모자이크와 지상까지 뚫린 원뿔형 천장으로 유럽에서 손꼽히게 아름다운 역이라는 평을 받습니다.", en: "A Line 1 station opened in 2012, its sea-blue mosaics and cone-shaped shaft of light make it one of Europe’s most admired metro stations." },
         image: "/highlights/naples-17.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Stazione%20Toledo%20Metro%20Napoli",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Stazione%20Metro%20Toledo&query_place_id=ChIJfZwgg1oIOxMRjqCDOxhGFXc",
         group: { ko: "톨레도 거리와 스페인 지구", en: "Via Toledo & Quartieri Spagnoli" },
       },
       {
@@ -24947,7 +24947,7 @@ export const cities: City[] = [
         name: { ko: "나폴리 해안 산책로", en: "Lungomare" },
         description: { ko: "카스텔 델로보에서 키아이아까지 차 없는 해안길로, 해 질 녘 산책하기 좋습니다.", en: "The car-free seafront from Castel dell’Ovo to Chiaia, best for a sunset stroll." },
         image: "/highlights/naples-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lungomare%20Naples",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lungomare%20Napoli&query_place_id=ChIJueaCOgAJOxMRJdJZzZ6A97U",
         group: { ko: "왕궁과 해안", en: "Royal Palace & seafront" },
       },
       {
@@ -24971,7 +24971,7 @@ export const cities: City[] = [
         name: { ko: "베수비오 화산", en: "Mount Vesuvius" },
         description: { ko: "폼페이를 묻은 활화산으로, 정상 부근 주차장에서 30분쯤 걸어 올라 분화구 가장자리를 봅니다.", en: "The active volcano that buried Pompeii—a 30-minute walk from the upper car park to the crater rim." },
         image: "/highlights/naples-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gran%20Cono%20del%20Vesuvio",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Parco%20Nazionale%20del%20Vesuvio",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -27131,7 +27131,7 @@ export const cities: City[] = [
         name: { ko: "기적의 광장", en: "Piazza dei Miracoli" },
         description: { ko: "사탑과 대성당이 함께 서 있는 잔디 광장입니다.", en: "Grassy square where the tower and cathedral stand together." },
         image: "/highlights/pisa-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Piazza%20dei%20Miracoli",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Piazza%20dei%20Miracoli&query_place_id=ChIJi3qta6eR1RIRmH8uMC615Es",
       },
       {
         id: "pisa-h1",
@@ -27187,7 +27187,7 @@ export const cities: City[] = [
         name: { ko: "중세 탑 스카이라인", en: "Medieval Towers" },
         description: { ko: "중세 귀족 가문이 경쟁하듯 세운 탑들의 스카이라인입니다.", en: "Skyline of stone towers built by rival noble families." },
         image: "/highlights/san-gimignano-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=San%20Gimignano%20towers",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Torre%20e%20Casa%20Campatelli&query_place_id=ChIJ0XqMSz88KhMRTYXNcAw77O8",
       },
       {
         id: "san-gimignano-h2",
@@ -27208,7 +27208,7 @@ export const cities: City[] = [
         name: { ko: "두오모 광장", en: "Piazza del Duomo" },
         description: { ko: "참사회 성당과 시청사가 마주한 중심 광장입니다.", en: "Main square facing the Collegiate Church and town hall." },
         image: "/highlights/san-gimignano-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Piazza%20del%20Duomo%20San%20Gimignano",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Duomo%20di%20San%20Gimignano&query_place_id=ChIJ6W5Wy-w9KhMRMtL5h5eJd1c",
       },
       {
         id: "san-gimignano-h5",
@@ -27267,7 +27267,7 @@ export const cities: City[] = [
         name: { ko: "빌라 카를로타", en: "Villa Carlotta" },
         description: { ko: "트레메초의 호숫가 빌라로, 신고전주의 조각과 봄 진달래 정원으로 유명합니다.", en: "The lakeside villa at Tremezzo, famous for its neoclassical sculpture and spring azaleas." },
         image: "/highlights/como-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Villa%20Carlotta",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Villa%20Carlotta&query_place_id=ChIJV103u8sihEcRT9ewj_k5QUI",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -27416,7 +27416,7 @@ export const cities: City[] = [
         name: { ko: "가르다 호수 페리", en: "Lake Garda ferries" },
         description: { ko: "호숫가 마을들을 잇는 페리 여행입니다.", en: "Ferry hops to other lakeside towns." },
         image: "/highlights/sirmione-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sirmione%20ferry%20pier",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Imbarcadero%20di%20Sirmione&query_place_id=ChIJHYQv-1OTgUcRJMR7nKqln9I",
       }
     ],
   },
@@ -27494,7 +27494,7 @@ export const cities: City[] = [
         name: { ko: "시뇨리 광장과 트레첸토 궁전", en: "Piazza dei Signori & Palazzo dei Trecento" },
         description: { ko: "구시가 중심 광장으로, 중세 시의회 건물인 트레첸토 궁전과 시계탑, 회랑 카페가 둘러싸고 있습니다.", en: "The old town’s main square, framed by the medieval council hall of the Palazzo dei Trecento, the clock tower and arcaded cafés." },
         image: "/highlights/treviso-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Piazza%20dei%20Signori%20Treviso",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Palazzo%20dei%20Trecento%20Treviso",
       },
       {
         id: "treviso-h2",
@@ -27529,7 +27529,7 @@ export const cities: City[] = [
         name: { ko: "성벽과 산 토마소 문", en: "City walls & Porta San Tomaso" },
         description: { ko: "16세기 베네치아 공화국이 쌓은 성벽으로, 사자 조각이 있는 산 토마소 문과 성벽 위 산책로가 남아 있습니다.", en: "The 16th-century walls built by the Venetian Republic, with the lion-carved Porta San Tomaso and a promenade along the ramparts." },
         image: "/highlights/treviso-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Porta%20San%20Tomaso%20Treviso",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Porta%20San%20Tomaso&query_place_id=ChIJ5YVEYSlIeUcRZDMoIqW-QZA",
       },
       {
         id: "treviso-h7",
@@ -27587,7 +27587,7 @@ export const cities: City[] = [
         name: { ko: "몰로 아우다체", en: "Molo Audace" },
         description: { ko: "바다로 길게 뻗은 산책 부두입니다.", en: "Long pier for sunset strolls." },
         image: "/highlights/trieste-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Molo%20Audace",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Molo%20Audace&query_place_id=ChIJ0yVBBnBre0cRT9maC2BbZiI",
       },
       {
         id: "trieste-h4",
@@ -27609,7 +27609,7 @@ export const cities: City[] = [
         name: { ko: "그로타 자이간테", en: "Grotta Gigante" },
         description: { ko: "세계에서 손꼽히게 큰 관광 동굴로, 거대한 동굴 홀을 안내 투어로 걷습니다.", en: "One of the largest show caves in the world, its vast chamber visited on guided tours." },
         image: "/highlights/trieste-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Grotta%20Gigante",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Grotta%20Gigante&query_place_id=ChIJlwhjU28Te0cRc3LGxp_h_3w",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -27666,7 +27666,7 @@ export const cities: City[] = [
         name: { ko: "레논 고원", en: "Renon plateau" },
         description: { ko: "케이블카로 오르는 돌로미티 전망 고원입니다.", en: "Cable-car plateau with Dolomites views." },
         image: "/highlights/bolzano-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Renon%20cable%20car%20Bolzano",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Funivia%20del%20Renon%20stazione%20a%20Valle&query_place_id=ChIJ5RAgGKGfgkcRYbBEV1pyL0s",
       },
     ],
   },
@@ -27738,7 +27738,7 @@ export const cities: City[] = [
         name: { ko: "두오모 광장과 산 비질리오 대성당", en: "Piazza del Duomo & Cathedral" },
         description: { ko: "넵투누스 분수와 프레스코 그림 집들이 둘러싼 광장과 트렌토 공의회가 열린 로마네스크 대성당입니다.", en: "The square of the Neptune Fountain and frescoed houses, and the Romanesque cathedral where the Council of Trent met." },
         image: "/highlights/trento-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Duomo%20di%20Trento",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Duomo%20di%20Trento&query_place_id=ChIJJdIjE0txgkcRrylKJ9cAzr8",
       },
       {
         id: "trento-h2",
@@ -27815,14 +27815,14 @@ export const cities: City[] = [
         name: { ko: "코르소 이탈리아", en: "Corso Italia" },
         description: { ko: "코르티나 담페초 마을의 보행자 거리로, 교회 종탑과 상점이 있습니다.", en: "The pedestrian main street of Cortina d’Ampezzo, with its bell tower and shops." },
         image: "/highlights/cortina-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Corso%20Italia%20Cortina",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Basilica%20dei%20Santi%20Filippo%20e%20Giacomo%20Cortina%20d%27Ampezzo",
       },
       {
         id: "cortina-h6",
         name: { ko: "토파나 케이블카", en: "Tofana – Freccia nel Cielo" },
         description: { ko: "해발 3,244m 토파나 디 메초 정상 부근까지 오르는 케이블카입니다.", en: "The cable car climbing to near the 3,244 m summit of Tofana di Mezzo." },
         image: "/highlights/cortina-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Freccia%20nel%20Cielo%20Cortina",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Cabinovia%20Freccia%20nel%20Cielo&query_place_id=ChIJ_8LGdvE1eEcRNsuwyzv8Tto",
       },
     ],
   },
@@ -27865,7 +27865,7 @@ export const cities: City[] = [
         name: { ko: "오르티세이 중심가", en: "Ortisei village centre" },
         description: { ko: "나무 조각 공방과 상점이 늘어선 보행자 거리와 바로크 성당이 있는 마을 중심입니다.", en: "The pedestrian village centre of woodcarving workshops and shops around the Baroque parish church." },
         image: "/highlights/ortisei-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Via%20Rezia%20Ortisei",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Chiesa%20di%20Sant%27Ulrico%20Ortisei",
       },
       {
         id: "ortisei-h5",
@@ -27894,7 +27894,7 @@ export const cities: City[] = [
         name: { ko: "포르토피노 항구", en: "Portofino harbour" },
         description: { ko: "파스텔 색 집들이 둘러싼 작은 항구로, 요트와 카페가 모여 있습니다.", en: "The little harbour ringed by pastel houses, full of yachts and cafés." },
         image: "/highlights/portofino-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Portofino%20harbour",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Marina%20di%20Portofino&query_place_id=ChIJVVVVVcaf1BIR1pof684ymaE",
       },
       {
         id: "portofino-h2",
@@ -27908,7 +27908,7 @@ export const cities: City[] = [
         name: { ko: "포르토피노 등대", en: "Portofino Lighthouse" },
         description: { ko: "곶 끝 등대까지 걷는 산책로입니다.", en: "Walk to the lighthouse at the headland." },
         image: "/highlights/portofino-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Faro%20di%20Portofino",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Faro%20di%20Portofino&query_place_id=ChIJi6YQ68ef1BIRf9H2-zzka4Q",
       },
       {
         id: "portofino-h4",
@@ -27964,7 +27964,7 @@ export const cities: City[] = [
         name: { ko: "몬테로소 알 마레", en: "Monterosso al Mare" },
         description: { ko: "다섯 마을 중 유일하게 넓은 모래 해변이 있는 곳입니다.", en: "The only village with a proper sandy beach." },
         image: "/highlights/cinque-terre-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Monterosso%20al%20Mare%20beach",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Monterosso%20public%20beach%20Fegina&query_place_id=ChIJ7WpyTunv1BIR6zupHvZnkGQ",
       },
       {
         id: "cinque-terre-h5",
@@ -27978,7 +27978,7 @@ export const cities: City[] = [
         name: { ko: "센티에로 아추로", en: "Sentiero Azzurro" },
         description: { ko: "다섯 마을을 잇는 해안 하이킹 코스입니다.", en: "Coastal hiking trail linking the five villages." },
         image: "/highlights/cinque-terre-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sentiero%20Azzurro%20Monterosso",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sentiero%20Monterosso%20-%20Vernazza&query_place_id=ChIJdY-jN9Xx1BIRFJrmHxVp1tU",
       }
     ],
   },
@@ -27999,7 +27999,7 @@ export const cities: City[] = [
         name: { ko: "알비넬리 시장", en: "Mercato Albinelli" },
         description: { ko: "지역 식재료가 모인 실내 시장입니다.", en: "Covered market of local produce." },
         image: "/highlights/modena-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mercato%20Albinelli",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mercato%20Storico%20Albinelli&query_place_id=ChIJP5tvhgnvf0cRwzwyxIe0_lE",
       },
       {
         id: "modena-h2",
@@ -28027,7 +28027,7 @@ export const cities: City[] = [
         name: { ko: "발사믹 식초 양조장", en: "Balsamic vinegar acetaia" },
         description: { ko: "전통 발사믹 식초 숙성 공방 투어입니다.", en: "Tour a traditional balsamic acetaia." },
         image: "/highlights/modena-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=acetaia%20Modena",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Acetaia%20Giusti&query_place_id=ChIJ4TR1Rm3uf0cRppx53D3FhGs",
       },
       {
         id: "modena-h6",
@@ -28084,7 +28084,7 @@ export const cities: City[] = [
         name: { ko: "파르미자노 레자노 치즈 공방", en: "Parmigiano Reggiano dairy" },
         description: { ko: "아침마다 우유를 끓여 치즈를 만드는 공방을 견학하고 숙성 창고를 봅니다.", en: "Tour a dairy where cheese is made each morning and see the ageing rooms." },
         image: "/highlights/parma-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=caseificio%20Parmigiano%20Reggiano%20Parma",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Caseificio%20Gennari%20Sergio%20e%20Figli&query_place_id=ChIJMZkiK9RugEcRX1U83Sq-44o",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -28293,7 +28293,7 @@ export const cities: City[] = [
         name: { ko: "에트루리아 아카데미 박물관 (MAEC)", en: "MAEC (Etruscan Academy Museum)" },
         description: { ko: "에트루리아 청동 등잔과 무덤 유물을 전시하는 박물관입니다.", en: "Etruscan finds including a famous bronze lamp and tomb treasures." },
         image: "/highlights/cortona-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=MAEC%20Cortona",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=MAEC%20Museo%20dell%27Accademia%20Etrusca%20Cortona&query_place_id=ChIJBahc4YH5KxMR8oYp5C0DlJ8",
       },
       {
         id: "cortona-h3",
@@ -28349,7 +28349,7 @@ export const cities: City[] = [
         name: { ko: "성 프란치스코 대성당", en: "Basilica of St Francis" },
         description: { ko: "조토의 프레스코화로 장식된 2층 대성당입니다.", en: "Two-tier basilica covered in Giotto frescoes." },
         image: "/highlights/assisi-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Basilica%20di%20San%20Francesco%20Assisi",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Basilica%20Papale%20di%20San%20Francesco%20d%27Assisi",
       },
       {
         id: "assisi-h5",
@@ -28448,7 +28448,7 @@ export const cities: City[] = [
         name: { ko: "에트루리아 아치", en: "Etruscan Arch" },
         description: { ko: "기원전 3세기 에트루리아 성문입니다.", en: "3rd-century BC Etruscan gate." },
         image: "/highlights/perugia-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Arco%20Etrusco%20Perugia",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Arco%20Etrusco&query_place_id=ChIJA5noXgChLhMRqxapVKbmDrE",
       },
       {
         id: "perugia-h5",
@@ -28492,14 +28492,14 @@ export const cities: City[] = [
         name: { ko: "그란데 광장", en: "Piazza Grande" },
         description: { ko: "큰 아치 위에 떠받친 ‘공중 광장’으로, 난간 너머로 마을 지붕과 평야가 보입니다.", en: "The “hanging square” built on great arches, with views over the roofs and plain beyond its parapet." },
         image: "/highlights/gubbio-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Piazza%20Grande%20Gubbio",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Palazzo%20Pretorio%20Gubbio",
       },
       {
         id: "gubbio-h3",
         name: { ko: "콜레 엘레토 케이블카와 산 우발도 성당", en: "Colle Eletto cable car & Sant’Ubaldo" },
         description: { ko: "서서 타는 바구니 모양 케이블카로 산꼭대기 성당에 오릅니다. 5월 15일 ‘촛대 경주’의 촛대가 이곳에 보관됩니다.", en: "A standing open-basket cable car up to the summit basilica, home of the giant “candles” raced every 15 May." },
         image: "/highlights/gubbio-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Funivia%20Colle%20Eletto%20Gubbio",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Funivia%20Colle%20Eletto&query_place_id=ChIJmTqGDaY5LBMRazZQjBHLj1c",
       },
       {
         id: "gubbio-h4",
@@ -28513,7 +28513,7 @@ export const cities: City[] = [
         name: { ko: "로마 극장", en: "Roman Theatre" },
         description: { ko: "마을 아래 들판에 남은 1세기 로마 극장 유적입니다.", en: "The 1st-century Roman theatre in the fields below town." },
         image: "/highlights/gubbio-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Teatro%20romano%20Gubbio",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Teatro%20romano%20Gubbio&query_place_id=ChIJccji-Ag5LBMRj4fo0cooK58",
       }
     ],
   },
@@ -28555,7 +28555,7 @@ export const cities: City[] = [
         name: { ko: "지하 오르비에토", en: "Orvieto Underground" },
         description: { ko: "응회암 속 동굴 미로 투어입니다.", en: "Tour of caves carved into the tuff." },
         image: "/highlights/orvieto-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Orvieto%20Underground",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Orvieto%20Underground&query_place_id=ChIJa57UfAbNLhMR9ziwrkWnhOc",
       },
       {
         id: "orvieto-h5",
@@ -28704,7 +28704,7 @@ export const cities: City[] = [
         name: { ko: "빌라 산 미켈레", en: "Villa San Michele" },
         description: { ko: "아나카프리 절벽 위 스웨덴 의사의 저택으로, 스핑크스 테라스에서 만이 내려다보입니다.", en: "A Swedish doctor’s clifftop villa at Anacapri, with a sphinx-guarded terrace above the bay." },
         image: "/highlights/capri-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Villa%20San%20Michele%20Anacapri",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Villa%20San%20Michele&query_place_id=ChIJx7D_iNh5OxMRaPWm8VpR-Fo",
       },
       {
         id: "capri-h3",
@@ -28725,7 +28725,7 @@ export const cities: City[] = [
         name: { ko: "파랄료니", en: "Faraglioni" },
         description: { ko: "바다 위로 솟은 세 개의 거대 바위입니다.", en: "Three towering sea stacks off the coast." },
         image: "/highlights/capri-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Faraglioni%20Capri",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Faraglioni&query_place_id=ChIJTxTqOjp4OxMRTBaY7bp5w6g",
       },
       {
         id: "capri-h7",
@@ -28768,7 +28768,7 @@ export const cities: City[] = [
         name: { ko: "라 모르텔라 정원", en: "La Mortella Gardens" },
         description: { ko: "작곡가 윌리엄 월턴 부부가 가꾼 아열대 정원입니다.", en: "Subtropical gardens created by the composer William Walton and his wife." },
         image: "/highlights/ischia-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Giardini%20La%20Mortella",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Giardini%20La%20Mortella&query_place_id=ChIJSWGvBvhBOxMRbonDABR_wXE",
       },
       {
         id: "ischia-h4",
@@ -28818,7 +28818,7 @@ export const cities: City[] = [
         name: { ko: "사소 바리사노", en: "Sasso Barisano" },
         description: { ko: "동굴 주거지가 계단처럼 겹쳐진 지구입니다.", en: "Terraced district of cave houses." },
         image: "/highlights/matera-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sasso%20Barisano%20Matera",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Chiesa%20di%20San%20Pietro%20Barisano&query_place_id=ChIJ6dBIbt9-RxMR8ndeTfX7R_w",
       },
       {
         id: "matera-h2",
