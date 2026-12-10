@@ -3,8 +3,8 @@
 and confirmed by title and address in gmESc/gmESc2/gmESc3). Streets and squares that Google keeps as no single place
 now open a landmark on them (Gran Vía the Telefónica building, Plaza del Callao the Palacio de la Prensa, Carrera del
 Darro the church of San Pedro y San Pablo, Girona's Onyar houses the Pont de les Peixateries Velles, Plaza Mayor of
-Cuenca, Almagro, Sigüenza and Astorga their town halls). Trujillo's Plaza Mayor was opening a square in Peru. Run once
-from the repository root."""
+Cuenca, Almagro, Sigüenza and Astorga their town halls). Trujillo's Plaza Mayor was opening a square in Peru. Safe to re-run from the repository root (part 2 added
+shops from Logroño to Tenerife)."""
 import base64, re, struct, urllib.parse
 
 B = 'https://www.google.com/maps/search/?api=1&query='
@@ -115,6 +115,10 @@ for _k, (_q, _h) in {'toledo-fine_dining-1': ('Restaurante Adolfo Toledo', None)
         PLH[_k] = (_q, _h)
 
 for _k, (_q, _h) in {'bilbao-cafe-4': ('Panadería Bertiz Colón de Larreátegui 31', '0xd4e4fd9ea29a439:0x92450fd352923f79'), 'burgos-fine_dining-1': ('Restaurante Cobo Evolución', '0xd45fd090c6c7e8b:0x283485cbcdc57ec9'), 'cadiz-bakery-1': ('Pastelería Casa Hidalgo Cádiz', None), 'cadiz-cafe-2': ('Clandestine Library Cádiz', None), 'avila-cafe-1': ('Picco Café Ávila', None), 'avila-cafe-2': ('Catacafé Ávila', None), 'leon-fine_dining-2': ('Cocinandos León', None), 'leon-bakery-2': ('Nazaré Hojaldrería León', None)}.items():
+    PL[_k] = _q
+    if _h:
+        PLH[_k] = (_q, _h)
+for _k, (_q, _h) in {'caceres-fine_dining-1': ('Atrio Restaurante Hotel Cáceres', None), 'caceres-cafe-1': ('Zeri’s Specialty Coffee Cáceres', '0xd15df71769b3103:0xd3ac37915815c355'), 'ubeda-fine_dining-3': ('Vandelvira Restaurante Baeza', '0xd6e8be6f58d84b7:0x86533819f374b9cb'), 'jerez-bakery-2': ('La Rosa de Oro Jerez', '0xd0dc6ecc8e315ef:0xcf4135a52386dc89'), 'almeria-bakery-2': ('Days Cakes Almería', '0xd707700475b9d47:0x79f19cf4278b77f7'), 'alicante-fine_dining-3': ('Restaurant La Ereta Alicante', '0xd6237b1ad66986b:0x6be792f97091fad8'), 'ibiza-fine_dining-2': ('Brula Ibiza Gran Hotel', '0x129946ca8dbf2957:0xa5a30ef607a3f016'), 'tenerife-cafe-2': ('coffeeURBANroasters La Laguna', None)}.items():
     PL[_k] = _q
     if _h:
         PLH[_k] = (_q, _h)

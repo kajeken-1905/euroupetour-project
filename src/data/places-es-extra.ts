@@ -325,10 +325,10 @@ export const placesESExtra: Place[] = [
   place('teruel-bakery-2', 'teruel', 'bakery', 'Dolce Artisanal Bakery', 'Plaza de la Catedral 10, Teruel, Spain', '대성당 광장의 수제 쿠키·과자 가게.', 'Handmade cookies and pastries on the cathedral square.'),
 
   // —— caceres: restaurants, bakeries and cafés (2026-11-08) ——
-  place('caceres-fine_dining-1', 'caceres', 'fine_dining', 'Atrio', 'Plaza San Mateo 1, 10003 Cáceres, Spain', '구시가 안 호텔의 창의 요리 레스토랑으로, 와인 셀러가 유명합니다. 미쉐린 3스타.', 'Creative cuisine in an old-town hotel, famous for its wine cellar. Three MICHELIN stars.', { michelin: 'star3' }),
+  place('caceres-fine_dining-1', 'caceres', 'fine_dining', 'Atrio', 'Plaza San Mateo 1, 10003 Cáceres, Spain', '구시가 안 호텔의 창의 요리 레스토랑으로, 와인 셀러가 유명합니다. 미쉐린 3스타.', 'Creative cuisine in an old-town hotel, famous for its wine cellar. Three MICHELIN stars.', { michelin: 'star3', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Atrio%20Restaurante%20Hotel%20C%C3%A1ceres' }),
   place('caceres-fine_dining-2', 'caceres', 'fine_dining', 'Madruelo', 'Calle Camberos 2, 10003 Cáceres, Spain', '엑스트레마두라 지방 요리 레스토랑. 미쉐린 가이드 선정.', 'Extremaduran regional cooking. In the MICHELIN Guide.'),
   place('caceres-fine_dining-3', 'caceres', 'fine_dining', 'Torre de Sande', 'Calle Condes 3, 10003 Cáceres, Spain', '구시가 탑 저택의 전통 요리 레스토랑. 미쉐린 가이드 선정.', 'Traditional cooking in a towered old-town mansion. In the MICHELIN Guide.'),
-  place('caceres-cafe-1', 'caceres', 'cafe', 'Zeri\'s Specialty Coffee', 'Calle Gil Cordero 7, Cáceres, Spain', '스페셜티 커피 바.', 'Specialty coffee bar.'),
+  place('caceres-cafe-1', 'caceres', 'cafe', 'Zeri\'s Specialty Coffee', 'Calle Gil Cordero 7, Cáceres, Spain', '스페셜티 커피 바.', 'Specialty coffee bar.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Zeri%E2%80%99s%20Specialty%20Coffee%20C%C3%A1ceres&query_place_id=ChIJAzGbdnHfFQ0RVcMVWJE3rNM' }),
   place('caceres-bakery-1', 'caceres', 'bakery', 'Pastelería La Guinda', 'Avenida Virgen de la Montaña 11, Cáceres, Spain', '케이크와 과자 가게.', 'Cake and pastry shop.'),
 
   // —— merida: restaurants, bakeries and cafés (2026-11-08) ——
@@ -340,7 +340,7 @@ export const placesESExtra: Place[] = [
   // —— ubeda: restaurants, bakeries and cafés (2026-11-08) ——
   place('ubeda-fine_dining-1', 'ubeda', 'fine_dining', 'Cantina La Estación', 'Cuesta Rodadera 1, 23400 Úbeda, Spain', '옛 기차 객차처럼 꾸민 현대 요리 식당. 미쉐린 빕 구르망.', 'Contemporary cooking in a dining room styled like a railway carriage. MICHELIN Bib Gourmand.', { michelin: 'bib' }),
   place('ubeda-fine_dining-2', 'ubeda', 'fine_dining', 'Cibus', 'Plaza Primero de Mayo 13, 23400 Úbeda, Spain', '현대 요리 레스토랑. 미쉐린 가이드 선정.', 'Contemporary cuisine. In the MICHELIN Guide.'),
-  place('ubeda-fine_dining-3', 'ubeda', 'fine_dining', 'Vandelvira', 'Plaza de San Francisco, 23440 Baeza, Spain', '바에사의 옛 수도원 안 현대 요리 레스토랑. 미쉐린 1스타.', 'Modern cuisine inside a former convent in Baeza. One MICHELIN star.', { michelin: 'star1' }),
+  place('ubeda-fine_dining-3', 'ubeda', 'fine_dining', 'Vandelvira', 'Plaza de San Francisco, 23440 Baeza, Spain', '바에사의 옛 수도원 안 현대 요리 레스토랑. 미쉐린 1스타.', 'Modern cuisine inside a former convent in Baeza. One MICHELIN star.', { michelin: 'star1', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Vandelvira%20Restaurante%20Baeza&query_place_id=ChIJt4SN9eaLbg0Ry7l08xk4U4Y' }),
   place('ubeda-cafe-1', 'ubeda', 'cafe', 'Cafetería Mágina', 'Calle Real 26, Úbeda, Spain', '구시가의 작은 커피 바.', 'Small coffee bar in the old town.'),
   place('ubeda-bakery-1', 'ubeda', 'bakery', 'Doña Rosita Dulces y Tartas', 'Calle María de Molina 20, Úbeda, Spain', '케이크와 과자 가게.', 'Cake and sweet shop.'),
 
@@ -350,7 +350,7 @@ export const placesESExtra: Place[] = [
   place('jerez-fine_dining-3', 'jerez', 'fine_dining', 'Albalá', 'Calle Divina Pastora, 11403 Jerez de la Frontera, Spain', '현대 요리 식당. 미쉐린 가이드 선정.', 'Contemporary restaurant. In the MICHELIN Guide.'),
   place('jerez-cafe-1', 'jerez', 'cafe', 'Nüra Food & Coffee', 'Calle Ventura Núñez Venturita 15, Jerez de la Frontera, Spain', '스페셜티 커피와 브런치.', 'Specialty coffee and brunch.'),
   place('jerez-bakery-1', 'jerez', 'bakery', 'Pastelería Jesús', 'Calle Bizcocheros 28, Jerez de la Frontera, Spain', '동네 제과점.', 'Neighbourhood pastry shop.'),
-  place('jerez-bakery-2', 'jerez', 'bakery', 'La Rosa de Oro', 'Calle San Francisco de Paula 14, Jerez de la Frontera, Spain', '오래된 과자점.', 'Long-standing confectioner.'),
+  place('jerez-bakery-2', 'jerez', 'bakery', 'La Rosa de Oro', 'Calle San Francisco de Paula 14, Jerez de la Frontera, Spain', '오래된 과자점.', 'Long-standing confectioner.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=La%20Rosa%20de%20Oro%20Jerez&query_place_id=ChIJ7xXjyOzGDQ0RidyGI6U1Qc8' }),
 
   // —— tarifa: restaurants, bakeries and cafés (2026-11-08) ——
   place('tarifa-fine_dining-1', 'tarifa', 'fine_dining', 'El Guapo Tarifa', 'Calle Guzmán el Bueno 10, Tarifa, Spain', '구시가의 작은 식당. 구글 지도 평점 4.9.', 'Small old-town restaurant; rated 4.9 on Google Maps.'),
@@ -365,12 +365,12 @@ export const placesESExtra: Place[] = [
   place('almeria-cafe-1', 'almeria', 'cafe', 'Collage Café', 'Calle Sagunto 6, Almería, Spain', '시내 카페.', 'Café in the centre.'),
   place('almeria-cafe-2', 'almeria', 'cafe', 'Conquista Café', 'Calle General Tamayo 12, Almería, Spain', '콜롬비아 원두를 쓰는 커피 바.', 'Coffee bar using Colombian beans.'),
   place('almeria-bakery-1', 'almeria', 'bakery', 'Confitería Virgen del Carmen', 'Calle Inglés 27, Almería, Spain', '오래된 과자점.', 'Long-established confectioner.'),
-  place('almeria-bakery-2', 'almeria', 'bakery', 'Days Cakes', 'Calle Canónigo Molina Alonso 5, Almería, Spain', '케이크 가게.', 'Cake shop.'),
+  place('almeria-bakery-2', 'almeria', 'bakery', 'Days Cakes', 'Calle Canónigo Molina Alonso 5, Almería, Spain', '케이크 가게.', 'Cake shop.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Days%20Cakes%20Almer%C3%ADa&query_place_id=ChIJR51bRwB3cA0R93eLJ_Sc8Xk' }),
 
   // —— alicante: restaurants, bakeries and cafés (2026-11-08) ——
   place('alicante-fine_dining-1', 'alicante', 'fine_dining', 'Alba', 'Calle Virgen del Socorro 68, 03002 Alicante, Spain', '지중해 요리 식당. 미쉐린 빕 구르망.', 'Mediterranean cooking. MICHELIN Bib Gourmand.', { michelin: 'bib' }),
   place('alicante-fine_dining-2', 'alicante', 'fine_dining', 'Nou Manolín', 'Calle Villegas 3, 03001 Alicante, Spain', '긴 바 카운터로 유명한 지방 요리 레스토랑. 미쉐린 가이드 선정.', 'Regional cooking, famous for its long tapas bar. In the MICHELIN Guide.'),
-  place('alicante-fine_dining-3', 'alicante', 'fine_dining', 'La Ereta', 'Parque de la Ereta, 03001 Alicante, Spain', '산타 바르바라 성 아래 언덕 공원의 현대 지중해 요리. 미쉐린 가이드 선정.', 'Modern Mediterranean cuisine in the park below Santa Bárbara Castle. In the MICHELIN Guide.'),
+  place('alicante-fine_dining-3', 'alicante', 'fine_dining', 'La Ereta', 'Parque de la Ereta, 03001 Alicante, Spain', '산타 바르바라 성 아래 언덕 공원의 현대 지중해 요리. 미쉐린 가이드 선정.', 'Modern Mediterranean cuisine in the park below Santa Bárbara Castle. In the MICHELIN Guide.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Restaurant%20La%20Ereta%20Alicante&query_place_id=ChIJa5hmrbE3Yg0R2PqRcPmS52s' }),
   place('alicante-fine_dining-4', 'alicante', 'fine_dining', 'Monastrell', 'Avenida del Almirante Julio Guillén Tato 1, 03001 Alicante, Spain', '항구 앞 현대 요리 레스토랑. 미쉐린 가이드 선정.', 'Modern cuisine on the harbourfront. In the MICHELIN Guide.'),
   place('alicante-cafe-1', 'alicante', 'cafe', 'Point Bianco Specialty Caffè', 'Carrer del Teatre 25, Alicante, Spain', '시내의 스페셜티 커피 바.', 'Specialty coffee bar in the centre.'),
   place('alicante-cafe-2', 'alicante', 'cafe', 'MO Specialty Coffee', 'Calle General Primo de Rivera 3, Alicante, Spain', '스페셜티 커피 가게.', 'Specialty coffee shop.'),
@@ -379,7 +379,7 @@ export const placesESExtra: Place[] = [
 
   // —— ibiza: restaurants, bakeries and cafés (2026-11-08) ——
   place('ibiza-fine_dining-1', 'ibiza', 'fine_dining', 'Omakase by Walt', 'Calle Canonge Joan Planells 8, 07800 Eivissa, Spain', '카운터 오마카세 일식. 미쉐린 1스타.', 'Counter-seat Japanese omakase. One MICHELIN star.', { michelin: 'star1' }),
-  place('ibiza-fine_dining-2', 'ibiza', 'fine_dining', 'Brula', 'Paseo Juan Carlos I 17, 07800 Eivissa, Spain', '창의 요리 레스토랑. 미쉐린 1스타.', 'Creative cuisine. One MICHELIN star.', { michelin: 'star1' }),
+  place('ibiza-fine_dining-2', 'ibiza', 'fine_dining', 'Brula', 'Paseo Juan Carlos I 17, 07800 Eivissa, Spain', '창의 요리 레스토랑. 미쉐린 1스타.', 'Creative cuisine. One MICHELIN star.', { michelin: 'star1', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Brula%20Ibiza%20Gran%20Hotel&query_place_id=ChIJVym_jcpGmRIRFvCjB_YOo6U' }),
   place('ibiza-fine_dining-3', 'ibiza', 'fine_dining', 'Can Font', 'Plaza de España 4, 07800 Eivissa, Spain', '달트 빌라 안의 이비사 지방 요리. 미쉐린 가이드 선정.', 'Ibizan regional cooking inside Dalt Vila. In the MICHELIN Guide.'),
   place('ibiza-cafe-1', 'ibiza', 'cafe', 'One Cup Coffee IBZ', 'Carrer de Vicent Serra i Orvay 10, Eivissa, Spain', '스페셜티 커피 바.', 'Specialty coffee bar.'),
   place('ibiza-cafe-2', 'ibiza', 'cafe', 'Ronda Specialty Coffee', 'Passatge de Castaví 1, Eivissa, Spain', '스페셜티 커피 바.', 'Specialty coffee bar.'),
@@ -388,14 +388,13 @@ export const placesESExtra: Place[] = [
   place('menorca-fine_dining-1', 'menorca', 'fine_dining', 'Smoix', 'Ronda Nord, 07760 Ciutadella de Menorca, Spain', '시우타데야의 현대 요리 레스토랑. 미쉐린 가이드 선정.', 'Contemporary restaurant in Ciutadella. In the MICHELIN Guide.'),
   place('menorca-fine_dining-2', 'menorca', 'fine_dining', 'Aquiara', 'Camí de Macarella, 07750 Ciutadella de Menorca, Spain', '시골 농가의 메노르카 요리. 미쉐린 가이드 선정.', 'Menorcan cooking in a country farmhouse. In the MICHELIN Guide.'),
   place('menorca-fine_dining-3', 'menorca', 'fine_dining', 'Es Cranc', 'Carrer Escoles 31, 07748 Fornells, Spain', '랍스터 스튜 ‘칼데레타’로 유명한 포르넬스의 해산물 식당. 미쉐린 가이드 선정.', 'Fornells seafood restaurant known for its lobster caldereta. In the MICHELIN Guide.'),
-  place('menorca-cafe-1', 'menorca', 'cafe', 'Sa Petita', 'Mercat des Claustre, Maó, Spain', '마온 회랑 시장 안의 커피 바.', 'Coffee bar inside Mahón’s cloister market.'),
   place('menorca-bakery-1', 'menorca', 'bakery', 'Es Llonguet Forn Artesà', 'Carrer del Rosari 12, Maó, Spain', '엔사이마다를 굽는 마온의 빵집 겸 카페.', 'Mahón bakery-café baking ensaïmadas.'),
   place('menorca-bakery-2', 'menorca', 'bakery', 'Pastelería Sandra', 'Carrer de Sant Jordi 15, Maó, Spain', '마온의 과자점.', 'Pastry shop in Mahón.'),
 
   // —— tenerife: restaurants, bakeries and cafés (2026-11-08) ——
   place('tenerife-fine_dining-1', 'tenerife', 'fine_dining', 'Silbo Gomero', 'Calle Volcán Elena 9, 38108 San Cristóbal de La Laguna, Spain', '카나리아 재료를 쓰는 현대 요리 식당. 미쉐린 빕 구르망.', 'Contemporary cooking with Canarian produce. MICHELIN Bib Gourmand.', { michelin: 'bib' }),
   place('tenerife-cafe-1', 'tenerife', 'cafe', 'AHUL Coffee', 'Calle Bencomo 20, San Cristóbal de La Laguna, Spain', '라 라구나 구시가의 스페셜티 커피 바.', 'Specialty coffee bar in La Laguna’s old town.'),
-  place('tenerife-cafe-2', 'tenerife', 'cafe', 'coffeeURBANroasters', 'Calle San Agustín 65, San Cristóbal de La Laguna, Spain', '직접 볶는 로스터리 카페.', 'Roastery café.'),
+  place('tenerife-cafe-2', 'tenerife', 'cafe', 'coffeeURBANroasters', 'Calle San Agustín 65, San Cristóbal de La Laguna, Spain', '직접 볶는 로스터리 카페.', 'Roastery café.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=coffeeURBANroasters%20La%20Laguna' }),
   place('tenerife-bakery-1', 'tenerife', 'bakery', 'Varguita Cheesecake', 'Calle Herradores 86, San Cristóbal de La Laguna, Spain', '치즈케이크 전문점.', 'Cheesecake shop.'),
   place('tenerife-bakery-2', 'tenerife', 'bakery', 'Makika&Co', 'Calle San Juan 15, San Cristóbal de La Laguna, Spain', '구시가의 파티스리 카페.', 'Patisserie-café in the old town.'),
 
