@@ -1716,6 +1716,70 @@ export const hubsWest: Record<string, RawCityHubs> = {
     air: [['Catania Fontanarossa (CTA)', '카타니아 공항 (CTA)', '밀라초 항구행 버스 약 2시간|bus to Milazzo port, about 2 hrs'], ['Palermo Falcone Borsellino (PMO)', '팔레르모 공항 (PMO)', '팔레르모|Palermo']],
     port: [['Porto di Lipari', '리파리 항구', '밀라초·메시나행 쾌속선|hydrofoils to Milazzo, Messina']],
   },
+  tivoli: {
+    air: [FCO()],
+    rail: [['Tivoli', '티볼리역', '로마 티부르티나 지역 열차 · 빌라 데스테까지 걸어서 약 15분|regional trains to Roma Tiburtina; about 15 min walk to Villa d’Este']],
+    bus: [['Tivoli (Largo Nazioni Unite)', '티볼리 버스 정류장', '로마 폰테 맘몰로행 코트랄 버스|Cotral buses to Ponte Mammolo, Rome']],
+  },
+  'civita-di-bagnoregio': {
+    air: [FCO()],
+    rail: [['Orvieto', '오르비에토역', '버스로 약 50분|about 50 min by bus']],
+    bus: [['Bagnoregio', '바뇨레조 버스 정류장', '오르비에토역행 코트랄 버스 · 다리까지 걸어서 약 20분|Cotral buses to Orvieto station; about 20 min walk to the bridge']],
+  },
+  bellagio: {
+    air: [MXP(), ['Milano Linate (LIN)', '밀라노 리나테 공항 (LIN)', '밀라노|Milan']],
+    port: [['Bellagio', '벨라조 선착장', '코모·바렌나·메나조행 배와 차량 페리|boats to Como, Varenna and Menaggio, and the car ferry']],
+  },
+  'riva-del-garda': {
+    air: [VRN()],
+    rail: [['Rovereto', '로베레토역', '버스로 약 40분|about 40 min by bus']],
+    bus: [['Autostazione di Riva del Garda', '리바델가르다 버스터미널', '로베레토역·트렌토행 버스|buses to Rovereto station and Trento']],
+    port: [['Riva del Garda', '리바 선착장', '가르다 호수 배|Lake Garda boats']],
+  },
+  udine: {
+    air: [['Trieste Friuli Venezia Giulia (TRS)', '트리에스테 공항 (TRS)', '론키 데이 레조날리|Ronchi dei Legionari'], VCE()],
+    rail: [['Udine', '우디네역']],
+    bus: [['Autostazione di Udine', '우디네 버스터미널']],
+  },
+  volterra: {
+    air: [['Pisa Galileo Galilei (PSA)', '피사 공항 (PSA)', '피사|Pisa'], FLR()],
+    bus: [['Volterra (Piazza Martiri della Libertà)', '볼테라 버스 정류장', '콜레 디 발 델사·폰테데라행 버스|buses to Colle di Val d’Elsa and Pontedera']],
+  },
+  montalcino: {
+    air: [FLR()],
+    bus: [['Montalcino (Piazza Cavour)', '몬탈치노 버스 정류장', '시에나·부온콘벤토행 버스|buses to Siena and Buonconvento']],
+  },
+  pienza: {
+    air: [FLR()],
+    bus: [['Pienza', '피엔차 버스 정류장', '몬테풀차노·시에나행 버스|buses to Montepulciano and Siena']],
+  },
+  caserta: {
+    air: [NAP()],
+    rail: [['Caserta', '카세르타역', '왕궁 정면 바로 앞|right in front of the palace']],
+  },
+  paestum: {
+    air: [NAP(), ['Salerno Costa d’Amalfi (QSR)', '살레르노 공항 (QSR)', '살레르노 남쪽|south of Salerno']],
+    rail: [['Paestum', '파에스툼역', '유적까지 걸어서 약 10분|about 10 min walk to the site']],
+  },
+  otranto: {
+    air: [['Brindisi Papola Casale (BDS)', '브린디시 공항 (BDS)', '브린디시|Brindisi']],
+    rail: [['Otranto', '오트란토역', '레체행 기차, 말리에에서 갈아탐|trains to Lecce, changing at Maglie']],
+    bus: [['Otranto', '오트란토 버스 정류장', '여름철 해안 버스|summer coastal buses']],
+  },
+  erice: {
+    air: [['Trapani Birgi (TPS)', '트라파니 공항 (TPS)', '트라파니 남쪽|south of Trapani']],
+    bus: [['Erice (Porta Trapani)', '에리체 버스 정류장', '트라파니행 버스, 케이블카 정류장 근처|buses to Trapani, near the cable car']],
+  },
+  noto: {
+    air: [CTA()],
+    rail: [['Noto', '노토역', '시라쿠사행 지역 열차 · 시내까지 걸어서 약 15분|regional trains to Siracusa; about 15 min walk to the centre']],
+    bus: [['Noto (Largo Pantheon)', '노토 버스 정류장', '시라쿠사·카타니아행 버스|buses to Siracusa and Catania']],
+  },
+  modica: {
+    air: [CTA(), ['Comiso (CIY)', '코미소 공항 (CIY)', '라구사 근처|near Ragusa']],
+    rail: [['Modica', '모디카역']],
+    bus: [['Modica (Piazzale Falcone e Borsellino)', '모디카 버스 정류장', '시라쿠사·라구사·카타니아행 버스|buses to Siracusa, Ragusa and Catania']],
+  },
   taormina: {
     air: [CTA()],
     rail: [['Taormina–Giardini', '타오르미나-자르디니역', '해안 · 언덕 위 시내까지 버스|on the coast · bus up to town']],

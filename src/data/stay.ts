@@ -2236,6 +2236,60 @@ export const STAY: Record<string, StayArea[]> = {
   lipari: [
     a('리파리 시내', 'Lipari town', 'Lipari', '처음 가는 여행에 추천|Best for a first visit', '배가 닿는 마리나 룽가와 마리나 코르타 사이로, 섬 투어 배와 식당이 모두 걸어서 닿습니다.|Between the Marina Lunga and Marina Corta harbours, with island boats and restaurants on foot.'),
   ],
+  tivoli: [
+    a('티볼리에서 묵기', 'In Tivoli', 'Tivoli', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('로마에서 다녀오기', 'Base in Rome', 'Roma', '거점에서 다녀오기|Day trip from a base', '기차나 버스로 약 1시간입니다.|About 1 hr by train or bus.'),
+  ],
+  'civita-di-bagnoregio': [
+    a('치비타에서 묵기', 'In Civita', 'Civita di Bagnoregio', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('오르비에토에서 다녀오기', 'Base in Orvieto', 'Orvieto', '거점에서 다녀오기|Day trip from a base', '버스로 약 50분입니다.|About 50 min by bus.'),
+  ],
+  bellagio: [
+    a('벨라조에서 묵기', 'In Bellagio', 'Bellagio', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('코모에서 다녀오기', 'Base in Como', 'Como', '거점에서 다녀오기|Day trip from a base', '쾌속선으로 약 45분입니다.|About 45 min by fast boat.'),
+  ],
+  'riva-del-garda': [
+    a('호숫가 구시가', 'Lakeside old town', 'Riva del Garda', '처음 가는 여행에 추천|Best for a first visit', '아포날레 탑 주변으로, 선착장·호숫가 산책로·식당이 모두 가깝습니다.|Around the Torre Apponale, close to the boats, the promenade and restaurants.'),
+  ],
+  udine: [
+    a('구시가', 'Old town', 'Udine', '처음 가는 여행에 추천|Best for a first visit', '리베르타 광장과 마테오티 광장 주변으로, 성과 식당이 걸어서 닿습니다.|Around Piazza della Libertà and Piazza Matteotti, with the castle and restaurants on foot.'),
+  ],
+  volterra: [
+    a('볼테라에서 묵기', 'In Volterra', 'Volterra', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('산지미냐노에서 다녀오기', 'Base in San Gimignano', 'San Gimignano', '거점에서 다녀오기|Day trip from a base', '버스를 갈아타 약 1시간 30분입니다.|About 1 hr 30 by bus with a change.'),
+  ],
+  montalcino: [
+    a('몬탈치노에서 묵기', 'In Montalcino', 'Montalcino', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('시에나에서 다녀오기', 'Base in Siena', 'Siena', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간 15분입니다.|About 1 hr 15 by bus.'),
+  ],
+  pienza: [
+    a('피엔차에서 묵기', 'In Pienza', 'Pienza', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('몬테풀차노에서 다녀오기', 'Base in Montepulciano', 'Montepulciano', '거점에서 다녀오기|Day trip from a base', '버스로 약 25분입니다.|About 25 min by bus.'),
+  ],
+  caserta: [
+    a('카세르타에서 묵기', 'In Caserta', 'Caserta', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('나폴리에서 다녀오기', 'Base in Naples', 'Napoli', '거점에서 다녀오기|Day trip from a base', '기차로 약 40분입니다.|About 40 min by train.'),
+  ],
+  paestum: [
+    a('파에스툼에서 묵기', 'In Paestum', 'Paestum', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('나폴리에서 다녀오기', 'Base in Naples', 'Napoli', '거점에서 다녀오기|Day trip from a base', '지역 열차로 약 1시간 10~20분입니다.|About 1 hr 10–20 by regional train.'),
+  ],
+  otranto: [
+    a('오트란토에서 묵기', 'In Otranto', 'Otranto', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('레체에서 다녀오기', 'Base in Lecce', 'Lecce', '거점에서 다녀오기|Day trip from a base', '기차로 약 1시간 10분입니다.|About 1 hr 10 by train.'),
+  ],
+  erice: [
+    a('에리체에서 묵기', 'In Erice', 'Erice', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('트라파니에서 다녀오기', 'Base in Trapani', 'Trapani', '거점에서 다녀오기|Day trip from a base', '케이블카로 약 10분입니다.|About 10 min by cable car.'),
+  ],
+  noto: [
+    a('노토에서 묵기', 'In Noto', 'Noto', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('시라쿠사에서 다녀오기', 'Base in Siracusa', 'Siracusa', '거점에서 다녀오기|Day trip from a base', '기차나 버스로 약 35~50분입니다.|About 35–50 min by train or bus.'),
+  ],
+  modica: [
+    a('모디카에서 묵기', 'In Modica', 'Modica', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('시라쿠사에서 다녀오기', 'Base in Siracusa', 'Siracusa', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간 30분입니다.|About 1 hr 30 by bus.'),
+  ],
   taormina: [
     a('역사 지구', 'Historic centre', 'Corso Umberto, Taormina', '처음 가는 여행에 추천|Best for a first visit', '움베르토 거리와 그리스 극장, 카페를 걸어서 다닙니다. 호텔보다 B&B가 많고 가장 비쌉니다.|Corso Umberto, the Greek theatre and cafés on foot; more B&Bs than hotels, and the priciest area.'),
     a('마차로 만', 'Mazzarò Bay', 'Mazzarò, Taormina', '해변과 바다 전망|Beach and sea views', '언덕 아래 해변 지구로 케이블카를 타면 시내까지 몇 분입니다.|The beach area below town, minutes from the centre by cable car.'),

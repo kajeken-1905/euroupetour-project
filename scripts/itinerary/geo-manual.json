@@ -3931,16 +3931,6 @@
     11.04292,
     "OSM Nominatim: Torre Grossa, Via Costarella, Centro storico di San Gimignan"
   ],
-  "san-gimignano-h5": [
-    43.40034,
-    10.86002,
-    "OSM Nominatim: Volterra, Pisa, Toscana, 56048, Italia (Wikipedia 538m)"
-  ],
-  "montepulciano-h6": [
-    43.05602,
-    11.48934,
-    "OSM Nominatim: Fortezza di Montalcino, Via Ricasoli, Quartiere Borghetto, M"
-  ],
   "perugia-h5": [
     43.11469,
     12.38835,
@@ -3961,11 +3951,6 @@
     12.11065,
     "OSM Nominatim: Torre del Moro, Via della Costituente, Quartiere Olmo, Case "
   ],
-  "orvieto-h5": [
-    42.62771,
-    12.11368,
-    "OSM Nominatim: Civita, Bagnoregio, Viterbo, Lazio, 01022, Italia (Wikipedia 19m)"
-  ],
   "florence-h20": [
     43.77284,
     11.2557,
@@ -3985,11 +3970,6 @@
     43.60695,
     11.33201,
     "OSM Nominatim: Greve in Chianti, Firenze, Toscana, Italia"
-  ],
-  "rome-h12": [
-    41.96297,
-    12.79599,
-    "OSM Nominatim: Villa d'Este, Via Santa Maria Maggiore, Tivoli, Paterno, Tiv"
   ],
   "rome-h13": [
     41.75364,
@@ -4046,11 +4026,6 @@
     14.24468,
     "OSM Nominatim: Via Partenope, Pizzofalcone, San Ferdinando, Municipalità 1,"
   ],
-  "naples-h8": [
-    40.41991,
-    15.0054,
-    "OSM Nominatim: Tempio di Hera II - di Nettuno, Via Sacra, Paestum, Capaccio (Wikipedia 257m)"
-  ],
   "naples-h9": [
     40.8493,
     14.25493,
@@ -4070,11 +4045,6 @@
     40.86703,
     14.25088,
     "OSM Nominatim: Museo Nazionale di Capodimonte, 2, Via Milano, Porta Capuana (Wikipedia 29m)"
-  ],
-  "naples-h14": [
-    41.07316,
-    14.3271,
-    "OSM Nominatim: Reggia di Caserta, Viale Giulio Douhet, Caserta, Ercole, Cas (Wikipedia 63m)"
   ],
   "pompeii-h1": [
     40.74933,
@@ -4155,11 +4125,6 @@
     40.35011,
     18.17238,
     "OSM Nominatim: Museo Archeologico Faggiano, 56, Via Ascanio Grandi, Lecce, "
-  ],
-  "lecce-h6": [
-    40.14589,
-    18.49106,
-    "OSM Nominatim: Cattedrale di Santa Maria Annunziata, 1, Piazza Basilica, Ot (Wikipedia 11m)"
   ],
   "matera-h1": [
     40.66825,
@@ -4265,16 +4230,6 @@
     37.06403,
     15.29302,
     "OSM Nominatim: Tempio di Apollo, Via dell'Apollonion, Ortigia, Siracusa, Si (Wikipedia 15m)"
-  ],
-  "siracusa-h7": [
-    36.89162,
-    15.07093,
-    "OSM Nominatim: Cattedrale di San Nicolò, Via Rinaldo Montuoro, Piano Alto,  (Wikipedia 5m)"
-  ],
-  "siracusa-h8": [
-    36.86025,
-    14.75991,
-    "OSM Nominatim: Antica Dolceria Bonajuto, Vicolo Franco Ruta, Dente, Modica "
   ],
   "agrigento-h5": [
     37.29708,
@@ -4600,16 +4555,6 @@
     38.01862,
     12.51363,
     "OSM Nominatim: Municipio di Trapani, Via Mura Tramontana Est, Il Palazzo, T (Wikipedia 173m)"
-  ],
-  "trapani-h2": [
-    38.0126,
-    12.59124,
-    "OSM Nominatim: Erice, Trapani, Sicilia, 91016, Italia"
-  ],
-  "trapani-h3": [
-    38.03527,
-    12.59212,
-    "OSM Nominatim: Castello di Venere, Sentiero di Venere, Erice, Trapani, Sici"
   ],
   "trapani-h4": [
     37.983,
@@ -23218,5 +23163,116 @@
     38.99002,
     -0.51936,
     "OSM Nominatim: Font del Lleó, Avinguda de Selgas, el Carme, Xàtiva, la Cost (Wikipedia 2m)"
+  ],
+  "tivoli-h1": [
+    41.96297,
+    12.79599
+  ],
+  "civita-di-bagnoregio-h1": [
+    42.62771,
+    12.11368
+  ],
+  "bellagio-h1": [
+    45.98725,
+    9.2613
+  ],
+  "volterra-h1": [
+    43.40034,
+    10.86002
+  ],
+  "montalcino-h1": [
+    43.05602,
+    11.48934
+  ],
+  "pienza-h1": [
+    43.07655,
+    11.67891
+  ],
+  "pienza-h4": [
+    43.06083,
+    11.5585
+  ],
+  "caserta-h1": [
+    41.07316,
+    14.3271
+  ],
+  "paestum-h1": [
+    40.41991,
+    15.0054
+  ],
+  "otranto-h1": [
+    40.14589,
+    18.49106
+  ],
+  "erice-h1": [
+    38.0126,
+    12.59124
+  ],
+  "erice-h2": [
+    38.03527,
+    12.59212
+  ],
+  "noto-h1": [
+    36.89162,
+    15.07093
+  ],
+  "modica-h1": [
+    36.86025,
+    14.75991
+  ],
+  "tivoli-h3": [
+    41.96647,
+    12.80229,
+    "OSM Nominatim: Parco di Villa Gregoriana, Bivio di San Polo, Tivoli, Roma C (Wikipedia 126m)"
+  ],
+  "bellagio-h2": [
+    45.97906,
+    9.25316,
+    "OSM Nominatim: Villa Melzi d'Eril, Via Melzi D'Eril, Loppia, San Giovanni,  (Wikipedia 4m)"
+  ],
+  "riva-del-garda-h1": [
+    45.88478,
+    10.84006,
+    "OSM Nominatim: Torre Apponale, 3, Via Antonio Gazzoletti, Alboletta, Riva d (Wikipedia 3m)"
+  ],
+  "riva-del-garda-h2": [
+    45.88435,
+    10.8425,
+    "OSM Nominatim: Rocca di Riva del Garda, Pont dei strachi, Alboletta, Riva d (Wikipedia 16m)"
+  ],
+  "riva-del-garda-h3": [
+    45.91137,
+    10.83386,
+    "OSM Nominatim: Cascata del Varone, Gavazzo, Tenno, Comunità Alto Garda e Le (Wikipedia 15m)"
+  ],
+  "udine-h3": [
+    46.06369,
+    13.24006,
+    "OSM Nominatim: Palazzo Patriarcale (o Arcivescovile), Piazza del Patriarcat (Wikipedia 6m)"
+  ],
+  "montalcino-h2": [
+    43.05843,
+    11.48998,
+    "OSM Nominatim: Piazza del Popolo, Quartiere Borghetto, Montalcino, Siena, T (Wikipedia 23m)"
+  ],
+  "caserta-h3": [
+    41.09735,
+    14.367,
+    "OSM Nominatim: Duomo di Casertavecchia, Via dell'Annunziata, Petrarelle, Ca (Wikipedia 17m)"
+  ],
+  "paestum-h2": [
+    40.42345,
+    15.00743,
+    "OSM Nominatim: Museo archeologico nazionale di Paestum, 919, Via Magna Grec (Wikipedia 8m)"
+  ],
+  "erice-h3": [
+    38.03677,
+    12.58418,
+    "OSM Nominatim: Chiesa Maria Santissima Assunta, Via Vito Carvini, Erice, Tr (Wikipedia 33m)"
+  ],
+  "noto-h2": [
+    36.89071,
+    15.07055,
+    "OSM Nominatim: Palazzo Ducezio, Corso Vittorio Emanuele, Piano Alto, Noto,  (Wikipedia 6m)"
   ]
 }

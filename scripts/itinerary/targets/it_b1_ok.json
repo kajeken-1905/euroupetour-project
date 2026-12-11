@@ -1,0 +1,46 @@
+{
+ "tivoli-h3": [
+  "Villa Gregoriana Tivoli",
+  "it:Villa Gregoriana"
+ ],
+ "bellagio-h2": [
+  "Villa Melzi Bellagio",
+  "Villa Melzi d'Eril"
+ ],
+ "riva-del-garda-h1": [
+  "Torre Apponale Riva del Garda",
+  "it:Torre Apponale"
+ ],
+ "riva-del-garda-h2": [
+  "Rocca di Riva del Garda",
+  "it:Rocca di Riva del Garda"
+ ],
+ "riva-del-garda-h3": [
+  "Cascata del Varone",
+  "it:Cascata del Varone"
+ ],
+ "udine-h3": [
+  "Palazzo Patriarcale Udine",
+  "it:Palazzo Patriarcale (Udine)"
+ ],
+ "montalcino-h2": [
+  "Piazza del Popolo Montalcino",
+  "it:Palazzo dei Priori (Montalcino)"
+ ],
+ "caserta-h3": [
+  "Duomo di Caserta Vecchia",
+  "it:Duomo di Caserta Vecchia"
+ ],
+ "paestum-h2": [
+  "Museo archeologico nazionale di Paestum",
+  "National Archaeological Museum of Paestum"
+ ],
+ "erice-h3": [
+  "Duomo di Erice",
+  "it:Duomo di Erice"
+ ],
+ "noto-h2": [
+  "Palazzo Ducezio Noto",
+  "it:Palazzo Ducezio"
+ ]
+}

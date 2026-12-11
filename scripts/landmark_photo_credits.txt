@@ -1016,7 +1016,6 @@ highlights/nimes-2.jpg | https://commons.wikimedia.org/wiki/File:Maison_Carree_i
 highlights/nimes-3.jpg | https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_la_Romanit%C3%A9_de_N%C3%AEmes.jpeg | CC BY-SA 4.0 | Peter Glyn
 highlights/nimes-4.jpg | https://commons.wikimedia.org/wiki/File:Jardins_de_la_Fontaine_in_Nimes_13.jpg | CC BY-SA 4.0 | Krzysztof Golik
 highlights/nimes-5.jpg | https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg | CC BY-SA 3.0 | Benh LIEU SONG (Flickr)
-highlights/rome-12.jpg | https://commons.wikimedia.org/wiki/File:Gardens_and_fountains_in_Villa_d%27Este_(Tivoli)_(6).jpg | CC BY-SA 4.0 | Cruz.croce
 highlights/rome-13.jpg | https://commons.wikimedia.org/wiki/File:Panoramica_Teatro_di_Ostia.jpg | CC BY-SA 3.0 | Livioandronico2013
 cities/avila.jpg | https://commons.wikimedia.org/wiki/File:%C3%81vila._Murallas_1.JPG | Public domain | Elena F D
 highlights/avila-1.jpg | https://commons.wikimedia.org/wiki/File:Muralla_de_%C3%81vila_01.jpg | CC BY 2.0 | Manuel M. Vicente from Spain
@@ -1105,9 +1104,7 @@ highlights/amsterdam-11.jpg | https://commons.wikimedia.org/wiki/File:Keukenhof_
 highlights/malaga-6.jpg | https://commons.wikimedia.org/wiki/File:Mijas_10.jpg | CC BY 3.0 | Olaf Tausch
 highlights/lisbon-18.jpg | https://commons.wikimedia.org/wiki/File:Mafra_May_2013-2.jpg | CC BY-SA 3.0 | Alvesgaspar
 highlights/fatima-6.jpg | https://commons.wikimedia.org/wiki/File:Batalha_September_2021-53.jpg | CC BY-SA 4.0 | Alvesgaspar
-highlights/naples-8.jpg | https://commons.wikimedia.org/wiki/File:Hera_temple_II_-_Paestum_-_Poseidonia_-_July_13th_2013_-_04.jpg | CC BY-SA 3.0 | Norbert Nagel
 highlights/amalfi-6.jpg | https://commons.wikimedia.org/wiki/File:Ravello_Villa_Rufolo.JPG | CC BY-SA 3.0 | Istvánka
-highlights/san-gimignano-5.jpg | https://commons.wikimedia.org/wiki/File:Volterra_al_atardecer_(5113682960).jpg | CC BY-SA 2.0 | Andrés Nieto Porras from Palma de Mallorca, España
 highlights/prague-14.jpg | https://commons.wikimedia.org/wiki/File:Karl%C5%A1tejn_in_winter.jpg | CC BY-SA 4.0 | Radomír Šalda
 highlights/zurich-11.jpg | https://commons.wikimedia.org/wiki/File:SBB_RABe_514_DTZ_Rheinfall.jpg | CC BY-SA 4.0 | Kabelleger / David Gubler
 highlights/interlaken-6.jpg | https://commons.wikimedia.org/wiki/File:Lauterbrunnen_Valley,_Staubbach_and_Jungfrau,_Bernese_Oberland,_Switzerland-LCCN2001701214.jpg | Public domain | Photochrom Print Collection
@@ -2402,9 +2399,7 @@ highlights/pisa-6.jpg | https://commons.wikimedia.org/wiki/File:Pisa_Piazza_dei_
 highlights/lucca-6.jpg | https://commons.wikimedia.org/wiki/File:Lucca,_palazzo_della_casa_natale_di_giacomo_puccini,_01.jpg | CC BY 3.0 | Sailko
 highlights/siena-5.jpg | https://commons.wikimedia.org/wiki/File:Santissima_Annunziata,_Siena,_Santa_Maria_della_Scala.jpg | CC BY-SA 4.0 | Gennadii Saus i Segura
 highlights/assisi-5.jpg | https://commons.wikimedia.org/wiki/File:San_Damiano_(Assisi)_01.JPG | CC BY-SA 3.0 | Superchilum
-highlights/orvieto-5.jpg | https://commons.wikimedia.org/wiki/File:Civita_(Bagnoregio)_-_Panorama.jpg | CC BY-SA 4.0 | User:New2022
 highlights/perugia-6.jpg | https://commons.wikimedia.org/wiki/File:Perugina_(46).jpg | CC BY 4.0 | Elekes Andor
-highlights/montepulciano-6.jpg | https://commons.wikimedia.org/wiki/File:Montalcino_001.jpg | CC BY-SA 3.0 | O.S
 highlights/florence-20.jpg | https://commons.wikimedia.org/wiki/File:Firenze_-_Campanile_di_Giotto_-_2025-09-29_18-32-15_001.jpg | CC BY-SA 4.0 | TeKappa
 highlights/florence-21.jpg | https://commons.wikimedia.org/wiki/File:Cappella_brancacci_02.JPG | CC BY 2.5 | sailko
 highlights/florence-22.jpg | https://commons.wikimedia.org/wiki/File:Piano_inclinato,_Museo_Galileo,_Florence,_Inv._104,_224108.jpg | CC BY-SA 4.0 | Zde
@@ -2421,7 +2416,6 @@ highlights/naples-10.jpg | https://commons.wikimedia.org/wiki/File:Napoli_Sotter
 highlights/naples-11.jpg | https://commons.wikimedia.org/wiki/File:7K5A3060Piazza_del_Plebiscito_Naples_lateral_view_2025.jpg | CC BY-SA 4.0 | Lucia Montanaro
 highlights/naples-12.jpg | https://commons.wikimedia.org/wiki/File:Certosa_di_San_Martino,_Naples_20230622_01.jpg | CC BY-SA 4.0 | Argo Navis
 highlights/naples-13.jpg | https://commons.wikimedia.org/wiki/File:Fontana_del_Belvedere_di_Capodimonte_Agosto_2021.jpg | CC BY 4.0 | Francesco Pollasto
-highlights/naples-14.jpg | https://commons.wikimedia.org/wiki/File:Reggia_di_Caserta_2023.jpg | CC BY-SA 4.0 | augurgo
 highlights/pompeii-6.jpg | https://commons.wikimedia.org/wiki/File:Casa_dei_Vettii_1.JPG | CC BY-SA 3.0 | Mentnafunangann
 highlights/sorrento-5.jpg | https://commons.wikimedia.org/wiki/File:Pl%C3%BCschow,_Wilhelm_von_(1852-1930)_-_n._01044_recto_-_Sorrento._Bagno_di_Diana_o_Bagno_della_Regina_Giovanna_-_Theodor_Her_estate.jpg | Public domain | Guglielmo Plüschow
 highlights/amalfi-7.jpg | https://commons.wikimedia.org/wiki/File:Atrani_(Costiera_Amalfitana,_23-8-2011).jpg | CC BY 3.0 | Paolo Costa Baldi
@@ -2429,7 +2423,6 @@ highlights/capri-6.jpg | https://commons.wikimedia.org/wiki/File:Overlooking_Cap
 highlights/capri-7.jpg | https://commons.wikimedia.org/wiki/File:Villa_Jovis.jpg | CC BY-SA 3.0 | No machine-readable author provided. Buckeye~commonswiki ass
 highlights/bari-6.jpg | https://commons.wikimedia.org/wiki/File:Bari_-_Cattedrale_di_San_Sabino_-_08.jpg | CC BY-SA 4.0 | Benjamin Smith
 highlights/lecce-5.jpg | https://commons.wikimedia.org/wiki/File:Lecce_-_Museo_Archeologico_Faggiano_-_2025-09-26_04-59-29_014.jpg | CC BY-SA 4.0 | Tommasopaiano
-highlights/lecce-6.jpg | https://commons.wikimedia.org/wiki/File:Otranto_-_Cattedrale_di_Santa_Maria_Annunziata_-_12.jpg | CC BY-SA 4.0 | Benjamin Smith
 highlights/matera-6.jpg | https://commons.wikimedia.org/wiki/File:%22Palombaro_Lungo%22_ist_die_gr%C3%B6%C3%9Fte_Zisterne_Materas._01.jpg | CC BY-SA 4.0 | Holger Uwe Schmitt
 highlights/palermo-6.jpg | https://commons.wikimedia.org/wiki/File:Teatro_Massimo_Vittorio_Emanuele,_Palermo_(30534532731).jpg | CC BY 2.0 | kuhnmi
 highlights/palermo-7.jpg | https://commons.wikimedia.org/wiki/File:Palermo_-_Fontana_Pretoria_closeup.jpg | CC BY-SA 4.0 | P. Hughes
@@ -2439,8 +2432,6 @@ highlights/taormina-6.jpg | https://commons.wikimedia.org/wiki/File:Castelmola_o
 highlights/taormina-7.jpg | https://commons.wikimedia.org/wiki/File:Alcantara_Canyon_-_2018-07-27-A.jpg | CC BY-SA 4.0 | Eleassar
 highlights/catania-6.jpg | https://commons.wikimedia.org/wiki/File:Catania,_ex_Monastero_dei_Benedettini_7.jpg | CC0 | Carmelovunque
 highlights/siracusa-6.jpg | https://commons.wikimedia.org/wiki/File:Siracusa_-_Tempio_di_Apollo_20240103-01.jpg | CC BY-SA 4.0 | Pymouss
-highlights/siracusa-7.jpg | https://commons.wikimedia.org/wiki/File:La_cattedrale_di_Noto_-_panoramio.jpg | CC BY-SA 3.0 | Lamberto Zannotti
-highlights/siracusa-8.jpg | https://commons.wikimedia.org/wiki/File:Cioccolato_di_Modica.jpg | CC BY 2.0 | Andrea Critti
 highlights/agrigento-5.jpg | https://commons.wikimedia.org/wiki/File:Museo_Archeologico_Regionale_-_Agrigento_-_Italy_2015.JPG | CC BY-SA 4.0 | José Luiz
 highlights/cagliari-6.jpg | https://commons.wikimedia.org/wiki/File:Museo_archeologico_nazionale_di_Cagliari.jpg | CC BY 4.0 | Unukorno
 highlights/cagliari-7.jpg | https://commons.wikimedia.org/wiki/File:Nuraghe_Su_Nuraxi_-_Barumini_-_Sardinia_-_Italy_-_07.jpg | CC BY-SA 3.0 | Norbert Nagel
@@ -2513,8 +2504,6 @@ highlights/ragusa-4.jpg | https://commons.wikimedia.org/wiki/File:Giardino_ibleo
 highlights/ragusa-5.jpg | https://commons.wikimedia.org/wiki/File:Cattedrale_di_San_Giovanni.jpg | CC BY-SA 2.0 | Alex Bueno from Barcelona, Spain
 cities/trapani.jpg | https://commons.wikimedia.org/wiki/File:Erice_Chiesa_Madre_BW_2025-04-30_11-26-57.jpg | CC BY-SA 4.0 | Berthold Werner
 highlights/trapani-1.jpg | https://commons.wikimedia.org/wiki/File:Mura_di_Tramontana_-_Trapani,_Italia_-_1_Maggio_2023_01.jpg | CC BY-SA 4.0 | Giorgio Galeotti
-highlights/trapani-2.jpg | https://commons.wikimedia.org/wiki/File:Erice_BW_2012-10-10_14-16-25.JPG | CC BY-SA 3.0 | Berthold Werner
-highlights/trapani-3.jpg | https://commons.wikimedia.org/wiki/File:Erice_Castello_di_Venere_BW_2025-04-30_12-16-40.jpg | CC BY-SA 4.0 | Berthold Werner
 highlights/trapani-4.jpg | https://commons.wikimedia.org/wiki/File:Museo_del_Sale_presso_le_Saline_di_Nubia_al_Tramonto.jpg | CC BY-SA 4.0 | Angelo Petrozza
 highlights/trapani-6.jpg | https://commons.wikimedia.org/wiki/File:Viewpoint_at_Favignana_Island,_Sicily_(Italy)_-_panoramio_(2).jpg | CC BY 3.0 | Tommie Hansen
 highlights/verona-8.jpg | https://commons.wikimedia.org/wiki/File:Torre_dei_Lamberti_in_Verona_(3).jpg | CC BY-SA 4.0 | Krzysztof Golik
@@ -8694,3 +8683,68 @@ highlights/murska-sobota-4.jpg | https://commons.wikimedia.org/wiki/File:Moravsk
 highlights/idrija-2.jpg | https://commons.wikimedia.org/wiki/File:Grad_Gewerkenegg.jpg | CC BY 4.0 | Jani Peternelj
 cities/slovenj-gradec.jpg | https://commons.wikimedia.org/wiki/File:SlovenjGradec.JPG | Public domain | No machine-readable author provided. Žiga assumed (based on 
 cities/nova-gorica.jpg | https://commons.wikimedia.org/wiki/File:Sveta_Gora_-_Nova_Gorica.jpg | CC BY-SA 3.0 | T137
+cities/tivoli.jpg | https://commons.wikimedia.org/wiki/File:Tivoli_Villa_d%27Este_2013_0920.JPG | CC BY-SA 3.0 | Retaggio
+highlights/tivoli-1.jpg | https://commons.wikimedia.org/wiki/File:Gardens_and_fountains_in_Villa_d%27Este_(Tivoli)_(6).jpg | CC BY-SA 4.0 | Cruz.croce
+highlights/tivoli-2.jpg | https://commons.wikimedia.org/wiki/File:Villa_Hadriana_(Villa_Adriana_Tivoli)_1000_03.jpg | CC BY-SA 4.0 | FrDr
+highlights/tivoli-3.jpg | https://commons.wikimedia.org/wiki/File:Villa_Gregoriana_-_Aniene_nella_gola_1020855.JPG | CC BY-SA 3.0 | Lalupa
+cities/civita-di-bagnoregio.jpg | https://commons.wikimedia.org/wiki/File:Civita_di_Bagnoregio_in_the_Calanchi_Valley.jpg | CC BY-SA 4.0 | GeoTommy28
+highlights/civita-di-bagnoregio-1.jpg | https://commons.wikimedia.org/wiki/File:Civita_di_Bagnoregio_in_the_Calanchi_Valley.jpg | CC BY-SA 4.0 | GeoTommy28
+highlights/civita-di-bagnoregio-2.jpg | https://commons.wikimedia.org/wiki/File:San_Donato_(Civita_di_Bagnoregio).jpg | CC BY-SA 2.0 | https://www.flickr.com/photos/_fabrizio_/
+highlights/civita-di-bagnoregio-3.jpg | https://commons.wikimedia.org/wiki/File:Civita_di_Bagnoregio_panoramic_view_from_belvedere,_Lazio,_Italy.jpg | CC BY-SA 4.0 | Esniom
+cities/bellagio.jpg | https://commons.wikimedia.org/wiki/File:Lac_de_C%C3%B4me_-_Bellagio.jpg | CC BY 3.0 | Jean-Christophe BENOIST
+highlights/bellagio-1.jpg | https://www.flickr.com/photos/41538865@N06/47963420821 | CC BY 2.0 | marsupilami92
+highlights/bellagio-2.jpg | https://commons.wikimedia.org/wiki/File:Villa_Melzi,_Bellagio,_Lake_Como_(50307718932).jpg | CC BY 2.0 | . Ray in Manila
+highlights/bellagio-3.jpg | https://commons.wikimedia.org/wiki/File:Capo_Spartivento_01.jpg | CC BY 3.0 | Olaf Tausch
+cities/riva-del-garda.jpg | https://www.flickr.com/photos/137133244@N08/30752797485 | CC BY 2.0 | wermei
+highlights/riva-del-garda-1.jpg | https://commons.wikimedia.org/wiki/File:Riva_del_Garda_014.JPG | CC BY-SA 3.0 | JoJan
+highlights/riva-del-garda-2.jpg | https://commons.wikimedia.org/wiki/File:Rocca_di_Riva_del_Garda_con_fontana.jpg | CC BY-SA 4.0 | Walterkonrad
+highlights/riva-del-garda-3.jpg | https://commons.wikimedia.org/wiki/File:Cascata_Varone_-_gorge.jpg | CC BY-SA 3.0 | H. Zell
+highlights/riva-del-garda-4.jpg | https://commons.wikimedia.org/wiki/File:Riva_del_Garda_Blick_von_Pregasina_auf_den_Lago_di_Garda_%26_Riva_del_Garda_1.jpg | CC BY-SA 4.0 | Zairon
+cities/udine.jpg | https://commons.wikimedia.org/wiki/File:Udine,_citt%C3%A0.jpg | CC BY-SA 4.0 | BelPatty86
+highlights/udine-1.jpg | https://commons.wikimedia.org/wiki/File:Piazza_Libert%C3%A0_(Udine).jpg | CC BY-SA 4.0 | Udine2812
+highlights/udine-2.jpg | https://commons.wikimedia.org/wiki/File:Udine_-_Castello_di_Udine_-_202209132336_3.jpeg | CC BY-SA 4.0 | Gmarell
+highlights/udine-3.jpg | https://commons.wikimedia.org/wiki/File:Udine_Palazzo_Patriarcale_Bibliothek.jpg | CC BY-SA 4.0 | Rollroboter
+highlights/udine-4.jpg | https://commons.wikimedia.org/wiki/File:Fiume_Natisone_-_Cividale_del_Friuli,_Udine,_Italia_-_30_Ottobre_2022_05.jpg | CC BY-SA 4.0 | Giorgio Galeotti
+cities/volterra.jpg | https://commons.wikimedia.org/wiki/File:Volterra_-_Volterra,_Pisa,_Italy_-_March_25,_2016.jpg | CC BY 4.0 | Giorgio Galeotti
+highlights/volterra-1.jpg | https://commons.wikimedia.org/wiki/File:Volterra_al_atardecer_(5113682960).jpg | CC BY-SA 2.0 | Andrés Nieto Porras from Palma de Mallorca, España
+highlights/volterra-2.jpg | https://commons.wikimedia.org/wiki/File:1761_wurde_das_Museo_Etrusco_Guarnacci_in_Volterra_gegr%C3%BCndet._06.jpg | CC BY-SA 4.0 | Holger Uwe Schmitt
+highlights/volterra-3.jpg | https://commons.wikimedia.org/wiki/File:Volterra_teatro_romano_panorama.jpg | CC BY 3.0 | Ccnicholls
+highlights/volterra-4.jpg | https://commons.wikimedia.org/wiki/File:Porta_all%27Arco_-_Volterra_3.jpg | CC BY-SA 4.0 | Diego Baglieri
+cities/montalcino.jpg | https://commons.wikimedia.org/wiki/File:Montalcino_-_Duomo_di_Montalcino_-_2025-09-02_12-54-05_001.jpg | CC BY-SA 4.0 | Anna.Massini
+highlights/montalcino-1.jpg | https://commons.wikimedia.org/wiki/File:Montalcino_001.jpg | CC BY-SA 3.0 | O.S
+highlights/montalcino-2.jpg | https://commons.wikimedia.org/wiki/File:Montalcino_2026.jpg | CC BY-SA 4.0 | Hein56didden
+highlights/montalcino-3.jpg | https://commons.wikimedia.org/wiki/File:Abbazia_Sant%27Antimo_1.jpg | CC BY 4.0 | Photo2023
+cities/pienza.jpg | https://commons.wikimedia.org/wiki/File:Pienza_italy.jpg | CC BY-SA 2.0 | https://www.flickr.com/people/sherseydc/
+highlights/pienza-1.jpg | https://commons.wikimedia.org/wiki/File:1996_wurde_Pienza_Weltkulturerbe._12.jpg | CC BY-SA 4.0 | Holger Uwe Schmitt
+highlights/pienza-2.jpg | https://commons.wikimedia.org/wiki/File:Palazzo_Piccolomini_Pienza.JPG | Public domain | Pierreci
+highlights/pienza-3.jpg | https://commons.wikimedia.org/wiki/File:Duomo_di_Pienza_(1).jpg | CC BY-SA 4.0 | This Photo was taken by Andrea Bertozzi.  
+
+Feel free to use
+highlights/pienza-4.jpg | https://commons.wikimedia.org/wiki/File:Cipressi_di_S.Quirico_d%27Orcia_al_tramonto.jpg | CC BY-SA 4.0 | Gianluca Pirro
+cities/caserta.jpg | https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Palace_of_Caserta_(view_from_the_south).jpg | CC BY-SA 4.0 | Carsten Steger
+highlights/caserta-1.jpg | https://commons.wikimedia.org/wiki/File:Reggia_di_Caserta,_prospettiva_dalla_fontana_di_Venere_e_Adone_-_panoramio.jpg | CC BY-SA 3.0 | Carlo Pelagalli
+highlights/caserta-2.jpg | https://commons.wikimedia.org/wiki/File:Caserta_-_Reggia_di_Caserta_-_Parco_del_Palazzo_Reale_-_2024-09-09_00-51-42_005.jpg | CC BY-SA 4.0 | Eretria82
+highlights/caserta-3.jpg | https://commons.wikimedia.org/wiki/File:Cattedrale_medievale_di_Caserta_Vecchia_(anno_1113)_vista_da_via_Lupara.jpg | CC BY-SA 4.0 | Sergioizzo
+highlights/caserta-4.jpg | https://commons.wikimedia.org/wiki/File:San_Leucio_-_Scala_di_accasso_al_Palazzo_del_Belvedere.jpg | CC BY-SA 4.0 | Lucamato
+cities/paestum.jpg | https://commons.wikimedia.org/wiki/File:Paestum,_Italia,_2023-03-26,_DD_66-68_HDR.jpg | CC BY-SA 4.0 | Diego Delso
+highlights/paestum-1.jpg | https://commons.wikimedia.org/wiki/File:Hera_temple_II_-_Paestum_-_Poseidonia_-_July_13th_2013_-_04.jpg | CC BY-SA 3.0 | Norbert Nagel
+highlights/paestum-2.jpg | https://commons.wikimedia.org/wiki/File:Dioniso_al_Museo_Archeologico_Nazionale_di_Paestum.jpg | CC BY-SA 4.0 | Lucamato
+highlights/paestum-3.jpg | https://commons.wikimedia.org/wiki/File:Bufale_-_Tenuta_Vannulo_-_Capaccio_09.jpg | CC BY-SA 4.0 | Laurentius
+cities/otranto.jpg | https://www.flickr.com/photos/87690240@N03/29405519980 | CC BY 2.0 | Giuseppe Milo (www.pixael.com)
+highlights/otranto-1.jpg | https://commons.wikimedia.org/wiki/File:Otranto_cathedral_frontside.jpg | CC BY 2.5 | User:MatthiasKabel
+highlights/otranto-2.jpg | https://commons.wikimedia.org/wiki/File:049_Castello_Aragonese_(Otranto),_cara_oest,_Piazza_Castello.jpg | CC BY-SA 4.0 | Enric
+highlights/otranto-3.jpg | https://commons.wikimedia.org/wiki/File:186_Lungomare_degli_Eroi_(Otranto),_al_fons_la_Riviera_degli_Haethey.jpg | CC BY-SA 4.0 | Enric
+cities/erice.jpg | https://commons.wikimedia.org/wiki/File:Castle_of_Balio,_Torretta_Pepoli,_Erice,_Trapani_province,_Italy,_july_2023.jpg | CC BY 4.0 | Krzysztof Popławski
+highlights/erice-1.jpg | https://commons.wikimedia.org/wiki/File:Erice.jpg | CC BY 2.0 | b.roveran
+highlights/erice-2.jpg | https://commons.wikimedia.org/wiki/File:Erice_BW_2012-10-10_14-16-34.JPG | CC BY-SA 3.0 | Berthold Werner
+highlights/erice-3.jpg | https://commons.wikimedia.org/wiki/File:Erice_Chiesa_Madre_BW_2025-04-30_11-08-09.jpg | CC BY-SA 4.0 | Berthold Werner
+cities/noto.jpg | https://commons.wikimedia.org/wiki/File:Noto_dall%27alto_al_tramonto.jpg | CC BY-SA 4.0 | Gianluca Pirro
+highlights/noto-1.jpg | https://commons.wikimedia.org/wiki/File:Noto_BW_2025-04-26_11-14-23.jpg | CC BY-SA 4.0 | Berthold Werner
+highlights/noto-2.jpg | https://commons.wikimedia.org/wiki/File:Corso_Vittorio_Emanuele,_Noto_SR,_Scily,_Italy_-_panoramio.jpg | CC BY-SA 3.0 | trolvag
+highlights/noto-3.jpg | https://commons.wikimedia.org/wiki/File:Noto,_palazzo_nicolaci_01.JPG | CC BY 2.5 | sailko
+highlights/noto-4.jpg | https://commons.wikimedia.org/wiki/File:Riserva_naturale_orientata_Oasi_Faunistica_di_Vendicari_Banner.jpg | CC BY-SA 2.0 | Gabriele Iuvara
+cities/modica.jpg | https://commons.wikimedia.org/wiki/File:Modica_dal_Castello_01.jpg | CC BY-SA 4.0 | Davide Mauro
+highlights/modica-1.jpg | https://commons.wikimedia.org/wiki/File:Modica_AnticaDolceriaBonajuto_010_0334.jpg | CC BY-SA 4.0 | Ludvig14
+highlights/modica-2.jpg | https://commons.wikimedia.org/wiki/File:Modica_-_Duomo_di_San_Giorgio_-_2025-09-01_18-21-34_001.jpeg | CC BY-SA 4.0 | Giorgio.petri65
+highlights/modica-3.jpg | https://commons.wikimedia.org/wiki/File:Modica_SanPietroCathedral_010_0191.jpg | CC BY-SA 4.0 | Ludvig14
+highlights/modica-4.jpg | https://commons.wikimedia.org/wiki/File:Modica_-_Castello_dei_conti_di_Modica_-_2024-09-21_13-00-15_001.jpg | CC BY-SA 4.0 | TeKappa

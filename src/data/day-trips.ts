@@ -309,6 +309,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'assisi',
       tip: '성 프란치스코 대성당과 언덕 마을을 봅니다. 역에서 마을까지는 버스로 올라갑니다.|The Basilica of St Francis and the hill town; take the bus up from the station.',
     },
+    {
+      to: 'tivoli',
+      tip: '기차나 버스로 약 1시간. 빌라 데스테의 분수 정원과 하드리아누스의 빌라 아드리아나를 봅니다.|About 1 hr by train or bus: the fountain gardens of Villa d’Este and Hadrian’s Villa Adriana.',
+    },
   ],
   milan: [
     {
@@ -473,6 +477,14 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'ischia',
       tip: '쾌속선으로 약 1시간. 아라고네세 성과 온천 정원을 봅니다.|About 1 hr by hydrofoil: the Aragonese Castle and the thermal gardens.',
+    },
+    {
+      to: 'caserta',
+      tip: '기차로 약 40분. 부르봉 왕궁과 3km 정원을 봅니다(화요일 휴관).|About 40 min by train: the Bourbon palace and its 3 km park (closed Tuesdays).',
+    },
+    {
+      to: 'paestum',
+      tip: '지역 열차로 약 1시간 10~20분. 그리스 신전 세 채와 다이버의 무덤을 봅니다.|About 1 hr 10–20 by regional train: three Greek temples and the Tomb of the Diver.',
     },
   ],
   sorrento: [
@@ -3180,6 +3192,76 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'ourense',
       tip: '고속열차로 약 40분. 시내에 온천이 솟는 도시로, 강변 노천 온천을 즐깁니다.|About 40 min by high-speed train: a city with hot springs in its centre and open-air pools by the river.',
+    },
+  ],
+  orvieto: [
+    {
+      to: 'civita-di-bagnoregio',
+      tip: '버스로 약 50분. 다리 하나로 이어진 언덕 위 마을을 걷습니다.|About 50 min by bus: walk the hilltop village reached by a single footbridge.',
+    },
+  ],
+  como: [
+    {
+      to: 'bellagio',
+      tip: '쾌속선으로 약 45분. 호수의 진주 벨라조의 계단 골목과 빌라 멜치 정원을 봅니다.|About 45 min by fast boat: Bellagio’s stepped lanes and the Villa Melzi gardens.',
+    },
+  ],
+  trento: [
+    {
+      to: 'riva-del-garda',
+      tip: '버스로 약 1시간 40분. 가르다 호수 북쪽 끝의 호숫가 도시와 바로네 폭포를 봅니다.|About 1 hr 40 by bus: the town at the north tip of Lake Garda and the Varone waterfall.',
+    },
+  ],
+  trieste: [
+    {
+      to: 'udine',
+      tip: '기차로 약 1시간. 베네치아풍 광장과 언덕 위 성, 티에폴로의 프레스코를 봅니다.|About 1 hr by train: the Venetian-style square, the hilltop castle and Tiepolo’s frescoes.',
+    },
+  ],
+  'san-gimignano': [
+    {
+      to: 'volterra',
+      tip: '버스를 갈아타 약 1시간 30분. 에트루리아 박물관과 중세 광장의 성벽 도시를 봅니다.|About 1 hr 30 by bus with a change: the walled town of the Etruscan museum and medieval square.',
+    },
+  ],
+  siena: [
+    {
+      to: 'montalcino',
+      tip: '버스로 약 1시간 15분. 브루넬로 와인 마을과 요새를 봅니다.|About 1 hr 15 by bus: the Brunello wine village and its fortress.',
+    },
+  ],
+  montepulciano: [
+    {
+      to: 'pienza',
+      tip: '버스로 약 25분. 르네상스 이상 도시와 발도르차 전망을 봅니다.|About 25 min by bus: the ideal Renaissance town and its Val d’Orcia views.',
+    },
+  ],
+  lecce: [
+    {
+      to: 'otranto',
+      tip: '기차로 약 1시간 10분. 대성당의 생명의 나무 모자이크와 성벽 항구를 봅니다.|About 1 hr 10 by train: the cathedral’s Tree of Life mosaic and the walled harbour.',
+    },
+  ],
+  trapani: [
+    {
+      to: 'erice',
+      tip: '케이블카로 약 10분. 산꼭대기 중세 마을과 베누스 성을 봅니다.|About 10 min by cable car: the hilltop medieval village and the Castle of Venus.',
+    },
+  ],
+  siracusa: [
+    {
+      to: 'noto',
+      tip: '기차나 버스로 약 35~50분. 꿀빛 바로크 도시와 대성당을 봅니다.|About 35–50 min by train or bus: the honey-coloured Baroque town and its cathedral.',
+    },
+    {
+      to: 'modica',
+      tip: '버스로 약 1시간 30분. 골짜기의 바로크 도시와 모디카 초콜릿을 맛봅니다.|About 1 hr 30 by bus: the valley Baroque town and its chocolate.',
+    },
+  ],
+  ragusa: [
+    {
+      to: 'modica',
+      tip: '버스로 약 25분. 이웃 바로크 도시와 모디카 초콜릿을 맛봅니다.|About 25 min by bus: the neighbouring Baroque town and its chocolate.',
     },
   ],
 }

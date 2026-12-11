@@ -94,7 +94,6 @@ highlights/cinque-terre-5.jpg | https://commons.wikimedia.org/wiki/File:Manarola
 highlights/cinque-terre-6.jpg | https://commons.wikimedia.org/wiki/File:Sentiero_Azzurro_near_Vernazza.jpg | CC BY-SA 2.5 ca | СССР
 highlights/como-1.jpg | https://commons.wikimedia.org/wiki/File:Duomo_di_Como_by_Marco.jpg | CC BY-SA 4.0 | Corby1960
 highlights/como-2.jpg | https://commons.wikimedia.org/wiki/File:Funicolare_Como_Brunate_-_Veicolo_in_direzione_Como.jpg | CC0 | Emanu37429
-highlights/como-3.jpg | https://commons.wikimedia.org/wiki/File:Town_of_Bellagio_(Lake_Como)_seen_from_the_lake_(36722979021).jpg | CC BY-SA 2.0 | Ray Swi-hymn from Sijhih-Taipei, Taiwan
 highlights/como-4.jpg | https://commons.wikimedia.org/wiki/File:The_Villa_del_Balbianello_in_Italy.jpg | CC BY-SA 4.0 | Sheeba Samuel
 highlights/cortina-1.jpg | https://commons.wikimedia.org/wiki/File:Drei_Zinnen_Tre_Cime_di_Lavaredo_Dolomites.jpg | CC BY-SA 3.0 |
 highlights/cortina-2.jpg | https://commons.wikimedia.org/wiki/File:Lago_di_Braies_South_Tyrol_3.jpg | CC BY-SA 4.0 | kallerna
@@ -122,8 +121,6 @@ highlights/modena-5.jpg | https://commons.wikimedia.org/wiki/File:Acetaia_di_Nov
 highlights/montepulciano-1.jpg | https://commons.wikimedia.org/wiki/File:Vue_de_la_piazza_grande_(Montepulciano).jpg | CC BY-SA 4.0 | Gzen92
 highlights/montepulciano-2.jpg | https://commons.wikimedia.org/wiki/File:Vista_da_Montepulciano.jpg | CC BY-SA 4.0 |
 highlights/montepulciano-3.jpg | https://commons.wikimedia.org/wiki/File:Resale_of_wine_(Montepulciano).jpg | CC BY-SA 4.0 | Walter Giannetti
-highlights/montepulciano-4.jpg | https://commons.wikimedia.org/wiki/File:1996_wurde_Pienza_Weltkulturerbe._12.jpg | CC BY-SA 4.0 | Holger Uwe Schmitt
-highlights/montepulciano-5.jpg | https://commons.wikimedia.org/wiki/File:Cypress_avenue_at_Via_Cassia_in_Val_d'Orcia.jpg | CC BY 2.0 | Enrico Pighetti from Civitanova Marche, Italia
 highlights/orvieto-1.jpg | https://commons.wikimedia.org/wiki/File:Portali_del_Duomo_di_Orvieto.jpg | CC BY-SA 2.5 ca | The Cosmonaut
 highlights/orvieto-2.jpg | https://commons.wikimedia.org/wiki/File:Pozzo_di_San_Patrizio_Oriveto.JPG | CC BY-SA 3.0 | Antichitera
 highlights/orvieto-3.jpg | https://commons.wikimedia.org/wiki/File:Orvieto-Citta_sotterranea-102.jpg | CC BY-SA 4.0 | Asurnipal

@@ -15875,5 +15875,50 @@
   ],
   "homepage": "https://www.rcdeportivo.es/",
   "tour": null
+ },
+ {
+  "league": "it-seriea",
+  "qid": "Q2798",
+  "title": "Udinese Calcio",
+  "en": "Udinese Calcio",
+  "ko": "우디네세 칼초",
+  "kowiki": "우디네세 칼초",
+  "inception": "1896",
+  "site": "https://www.udinese.it",
+  "wdVenues": [
+   "Q640031"
+  ],
+  "wpVenues": [
+   "Stadio Friuli"
+  ],
+  "loc": "Udine",
+  "cap": "25,312",
+  "venueQ": "Q640031",
+  "venueAgree": true,
+  "venue": {
+   "en": "Stadio Friuli",
+   "ko": "스타디오 프리울리",
+   "kowiki": "스타디오 프리울리",
+   "cap": 25312,
+   "coord": [
+    46.081603,
+    13.200136
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    3.5,
+    "udine"
+   ]
+  ],
+  "city": "udine",
+  "dist": 3.5,
+  "suburb": false,
+  "infoboxGround": [
+   ""
+  ],
+  "homepage": "https://www.udinese.it",
+  "tour": null
  }
 ]

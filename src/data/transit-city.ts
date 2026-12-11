@@ -8818,6 +8818,146 @@ export const cityTransitById: Record<string, CityTransit> = {
     apps: [
     ],
   },
+  tivoli: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내와 빌라 데스테는 걸어서 다니고, 빌라 아드리아나는 버스나 택시로 갑니다.',
+      en: 'Walk the town and Villa d’Este; take a bus or taxi down to Villa Adriana.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  'civita-di-bagnoregio': {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 바뇨레조에서 다리까지 셔틀이 다니기도 합니다.',
+      en: 'Walk the village; a shuttle sometimes runs from Bagnoregio to the bridge.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  bellagio: {
+    modes: ['walk', 'ferry'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 호수 건너편 바렌나·메나조엔 배로 갑니다.',
+      en: 'Walk the village; boats cross to Varenna and Menaggio.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  'riva-del-garda': {
+    modes: ['walk', 'bus', 'bike', 'ferry'],
+    howTo: {
+      ko: '시내와 호숫가는 걸어서 다니고, 근교는 버스나 자전거로 갑니다.',
+      en: 'Walk the town and lakefront; reach the surroundings by bus or bike.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  udine: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '구시가는 걸어서 다니고, 역과 시내는 버스로 잇습니다.',
+      en: 'Walk the old town; buses link the station and centre.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  volterra: {
+    modes: ['walk'],
+    howTo: {
+      ko: '성벽 안은 걸어서 다닙니다.',
+      en: 'Walk inside the walls.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  montalcino: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 와이너리와 산탄티모는 차나 투어가 편합니다.',
+      en: 'Walk the village; a car or tour is easiest for the wineries and Sant’Antimo.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  pienza: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 발도르차 풍경은 차나 투어가 편합니다.',
+      en: 'Walk the village; a car or tour is easiest for the Val d’Orcia countryside.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  caserta: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '왕궁은 역에서 걸어가고, 카세르타 베키아와 산 레우초는 버스나 택시로 갑니다.',
+      en: 'Walk from the station to the palace; take a bus or taxi to Caserta Vecchia and San Leucio.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  paestum: {
+    modes: ['walk'],
+    howTo: {
+      ko: '역과 유적, 박물관은 걸어서 다닙니다.',
+      en: 'Walk between the station, the site and the museum.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  otranto: {
+    modes: ['walk', 'bus', 'bike'],
+    howTo: {
+      ko: '구시가는 걸어서 다니고, 여름엔 해안 버스가 다닙니다.',
+      en: 'Walk the old town; coastal buses run in summer.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  erice: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 트라파니와는 케이블카나 버스로 잇습니다.',
+      en: 'Walk the village; a cable car or bus links it to Trapani.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  noto: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다.',
+      en: 'Walk around town.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  modica: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '아래 동네와 위 동네를 계단으로 걸어 다닙니다.',
+      en: 'Walk the stairs between the lower and upper town.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
   taormina: {
     modes: ['bus', 'train', 'taxi', 'walk'],
     howTo: {
