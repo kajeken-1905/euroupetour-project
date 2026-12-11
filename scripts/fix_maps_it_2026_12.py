@@ -95,6 +95,8 @@ P.update({
     'palermo-h6': ('Teatro Massimo di Palermo', '0x1319e5f58244ce49:0x8eecc03c703a402d'),
     'trapani-h1': ('Mura di Tramontana Trapani', '0x131961d9fd9063c1:0x9ff9639d93c0ef69'),
 })
+# Removed 2026-12-11: Particolare di Siena and Hostaria Ducale (Genoa) show as permanently closed; Pasticceria Le
+# Campane (Siena) is not on Google Maps at its address.
 PL = {
     'rome-bakery-3': ('Antico Forno Roscioli Roma', None),
     'florence-fine_dining-6': ('Trattoria Dalloste SMN', '0x132a575a38964609:0x1022ac59e594ea5'),

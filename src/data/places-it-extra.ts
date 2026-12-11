@@ -135,9 +135,7 @@ export const placesITExtra: Place[] = [
   place('amalfi-cafe-3', 'amalfi', 'cafe', 'Masaniello Art Café', 'Largo Cesareo Console 7, 84011 Amalfi, Italy', '아말피의 아트 카페.', 'Art-themed café in Amalfi.'),
 
   // —— siena ——
-  place('siena-fine_dining-1', 'siena', 'fine_dining', 'Particolare di Siena', 'Via Baldassarre Peruzzi 26, 53100 Siena', '성벽 바로 밖의 세련된 현대 요리 레스토랑. 자체 텃밭 채소를 쓰고 셰프 테이블과 테이스팅 메뉴가 있습니다.', 'Elegant contemporary restaurant just outside the city walls, using produce from its own garden, with a chef\'s table and tasting menus.'),
   place('siena-fine_dining-2', 'siena', 'fine_dining', 'Caffè Fiaschetteria Il Pulcino', 'Via dei Termini 91, 53100 Siena', '홈메이드 피치(시에나식 파스타)를 내는 점심 식당.', 'Lunch spot serving homemade pici pasta.'),
-  place('siena-bakery-1', 'siena', 'bakery', 'Pasticceria Le Campane', 'Via Caduti di Vicobello 37, 53100 Siena, Italy', '가족이 운영하는 시에나의 전통 제과점', 'Family-run traditional pastry shop in Siena'),
   place('siena-bakery-2', 'siena', 'bakery', "Pasticceria Nannini Conca D'Oro", 'Via Banchi di Sopra 24, 53100 Siena, Italy', '시에나의 제과점 난니니.', 'Nannini pastry shop in Siena.', { image: '/places/siena-bakery-2.jpg' }),
   place('siena-bakery-3', 'siena', 'bakery', 'Pasticceria Buti Siena', 'Viale Vittorio Emanuele II 53, 53100 Siena, Italy', '시에나의 케이크 전문점.', 'Cake shop in Siena.'),
   place('siena-bakery-4', 'siena', 'bakery', 'Bakery Il Magnifico', 'Via dei Pellegrini 27, 53100 Siena, Italy', '시에나의 베이커리.', 'Bakery in Siena.'),
@@ -145,7 +143,6 @@ export const placesITExtra: Place[] = [
   place('siena-cafe-2', 'siena', 'cafe', 'Torrefazione Fiorella', 'Via di Città 13, 53100 Siena, Italy', '시에나의 에스프레소 바.', 'Espresso bar in Siena.'),
 
   // —— genoa ——
-  place('genoa-fine_dining-1', 'genoa', 'fine_dining', 'Hostaria Ducale', 'Salita di S. Matteo 29R, 16123 Genova', '구시가의 리구리아 요리 식당.', 'Ligurian restaurant in the old town.'),
   place('genoa-fine_dining-2', 'genoa', 'fine_dining', 'Trattoria delle Grazie', 'Via delle Grazie 48, 16128 Genova', '제노바의 리구리아 요리 전문 트라토리아.', 'Trattoria in Genoa specializing in Ligurian cuisine.'),
   place('genoa-fine_dining-4', 'genoa', 'fine_dining', 'Da Leccarsi i Baffi', 'Piazza Cavour 91r, 16128 Genova, Italy', '제노바의 리구리아 요리 전문점.', 'Ligurian cuisine specialist in Genoa.'),
   place('genoa-fine_dining-5', 'genoa', 'fine_dining', 'Zeffirino Genova', 'Via XX Settembre 20, 16121 Genova, Italy', '제노바의 이탈리아 레스토랑.', 'Italian restaurant in Genoa.'),
