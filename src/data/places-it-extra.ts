@@ -206,7 +206,7 @@ export const placesITExtra: Place[] = [
   place('cinque-terre-fine_dining-1', 'cinque-terre', 'fine_dining', 'Ristorante Belforte', 'Via Guidoni 42, 19018 Vernazza', '베르나차 항구 옛 요새 위 바다 전망 레스토랑.', 'Sea-view restaurant built into Vernazza\'s old fortress.'),
   place('cinque-terre-cafe-1', 'cinque-terre', 'cafe', 'Nessun Dorma', 'Località Punta Bonfiglio, 19017 Manarola', '푼타 본필리오 절벽 위 테라스의 와인 바. 마나롤라 전경을 보며 브루스케타·치즈 플래터·칵테일을 즐기고, 비 오는 날과 겨울에는 쉽니다.', 'Cliff-top terrace wine bar at Punta Bonfiglio with views over Manarola, serving bruschetta, cheese boards and cocktails; closed in rain and in winter.'),
   place('cinque-terre-fine_dining-2', 'cinque-terre', 'fine_dining', 'Trattoria dal Billy', 'Via Aldo Rollandi 122, 19017 Manarola', '마나롤라 위 언덕의 바다 전망 트라토리아.', 'Hilltop trattoria above Manarola with sea views.'),
-  place('cinque-terre-bakery-2', 'cinque-terre', 'bakery', 'Pizzeria & Focacceria La Cambusa', 'Via Renato Birolli 114, 19017 Manarola, Italy', '마나롤라 중심 골목의 조각 포카치아·피자 가게', 'Focaccia and pizza by the slice on Manarola’s main lane'),
+  place('cinque-terre-bakery-2', 'cinque-terre', 'bakery', 'Pizzeria & Focacceria La Cambusa', 'Via Renato Birolli 114, 19017 Manarola, Italy', '마나롤라 중심 골목의 조각 포카치아·피자 가게', 'Focaccia and pizza by the slice on Manarola’s main lane', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Pizzeria%20La%20Cambusa%20Manarola&query_place_id=ChIJJQD2SIP61BIR0WksrBL3aqE' }),
 
   // —— modena ——
   place('modena-fine_dining-1', 'modena', 'fine_dining', 'Osteria Francescana', 'Via Stella 22, 41121 Modena', '셰프 마시모 보투라의 미쉐린 3스타 레스토랑.', 'Three-Michelin-star restaurant of chef Massimo Bottura.', { michelin: 'star3', image: '/places/modena-fine_dining-1.jpg' }),
@@ -234,7 +234,7 @@ export const placesITExtra: Place[] = [
   place('montepulciano-cafe-1', 'montepulciano', 'cafe', 'Caffè Poliziano', 'Via di Voltaia nel Corso 27, 53045 Montepulciano', '1868년 개업, 계곡 전망 테라스의 아르누보 카페.', 'Art Nouveau café from 1868 with a valley-view terrace.', { image: '/places/montepulciano-cafe-1.jpg' }),
 
   // —— assisi ——
-  place('assisi-bakery-1', 'assisi', 'bakery', 'Pasticceria Sensi', 'Corso Giuseppe Mazzini 14, 06081 Assisi', '아시시 과자 로차타를 파는 제과점.', 'Pastry shop selling Assisi’s rocciata.'),
+  place('assisi-bakery-1', 'assisi', 'bakery', 'Pasticceria Sensi', 'Corso Giuseppe Mazzini 14, 06081 Assisi', '아시시 과자 로차타를 파는 제과점.', 'Pastry shop selling Assisi’s rocciata.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Bar%20Pasticceria%20Sensi%20Assisi&query_place_id=ChIJ04zb1WidLhMRKIbk9tmCzLk' }),
 
   // —— perugia ——
   place('perugia-cafe-1', 'perugia', 'cafe', 'Pasticceria Sandri', 'Corso Vannucci 32, 06121 Perugia', '1860년 개업, 프레스코 천장의 역사 카페 겸 제과점.', 'Historic café-pastry shop from 1860 with frescoed ceilings.', { image: '/places/perugia-cafe-1.jpg' }),
@@ -330,7 +330,7 @@ export const placesITExtra: Place[] = [
   place('ferrara-bakery-1', 'ferrara', 'bakery', 'Panificio Cappelli', 'Via Ripagrande 4/6, 44121 Ferrara, Italy', '페라라 빵 코피아를 굽는 빵집 겸 트라토리아.', 'Bakery-trattoria baking Ferrara’s coppia bread.'),
 
   // —— urbino ——
-  place('urbino-fine_dining-1', 'urbino', 'fine_dining', 'Osteria Km 0', 'Via Francesco Puccinotti 21, 61029 Urbino, Italy', '대성당 앞, 크레샤 스폴리아타와 지역 식재료 요리.', 'Facing the cathedral; crescia sfogliata and local produce.'),
+  place('urbino-fine_dining-1', 'urbino', 'fine_dining', 'Osteria Km 0', 'Via Francesco Puccinotti 21, 61029 Urbino, Italy', '대성당 앞, 크레샤 스폴리아타와 지역 식재료 요리.', 'Facing the cathedral; crescia sfogliata and local produce.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Osteria%20Km0%20Urbino' }),
   place('urbino-fine_dining-2', 'urbino', 'fine_dining', 'Ragno D\'Oro', 'Via Don Minzoni 2/4, 61029 Urbino', '성벽 밖 라파엘로 기념비 옆, 크레샤 스폴리아타 명소.', 'Just outside the walls by Raphael\'s monument; famed for crescia.'),
   place('urbino-fine_dining-4', 'urbino', 'fine_dining', 'Il Cortegiano', 'Via Francesco Puccinotti 13, 61029 Urbino, Italy', '15세기 저택에 자리한 바 겸 레스토랑. 대성당이 보이는 테라스가 있습니다.', 'Bar-restaurant in a 15th-century palazzo with a terrace facing the cathedral.'),
 
@@ -344,8 +344,8 @@ export const placesITExtra: Place[] = [
   place('olbia-fine_dining-3', 'olbia', 'fine_dining', 'La Briciola', 'Località Liscia di Vacca, 07021 Porto Cervo, Italy', '문어 요리를 내는 아늑한 식당.', 'Cosy restaurant serving octopus.'),
 
   // —— cala-gonone ——
-  place('cala-gonone-fine_dining-1', 'cala-gonone', 'fine_dining', 'Il Nuovo Gabbiano', 'Piazza del Porto, 08022 Cala Gonone, Italy', '항구 광장의 해산물 레스토랑.', 'Seafood restaurant on the harbour square.'),
-  place('cala-gonone-fine_dining-3', 'cala-gonone', 'fine_dining', 'La Poltrona', 'Zona Centro Sportivo, 08022 Cala Gonone, Italy', '현지인이 즐겨 찾는 피자·레스토랑.', 'Local-favourite pizzeria-restaurant.'),
+  place('cala-gonone-fine_dining-1', 'cala-gonone', 'fine_dining', 'Il Nuovo Gabbiano', 'Piazza del Porto, 08022 Cala Gonone, Italy', '항구 광장의 해산물 레스토랑.', 'Seafood restaurant on the harbour square.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Ristorante%20Il%20Nuovo%20Gabbiano%20Cala%20Gonone&query_place_id=ChIJ4Ya9io_33hIRbZtcLk_hDIo' }),
+  place('cala-gonone-fine_dining-3', 'cala-gonone', 'fine_dining', 'La Poltrona', 'Zona Centro Sportivo, 08022 Cala Gonone, Italy', '현지인이 즐겨 찾는 피자·레스토랑.', 'Local-favourite pizzeria-restaurant.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=La%20Poltrona%20Cala%20Gonone&query_place_id=ChIJ4Qj5yk_13hIRBW7T8U2DhA0' }),
 
   // —— pisa ——
   place('pisa-fine_dining-1', 'pisa', 'fine_dining', 'Erbaluigia', 'Via San Frediano 10/12, 56126 Pisa', '구시가의 컨템퍼러리 토스카나 요리 레스토랑. 미쉐린 가이드 선정.', 'Contemporary Tuscan cooking in the old town. In the MICHELIN Guide.'),
@@ -482,7 +482,7 @@ export const placesITExtra: Place[] = [
 
   // —— ragusa: restaurants, bakeries and cafés (2026-11-07) ——
   place('ragusa-fine_dining-1', 'ragusa', 'fine_dining', 'Duomo', 'Via Capitano Bocchieri 31, 97100 Ragusa, Italy', '이블라 대성당 근처의 현대 시칠리아 요리. 미쉐린 2스타.', 'Contemporary Sicilian cuisine near Ibla’s cathedral. Two MICHELIN stars.', { michelin: 'star2' }),
-  place('ragusa-fine_dining-2', 'ragusa', 'fine_dining', 'Locanda Don Serafino', 'Via Avv. Ottaviano 13, 97100 Ragusa, Italy', '동굴 같은 바위 방의 창의 요리. 미쉐린 1스타.', 'Creative cuisine in a cave-like rock-hewn room. One MICHELIN star.', { michelin: 'star1' }),
+  place('ragusa-fine_dining-2', 'ragusa', 'fine_dining', 'Locanda Don Serafino', 'Via Avv. Ottaviano 13, 97100 Ragusa, Italy', '동굴 같은 바위 방의 창의 요리. 미쉐린 1스타.', 'Creative cuisine in a cave-like rock-hewn room. One MICHELIN star.', { michelin: 'star1', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Ristorante%20Locanda%20Don%20Serafino%20Ragusa&query_place_id=ChIJe7N7uXiZERMRXmEGHV5njqg' }),
   place('ragusa-fine_dining-3', 'ragusa', 'fine_dining', 'I Banchi', 'Via Orfanotrofio 39, 97100 Ragusa, Italy', '빵집을 겸한 시칠리아 요리 비스트로. 미쉐린 가이드 선정.', 'A Sicilian bistro with its own bakery. In the MICHELIN Guide.'),
   place('ragusa-bakery-1', 'ragusa', 'bakery', 'Pasticceria Iudice', 'Via Giardino 23, 97100 Ragusa, Italy', '이블라의 과자점.', 'A pastry shop in Ibla.'),
   place('ragusa-cafe-1', 'ragusa', 'cafe', 'Caffè Siciliano', 'Giardino Ibleo, Via Giardino, 97100 Ragusa, Italy', '이블레오 정원 안 키오스크 카페.', 'A kiosk café inside the Giardino Ibleo.'),
@@ -499,7 +499,7 @@ export const placesITExtra: Place[] = [
   // —— lipari: restaurants, bakeries and cafés (2026-11-24) ——
   place('lipari-fine_dining-1', 'lipari', 'fine_dining', 'I Tenerumi', 'Via Vulcanello, Isola Vulcano, 98055, Italy', '불칸섬 불카넬로 쪽 리조트 안의 채식 레스토랑. 미쉐린 2스타. 리파리에서 배로 약 10분.', 'Vegetarian restaurant in a resort on Vulcano’s Vulcanello side. Two MICHELIN stars. About 10 min by boat from Lipari.', { michelin: 'star2' }),
   place('lipari-fine_dining-2', 'lipari', 'fine_dining', 'Il Cappero', 'Via Vulcanello, Isola Vulcano, 98055, Italy', '불칸섬 불카넬로 쪽 리조트 안의 지중해 요리 레스토랑. 미쉐린 1스타. 리파리에서 배로 약 10분.', 'Mediterranean restaurant in a resort on Vulcano’s Vulcanello side. One MICHELIN star. About 10 min by boat from Lipari.', { michelin: 'star1' }),
-  place('lipari-fine_dining-3', 'lipari', 'fine_dining', 'Signum', 'Via Pastifico 12, Malfa, 98050, Italy', '살리나섬 말파 마을 호텔의 시칠리아 요리 레스토랑. 미쉐린 1스타. 리파리에서 배로 살리나까지 간 뒤 이동합니다.', 'Sicilian restaurant in a hotel in Malfa on Salina. One MICHELIN star. Take the boat from Lipari to Salina, then on to Malfa.', { michelin: 'star1' }),
+  place('lipari-fine_dining-3', 'lipari', 'fine_dining', 'Signum', 'Via Pastifico 12, Malfa, 98050, Italy', '살리나섬 말파 마을 호텔의 시칠리아 요리 레스토랑. 미쉐린 1스타. 리파리에서 배로 살리나까지 간 뒤 이동합니다.', 'Sicilian restaurant in a hotel in Malfa on Salina. One MICHELIN star. Take the boat from Lipari to Salina, then on to Malfa.', { michelin: 'star1', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Hotel%20Signum%20Malfa&query_place_id=ChIJa25JkC1uFhMR7VIMcd5xXT4' }),
   place('lipari-fine_dining-4', 'lipari', 'fine_dining', 'Trattoria da Pina di Maniaci', 'Strada Provinciale 179, Isola Vulcano, 98055, Italy', '불칸섬의 시칠리아 가정식 트라토리아. 미쉐린 빕 구르망.', 'Sicilian home-style trattoria on Vulcano. MICHELIN Bib Gourmand.', { michelin: 'bib' }),
   place('lipari-fine_dining-5', 'lipari', 'fine_dining', 'Trattoria del Vicolo', 'Vico Ulisse 17, Lipari, 98055, Italy', '리파리 시내 골목 안의 시칠리아 요리 트라토리아. 미쉐린 가이드 소개. 구글 지도 평점 4.4.', 'Sicilian trattoria in a lane in Lipari town. Listed in the MICHELIN Guide; rated 4.4 on Google Maps.'),
   place('lipari-bakery-1', 'lipari', 'bakery', 'Arte e Sapori di Pino D\'Ambra', 'Vico Morfeo 50, Lipari', '리파리 시내의 과자점. 시칠리아 과자를 냅니다. 구글 지도 평점 4.8.', 'Pastry shop in Lipari town for Sicilian pastries. Rated 4.8 on Google Maps.'),

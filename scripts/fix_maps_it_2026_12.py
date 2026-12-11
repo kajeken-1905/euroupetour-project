@@ -100,6 +100,14 @@ P.update({
 PL = {
     'rome-bakery-3': ('Antico Forno Roscioli Roma', None),
     'florence-fine_dining-6': ('Trattoria Dalloste SMN', '0x132a575a38964609:0x1022ac59e594ea5'),
+    # part 4 (2026-12-11): last 218 shops
+    'cinque-terre-bakery-2': ('Pizzeria La Cambusa Manarola', '0x12d4fa8348f60025:0xa16af712ac2c69d1'),
+    'assisi-bakery-1': ('Bar Pasticceria Sensi Assisi', '0x132e9d68d5db8cd3:0xb9cc82d9f6e48628'),
+    'urbino-fine_dining-1': ('Osteria Km0 Urbino', None),
+    'cala-gonone-fine_dining-1': ('Ristorante Il Nuovo Gabbiano Cala Gonone', '0x12def78f8abd86e1:0x8a0ce14f2e5c9b6d'),
+    'cala-gonone-fine_dining-3': ('La Poltrona Cala Gonone', '0x12def54fcaf908e1:0xd84834df1d36e05'),
+    'ragusa-fine_dining-2': ('Ristorante Locanda Don Serafino Ragusa', '0x13119978b97bb37b:0xa88e675e1d06615e'),
+    'lipari-fine_dining-3': ('Hotel Signum Malfa', '0x13166e2d90496e6b:0x3e5d71de710c52ed'),
 }
 
 
