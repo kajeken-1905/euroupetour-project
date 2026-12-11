@@ -3751,11 +3751,6 @@
     7.62336,
     "OSM Nominatim: Reggia di Venaria Reale, Corte d'Onore, Centro, Altessano, V (Wikipedia 13m)"
   ],
-  "turin-h12": [
-    44.61125,
-    7.9439,
-    "OSM Nominatim: Castello Falletti, Vicoloconfraternita, Barolo, Cuneo, Piemo"
-  ],
   "como-h5": [
     45.98768,
     9.23193,
@@ -23274,5 +23269,94 @@
     36.89071,
     15.07055,
     "OSM Nominatim: Palazzo Ducezio, Corso Vittorio Emanuele, Piano Alto, Noto,  (Wikipedia 6m)"
+  ],
+  "alba-h3": [
+    44.61125,
+    7.9439
+  ],
+  "viterbo-h1": [
+    42.41561,
+    12.10071,
+    "OSM Nominatim: Palazzo dei Papi, Via San Clemente, Viterbo, Lazio, 01100, I (Wikipedia 26m)"
+  ],
+  "viterbo-h4": [
+    42.42455,
+    12.1538,
+    "OSM Nominatim: Villa Lante, Bagnaia, Viterbo, Lazio, 01100, Italia (Wikipedia 162m)"
+  ],
+  "alba-h2": [
+    44.7006,
+    8.0359,
+    "OSM Nominatim: Piazza Duomo, Piazza Risorgimento, Alba, Cuneo, Piemonte, 12 (Wikipedia 63m)"
+  ],
+  "bassano-del-grappa-h1": [
+    45.76751,
+    11.73111,
+    "OSM Nominatim: Ponte degli Alpini, Ponte Vecchio, Angarano, Bassano del Gra (Wikipedia 192m)"
+  ],
+  "aquileia-h1": [
+    45.76963,
+    13.37087,
+    "OSM Nominatim: Basilica di Santa Maria Assunta, Piazza Capitolo, Capitolo,  (Wikipedia 11m)"
+  ],
+  "aquileia-h3": [
+    45.76765,
+    13.36876,
+    "OSM Nominatim: Museo Archeologico Nazionale, 1, Via Roma, Capitolo, Villara (Wikipedia 8m)"
+  ],
+  "rimini-h1": [
+    44.06364,
+    12.5638,
+    "OSM Nominatim: Ponte di Tiberio, Viale Tiberio, San Giuliano, Rimini, Emili (Wikipedia 1m)"
+  ],
+  "rimini-h2": [
+    44.05691,
+    12.57116,
+    "OSM Nominatim: Arco d'Augusto, Corso d'Augusto, San Giovanni, Rimini, Emili (Wikipedia 2m)"
+  ],
+  "rimini-h3": [
+    44.05969,
+    12.57023,
+    "OSM Nominatim: Tempio Malatestiano, Via Leon Battista Alberti, San Giovanni (Wikipedia 7m)"
+  ],
+  "ascoli-piceno-h3": [
+    42.85345,
+    13.57871,
+    "OSM Nominatim: Cattedrale di Sant'Emidio, Piazza Arringo, Sant'Emidio, Asco (Wikipedia 11m)"
+  ],
+  "l-aquila-h2": [
+    42.34275,
+    13.4048,
+    "OSM Nominatim: Basilica di Santa Maria di Collemaggio, Viale Girolamo da Vi (Wikipedia 7m)"
+  ],
+  "termoli-h1": [
+    42.00424,
+    14.99638,
+    "OSM Nominatim: Castello Svevo, Largo Piè di Castello, Termoli, Campobasso,  (Wikipedia 298m)"
+  ],
+  "termoli-h3": [
+    42.0053,
+    14.99713,
+    "OSM Nominatim: Cattedrale di Santa Maria della Purificazione, Vico Duomo se (Wikipedia 31m)"
+  ],
+  "reggio-calabria-h3": [
+    38.10534,
+    15.64231,
+    "OSM Nominatim: Basilica Maria Santissima Assunta, 46, Via Tommaso Campanell (Wikipedia 65m)"
+  ],
+  "reggio-calabria-h4": [
+    38.1061,
+    15.64424,
+    "OSM Nominatim: Castello Aragonese, Piazza Castello, Reggio di Calabria, Reg (Wikipedia 63m)"
+  ],
+  "scilla-h1": [
+    38.25604,
+    15.71476,
+    "OSM Nominatim: Castello Ruffo di Scilla, Via Grotte, Chianalea, Scilla, Reg (Wikipedia 20m)"
+  ],
+  "bosa-h1": [
+    40.2975,
+    8.50478,
+    "OSM Nominatim: Castello di Serravalle, Scale al Castello, Bosa Marina, Bosa (Wikipedia 4m)"
   ]
 }

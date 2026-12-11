@@ -2371,7 +2371,6 @@ highlights/turin-8.jpg | https://commons.wikimedia.org/wiki/File:Royal_Palace_(T
 highlights/turin-9.jpg | https://commons.wikimedia.org/wiki/File:Duomo_di_Torino.JPG | CC BY-SA 3.0 | Livioandronico2013
 highlights/turin-10.jpg | https://commons.wikimedia.org/wiki/File:Torino_Caff%C3%A8_Al_Bicerin_(52738271224).jpg | CC BY 2.0 | Jorge Franganillo
 highlights/turin-11.jpg | https://commons.wikimedia.org/wiki/File:Reggia_di_Venaria_Reale_83.jpg | CC BY-SA 4.0 | FrDr
-highlights/turin-12.jpg | https://commons.wikimedia.org/wiki/File:Castello_Barolo.jpg | CC BY 2.0 | Taz
 highlights/como-5.jpg | https://commons.wikimedia.org/wiki/File:Tremezzo_-_Villa_Carlotta_0691.JPG | CC BY-SA 4.0 | Phyrexian
 highlights/bergamo-6.jpg | https://commons.wikimedia.org/wiki/File:Bergamo,_Santa_Maria_Maggiore,_2016-06_CN-01.jpg | CC BY-SA 4.0 | Steffen Schmitz
 highlights/stresa-5.jpg | https://commons.wikimedia.org/wiki/File:Giardini_Botanici_Villa_Taranto_(14093432222).jpg | CC BY-SA 2.0 | Irene Grassi from Italy
@@ -8748,3 +8747,69 @@ highlights/modica-1.jpg | https://commons.wikimedia.org/wiki/File:Modica_AnticaD
 highlights/modica-2.jpg | https://commons.wikimedia.org/wiki/File:Modica_-_Duomo_di_San_Giorgio_-_2025-09-01_18-21-34_001.jpeg | CC BY-SA 4.0 | Giorgio.petri65
 highlights/modica-3.jpg | https://commons.wikimedia.org/wiki/File:Modica_SanPietroCathedral_010_0191.jpg | CC BY-SA 4.0 | Ludvig14
 highlights/modica-4.jpg | https://commons.wikimedia.org/wiki/File:Modica_-_Castello_dei_conti_di_Modica_-_2024-09-21_13-00-15_001.jpg | CC BY-SA 4.0 | TeKappa
+cities/viterbo.jpg | https://commons.wikimedia.org/wiki/File:Viterbo_IMG_1537.JPG | CC BY-SA 3.0 | Mac9 at Italian Wikipedia, 14 July 2010 (original upload dat
+highlights/viterbo-1.jpg | https://commons.wikimedia.org/wiki/File:Palazzo_dei_Papi_Viterbo.jpg | CC BY-SA 4.0 | Claudio Caravano
+highlights/viterbo-2.jpg | https://commons.wikimedia.org/wiki/File:Viterbo,_via_di_san_pellegrino_01.jpg | CC BY 3.0 | Sailko
+highlights/viterbo-3.jpg | https://commons.wikimedia.org/wiki/File:Terme_Centrali_(Herculaneum)_-_Palaestra.jpg | CC BY 4.0 | Bernard Gagnon
+highlights/viterbo-4.jpg | https://commons.wikimedia.org/wiki/File:Quadrato_at_Villa_Lante_(Bagnaia).jpg | CC BY-SA 4.0 | Orlando Paride
+cities/alba.jpg | https://commons.wikimedia.org/wiki/File:Amphitheatre_(Alba_Fucens).jpg | CC BY 4.0 | PaestumPaestum
+highlights/alba-1.jpg | https://commons.wikimedia.org/wiki/File:Scorcio_di_via_Maestra,_Alba.JPG | CC BY-SA 4.0 | AlessioMela
+highlights/alba-2.jpg | https://commons.wikimedia.org/wiki/File:Alba_-_Duomo_di_Alba_-_2023-09-22_21-46-54_001.jpg | CC BY-SA 4.0 | Emanuela Macrì
+highlights/alba-3.jpg | https://commons.wikimedia.org/wiki/File:Castello_Barolo.jpg | CC BY 2.0 | Taz
+cities/bassano-del-grappa.jpg | https://commons.wikimedia.org/wiki/File:VIEW_FROM_ALPINE_BRIDGE.BASSANO_DEL_GRAPPA.%D7%9E%D7%A8%D7%90%D7%94_%D7%9E%D7%94%D7%92%D7%A9%D7%A8_%D7%94%D7%90%D7%9C%D7%A4%D7%99%D7%A0%D7%99_%D7%91%D7%A1%D7%90%D7%A0%D7%95_%D7%93%D7%9C_%D7%92%D7%A8%D7%90%D7%A4%D7%94.jpg | CC0 | Avisadehh
+highlights/bassano-del-grappa-1.jpg | https://commons.wikimedia.org/wiki/File:Ponte_degli_alpini._Bassano_del_Grappa.jpg | CC BY-SA 4.0 | Wikimaruz
+highlights/bassano-del-grappa-2.jpg | https://commons.wikimedia.org/wiki/File:Elmo_corinzio-_Museo_Civico_di_Bassano_del_Grappa.jpg | CC BY-SA 4.0 | Design-Artr-Trends
+highlights/bassano-del-grappa-3.jpg | https://commons.wikimedia.org/wiki/File:Piazza_Libert%C3%A0_(Udine).jpg | CC BY-SA 4.0 | Udine2812
+highlights/bassano-del-grappa-4.jpg | https://www.flickr.com/photos/80267449@N00/6072981277 | CC BY-SA 2.0 | Rino Porrovecchio
+cities/aquileia.jpg | https://commons.wikimedia.org/wiki/File:Natissa_river_in_Aquileia.jpg | CC BY-SA 4.0 | Commonists
+highlights/aquileia-1.jpg | https://commons.wikimedia.org/wiki/File:Aquileia_-_Basilica_di_Santa_Maria_Assunta_in_Cielo_e_Santi_Ermagora_e_Fortunato_-_2025-09-06_22-58-45_001.jpg | CC BY-SA 4.0 | Terragio67
+highlights/aquileia-2.jpg | https://commons.wikimedia.org/wiki/File:Porto_romano.jpg | CC BY-SA 4.0 | Marcomininel
+highlights/aquileia-3.jpg | https://www.flickr.com/photos/41523983@N08/26739635902 | CC BY-SA 2.0 | Following Hadrian
+cities/rimini.jpg | https://commons.wikimedia.org/wiki/File:Rimini_-_Ponte_di_Tiberio_e_centro_storico_-_2024-09-28_20-34-19_001.jpg | CC BY-SA 4.0 | Terragio67
+highlights/rimini-1.jpg | https://commons.wikimedia.org/wiki/File:Rimini_-_Ponte_di_Tiberio_e_centro_storico_-_2024-09-28_20-34-19_001.jpg | CC BY-SA 4.0 | Terragio67
+highlights/rimini-2.jpg | https://commons.wikimedia.org/wiki/File:Rimini_arco_di_Augusto_02.png | CC BY-SA 4.0 | Pampuco
+highlights/rimini-3.jpg | https://commons.wikimedia.org/wiki/File:Tempio_Malatestiano_-_Rimini_2.JPG | CC BY-SA 4.0 | Paperoastro
+highlights/rimini-4.jpg | https://commons.wikimedia.org/wiki/File:Biglietteria,_Fellini_Museum,_Castel_Sismondo,_Rimini.jpg | CC BY-SA 4.0 | Nicola Quirico
+cities/ascoli-piceno.jpg | https://www.flickr.com/photos/8920684@N05/3366981829 | CC BY-SA 2.0 | Toprural
+highlights/ascoli-piceno-1.jpg | https://commons.wikimedia.org/wiki/File:Piazza_del_Popolo_in_Rome_(1).jpg | CC BY-SA 4.0 | Krzysztof Golik
+highlights/ascoli-piceno-2.jpg | https://commons.wikimedia.org/wiki/File:Caff%C3%A8_Meletti_-_gabbietta.jpg | CC BY-SA 3.0 | Infinitispazi
+highlights/ascoli-piceno-3.jpg | https://commons.wikimedia.org/wiki/File:Ascoli_Piceno_-_cattedrale_di_Sant%27Emidio_-_001.jpg | CC BY-SA 4.0 | Diego_Baglieri
+highlights/ascoli-piceno-4.jpg | https://commons.wikimedia.org/wiki/File:Cammino_Francescano_della_Marca,_Ascoli_Piceno,_Ponte_Romano_di_Solest%C3%A0_02.jpg | CC BY-SA 4.0 | Mongolo1984
+cities/loreto.jpg | https://commons.wikimedia.org/wiki/File:Loreto_-_Basilica_della_Santa_Casa_di_Loreto_-_Santa_Casa,_dettaglio_-_Il_Profeta_David_di_Girolamo_Lombardo_(1588)_-_2025-09-21_00-39-01_001.jpg | CC BY-SA 4.0 | Terragio67
+highlights/loreto-1.jpg | https://commons.wikimedia.org/wiki/File:Loreto_-_Basilica_della_Santa_Casa_di_Loreto_-_Veduta_della_piazza_-_2023-09-27_15-43-48_001.jpg | CC BY-SA 4.0 | Terragio67
+
+
+Object location43° 26′ 27.86″ N, 13° 36′ 36.04″
+highlights/loreto-2.jpg | https://commons.wikimedia.org/wiki/File:Piazza_della_Madonna_(Loreto)_dall%27alto_1.jpg | CC BY-SA 4.0 | Bultro
+highlights/loreto-3.jpg | https://commons.wikimedia.org/wiki/File:Mura_di_Loreto_-_36.jpg | CC BY-SA 4.0 | Diego Baglieri
+cities/l-aquila.jpg | https://commons.wikimedia.org/wiki/File:L%27Aquila_Piazza_del_Duomo_2007_by-RaBoe.jpg | CC BY-SA 2.5 | Ra Boe
+highlights/l-aquila-1.jpg | https://commons.wikimedia.org/wiki/File:L%27aquila,_fontana_delle_99_cannelle,_02.jpg | CC BY 3.0 | Sailko
+highlights/l-aquila-2.jpg | https://commons.wikimedia.org/wiki/File:L%27Aquila,_basilica_di_Santa_Maria_di_Collemaggio.jpg | CC BY-SA 4.0 | Syrio
+highlights/l-aquila-3.jpg | https://commons.wikimedia.org/wiki/File:L%27Aquila,_Forte_Spagnolo_2007_by-RaBoe-5.jpg | CC BY-SA 2.5 | Ra Boe
+highlights/l-aquila-4.jpg | https://commons.wikimedia.org/wiki/File:Campo_Imperatore_sotto_le_nuvole.jpg | CC BY-SA 4.0 | Francesco Palermo
+cities/sulmona.jpg | https://commons.wikimedia.org/wiki/File:Sulmona_banner.jpg | CC BY-SA 4.0 | Lorenzo Testa
+highlights/sulmona-1.jpg | https://commons.wikimedia.org/wiki/File:Acquedotto_medievale_(Sulmona)_01.jpg | CC BY-SA 4.0 | Superchilum
+highlights/sulmona-2.jpg | https://commons.wikimedia.org/wiki/File:Complesso_della_Santissima_Annunziata_(Sulmona)_01.jpg | CC BY-SA 4.0 | Superchilum
+highlights/sulmona-3.jpg | https://commons.wikimedia.org/wiki/File:Museo_di_Pelino_07.jpg | CC BY-SA 4.0 | Superchilum
+cities/termoli.jpg | https://commons.wikimedia.org/wiki/File:Termoli,_ricostruzione_del_borgo_nel_%27600.png | CC BY-SA 4.0 | GP architecture 23
+highlights/termoli-1.jpg | https://commons.wikimedia.org/wiki/File:Termoli_-_castello_svevo.jpg | CC BY-SA 4.0 | Luca Aless
+highlights/termoli-2.jpg | https://commons.wikimedia.org/wiki/File:Termoli_-_centro_storico_con_abside_duomo.jpg | CC BY-SA 4.0 | Luca Aless
+highlights/termoli-3.jpg | https://commons.wikimedia.org/wiki/File:Termoli_-_Cattedrale_di_Santa_Maria_della_Purificazione_-_2023-09-10_22-00-02_012.jpg | CC BY-SA 4.0 | Tommasopaiano
+highlights/termoli-4.jpg | https://commons.wikimedia.org/wiki/File:Tremiti_panoramica.jpg | Public domain | Belfa77
+cities/maratea.jpg | https://commons.wikimedia.org/wiki/File:Maratea_-_Ruderi_di_Maratea_Superiore.jpg | CC BY-SA 4.0 | Benjamin Smith
+highlights/maratea-1.jpg | https://commons.wikimedia.org/wiki/File:Monte_San_Biagio_e_statua_del_Redentore.jpg | CC BY-SA 4.0 | Mngon [Giuseppe Cillis]
+highlights/maratea-2.jpg | https://commons.wikimedia.org/wiki/File:Maratea_-_Piazza_Buraglia_-_2.jpg | CC BY-SA 4.0 | Benjamin Smith
+highlights/maratea-3.jpg | https://commons.wikimedia.org/wiki/File:Porto_di_maratea_(veduta).jpg | CC BY-SA 4.0 | Lens02
+cities/reggio-calabria.jpg | https://www.flickr.com/photos/121773739@N03/29417141588 | CC PDM 1.0 | Giacomo Cusato
+highlights/reggio-calabria-1.jpg | https://commons.wikimedia.org/wiki/File:Reggio_Calabria_-_Museo_archeologico_nazionale_-_Bronzi_di_Riace_-_11.jpg | CC BY-SA 4.0 | Benjamin Smith
+highlights/reggio-calabria-2.jpg | https://commons.wikimedia.org/wiki/File:Reggio_Calabria_-_Lungomare_Falcomat%C3%A0_-_2.jpg | CC BY-SA 4.0 | Benjamin Smith
+highlights/reggio-calabria-3.jpg | https://commons.wikimedia.org/wiki/File:Reggio_Calabria_-_Duomo_di_notte.jpg | CC BY-SA 4.0 | Benjamin Smith
+highlights/reggio-calabria-4.jpg | https://commons.wikimedia.org/wiki/File:Reggio_Calabria_-_Castello_Aragonese_-_4.jpg | CC BY-SA 4.0 | Benjamin Smith
+cities/scilla.jpg | https://commons.wikimedia.org/wiki/File:Scilla_-_Vista_da_via_Cristoforo_Colombo_-_6.jpg | CC BY-SA 4.0 | Benjamin Smith
+highlights/scilla-1.jpg | https://commons.wikimedia.org/wiki/File:Scilla_-_Castello_Ruffo_-_3.jpg | CC BY-SA 4.0 | Benjamin Smith
+highlights/scilla-2.jpg | https://commons.wikimedia.org/wiki/File:Scilla_-_Chianalea_-_1.jpg | CC BY-SA 4.0 | Benjamin Smith
+highlights/scilla-3.jpg | https://commons.wikimedia.org/wiki/File:Scilla_-_Vista_dalla_piazza_San_Rocco_-_1.jpg | CC BY-SA 4.0 | Benjamin Smith
+cities/bosa.jpg | https://commons.wikimedia.org/wiki/File:%2BDie_Stadt_Bosa_an_der_Westk%C3%BCste_Sardiniens._14.jpg | CC BY-SA 4.0 | Holger Uwe Schmitt
+highlights/bosa-1.jpg | https://commons.wikimedia.org/wiki/File:Bosa,_castello_malaspina_04.JPG | CC BY-SA 3.0 | Sailko
+highlights/bosa-2.jpg | https://commons.wikimedia.org/wiki/File:Bosa_Sardaigne.jpg | CC BY-SA 3.0 | Gzzz
+highlights/bosa-3.jpg | https://commons.wikimedia.org/wiki/File:Bosa.Panoramica_lungo_Temo,Ponte_vecchio_e_le_conce.jpg | CC BY-SA 3.0 | FAndreaf

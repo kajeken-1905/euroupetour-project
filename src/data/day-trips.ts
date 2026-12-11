@@ -313,6 +313,14 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'tivoli',
       tip: '기차나 버스로 약 1시간. 빌라 데스테의 분수 정원과 하드리아누스의 빌라 아드리아나를 봅니다.|About 1 hr by train or bus: the fountain gardens of Villa d’Este and Hadrian’s Villa Adriana.',
     },
+    {
+      to: 'viterbo',
+      tip: '기차로 약 1시간 50분. 교황 궁전과 중세 산 펠레그리노 구역을 봅니다.|About 1 hr 50 by train: the Palace of the Popes and the medieval San Pellegrino quarter.',
+    },
+    {
+      to: 'l-aquila',
+      tip: '버스로 약 1시간 45분. 지진 뒤 다시 일어선 아브루초의 주도와 99개 물줄기 분수를 봅니다.|About 1 hr 45 by bus: Abruzzo’s rebuilt capital and its fountain of 99 spouts.',
+    },
   ],
   milan: [
     {
@@ -418,6 +426,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'treviso',
       tip: '기차로 약 40분. 운하 마을 구시가와 생선 시장 섬을 봅니다.|About 40 min by train: the canal-side old town and the fish-market island.',
     },
+    {
+      to: 'bassano-del-grappa',
+      tip: '기차로 약 1시간 10분. 팔라디오의 나무 다리와 그라파의 도시를 봅니다.|About 1 hr 10 by train: Palladio’s wooden bridge and the home of grappa.',
+    },
   ],
   verona: [
     {
@@ -453,6 +465,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'ravenna',
       tip: '산 비탈레 성당 등 비잔틴 모자이크 성당들을 봅니다.|The Byzantine mosaics of San Vitale and the other churches.',
+    },
+    {
+      to: 'rimini',
+      tip: '기차로 약 1시간. 로마 다리와 개선문, 아드리아해 해변을 봅니다.|About 1 hr by train: the Roman bridge and arch, and the Adriatic beach.',
     },
   ],
   naples: [
@@ -3217,6 +3233,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'udine',
       tip: '기차로 약 1시간. 베네치아풍 광장과 언덕 위 성, 티에폴로의 프레스코를 봅니다.|About 1 hr by train: the Venetian-style square, the hilltop castle and Tiepolo’s frescoes.',
     },
+    {
+      to: 'aquileia',
+      tip: '기차와 버스로 약 1시간 15분. 로마 항구 도시의 유적과 대성당 모자이크를 봅니다.|About 1 hr 15 by train and bus: the Roman port ruins and the basilica mosaics.',
+    },
   ],
   'san-gimignano': [
     {
@@ -3262,6 +3282,48 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'modica',
       tip: '버스로 약 25분. 이웃 바로크 도시와 모디카 초콜릿을 맛봅니다.|About 25 min by bus: the neighbouring Baroque town and its chocolate.',
+    },
+  ],
+  turin: [
+    {
+      to: 'alba',
+      tip: '기차로 약 1시간 15분. 송로버섯의 도시 알바와 바롤로 와인 언덕을 찾습니다.|About 1 hr 15 by train: Alba, the truffle town, and the Barolo wine hills.',
+    },
+  ],
+  padua: [
+    {
+      to: 'bassano-del-grappa',
+      tip: '기차로 약 1시간. 알피니 다리와 그라파 박물관을 봅니다.|About 1 hr by train: the Ponte degli Alpini and the grappa museum.',
+    },
+  ],
+  udine: [
+    {
+      to: 'aquileia',
+      tip: '버스로 약 1시간. 대성당의 4세기 모자이크와 로마 유적을 봅니다.|About 1 hr by bus: the basilica’s 4th-century mosaics and the Roman ruins.',
+    },
+  ],
+  rimini: [
+    {
+      to: 'loreto',
+      tip: '기차로 약 1시간 30분. 산타 카사 대성당과 아드리아해 전망을 봅니다.|About 1 hr 30 by train: the Basilica of the Holy House and Adriatic views.',
+    },
+  ],
+  'l-aquila': [
+    {
+      to: 'sulmona',
+      tip: '기차로 약 1시간 10분. 중세 수도교의 광장과 콘페티 가게를 찾습니다.|About 1 hr 10 by train: the aqueduct square and the confetti shops.',
+    },
+  ],
+  'reggio-calabria': [
+    {
+      to: 'scilla',
+      tip: '기차로 약 25분. 해협의 성과 바다에 붙은 어부 마을 키아넬레아를 봅니다.|About 25 min by train: the castle on the strait and the sea-lapped fishing quarter of Chianalea.',
+    },
+  ],
+  alghero: [
+    {
+      to: 'bosa',
+      tip: '버스로 약 1시간 15분. 강가의 색색 마을과 언덕 위 성을 봅니다.|About 1 hr 15 by bus: the colourful riverside town and its hilltop castle.',
     },
   ],
 }

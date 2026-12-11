@@ -1780,6 +1780,73 @@ export const hubsWest: Record<string, RawCityHubs> = {
     rail: [['Modica', '모디카역']],
     bus: [['Modica (Piazzale Falcone e Borsellino)', '모디카 버스 정류장', '시라쿠사·라구사·카타니아행 버스|buses to Siracusa, Ragusa and Catania']],
   },
+  viterbo: {
+    air: [FCO()],
+    rail: [['Viterbo Porta Romana', '비테르보 포르타 로마나역', '로마행 지역 열차|regional trains to Rome']],
+    bus: [['Viterbo (Riello)', '비테르보 버스터미널', '코트랄 버스|Cotral buses']],
+  },
+  alba: {
+    air: [['Torino Caselle (TRN)', '토리노 공항 (TRN)', '토리노|Turin']],
+    rail: [['Alba', '알바역', '브라를 거쳐 토리노로|to Turin via Bra']],
+    bus: [['Alba (Piazza Medford)', '알바 버스 정류장', '토리노·쿠네오행 버스|buses to Turin and Cuneo']],
+  },
+  'bassano-del-grappa': {
+    air: [VCE(), ['Treviso Canova (TSF)', '트레비소 공항 (TSF)', '트레비소|Treviso']],
+    rail: [['Bassano del Grappa', '바사노델그라파역', '베네치아·파도바행 지역 열차|regional trains to Venice and Padua']],
+    bus: [['Bassano del Grappa (autostazione)', '바사노 버스터미널']],
+  },
+  aquileia: {
+    air: [['Trieste Friuli Venezia Giulia (TRS)', '트리에스테 공항 (TRS)', '론키 데이 레조날리|Ronchi dei Legionari']],
+    rail: [['Cervignano-Aquileia-Grado', '체르비냐노역', '버스로 약 15분|about 15 min by bus']],
+    bus: [['Aquileia', '아퀼레이아 버스 정류장', '우디네·그라도행 버스|buses to Udine and Grado']],
+  },
+  rimini: {
+    air: [['Rimini Federico Fellini (RMI)', '리미니 공항 (RMI)', '시내 남쪽|south of the city']],
+    rail: [['Rimini', '리미니역', '구시가와 해변 사이|between the old town and the beach']],
+  },
+  'ascoli-piceno': {
+    air: [['Abruzzo (PSR)', '아브루초 공항 (PSR)', '페스카라|Pescara'], ['Ancona Falconara (AOI)', '안코나 공항 (AOI)', '안코나|Ancona']],
+    rail: [['Ascoli Piceno', '아스콜리피체노역', '산베네데토행 지선|branch line to San Benedetto']],
+    bus: [['Ascoli Piceno (Viale de Gasperi)', '아스콜리 버스 정류장', '로마행 장거리 버스|long-distance buses to Rome']],
+  },
+  loreto: {
+    air: [['Ancona Falconara (AOI)', '안코나 공항 (AOI)', '안코나|Ancona']],
+    rail: [['Loreto', '로레토역', '언덕 아래 · 버스나 걸어서 약 25분|below the hill; bus or about 25 min on foot']],
+  },
+  'l-aquila': {
+    air: [['Abruzzo (PSR)', '아브루초 공항 (PSR)', '페스카라|Pescara'], FCO()],
+    rail: [['L’Aquila', '라퀼라역', '술모나행 지역 열차|regional trains to Sulmona']],
+    bus: [['L’Aquila (Terminal Collemaggio)', '라퀼라 버스터미널', '로마행 버스|buses to Rome']],
+  },
+  sulmona: {
+    air: [['Abruzzo (PSR)', '아브루초 공항 (PSR)', '페스카라|Pescara']],
+    rail: [['Sulmona', '술모나역', '라퀼라·페스카라·로마행|trains to L’Aquila, Pescara and Rome']],
+    bus: [['Sulmona (Piazza Capograssi)', '술모나 버스 정류장']],
+  },
+  termoli: {
+    air: [['Abruzzo (PSR)', '아브루초 공항 (PSR)', '페스카라|Pescara']],
+    rail: [['Termoli', '테르몰리역', '아드리아해 본선 · 바리·볼로냐행|Adriatic main line to Bari and Bologna']],
+    bus: [['Termoli (Terminal bus)', '테르몰리 버스터미널']],
+    port: [['Porto di Termoli', '테르몰리 항구', '트레미티 제도행 배|boats to the Tremiti Islands']],
+  },
+  maratea: {
+    air: [NAP()],
+    rail: [['Maratea', '마라테아역', '나폴리·살레르노행 열차 · 마을까지 버스|trains to Naples and Salerno; bus to the village']],
+    port: [['Porto di Maratea', '마라테아 항구', '해안 보트 투어|coastal boat trips']],
+  },
+  'reggio-calabria': {
+    air: [['Reggio Calabria (REG)', '레조칼라브리아 공항 (REG)', '시내 남쪽|south of the city'], ['Lamezia Terme (SUF)', '라메치아 테르메 공항 (SUF)', '칼라브리아|Calabria']],
+    rail: [['Reggio di Calabria Centrale', '레조칼라브리아 중앙역', '나폴리·로마행 열차|trains to Naples and Rome']],
+    port: [['Porto di Reggio Calabria', '레조 항구', '메시나행 쾌속선|fast boats to Messina']],
+  },
+  scilla: {
+    air: [['Reggio Calabria (REG)', '레조칼라브리아 공항 (REG)', '시내 남쪽|south of the city']],
+    rail: [['Scilla', '실라역', '레조칼라브리아행 지역 열차|regional trains to Reggio Calabria']],
+  },
+  bosa: {
+    air: [['Alghero Fertilia (AHO)', '알게로 공항 (AHO)', '알게로|Alghero']],
+    bus: [['Bosa (Piazza Zanetti)', '보사 버스 정류장', '알게로·사사리행 버스|buses to Alghero and Sassari']],
+  },
   taormina: {
     air: [CTA()],
     rail: [['Taormina–Giardini', '타오르미나-자르디니역', '해안 · 언덕 위 시내까지 버스|on the coast · bus up to town']],

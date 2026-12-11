@@ -8958,6 +8958,146 @@ export const cityTransitById: Record<string, CityTransit> = {
       ta('trenitalia'),
     ],
   },
+  viterbo: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '구시가는 걸어서 다니고, 온천과 빌라 란테는 버스로 갑니다.',
+      en: 'Walk the old town; buses run to the spa and Villa Lante.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  alba: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '구시가는 걸어서 다니고, 와이너리는 차나 투어가 편합니다.',
+      en: 'Walk the old town; a car or tour is easiest for the wineries.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  'bassano-del-grappa': {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다.',
+      en: 'Walk around town.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  aquileia: {
+    modes: ['walk', 'bike'],
+    howTo: {
+      ko: '마을과 유적은 걸어서 다닙니다.',
+      en: 'Walk the village and the ruins.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  rimini: {
+    modes: ['walk', 'bus', 'bike'],
+    howTo: {
+      ko: '구시가와 해변은 걸어서 다니고, 해안을 따라 버스가 다닙니다.',
+      en: 'Walk the old town and beach; buses run along the coast.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  'ascoli-piceno': {
+    modes: ['walk'],
+    howTo: {
+      ko: '구시가는 걸어서 다닙니다.',
+      en: 'Walk the old town.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  loreto: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '언덕 위 마을은 걸어서 다니고, 역에서는 버스가 다닙니다.',
+      en: 'Walk the hilltop town; buses run up from the station.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  'l-aquila': {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '구시가는 걸어서 다니고, 버스로 콜레마조와 역을 잇습니다.',
+      en: 'Walk the old town; buses link Collemaggio and the station.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  sulmona: {
+    modes: ['walk'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다.',
+      en: 'Walk around town.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  termoli: {
+    modes: ['walk', 'ferry'],
+    howTo: {
+      ko: '시내와 구시가는 걸어서 다닙니다.',
+      en: 'Walk the town and old quarter.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  maratea: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '마을 사이를 버스나 차로 다닙니다.',
+      en: 'Get between the hamlets by bus or car.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  'reggio-calabria': {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 버스가 역과 공항을 잇습니다. 메시나엔 배로 건넙니다.',
+      en: 'Walk the centre; buses link the station and airport, and boats cross to Messina.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  scilla: {
+    modes: ['walk'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다. 역에서 키아넬레아까지 내리막입니다.',
+      en: 'Walk the village; it is downhill from the station to Chianalea.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
+  bosa: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the village.',
+    },
+    apps: [
+      ta('trenitalia'),
+    ],
+  },
   taormina: {
     modes: ['bus', 'train', 'taxi', 'walk'],
     howTo: {

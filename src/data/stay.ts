@@ -2290,6 +2290,55 @@ export const STAY: Record<string, StayArea[]> = {
     a('모디카에서 묵기', 'In Modica', 'Modica', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
     a('시라쿠사에서 다녀오기', 'Base in Siracusa', 'Siracusa', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간 30분입니다.|About 1 hr 30 by bus.'),
   ],
+  viterbo: [
+    a('구시가', 'Old town', 'Viterbo', '처음 가는 여행에 추천|Best for a first visit', '산 로렌초 광장과 플레비시토 광장 사이로, 교황 궁전과 산 펠레그리노가 걸어서 닿습니다.|Between Piazza San Lorenzo and Piazza del Plebiscito, with the papal palace and San Pellegrino on foot.'),
+  ],
+  alba: [
+    a('구시가', 'Old town', 'Alba', '처음 가는 여행에 추천|Best for a first visit', '리소르지멘토 광장 주변으로, 식당과 와인 바가 걸어서 닿습니다.|Around Piazza Risorgimento, with restaurants and wine bars on foot.'),
+  ],
+  'bassano-del-grappa': [
+    a('바사노에서 묵기', 'In Bassano', 'Bassano del Grappa', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('파도바에서 다녀오기', 'Base in Padua', 'Padova', '거점에서 다녀오기|Day trip from a base', '기차로 약 1시간입니다.|About 1 hr by train.'),
+  ],
+  aquileia: [
+    a('아퀼레이아에서 묵기', 'In Aquileia', 'Aquileia', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('우디네에서 다녀오기', 'Base in Udine', 'Udine', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간입니다.|About 1 hr by bus.'),
+  ],
+  rimini: [
+    a('마리나 첸트로', 'Marina Centro', 'Marina Centro Rimini', '처음 가는 여행에 추천|Best for a first visit', '역에서 해변 쪽 동네로, 해변과 구시가가 모두 걸어서 닿습니다.|The district between the station and the beach, with both the sea and the old town on foot.'),
+    a('구시가', 'Old town', 'Centro storico Rimini', '조용한 숙소|For a quieter stay', '로마 유적과 식당 사이의 조용한 동네입니다.|A quieter area among the Roman monuments and restaurants.'),
+  ],
+  'ascoli-piceno': [
+    a('구시가', 'Old town', 'Ascoli Piceno', '처음 가는 여행에 추천|Best for a first visit', '포폴로 광장 주변으로, 볼거리와 식당이 모두 걸어서 닿습니다.|Around the Piazza del Popolo, with sights and restaurants on foot.'),
+  ],
+  loreto: [
+    a('로레토에서 묵기', 'In Loreto', 'Loreto', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('리미니에서 다녀오기', 'Base in Rimini', 'Rimini', '거점에서 다녀오기|Day trip from a base', '기차로 약 1시간 30분입니다.|About 1 hr 30 by train.'),
+  ],
+  'l-aquila': [
+    a('구시가', 'Old town', 'L\'Aquila', '처음 가는 여행에 추천|Best for a first visit', '코르소 비토리오 에마누엘레 주변으로, 복원된 광장과 식당이 걸어서 닿습니다.|Around Corso Vittorio Emanuele, with the restored squares and restaurants on foot.'),
+  ],
+  sulmona: [
+    a('술모나에서 묵기', 'In Sulmona', 'Sulmona', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('라퀼라에서 다녀오기', 'Base in L’Aquila', 'L\'Aquila', '거점에서 다녀오기|Day trip from a base', '기차로 약 1시간 10분입니다.|About 1 hr 10 by train.'),
+  ],
+  termoli: [
+    a('구시가와 해변', 'Old town & beach', 'Termoli', '처음 가는 여행에 추천|Best for a first visit', '성벽 마을과 역 사이로, 항구와 해변이 걸어서 닿습니다.|Between the walled quarter and the station, with the harbour and beach on foot.'),
+  ],
+  maratea: [
+    a('항구와 구시가', 'Harbour & old village', 'Maratea', '처음 가는 여행에 추천|Best for a first visit', '항구 쪽은 바다와 식당이, 구시가 쪽은 조용한 골목이 가깝습니다.|Stay by the harbour for the sea and restaurants, or in the old village for quiet lanes.'),
+  ],
+  'reggio-calabria': [
+    a('해안 산책로 주변', 'Around the seafront', 'Reggio Calabria', '처음 가는 여행에 추천|Best for a first visit', '팔코마타 산책로와 가리발디 거리 사이로, 박물관과 식당이 걸어서 닿습니다.|Between the Lungomare and Corso Garibaldi, with the museum and restaurants on foot.'),
+  ],
+  scilla: [
+    a('실라에서 묵기', 'In Scilla', 'Scilla', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('레조칼라브리아에서 다녀오기', 'Base in Reggio Calabria', 'Reggio Calabria', '거점에서 다녀오기|Day trip from a base', '기차로 약 25분입니다.|About 25 min by train.'),
+  ],
+  bosa: [
+    a('보사에서 묵기', 'In Bosa', 'Bosa', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('알게로에서 다녀오기', 'Base in Alghero', 'Alghero', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간 15분이고, 해안 도로를 차로 가면 경치가 좋습니다.|About 1 hr 15 by bus; the coast road is a scenic drive.'),
+  ],
   taormina: [
     a('역사 지구', 'Historic centre', 'Corso Umberto, Taormina', '처음 가는 여행에 추천|Best for a first visit', '움베르토 거리와 그리스 극장, 카페를 걸어서 다닙니다. 호텔보다 B&B가 많고 가장 비쌉니다.|Corso Umberto, the Greek theatre and cafés on foot; more B&Bs than hotels, and the priciest area.'),
     a('마차로 만', 'Mazzarò Bay', 'Mazzarò, Taormina', '해변과 바다 전망|Beach and sea views', '언덕 아래 해변 지구로 케이블카를 타면 시내까지 몇 분입니다.|The beach area below town, minutes from the centre by cable car.'),
