@@ -498,7 +498,6 @@ export const HIGHLIGHT_GEO: Record<string, [number, number]> = {
   'lofoten-h5': [67.87962, 12.98404],
   'lofoten-h6': [67.92784, 13.0714],
   'vesteralen-h2': [69.32401, 16.11591],
-  'vesteralen-h3': [69.29572, 16.03033],
   'honningsvag-h1': [71.16995, 25.78589],
   'honningsvag-h2': [71.18499, 25.6765],
   'honningsvag-h3': [71.13765, 25.34523],

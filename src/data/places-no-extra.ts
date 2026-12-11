@@ -3,7 +3,6 @@ import type { Place } from '../types'
 
 export const placesNOExtra: Place[] = [
   // —— bergen ——
-  place('bergen-fine_dining-1', 'bergen', 'fine_dining', 'Restaurant 1877', 'Vetrlidsallmenningen 2, Bergen', '1876년 지은 옛 육류 시장 건물의 레스토랑. 노르웨이 전통에 뿌리를 둔 5코스 메뉴를 냅니다.', 'Restaurant in the 1876 meat-market building, serving a five-course menu rooted in Norwegian tradition.'),
   place('bergen-fine_dining-3', 'bergen', 'fine_dining', 'Lysverket', 'Rasmus Meyers Allé 9, 5015 Bergen', 'KODE 미술관 건물 안의 미쉐린 1스타 레스토랑. 화~토 저녁에 엽니다.', 'One-Michelin-star restaurant in the KODE art museum building; Tuesday to Saturday evenings.', { michelin: 'star1', image: '/places/bergen-fine_dining-3.jpg' }),
   place('bergen-fine_dining-4', 'bergen', 'fine_dining', 'Gaptrast', 'Baneveien 16, 5010 Bergen', '서부 노르웨이 식재료로 요리하는 미쉐린 2스타 레스토랑(2026년 승급). 수~토 저녁에 엽니다.', 'Two-Michelin-star restaurant cooking with western Norwegian produce (promoted in 2026); Wednesday to Saturday evenings.', { michelin: 'star2' }),
 
@@ -20,7 +19,7 @@ export const placesNOExtra: Place[] = [
 
   // —— tromso ——
   place('tromso-fine_dining-1', 'tromso', 'fine_dining', 'Restaurant Smak', 'Stakkevollvegen 39, 9010 Tromsø', '2010년부터 셰프 부부가 운영하는 22석 파인다이닝. 북노르웨이 식재료로 요리하고 수~토요일 저녁만 엽니다.', '22-seat fine-dining room run by a chef couple since 2010, cooking with Northern Norwegian produce; dinner Wednesday to Saturday.'),
-  place('tromso-fine_dining-2', 'tromso', 'fine_dining', 'Hildr', 'Skippergata 11, 9008 Tromsø', '1833년 건물의 레스토랑. 북노르웨이 식재료에 국제 풍미를 더하고 화~토요일 저녁만 엽니다.', 'Restaurant in an 1833 building mixing Northern Norwegian produce with international flavours; dinner Tuesday to Saturday.'),
+  place('tromso-fine_dining-2', 'tromso', 'fine_dining', 'Hildr', 'Skippergata 11, 9008 Tromsø', '1833년 건물의 레스토랑. 북노르웨이 식재료에 국제 풍미를 더하고 화~토요일 저녁만 엽니다.', 'Restaurant in an 1833 building mixing Northern Norwegian produce with international flavours; dinner Tuesday to Saturday.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Hildr%20Gastro%20Bar%20Troms%C3%B8' }),
   place('tromso-fine_dining-3', 'tromso', 'fine_dining', 'Fiskekompaniet', 'Killengrens gate 6, 9008 Tromsø', '항구 옆 해산물 레스토랑. 저녁엔 3·5코스 메뉴와 굴·캐비아를 냅니다.', 'Harbourside seafood restaurant with three- and five-course dinner menus, oysters and caviar.'),
 
   place('tromso-bakery-1', 'tromso', 'bakery', 'Vervet Bakeri', 'Gjøastredet 1, 9008 Tromsø', '베르베트 신시가지의 동네 빵집. 빵 굽는 모습을 볼 수 있습니다.', 'Neighbourhood bakery in the new Vervet district where you can watch the baking.'),
@@ -108,14 +107,13 @@ export const placesNOExtra: Place[] = [
   place('voss-fine_dining-2', 'voss', 'fine_dining', 'Vossa Sushi', 'Uttrågata 29, Voss', '보스의 초밥집. 구글 지도 평점 4.8.', 'Sushi restaurant in Voss. Rated 4.8 on Google Maps.'),
   place('voss-bakery-1', 'voss', 'bakery', 'VossaBakst', 'Vangsgata 38, Voss', '보스의 빵집. 구글 지도 평점 4.5.', 'Bakery in Voss. Rated 4.5 on Google Maps.'),
   place('voss-cafe-1', 'voss', 'cafe', 'Vangen Café', 'Hestavangen 3, Voss', '보스의 카페. 구글 지도 평점 4.5.', 'Café in Voss. Rated 4.5 on Google Maps.'),
-  place('voss-cafe-2', 'voss', 'cafe', 'Skrot Kafé & Bar', 'Vangsgata 31, Voss', '보스의 카페·바. 구글 지도 평점 4.8.', 'Café and bar in Voss. Rated 4.8 on Google Maps.'),
+  place('voss-cafe-2', 'voss', 'cafe', 'Skrot Kafé & Bar', 'Vangsgata 31, Voss', '보스의 카페·바. 구글 지도 평점 4.8.', 'Café and bar in Voss. Rated 4.8 on Google Maps.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Skrot%20Kaf%C3%A9%20Voss' }),
 
   // —— odda: restaurants, bakeries and cafés (2026-11-13) ——
   place('odda-fine_dining-1', 'odda', 'fine_dining', 'Aaks Bistro', 'Eitrheimsvegen 10, Odda', '오다의 노르웨이 요리 식당. 구글 지도 평점 4.8.', 'Norwegian restaurant in Odda. Rated 4.8 on Google Maps.'),
   place('odda-fine_dining-2', 'odda', 'fine_dining', 'Ferskvaren', 'Røldalsvegen 31, Odda', '오다의 노르웨이 요리 식당. 구글 지도 평점 4.6.', 'Norwegian restaurant in Odda. Rated 4.6 on Google Maps.'),
   place('odda-fine_dining-3', 'odda', 'fine_dining', 'Langhuset Restaurant', 'Hjøllovegen 12, Odda', '오다의 노르웨이 요리 식당. 구글 지도 평점 4.5.', 'Norwegian restaurant in Odda. Rated 4.5 on Google Maps.'),
   place('odda-cafe-1', 'odda', 'cafe', 'Cafe Verket', 'Smelteverket 8, Odda', '오다의 옛 제련소 단지의 카페. 구글 지도 평점 4.7.', 'Café in the old smelter complex in Odda. Rated 4.7 on Google Maps.'),
-  place('odda-cafe-2', 'odda', 'cafe', 'Kafe Pause', 'Røldalsvegen 18-24, Odda', '오다의 카페. 구글 지도 평점 4.3.', 'Café in Odda. Rated 4.3 on Google Maps.'),
 
   // —— geiranger: restaurants, bakeries and cafés (2026-11-13) ——
   place('geiranger-fine_dining-1', 'geiranger', 'fine_dining', 'Brasserie Posten', 'Geirangervegen 4, Geiranger', '예이랑에르의 레스토랑. 구글 지도 평점 4.6.', 'Restaurant in Geiranger. Rated 4.6 on Google Maps.'),
@@ -123,7 +121,7 @@ export const placesNOExtra: Place[] = [
 
   // —— roros: restaurants, bakeries and cafés (2026-11-13) ——
   place('roros-fine_dining-1', 'roros', 'fine_dining', 'Burger and beers', 'Henrik Grønns vei 6, Røros', '뢰로스의 버거 식당. 구글 지도 평점 4.7.', 'Burger restaurant in Røros. Rated 4.7 on Google Maps.'),
-  place('roros-bakery-1', 'roros', 'bakery', 'Trygstad bakeri og konditori', 'Kjerkgata 12, Røros', '뢰로스의 빵집·제과점. 구글 지도 평점 4.6.', 'Bakery and pâtisserie in Røros. Rated 4.6 on Google Maps.'),
+  place('roros-bakery-1', 'roros', 'bakery', 'Trygstad bakeri og konditori', 'Kjerkgata 12, Røros', '뢰로스의 빵집·제과점. 구글 지도 평점 4.6.', 'Bakery and pâtisserie in Røros. Rated 4.6 on Google Maps.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Trygstad%20bakeri%20R%C3%B8ros' }),
   place('roros-bakery-2', 'roros', 'bakery', 'Bakeriet på Røros', 'Hans Aasengata 5, Røros', '뢰로스의 빵집. 구글 지도 평점 4.5.', 'Bakery in Røros. Rated 4.5 on Google Maps.'),
 
   // —— bodo: restaurants, bakeries and cafés (2026-11-13) ——
@@ -146,14 +144,14 @@ export const placesNOExtra: Place[] = [
   place('lofoten-bakery-1', 'lofoten', 'bakery', 'Bakeriet på Å', 'Å vegen 21, Å', '오(Å) 마을의 빵집. 구글 지도 평점 4.5.', 'Bakery in Å. Rated 4.5 on Google Maps.'),
   place('lofoten-bakery-2', 'lofoten', 'bakery', 'Lofoten Bakeri', 'Storgata 34, Leknes', '레크네스의 빵집. 구글 지도 평점 4.5.', 'Bakery in Leknes. Rated 4.5 on Google Maps.'),
   place('lofoten-cafe-1', 'lofoten', 'cafe', 'Henningsvær Lysstøperi og Cafe', 'Gammelveien 2, Henningsvær', '헨닝스베르의 양초 공방 카페. 구글 지도 평점 4.7.', 'Candle workshop and café in Henningsvær. Rated 4.7 on Google Maps.'),
-  place('lofoten-cafe-2', 'lofoten', 'cafe', 'Klatrekaféen', 'Misværveien 10, Henningsvær', '헨닝스베르의 카페. 구글 지도 평점 4.6.', 'Café in Henningsvær. Rated 4.6 on Google Maps.'),
+  place('lofoten-cafe-2', 'lofoten', 'cafe', 'Klatrekaféen', 'Misværveien 10, Henningsvær', '헨닝스베르의 카페. 구글 지도 평점 4.6.', 'Café in Henningsvær. Rated 4.6 on Google Maps.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Klatrekafeen%20Henningsv%C3%A6r' }),
   place('lofoten-cafe-3', 'lofoten', 'cafe', 'Deja Brew', 'Sivert Nilsens gt. 26, Svolvær', '스볼베르의 커피 전문점. 구글 지도 평점 4.7.', 'Coffee bar in Svolvær. Rated 4.7 on Google Maps.'),
-  place('lofoten-cafe-4', 'lofoten', 'cafe', 'Chocolateroom', 'Gravdalsgata 15, Leknes', '레크네스의 카페. 구글 지도 평점 4.9.', 'Café in Leknes. Rated 4.9 on Google Maps.'),
+  place('lofoten-cafe-4', 'lofoten', 'cafe', 'Chocolateroom', 'Gravdalsgata 15, Leknes', '레크네스의 카페. 구글 지도 평점 4.9.', 'Café in Leknes. Rated 4.9 on Google Maps.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Chocolateroom%20Leknes&query_place_id=ChIJ8d2ill4T3kURZi7JartrA60' }),
 
   // —— honningsvag: restaurants, bakeries and cafés (2026-11-13) ——
   place('honningsvag-fine_dining-1', 'honningsvag', 'fine_dining', 'Corner Spiseri', 'Fiskeriveien 2A, Honningsvåg', '호닝스보그의 레스토랑. 구글 지도 평점 4.4.', 'Restaurant in Honningsvåg. Rated 4.4 on Google Maps.'),
   place('honningsvag-fine_dining-2', 'honningsvag', 'fine_dining', 'Havly Restaurant', 'Storgata 12B, Honningsvåg', '호닝스보그의 레스토랑. 구글 지도 평점 4.4.', 'Restaurant in Honningsvåg. Rated 4.4 on Google Maps.'),
-  place('honningsvag-fine_dining-3', 'honningsvag', 'fine_dining', 'Soi 9 Restaurant & Bar', 'Sjøgata 6, Honningsvåg', '호닝스보그의 태국 요리 식당. 구글 지도 평점 4.5.', 'Thai restaurant in Honningsvåg. Rated 4.5 on Google Maps.'),
+  place('honningsvag-fine_dining-3', 'honningsvag', 'fine_dining', 'Soi 9 Restaurant & Bar', 'Sjøgata 6, Honningsvåg', '호닝스보그의 태국 요리 식당. 구글 지도 평점 4.5.', 'Thai restaurant in Honningsvåg. Rated 4.5 on Google Maps.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Soi%209%20Restaurant%20%26%20Bar%20Sj%C3%B8gata%206%20Honningsv%C3%A5g' }),
   place('honningsvag-bakery-1', 'honningsvag', 'bakery', 'Honni Bakes', 'Sjøgata 2, Honningsvåg', '호닝스보그의 빵집. 구글 지도 평점 4.6.', 'Bakery in Honningsvåg. Rated 4.6 on Google Maps.'),
   place('honningsvag-cafe-1', 'honningsvag', 'cafe', 'NOR Cafe & Bistro', 'Holmen 6B, Honningsvåg', '호닝스보그의 카페·비스트로. 구글 지도 평점 4.7.', 'Café and bistro in Honningsvåg. Rated 4.7 on Google Maps.'),
   place('honningsvag-cafe-2', 'honningsvag', 'cafe', 'KOS Kitchen and Small Shop', 'Storgata 22, Honningsvåg', '호닝스보그의 카페. 구글 지도 평점 4.5.', 'Café in Honningsvåg. Rated 4.5 on Google Maps.'),
@@ -174,15 +172,15 @@ export const placesNOExtra: Place[] = [
   place('kongsberg-fine_dining-3', 'kongsberg', 'fine_dining', 'Vår Bistro', 'Nymoens Skrågate 2, Kongsberg, Norway', '비스트로. 구글 지도 평점 4.6(리뷰 213개).', 'Bistro. Rated 4.6 on Google Maps (213 reviews).'),
   place('kongsberg-fine_dining-4', 'kongsberg', 'fine_dining', 'Kraft Pizzeria Kongsberg', '17. Mai Gata, Kongsberg, Norway', '피자 식당. 구글 지도 평점 4.6(리뷰 193개).', 'Pizza restaurant. Rated 4.6 on Google Maps (193 reviews).'),
   place('kongsberg-fine_dining-5', 'kongsberg', 'fine_dining', 'Velvet Restaurant & Bar', 'Storgata 6, Kongsberg, Norway', '레스토랑. 구글 지도 평점 4.5(리뷰 138개).', 'Restaurant. Rated 4.5 on Google Maps (138 reviews).'),
-  place('kongsberg-bakery-1', 'kongsberg', 'bakery', 'Lågen Bakeri og Konditori', 'Bussedalen 1, Kongsberg, Norway', '빵집. 구글 지도 평점 4.9(리뷰 85개).', 'Bakery. Rated 4.9 on Google Maps (85 reviews).'),
-  place('kongsberg-bakery-2', 'kongsberg', 'bakery', 'Lampeland Bakeri og Konditori', 'Dyrmyrgata 5, Kongsberg, Norway', '빵집. 구글 지도 평점 4.4(리뷰 85개).', 'Bakery. Rated 4.4 on Google Maps (85 reviews).'),
+  place('kongsberg-bakery-1', 'kongsberg', 'bakery', 'Lågen Bakeri og Konditori', 'Bussedalen 1, Kongsberg, Norway', '빵집. 구글 지도 평점 4.9(리뷰 85개).', 'Bakery. Rated 4.9 on Google Maps (85 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=L%C3%A5gen%20Bakeri%20Kongsberg' }),
+  place('kongsberg-bakery-2', 'kongsberg', 'bakery', 'Lampeland Bakeri og Konditori', 'Dyrmyrgata 5, Kongsberg, Norway', '빵집. 구글 지도 평점 4.4(리뷰 85개).', 'Bakery. Rated 4.4 on Google Maps (85 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Lampeland%20Bakeri%20Kongsberg' }),
   place('kongsberg-cafe-1', 'kongsberg', 'cafe', 'Kirkens Bymisjon Kafé Kongsberg', 'Stiksrudgata 1A, Kongsberg, Norway', '카페. 구글 지도 평점 4.8(리뷰 89개).', 'Café. Rated 4.8 on Google Maps (89 reviews).'),
 
   // —— tonsberg: restaurants, bakeries and cafés (2026-11-27) ——
   place('tonsberg-fine_dining-1', 'tonsberg', 'fine_dining', 'Grand Café Tønsberg', 'Storgaten 24, Tønsberg, Norway', '레스토랑. 구글 지도 평점 4.8(리뷰 147개).', 'Restaurant. Rated 4.8 on Google Maps (147 reviews).'),
   place('tonsberg-fine_dining-2', 'tonsberg', 'fine_dining', 'Kapadokya Restaurant Tønsberg', 'Nedre Langgate 28b, Tønsberg, Norway', '튀르키예 요리 레스토랑. 구글 지도 평점 4.7(리뷰 701개).', 'Turkish restaurant. Rated 4.7 on Google Maps (701 reviews).'),
   place('tonsberg-fine_dining-3', 'tonsberg', 'fine_dining', '2 Friends Steak House', 'Conradis gate 7, Tønsberg, Norway', '스테이크 하우스. 구글 지도 평점 4.7(리뷰 198개).', 'Steakhouse. Rated 4.7 on Google Maps (198 reviews).'),
-  place('tonsberg-fine_dining-4', 'tonsberg', 'fine_dining', 'Kverneriet Tønsberg', 'Rambergveien 15, Tønsberg, Norway', '햄버거 식당. 구글 지도 평점 4.6(리뷰 1759개).', 'Burger restaurant. Rated 4.6 on Google Maps (1759 reviews).'),
+  place('tonsberg-fine_dining-4', 'tonsberg', 'fine_dining', 'Kverneriet Tønsberg', 'Rambergveien 15, Tønsberg, Norway', '햄버거 식당. 구글 지도 평점 4.6(리뷰 1759개).', 'Burger restaurant. Rated 4.6 on Google Maps (1759 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Kverneriet%20T%C3%B8nsberg' }),
   place('tonsberg-fine_dining-5', 'tonsberg', 'fine_dining', 'Havariet', 'Nedre Langgate 30E, Tønsberg, Norway', '해산물 레스토랑. 구글 지도 평점 4.3(리뷰 1312개).', 'Seafood restaurant. Rated 4.3 on Google Maps (1312 reviews).'),
   place('tonsberg-bakery-1', 'tonsberg', 'bakery', 'Nøtterø Bakeri & Konditori Tønsberg Torg', 'Storgaten 39, Tønsberg, Norway', '빵집. 구글 지도 평점 4.3(리뷰 261개).', 'Bakery. Rated 4.3 on Google Maps (261 reviews).'),
   place('tonsberg-bakery-2', 'tonsberg', 'bakery', 'WITH Brød&Kaffe', 'Storgaten 29, Tønsberg, Norway', '빵집. 구글 지도 평점 4.3(리뷰 268개).', 'Bakery. Rated 4.3 on Google Maps (268 reviews).'),
@@ -193,19 +191,19 @@ export const placesNOExtra: Place[] = [
   place('arendal-fine_dining-1', 'arendal', 'fine_dining', 'Happy Time Pizza og Kebab Arendal', 'Tollbodgaten 5, Arendal, Norway', '피자 식당. 구글 지도 평점 4.7(리뷰 141개).', 'Pizza restaurant. Rated 4.7 on Google Maps (141 reviews).'),
   place('arendal-fine_dining-2', 'arendal', 'fine_dining', 'Hong Kong Restaurant Arendal', 'Østre gate 1, Arendal, Norway', '아시아 요리 레스토랑. 구글 지도 평점 4.6(리뷰 505개).', 'Asian restaurant. Rated 4.6 on Google Maps (505 reviews).'),
   place('arendal-fine_dining-3', 'arendal', 'fine_dining', 'Blom Restaurant', 'Langbryggen 9, Arendal, Norway', '타파스 바. 구글 지도 평점 4.6(리뷰 248개).', 'Tapas bar. Rated 4.6 on Google Maps (248 reviews).'),
-  place('arendal-bakery-1', 'arendal', 'bakery', 'Mikrobageriet Kloppene', 'Kloppene 7B, Arendal, Norway', '빵집. 구글 지도 평점 4.7(리뷰 116개).', 'Bakery. Rated 4.7 on Google Maps (116 reviews).'),
+  place('arendal-bakery-1', 'arendal', 'bakery', 'Mikrobageriet Kloppene', 'Kloppene 7B, Arendal, Norway', '빵집. 구글 지도 평점 4.7(리뷰 116개).', 'Bakery. Rated 4.7 on Google Maps (116 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Mikrobageriet%20Kloppene%20Arendal' }),
   place('arendal-bakery-2', 'arendal', 'bakery', 'Myrene Hjemmebakeri', 'Strømsbusletta 9, Arendal, Norway', '빵집. 구글 지도 평점 4.4(리뷰 118개).', 'Bakery. Rated 4.4 on Google Maps (118 reviews).'),
-  place('arendal-bakery-3', 'arendal', 'bakery', 'Baker Jørgensen Torvet', 'Torvet 11, Arendal, Norway', '빵집. 구글 지도 평점 4.3(리뷰 394개).', 'Bakery. Rated 4.3 on Google Maps (394 reviews).'),
+  place('arendal-bakery-3', 'arendal', 'bakery', 'Baker Jørgensen Torvet', 'Torvet 11, Arendal, Norway', '빵집. 구글 지도 평점 4.3(리뷰 394개).', 'Bakery. Rated 4.3 on Google Maps (394 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Baker%20J%C3%B8rgensen%20Torvet%20Arendal&query_place_id=ChIJ67xsgeeUR0YRouqiSDHEuKY' }),
   place('arendal-cafe-1', 'arendal', 'cafe', 'Kolonialen kafé', 'Løddesølveien 1, Arendal, Norway', '카페. 구글 지도 평점 4.7(리뷰 156개).', 'Café. Rated 4.7 on Google Maps (156 reviews).'),
   place('arendal-cafe-2', 'arendal', 'cafe', 'Cafe Victor', 'Kirkegaten 5, Arendal, Norway', '카페. 구글 지도 평점 4.5(리뷰 361개).', 'Café. Rated 4.5 on Google Maps (361 reviews).'),
-  place('arendal-cafe-3', 'arendal', 'cafe', 'Koselig Café', 'Torvgaten 3, Arendal, Norway', '디저트 가게. 구글 지도 평점 4.5(리뷰 85개).', 'Dessert shop. Rated 4.5 on Google Maps (85 reviews).'),
+  place('arendal-cafe-3', 'arendal', 'cafe', 'Koselig Café', 'Torvgaten 3, Arendal, Norway', '디저트 가게. 구글 지도 평점 4.5(리뷰 85개).', 'Dessert shop. Rated 4.5 on Google Maps (85 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Koselig%20Caf%C3%A9%20Arendal' }),
 
   // —— lom: restaurants, bakeries and cafés (2026-11-27) ——
   place('lom-fine_dining-1', 'lom', 'fine_dining', 'Brimi Sæter', 'Smørlivegen, 2685 Garmo, Norway', '가르모에 있는 노르웨이 요리 레스토랑. 구글 지도 평점 4.6(리뷰 436개).', 'Norwegian restaurant in Garmo. Rated 4.6 on Google Maps (436 reviews).'),
-  place('lom-bakery-1', 'lom', 'bakery', 'Bakeriet i Lom', 'Sognefjellsvegen 7, Lom, Norway', '빵집. 구글 지도 평점 4.5(리뷰 3592개).', 'Bakery. Rated 4.5 on Google Maps (3592 reviews).'),
+  place('lom-bakery-1', 'lom', 'bakery', 'Bakeriet i Lom', 'Sognefjellsvegen 7, Lom, Norway', '빵집. 구글 지도 평점 4.5(리뷰 3592개).', 'Bakery. Rated 4.5 on Google Maps (3592 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Bakery%20in%20Lom%20AS' }),
 
   // —— loen: restaurants, bakeries and cafés (2026-11-27) ——
-  place('loen-fine_dining-1', 'loen', 'fine_dining', 'Hoven Restaurant', 'Fjordvegen 1002, 6789 Loen, Norway', '노르웨이 요리 레스토랑. 구글 지도 평점 4.4(리뷰 1639개).', 'Norwegian restaurant. Rated 4.4 on Google Maps (1639 reviews).'),
+  place('loen-fine_dining-1', 'loen', 'fine_dining', 'Hoven Restaurant', 'Fjordvegen 1002, 6789 Loen, Norway', '노르웨이 요리 레스토랑. 구글 지도 평점 4.4(리뷰 1639개).', 'Norwegian restaurant. Rated 4.4 on Google Maps (1639 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Hoven%20Restaurant%20Loen%20Skylift' }),
   place('loen-cafe-1', 'loen', 'cafe', 'Kafe Båtutleige', '6789 Loen, Norway', '카페. 구글 지도 평점 4.6(리뷰 170개).', 'Café. Rated 4.6 on Google Maps (170 reviews).'),
 
   // —— eidfjord: restaurants, bakeries and cafés (2026-11-27) ——
@@ -216,8 +214,8 @@ export const placesNOExtra: Place[] = [
   // —— andalsnes: restaurants, bakeries and cafés (2026-11-27) ——
   place('andalsnes-fine_dining-1', 'andalsnes', 'fine_dining', 'Sødahlhuset', 'Gamle Romsdalsvegen 8, Åndalsnes, Norway', '레스토랑. 구글 지도 평점 4.7(리뷰 888개).', 'Restaurant. Rated 4.7 on Google Maps (888 reviews).'),
   place('andalsnes-fine_dining-2', 'andalsnes', 'fine_dining', 'Eggen Restaurant', 'Nesaksla Mountain, 6300 Åndalsnes, Norway', '노르웨이 요리 레스토랑. 구글 지도 평점 4.6(리뷰 523개).', 'Norwegian restaurant. Rated 4.6 on Google Maps (523 reviews).'),
-  place('andalsnes-fine_dining-3', 'andalsnes', 'fine_dining', 'Bakgården Thai Restaurant', 'Vollan 5, Åndalsnes, Norway', '태국 요리 레스토랑. 구글 지도 평점 4.3(리뷰 411개).', 'Thai restaurant. Rated 4.3 on Google Maps (411 reviews).'),
-  place('andalsnes-cafe-1', 'andalsnes', 'cafe', 'Vollan Cafe', 'Vollan 17, Åndalsnes, Norway', '카페. 구글 지도 평점 4.3(리뷰 94개).', 'Café. Rated 4.3 on Google Maps (94 reviews).'),
+  place('andalsnes-fine_dining-3', 'andalsnes', 'fine_dining', 'Bakgården Thai Restaurant', 'Vollan 5, Åndalsnes, Norway', '태국 요리 레스토랑. 구글 지도 평점 4.3(리뷰 411개).', 'Thai restaurant. Rated 4.3 on Google Maps (411 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Bakg%C3%A5rden%20Thai%20%C3%85ndalsnes' }),
+  place('andalsnes-cafe-1', 'andalsnes', 'cafe', 'Vollan Cafe', 'Vollan 17, Åndalsnes, Norway', '카페. 구글 지도 평점 4.3(리뷰 94개).', 'Café. Rated 4.3 on Google Maps (94 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Vollan%20Cafe%20%C3%85ndalsnes' }),
 
   // —— kristiansund: restaurants, bakeries and cafés (2026-11-27) ——
   place('kristiansund-fine_dining-1', 'kristiansund', 'fine_dining', 'Namaste Indian Tandoori', 'Fosnagata 1, Kristiansund, Norway', '인도 요리 레스토랑. 구글 지도 평점 4.8(리뷰 258개).', 'Indian restaurant. Rated 4.8 on Google Maps (258 reviews).'),
@@ -235,13 +233,13 @@ export const placesNOExtra: Place[] = [
   // —— senja: restaurants, bakeries and cafés (2026-11-27) ——
   place('senja-fine_dining-1', 'senja', 'fine_dining', 'Senja By Heart', 'Nedre Ferånna 49, 9381 Torsken, Norway', '토르스켄에 있는 노르웨이 요리 레스토랑. 구글 지도 평점 4.8(리뷰 298개).', 'Norwegian restaurant in Torsken. Rated 4.8 on Google Maps (298 reviews).'),
   place('senja-fine_dining-2', 'senja', 'fine_dining', 'Roalden Kafè og Mathus', 'Mefjordveien 1537, 9386 Senjahopen, Norway', '센야호펜에 있는 레스토랑. 구글 지도 평점 4.8(리뷰 293개).', 'Restaurant in Senjahopen. Rated 4.8 on Google Maps (293 reviews).'),
-  place('senja-fine_dining-3', 'senja', 'fine_dining', 'Skreien Spiseri', 'Spiraveien 53, 9380 Gryllefjord, Norway', '그륄레피오르에 있는 레스토랑. 구글 지도 평점 4.7(리뷰 337개).', 'Restaurant in Gryllefjord. Rated 4.7 on Google Maps (337 reviews).'),
+  place('senja-fine_dining-3', 'senja', 'fine_dining', 'Skreien Spiseri', 'Spiraveien 53, 9380 Gryllefjord, Norway', '그륄레피오르에 있는 레스토랑. 구글 지도 평점 4.7(리뷰 337개).', 'Restaurant in Gryllefjord. Rated 4.7 on Google Maps (337 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Skreien%20Spiseri%20Gryllefjord' }),
   place('senja-fine_dining-4', 'senja', 'fine_dining', 'Senjastua', 'Laukhellaveien 2, 9303 Silsand, Norway', '실산에 있는 레스토랑. 구글 지도 평점 4.5(리뷰 752개).', 'Restaurant in Silsand. Rated 4.5 on Google Maps (752 reviews).'),
   place('senja-fine_dining-5', 'senja', 'fine_dining', 'DiOne Thaimat', 'Storgata 7, Finnsnes, Norway', '태국 요리 레스토랑. 구글 지도 평점 4.4(리뷰 257개).', 'Thai restaurant. Rated 4.4 on Google Maps (257 reviews).'),
   place('senja-cafe-1', 'senja', 'cafe', 'En Kaffe Te', 'Storgata 18, Finnsnes, Norway', '카페. 구글 지도 평점 4.6(리뷰 123개).', 'Café. Rated 4.6 on Google Maps (123 reviews).'),
 
   // —— alta: restaurants, bakeries and cafés (2026-11-27) ——
-  place('alta-fine_dining-1', 'alta', 'fine_dining', 'Aurora Grill', 'Jernveien 1, Alta, Norway', '레스토랑. 구글 지도 평점 4.8(리뷰 88개).', 'Restaurant. Rated 4.8 on Google Maps (88 reviews).'),
+  place('alta-fine_dining-1', 'alta', 'fine_dining', 'Aurora Grill', 'Jernveien 1, Alta, Norway', '레스토랑. 구글 지도 평점 4.8(리뷰 88개).', 'Restaurant. Rated 4.8 on Google Maps (88 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Aurora%20Grill%20Alta' }),
   place('alta-fine_dining-2', 'alta', 'fine_dining', 'Raus Social', 'Markedsgata 10, Alta, Norway', '레스토랑. 구글 지도 평점 4.8(리뷰 102개).', 'Restaurant. Rated 4.8 on Google Maps (102 reviews).'),
   place('alta-fine_dining-3', 'alta', 'fine_dining', 'Norí Restaurant & Bar', 'Markedsgata 18, Alta, Norway', '레스토랑. 구글 지도 평점 4.6(리뷰 597개).', 'Restaurant. Rated 4.6 on Google Maps (597 reviews).'),
   place('alta-fine_dining-4', 'alta', 'fine_dining', 'Vanvittig Grill', 'Skoleveien 1, Alta, Norway', '인도 요리 레스토랑. 구글 지도 평점 4.6(리뷰 442개).', 'Indian restaurant. Rated 4.6 on Google Maps (442 reviews).'),
@@ -249,7 +247,7 @@ export const placesNOExtra: Place[] = [
   place('alta-bakery-1', 'alta', 'bakery', 'Østlyngens Bakeri & Konditori', 'Altaveien 302, Alta, Norway', '빵집. 구글 지도 평점 4.6(리뷰 203개).', 'Bakery. Rated 4.6 on Google Maps (203 reviews).'),
 
   // —— kirkenes: restaurants, bakeries and cafés (2026-11-27) ——
-  place('kirkenes-fine_dining-1', 'kirkenes', 'fine_dining', 'Johnny\'s lunch bar', 'Kielland Torkildsens gate 7, Kirkenes, Norway', '이탈리아 요리 레스토랑. 구글 지도 평점 4.8(리뷰 123개).', 'Italian restaurant. Rated 4.8 on Google Maps (123 reviews).'),
+  place('kirkenes-fine_dining-1', 'kirkenes', 'fine_dining', 'Johnny\'s lunch bar', 'Kielland Torkildsens gate 7, Kirkenes, Norway', '이탈리아 요리 레스토랑. 구글 지도 평점 4.8(리뷰 123개).', 'Italian restaurant. Rated 4.8 on Google Maps (123 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Johnny%27s%20lunch%20bar%20Kielland%20Torkildsens%20gate%207%20Kirkenes' }),
   place('kirkenes-fine_dining-2', 'kirkenes', 'fine_dining', 'Aurora Restobar', 'Dr. Wessels gate 7, Kirkenes, Norway', '노르웨이 요리 레스토랑. 구글 지도 평점 4.7(리뷰 222개).', 'Norwegian restaurant. Rated 4.7 on Google Maps (222 reviews).'),
   place('kirkenes-fine_dining-3', 'kirkenes', 'fine_dining', 'Bangkok Restaurant Kirkenes', 'Dr. Wessels gate 9, Kirkenes, Norway', '태국 요리 레스토랑. 구글 지도 평점 4.6(리뷰 250개).', 'Thai restaurant. Rated 4.6 on Google Maps (250 reviews).'),
   place('kirkenes-fine_dining-4', 'kirkenes', 'fine_dining', 'Surf & Turf Restaurant', 'Dr. Wessels gate 2, Kirkenes, Norway', '노르웨이 요리 레스토랑. 구글 지도 평점 4.4(리뷰 558개).', 'Norwegian restaurant. Rated 4.4 on Google Maps (558 reviews).'),
@@ -262,5 +260,5 @@ export const placesNOExtra: Place[] = [
   place('longyearbyen-fine_dining-4', 'longyearbyen', 'fine_dining', 'Huset Restaurant', 'Vei 300, Longyearbyen 9170, Svalbard', '레스토랑. 구글 지도 평점 4.5(리뷰 591개).', 'Restaurant. Rated 4.5 on Google Maps (591 reviews).'),
   place('longyearbyen-fine_dining-5', 'longyearbyen', 'fine_dining', 'Restaurant Kroa', 'Longyearbyen 9170, Svalbard', '스테이크 하우스. 구글 지도 평점 4.5(리뷰 1222개).', 'Steakhouse. Rated 4.5 on Google Maps (1222 reviews).'),
   place('longyearbyen-cafe-1', 'longyearbyen', 'cafe', 'Café Huskies', 'Vei 509, Longyearbyen 9170, Svalbard', '카페. 구글 지도 평점 4.8(리뷰 614개).', 'Café. Rated 4.8 on Google Maps (614 reviews).'),
-  place('longyearbyen-cafe-2', 'longyearbyen', 'cafe', 'Fruene', 'Lompen Senteret, Longyearbyen 9170, Svalbard', '카페. 구글 지도 평점 4.5(리뷰 583개).', 'Café. Rated 4.5 on Google Maps (583 reviews).'),
+  place('longyearbyen-cafe-2', 'longyearbyen', 'cafe', 'Fruene', 'Lompen Senteret, Longyearbyen 9170, Svalbard', '카페. 구글 지도 평점 4.5(리뷰 583개).', 'Café. Rated 4.5 on Google Maps (583 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Fruene%20Longyearbyen' }),
 ]

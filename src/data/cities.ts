@@ -4781,7 +4781,7 @@ export const cities: City[] = [
         name: { ko: "뭉크 미술관", en: "Munch Museum" },
         description: { ko: "항구 앞 13층 건물의 뭉크 미술관으로, ‘절규’ 여러 판본과 그림·판화를 번갈아 전시합니다.", en: "The 13-storey Munch museum on the harbour, rotating versions of The Scream with his paintings and prints." },
         image: "/highlights/oslo-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=MUNCH%20Oslo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=MUNCH%20Edvard%20Munchs%20plass%201%20Oslo",
         group: { ko: "시내 중심과 항구", en: "Centre & harbour" },
       },
       {
@@ -5041,7 +5041,7 @@ export const cities: City[] = [
         name: { ko: "베르덴스 엔데", en: "Verdens Ende" },
         description: { ko: "‘세상의 끝’이라는 이름의 남쪽 섬 끝 바위 해안으로, 옛 돌 등대가 있습니다.", en: "“World’s End”, the rocky tip of the islands to the south, with an old lever-light beacon." },
         image: "/highlights/tonsberg-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Verdens%20Ende%20Tj%C3%B8me",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=World%27s%20End%20Tj%C3%B8me&query_place_id=ChIJEXdfCoi9RkYRVkFcf9twByQ",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -5123,7 +5123,7 @@ export const cities: City[] = [
         name: { ko: "뢰드 장원", en: "Rød Manor" },
         description: { ko: "17세기부터 같은 가문이 살아온 장원으로, 가구와 정원이 그대로 남아 있습니다.", en: "A manor house lived in by the same family since the 17th century, with its furnishings and gardens intact." },
         image: "/highlights/halden-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=R%C3%B8d%20herreg%C3%A5rd",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=R%C3%B8d%20herreg%C3%A5rd%20Halden",
       },
       {
         id: "halden-h4",
@@ -5174,7 +5174,7 @@ export const cities: City[] = [
         name: { ko: "스토르가타 거리", en: "Storgata" },
         description: { ko: "목조 건물에 상점과 카페가 늘어선 시내 중심 보행자 거리입니다.", en: "The pedestrian main street of wooden buildings, shops and cafés." },
         image: "/highlights/lillehammer-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Storgata%20Lillehammer",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Storgata%202615%20Lillehammer",
       },
       {
         id: "lillehammer-h5",
@@ -5256,7 +5256,7 @@ export const cities: City[] = [
         name: { ko: "피스케브뤼가", en: "Fiskebrygga" },
         description: { ko: "생선 가게와 해산물 식당이 모인 부두로, 운하를 따라 식당 테라스가 이어집니다.", en: "The fish quay of fishmongers and seafood restaurants, with terraces along the canal." },
         image: "/highlights/kristiansand-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fiskebrygga%20Kristiansand",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fiskebrygga%20Kristiansand&query_place_id=ChIJb7WNuDkDOEYR71cnUKM8M4s",
       },
       {
         id: "kristiansand-h3",
@@ -5307,7 +5307,7 @@ export const cities: City[] = [
         name: { ko: "폴렌 항구", en: "Pollen harbour" },
         description: { ko: "식당과 카페가 둘러싼 시내 한가운데 항구입니다.", en: "The inner harbour in the centre, ringed by restaurants and cafés." },
         image: "/highlights/arendal-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pollen%20Arendal",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pollen%20Arendal&query_place_id=ChIJO2fVkN2UR0YRL_RjEGfboJQ",
       },
       {
         id: "arendal-h3",
@@ -5344,7 +5344,7 @@ export const cities: City[] = [
         name: { ko: "생선 시장", en: "Fish Market" },
         description: { ko: "항구 끝 보겐 앞의 생선 시장으로, 연어와 새우, 킹크랩 등을 즉석에서 요리해 팝니다.", en: "The fish market at the head of the harbour, cooking salmon, prawns and king crab on the spot." },
         image: "/highlights/bergen-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bergen%20Fishmarket",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fisketorget%2C%20Bergen",
         group: { ko: "브뤼겐과 시내", en: "Bryggen & centre" },
       },
       {
@@ -5376,7 +5376,7 @@ export const cities: City[] = [
         name: { ko: "코데 미술관", en: "KODE Museums" },
         description: { ko: "호수 릴레룽에가르스반 둘레의 미술관 네 곳으로, 뭉크와 노르웨이 화가, 공예·디자인을 전시합니다.", en: "Four art museums around the Lille Lungegårdsvann lake, showing Munch, Norwegian painters, and crafts and design." },
         image: "/highlights/bergen-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=KODE%20Bergen",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=KODE%20Permanenten%20Nordahl%20Bruns%20gate%209%20Bergen",
         group: { ko: "브뤼겐과 시내", en: "Bryggen & centre" },
       },
       {
@@ -5549,7 +5549,7 @@ export const cities: City[] = [
         name: { ko: "뵈링스포센", en: "Vøringsfossen" },
         description: { ko: "182m 높이로 떨어지는 폭포로, 2020년에 놓은 계단 다리로 협곡 위를 건넙니다.", en: "A 182 m waterfall, crossed above the gorge by a stepped bridge opened in 2020." },
         image: "/highlights/eidfjord-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=V%C3%B8ringsfossen",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=V%C3%B8ringsfossen&query_place_id=ChIJH_ARxbNfPkYRCdkIba75LZI",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -5618,7 +5618,7 @@ export const cities: City[] = [
         name: { ko: "마크 양조장", en: "Mack Brewery" },
         description: { ko: "1877년 문을 연 북쪽 끝 양조장 중 하나로, 옛 맥주홀 욀할렌에서 맥주를 마시고 양조장 투어를 합니다.", en: "One of the world’s northernmost breweries, founded in 1877; drink in its old beer hall, Ølhallen, or take the brewery tour." },
         image: "/highlights/tromso-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mack%20Brewery%20Troms%C3%B8",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C3%98lhallen%20Mack%20Troms%C3%B8",
       },
       {
         id: "tromso-h4",
@@ -5646,7 +5646,7 @@ export const cities: City[] = [
         name: { ko: "피오르 크루즈", en: "Fjord cruise" },
         description: { ko: "북극 피오르와 섬 사이를 배로 도는 투어로, 겨울엔 오로라·고래, 여름엔 백야 크루즈가 있습니다.", en: "Boat tours among Arctic fjords and islands—aurora and whale trips in winter, midnight-sun cruises in summer." },
         image: "/highlights/tromso-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Prostneset%20Troms%C3%B8",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Troms%C3%B8%20Havn%20Prostneset&query_place_id=ChIJFTW-AnLFxEURysM5mtj6whM",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -5670,7 +5670,7 @@ export const cities: City[] = [
         name: { ko: "소마뢰위", en: "Sommarøy" },
         description: { ko: "흰 모래 해변과 청록빛 바다의 작은 섬 마을로, 크발뢰위섬의 산길 풍경을 지나 갑니다.", en: "A small island village of white sand and turquoise water, reached by a scenic drive across Kvaløya." },
         image: "/highlights/tromso-10.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sommar%C3%B8y",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sommar%C3%B8y%20island%20Troms",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -5709,7 +5709,7 @@ export const cities: City[] = [
         name: { ko: "세글라 산행", en: "Segla hike" },
         description: { ko: "바다에서 돛처럼 솟은 639m 봉우리로, 옆 능선에서 보는 모습이 유명합니다.", en: "A 639 m peak rising like a sail from the sea, best seen from the neighbouring ridge." },
         image: "/highlights/senja-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Segla%20Senja",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Segla%20fjell%20Senja",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -5834,7 +5834,7 @@ export const cities: City[] = [
         name: { ko: "레이네브링엔", en: "Reinebringen" },
         description: { ko: "계단 약 2,000개로 오르는 레이네 뒤 산으로, 정상에서 레이네와 피오르가 발아래 펼쳐집니다.", en: "The peak behind Reine, climbed on roughly 2,000 steps, with Reine and the fjords spread below." },
         image: "/highlights/lofoten-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Reinebringen",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Reinebringen&query_place_id=ChIJrfNyEbo83kUR0t6l_obY3uE",
       }
     ],
   },
@@ -5866,18 +5866,11 @@ export const cities: City[] = [
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Andenes%20fyr",
       },
       {
-        id: "vesteralen-h3",
-        name: { ko: "스페이스십 오로라", en: "Spaceship Aurora" },
-        description: { ko: "안되야 우주 기지의 2023년 방문자 센터로, 오로라와 우주 과학을 체험합니다.", en: "Andøya Space’s visitor centre, opened in 2023, on the aurora and space science." },
-        image: "/highlights/vesteralen-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Spaceship%20Aurora",
-      },
-      {
         id: "vesteralen-h4",
         name: { ko: "블레이크 해변", en: "Bleik beach" },
         description: { ko: "하얀 모래가 3km 이어지는 해변으로, 앞바다에 퍼핀 섬 블레이크스외위아가 있습니다.", en: "A 3 km white-sand beach facing Bleiksøya, a puffin island." },
         image: "/highlights/vesteralen-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bleikstranda",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bleiksanden%20Bleik",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -5885,7 +5878,7 @@ export const cities: City[] = [
         name: { ko: "안되야 관광 도로", en: "Andøya scenic route" },
         description: { ko: "바다와 산 사이로 이어지는 섬 서쪽 해안 도로입니다.", en: "The west-coast road of the island, squeezed between sea and mountains." },
         image: "/highlights/vesteralen-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Nasjonal%20turistveg%20And%C3%B8ya",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bukkekjerka%20rasteplass%20And%C3%B8y",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -5908,7 +5901,7 @@ export const cities: City[] = [
         name: { ko: "노르카프", en: "North Cape" },
         description: { ko: "바다 위 307m 절벽 끝의 지구본 조형물과 전시관 노르카프할렌이 있는 유럽 북쪽 끝입니다.", en: "Europe’s northern edge, a cliff 307 m above the sea with the globe monument and the North Cape Hall." },
         image: "/highlights/honningsvag-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Nordkapp",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Nordkapphallen",
       },
       {
         id: "honningsvag-h2",
@@ -5997,7 +5990,7 @@ export const cities: City[] = [
         name: { ko: "키르케네스 스노 호텔", en: "Kirkenes Snowhotel" },
         description: { ko: "겨울마다 눈과 얼음으로 짓는 호텔로, 허스키 농장이 함께 있습니다.", en: "A hotel built of snow and ice each winter, with a husky farm." },
         image: "/highlights/kirkenes-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kirkenes%20Snowhotel",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Snow%20Resort%20Kirkenes&query_place_id=ChIJJbOesHJPy0UR0GtCzuJ0kJQ",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -6107,7 +6100,7 @@ export const cities: City[] = [
         name: { ko: "외브레 홀메가테", en: "Øvre Holmegate" },
         description: { ko: "집집마다 다른 원색으로 칠한 골목으로, 카페와 바가 모여 있습니다.", en: "The lane where every house is painted a different bright colour, full of cafés and bars." },
         image: "/highlights/stavanger-8.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C3%98vre%20Holmegate",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fargegaten%20Stavanger",
       },
       {
         id: "stavanger-h4",
@@ -6195,7 +6188,7 @@ export const cities: City[] = [
         name: { ko: "강가 창고", en: "Riverside wharves" },
         description: { ko: "니델바강을 따라 기둥 위에 선 18~19세기 알록달록한 목조 창고들입니다.", en: "Colourful 18th- and 19th-century wooden warehouses standing on stilts along the Nidelva river." },
         image: "/highlights/trondheim-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Trondheim%20wharves",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bryggene%20Trondheim%20Kj%C3%B8pmannsgata",
       },
       {
         id: "trondheim-h2",
@@ -6332,7 +6325,7 @@ export const cities: City[] = [
         name: { ko: "아틀란틱 해양 공원", en: "Atlantic Sea Park" },
         description: { ko: "바다에 맞닿은 수족관으로, 북대서양 물고기와 수달·펭귄을 보고 바닷가 산책로가 있습니다.", en: "An aquarium on the open sea, with North Atlantic fish, otters and penguins, and a shoreline walk." },
         image: "/highlights/alesund-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Atlanterhavsparken",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Atlanterhavsparken%20%C3%85lesund&query_place_id=ChIJ_cenv4TZFkYRGElooLAOVOE",
       },
       {
         id: "alesund-h6",
@@ -6346,7 +6339,7 @@ export const cities: City[] = [
         name: { ko: "주변 섬", en: "Nearby islands" },
         description: { ko: "다리와 해저 터널로 이어진 기스케·고되위 섬으로, 대리석 교회와 등대, 해변이 있습니다.", en: "The islands of Giske and Godøy, linked by bridges and undersea tunnels, with a marble church, a lighthouse and beaches." },
         image: "/highlights/alesund-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Giske",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Giske%20kyrkje",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -6397,7 +6390,7 @@ export const cities: City[] = [
         name: { ko: "스테가스테인 전망대", en: "Stegastein viewpoint" },
         description: { ko: "아우를란스피오르 위 650m 높이로 30m 튀어나온 나무 전망대로, 피오르가 발아래 펼쳐집니다.", en: "A wooden platform jutting 30 m out, 650 m above the Aurlandsfjord, with the fjord spread out below." },
         image: "/highlights/flam-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Stegastein%20viewpoint",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Stegastein%20utsiktspunkt&query_place_id=ChIJEZW3Fy8XPkYR0kaUTcRcJ18",
       },
       {
         id: "flam-h2",
@@ -6420,8 +6413,8 @@ export const cities: City[] = [
   {
     id: "balestrand",
     countryId: "no",
-    lat: 61.2075,
-    lng: 5.5203,
+    lat: 61.2096,
+    lng: 6.5361,
     signatureImage: "/cities/balestrand.jpg",
     name: { ko: "발레스트란·피에를란", en: "Balestrand & Fjærland" },
     nativeName: "Balestrand / Fjærland",
@@ -6488,7 +6481,7 @@ export const cities: City[] = [
         name: { ko: "로엔 스카이리프트", en: "Loen Skylift" },
         description: { ko: "2017년에 연 케이블카로, 피오르 가에서 호벤산 1,011m까지 5분 만에 오릅니다.", en: "A cable car opened in 2017, rising from the fjord to Mount Hoven at 1,011 m in five minutes." },
         image: "/highlights/loen-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Loen%20Skylift",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Loen%20Skylift&query_place_id=ChIJgXQ5nMZ9FkYRMNJNB-xjf04",
       },
       {
         id: "loen-h2",
@@ -6540,14 +6533,14 @@ export const cities: City[] = [
         name: { ko: "일곱 자매 폭포", en: "Seven Sisters waterfall" },
         description: { ko: "절벽에서 일곱 갈래로 나뉘어 떨어지는 폭포로, 맞은편 ‘구혼자’ 폭포와 함께 배 위에서 봅니다.", en: "The waterfall that falls in seven strands from the cliff, seen from the boat with “the Suitor” opposite." },
         image: "/highlights/geiranger-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Seven%20Sisters%20Waterfall",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Seven%20Sisters%20Waterfall%20Geirangerfjord",
       },
       {
         id: "geiranger-h3",
         name: { ko: "달스니바 전망대", en: "Dalsnibba viewpoint" },
         description: { ko: "해발 1,476m 산꼭대기 전망대로, 눈 덮인 산과 피오르가 함께 내려다보입니다.", en: "The summit viewpoint at 1,476 m, looking down over snowy peaks and the fjord." },
         image: "/highlights/geiranger-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dalsnibba",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dalsnibba%20Skywalk",
       },
       {
         id: "geiranger-h4",
@@ -6591,21 +6584,21 @@ export const cities: City[] = [
         name: { ko: "롬스달 곤돌라", en: "Romsdalen Gondola" },
         description: { ko: "2021년에 연 곤돌라로, 역 앞에서 뇌삭슬라 708m까지 오릅니다.", en: "A gondola opened in 2021, from by the station to Nesaksla at 708 m." },
         image: "/highlights/andalsnes-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Romsdalsgondolen",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Romsdalsgondolen%20Jernbanegata%201%20%C3%85ndalsnes",
       },
       {
         id: "andalsnes-h2",
         name: { ko: "람페스트레켄 전망대", en: "Rampestreken" },
         description: { ko: "절벽 끝에 튀어나온 철제 전망대로, 마을에서 걸어 오르거나 곤돌라 정상에서 내려옵니다.", en: "A steel platform jutting from the cliff, hiked up from town or reached from the gondola top." },
         image: "/highlights/andalsnes-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rampestreken",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rampestreken&query_place_id=ChIJV46I2X0JFEYRzF_BYTfJ3EQ",
       },
       {
         id: "andalsnes-h3",
         name: { ko: "라우마 철도", en: "Rauma Railway" },
         description: { ko: "돔보스에서 내려오는 산악 철도로, 셸링 다리와 폭포를 지납니다.", en: "The mountain railway down from Dombås, past the Kylling Bridge and waterfalls." },
         image: "/highlights/andalsnes-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Raumabanen",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kylling%20bru%20Verma",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -6658,7 +6651,7 @@ export const cities: City[] = [
         name: { ko: "클리프피스크 박물관", en: "Clipfish Museum" },
         description: { ko: "대구를 말려 수출하던 1749년 부두 창고의 박물관입니다.", en: "A museum in a 1749 wharf warehouse where cod was salted and dried for export." },
         image: "/highlights/kristiansund-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Norsk%20Klippfiskmuseum",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Norsk%20Klippfiskmuseum%20Kristiansund&query_place_id=ChIJP_sapzTbE0YRRAUpV77A-nA",
       },
       {
         id: "kristiansund-h4",

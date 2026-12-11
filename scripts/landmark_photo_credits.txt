@@ -6483,7 +6483,6 @@ highlights/kristiansund-5.jpg | https://commons.wikimedia.org/wiki/File:Varden,_
 cities/vesteralen.jpg | https://commons.wikimedia.org/wiki/File:Andenes,_Norway_2006.jpg | CC BY-SA 3.0 | 
 highlights/vesteralen-1.jpg | https://www.flickr.com/photos/29664148@N03/11534193186 | BY-SA 2.0 | sottolestelle
 highlights/vesteralen-2.jpg | https://commons.wikimedia.org/wiki/File:Andenes_fyr_and_the_sea.jpg | CC BY-SA 4.0 | Wolfgang Hägele
-highlights/vesteralen-3.jpg | https://commons.wikimedia.org/wiki/File:Spaceship_Aurora.jpg | CC BY-SA 4.0 | Hoyd
 highlights/vesteralen-4.jpg | https://commons.wikimedia.org/wiki/File:Storvatnet,_Bleik,_Bleikstranda_og_Bleiks%C3%B8ya_sett_fra_R%C3%B8yken.jpg | CC BY-SA 4.0 | Wolfgang Hägele
 cities/senja.jpg | https://commons.wikimedia.org/wiki/File:Hus%C3%B8y_i_Senja_summer.jpg | CC BY-SA 4.0 | Jakub Job
 highlights/senja-1.jpg | https://commons.wikimedia.org/wiki/File:BERGSBOTN_utsiktsplattform_Bergsfjordv_Fv_862_SENJA_Northern_Norway_(Observation_deck_Outlook_platform_44m_2010_105_masl)_Scenic_viewpoint_towards_Nordfjorden_Bergsfjorden_fjord_village_mountains_sea_2022-06-02.jpg | CC BY-SA 4.0 | Wolfmann
