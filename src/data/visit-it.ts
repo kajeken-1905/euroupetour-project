@@ -536,7 +536,7 @@ export const visitIt: Record<string, HighlightVisit> = {
   'catania-h1': v(20, 30),
   'catania-h2': v(30, 45, { c: 'sun', n: '어시장은 오전에만 섭니다.|The fish market runs in the morning only.' }),
   'catania-h3': v(45, 60),
-  'catania-h4': v(45, 60, { c: 'daily', s: 'https://cultura.gov.it/luogo/museo-civico-castello-ursino', n: '시립 박물관이 들어 있고 매일 9:00~19:00(매표 18:00까지)에 엽니다.|Houses the civic museum, open daily 9:00–19:00 (tickets until 18:00).', k: '2026-10' }),
+  'catania-h4': v(0, 0, { s: 'https://www.lasicilia.it/news/cultura-e-spettacoli/3040586/siti-culturali-di-catania-l-obiettivo-e-1-milione-di-incassi-e-il-castello-ursino-dovrebbe-riaprire-il-2027.html', n: '2025년 2월부터 복원·재단장 공사로 문을 닫았고 2027년에 다시 열 예정입니다. 소장품 일부는 근처 시립 미술관(Pinacoteca)에서 볼 수 있고, 성 외관과 해자는 밖에서 봅니다.|Closed since February 2025 for restoration and refurbishment, due to reopen in 2027; part of the collection is on show in the nearby civic Pinacoteca, and the walls and moat can be seen from outside.', k: '2026-12', z: true }),
   'catania-h5': v(15, 150, { s: 'https://www.teatromassimobellini.it/', n: '공연 관람은 예매가 필요합니다.|Performances need advance tickets.' }),
   'catania-h6': v(60, 75, { b: 'rec' }),
   // Taormina

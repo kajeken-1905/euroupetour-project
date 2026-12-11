@@ -29065,7 +29065,7 @@ export const cities: City[] = [
         name: { ko: "로마 원형극장", en: "Roman Amphitheatre" },
         description: { ko: "중심 광장에 반쯤 드러난 로마 유적입니다.", en: "Half-excavated Roman arena in the main square." },
         image: "/highlights/lecce-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Anfiteatro%20Romano%20Lecce",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Anfiteatro%20romano%20di%20Lecce%20Piazza%20Sant%27Oronzo",
       },
       {
         id: "lecce-h2",
@@ -29115,14 +29115,14 @@ export const cities: City[] = [
         name: { ko: "구시가 전망대", en: "Belvedere" },
         description: { ko: "절벽 위에서 해안을 내려다보는 전망 포인트입니다.", en: "Clifftop lookouts over the coast." },
         image: "/highlights/tropea-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Belvedere%20Tropea",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Belvedere%20Piazza%20del%20Cannone%20Tropea",
       },
       {
         id: "tropea-h4",
         name: { ko: "트로페아 대성당", en: "Tropea Cathedral" },
         description: { ko: "노르만 양식의 대성당입니다.", en: "Norman-era cathedral." },
         image: "/highlights/tropea-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Cattedrale%20di%20Tropea",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Cattedrale%20di%20Maria%20Santissima%20di%20Romania%20Tropea",
       }
     ],
   },
@@ -29150,7 +29150,7 @@ export const cities: City[] = [
         name: { ko: "코르소 움베르토", en: "Corso Umberto" },
         description: { ko: "두 성문 사이를 잇는 구시가 중심 거리로, 상점과 카페, 작은 성당이 이어집니다.", en: "The old-town main street between two gates, lined with shops, cafés and small churches." },
         image: "/highlights/taormina-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Corso%20Umberto%20Primo%20223%2C%2098039%20Taormina",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Torre%20dell%27Orologio%20Taormina",
       },
       {
         id: "taormina-h4",
@@ -29186,7 +29186,7 @@ export const cities: City[] = [
         name: { ko: "알칸타라 협곡", en: "Alcantara Gorges" },
         description: { ko: "용암이 식으며 만든 현무암 기둥 사이로 차가운 강물이 흐르는 협곡입니다.", en: "A gorge of basalt columns formed by cooling lava, with an icy river running through." },
         image: "/highlights/taormina-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gole%20dell%27Alcantara",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Parco%20Botanico%20e%20Geologico%20Gole%20Alcantara",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -29259,7 +29259,7 @@ export const cities: City[] = [
         name: { ko: "스트롬볼리", en: "Stromboli" },
         description: { ko: "이탈리아에 넷뿐인 활화산 섬 가운데 하나로, 지금도 쉬지 않고 분출합니다. 해 질 녘 배를 타고 용암이 흘러내리는 ‘불의 비탈’을 바다에서 봅니다.", en: "One of Italy’s four active volcanoes, still erupting almost constantly. Take an evening boat to watch the Sciara del Fuoco glow from the sea." },
         image: "/highlights/lipari-8.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Stromboli",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Isola%20di%20Stromboli",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -29380,7 +29380,7 @@ export const cities: City[] = [
         name: { ko: "아레투사 샘", en: "Fountain of Arethusa" },
         description: { ko: "파피루스가 자라는 바닷가 민물 샘입니다.", en: "Seaside freshwater spring with papyrus." },
         image: "/highlights/siracusa-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fonte%20Aretusa",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fonte%20Aretusa&query_place_id=ChIJQ3DnABnMExMRQm0o1Kx4GVY",
       },
       {
         id: "siracusa-h7",
@@ -29566,7 +29566,7 @@ export const cities: City[] = [
         name: { ko: "카스텔로 지구", en: "Castello" },
         description: { ko: "성벽과 탑으로 둘러싸인 언덕 위 구시가로, 골목 끝마다 항구와 석호가 내려다보입니다.", en: "The walled and towered hilltop old town, with views over the port and lagoons at the end of its lanes." },
         image: "/highlights/cagliari-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Castello%20Cagliari",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Quartiere%20Castello%20Cagliari&query_place_id=ChIJTx8tvg405xIRoWPAjiTmgww",
       },
       {
         id: "cagliari-h5",
@@ -29587,7 +29587,7 @@ export const cities: City[] = [
         name: { ko: "몰렌타르지우스 습지", en: "Molentargius flamingos" },
         description: { ko: "홍학 무리를 볼 수 있는 자연공원입니다.", en: "Wetland park with flamingo flocks." },
         image: "/highlights/cagliari-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Parco%20Molentargius",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Parco%20Naturale%20Molentargius%20Saline&query_place_id=ChIJb3gFQWMz5xIRoZtaY3ZqomA",
       },
       {
         id: "cagliari-h3",
@@ -29623,14 +29623,14 @@ export const cities: City[] = [
         name: { ko: "해안 성벽", en: "Sea walls" },
         description: { ko: "카탈루냐 시대 성벽 위 산책로로, 해 질 녘 카포 카차 쪽으로 지는 해를 봅니다.", en: "The promenade on the Catalan-era sea walls—watch the sun set towards Capo Caccia." },
         image: "/highlights/alghero-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bastioni%20Alghero",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bastioni%20Marco%20Polo&query_place_id=ChIJGapFluPx3BIRrN4GFhaH3G8",
       },
       {
         id: "alghero-h2",
         name: { ko: "넵튠 동굴", en: "Neptune's Grotto" },
         description: { ko: "카포 카차 절벽 아래 종유석 동굴입니다.", en: "Stalactite cave beneath Capo Caccia cliffs." },
         image: "/highlights/alghero-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Grotta%20di%20Nettuno",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Neptune%27s%20Grotto&query_place_id=ChIJM6TUur7p3BIRIfxbagcg0KE",
       },
       {
         id: "alghero-h3",
@@ -29651,7 +29651,7 @@ export const cities: City[] = [
         name: { ko: "산타 마리아 대성당", en: "Alghero Cathedral" },
         description: { ko: "고딕 종탑이 있는 대성당입니다.", en: "Cathedral with a Catalan-Gothic bell tower." },
         image: "/highlights/alghero-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Cattedrale%20di%20Santa%20Maria%20Alghero",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Cattedrale%20di%20Santa%20Maria%20Immacolata%20Alghero&query_place_id=ChIJKXZdkuDx3BIRLGJHkWhz35k",
       }
     ],
   },
@@ -29889,7 +29889,7 @@ export const cities: City[] = [
         name: { ko: "포지타노 전망 포인트", en: "Positano viewpoint" },
         description: { ko: "크리스토포로 콜롬보 거리 위쪽 굽잇길에서 마을 전체가 바다로 흘러내리는 모습을 봅니다.", en: "From the bends of Via Cristoforo Colombo above town, the whole village spills down to the sea." },
         image: "/highlights/positano-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Via%20Cristoforo%20Colombo%20Positano",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Punto%20panoramico%20Positano",
       }
     ],
   },
@@ -36105,7 +36105,7 @@ export const cities: City[] = [
         name: { ko: "코스타 스메랄다", en: "Costa Smeralda" },
         description: { ko: "에메랄드빛 만과 고급 휴양지가 이어진 해안입니다.", en: "Coastline of emerald coves and chic resorts." },
         image: "/highlights/olbia-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Costa%20Smeralda",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Spiaggia%20Capriccioli",
       },
       {
         id: "olbia-h2",
@@ -36575,7 +36575,7 @@ export const cities: City[] = [
         name: { ko: "줄리엣의 집", en: "Juliet’s House" },
         description: { ko: "‘로미오와 줄리엣’의 줄리엣 집으로 꾸민 중세 저택으로, 발코니와 줄리엣 동상이 있습니다.", en: "A medieval house dressed up as Juliet’s from Romeo and Juliet, with the famous balcony and her statue." },
         image: "/highlights/verona-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Casa%20di%20Giulietta",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Casa%20di%20Giulietta&query_place_id=ChIJ3YjPrElff0cR6yw4k2cuSgs",
       },
       {
         id: "verona-h11",
@@ -36640,7 +36640,7 @@ export const cities: City[] = [
         name: { ko: "산 카를로 광장", en: "Piazza San Carlo" },
         description: { ko: "쌍둥이 성당과 아케이드 카페가 둘러싼 바로크 광장으로, ‘토리노의 응접실’이라 불립니다.", en: "The Baroque square of twin churches and arcaded cafés, called “Turin’s drawing room”." },
         image: "/highlights/turin-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Piazza%20San%20Carlo%20Turin",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Chiesa%20di%20San%20Carlo%20Borromeo%20Torino",
         group: { ko: "시내 중심", en: "City centre" },
       },
       {
@@ -36688,7 +36688,7 @@ export const cities: City[] = [
         name: { ko: "포강 강변과 발렌티노 공원", en: "Po riverside & Valentino Park" },
         description: { ko: "포강을 따라 이어지는 공원과 산책로로, 중세 마을을 재현한 보르고 메디오발레가 있습니다.", en: "The park and promenade along the Po, with the mock-medieval Borgo Medievale." },
         image: "/highlights/turin-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fiume%20Po%20Turin",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Parco%20del%20Valentino%20Torino",
         group: { ko: "포강과 발렌티노 공원", en: "The Po & Valentino Park" },
       },
       {
@@ -36704,7 +36704,7 @@ export const cities: City[] = [
         name: { ko: "링고토와 옥상 트랙", en: "Lingotto & La Pista 500" },
         description: { ko: "옥상에 시험 주행 트랙을 얹은 옛 피아트 공장으로, 지금은 쇼핑센터와 피나코테카 아녤리 미술관이 들어섰고 옥상 트랙은 정원이 됐습니다.", en: "The former Fiat factory with a test track on its roof, now a shopping centre and the Pinacoteca Agnelli, its rooftop track turned into a garden." },
         image: "/highlights/turin-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lingotto%20Torino%20Pista%20500",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=La%20Pista%20500&query_place_id=ChIJC-EHbAATiEcRiUh6o-gHvMQ",
         group: { ko: "링고토", en: "Lingotto" },
       },
       {
@@ -36758,7 +36758,7 @@ export const cities: City[] = [
         name: { ko: "프레토리아 문과 아우구스투스 개선문", en: "Porta Praetoria & Arch of Augustus" },
         description: { ko: "기원전 1세기의 이중 성문과, 도시 건설을 기념한 개선문입니다.", en: "The 1st-century BC double city gate and the triumphal arch marking the city’s founding." },
         image: "/highlights/aosta-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Porta%20Praetoria%20Aosta",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Porta%20Pretoria%20Aosta&query_place_id=ChIJow-5MbAgiUcRsO2X2GP_Ias",
       },
       {
         id: "aosta-h3",
@@ -40102,7 +40102,7 @@ export const cities: City[] = [
         name: { ko: "아말피 항구와 해변", en: "Amalfi harbour & beach" },
         description: { ko: "배가 드나드는 항구와 마을 앞 해변으로, 절벽에 층층이 붙은 마을이 한눈에 보입니다.", en: "The ferry harbour and town beach, with the whole cliff-clinging town in view." },
         image: "/highlights/amalfi-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Amalfi%20harbour",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Amalfi%20Port&query_place_id=ChIJ-5WRhFyVOxMRLRUtBhVxuKs",
       },
       {
         id: "amalfi-h7",
@@ -40147,28 +40147,28 @@ export const cities: City[] = [
         name: { ko: "캄포 광장", en: "Piazza del Campo" },
         description: { ko: "조개형 중앙 광장입니다.", en: "Shell-shaped main square." },
         image: "/highlights/siena-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Piazza%20del%20Campo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Piazza%20del%20Campo&query_place_id=ChIJE5VD8bksKhMRWgKSMTA5q0Y",
       },
       {
         id: "siena-h6",
         name: { ko: "시립 박물관(푸블리코 궁전)", en: "Museo Civico (Palazzo Pubblico)" },
         description: { ko: "캄포 광장의 시청 궁전 안 박물관으로, 로렌체티의 「좋은 정부와 나쁜 정부의 알레고리」와 시모네 마르티니의 「마에스타」 프레스코가 있습니다.", en: "The museum inside the town hall on the Campo, with Ambrogio Lorenzetti’s Allegory of Good and Bad Government and Simone Martini’s Maestà." },
         image: "/highlights/siena-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Museo%20Civico%20Siena",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Palazzo%20Pubblico%20Siena&query_place_id=ChIJfTZdrLAsKhMRpx1tvBUQEnc",
       },
       {
         id: "siena-h3",
         name: { ko: "만자 탑", en: "Torre del Mangia" },
         description: { ko: "캄포 광장 시청 옆 88m 탑으로, 계단 400여 개를 올라 붉은 지붕을 내려다봅니다.", en: "The 88 m tower beside the town hall on the Campo—climb some 400 steps over the red roofs." },
         image: "/highlights/siena-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Torre%20del%20Mangia",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Torre%20del%20Mangia%20Siena",
       },
       {
         id: "siena-h4",
         name: { ko: "콘트라다 골목", en: "Contrada lanes" },
         description: { ko: "팔리오 경마를 겨루는 17개 동네 ‘콘트라다’의 깃발과 상징이 걸린 중세 골목입니다.", en: "Medieval lanes hung with the flags and emblems of the 17 contrade that compete in the Palio horse race." },
         image: "/highlights/siena-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Siena",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fonte%20Branda%20Siena",
       },
       {
         id: "siena-h2",
@@ -40218,7 +40218,7 @@ export const cities: City[] = [
         name: { ko: "그란데 광장", en: "Piazza Grande" },
         description: { ko: "중세 탑집과 바사리 회랑이 둘러싼 비탈진 광장으로, 매달 첫째 주말 골동품 시장이 열립니다.", en: "The sloping square of medieval tower houses and Vasari’s loggia, home to the antiques fair on the first weekend of each month." },
         image: "/highlights/arezzo-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Piazza%20Grande%20Arezzo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Logge%20Vasariane%20Arezzo&query_place_id=ChIJGWQrTADtKxMRbw1vSC258dk",
       },
       {
         id: "arezzo-h3",
@@ -40289,7 +40289,7 @@ export const cities: City[] = [
         name: { ko: "가리발디 거리와 롤리 궁전", en: "Via Garibaldi & the Palazzi dei Rolli" },
         description: { ko: "16세기 귀족 궁전이 늘어선 거리로, 붉은 궁전·하얀 궁전 등이 미술관으로 열려 있습니다. 유네스코 세계유산입니다.", en: "The street of 16th-century noble palaces—the Red and White Palaces among them are open as galleries; a UNESCO World Heritage Site." },
         image: "/highlights/genoa-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Via%20Garibaldi%20Genova",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Palazzo%20Rosso%20Genova",
       },
       {
         id: "genoa-h4",
@@ -40310,7 +40310,7 @@ export const cities: City[] = [
         name: { ko: "란테르나 등대", en: "Lanterna lighthouse" },
         description: { ko: "1543년에 세운 117m 등대로, 지금도 쓰이는 등대 가운데 손꼽히게 오래되었습니다.", en: "The 117 m lighthouse of 1543, one of the oldest still working." },
         image: "/highlights/genoa-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lanterna%20Genova",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lanterna%20di%20Genova&query_place_id=ChIJjVOjhGxB0xIRN79ZxG_ft88",
       },
       {
         id: "genoa-h8",
@@ -40346,14 +40346,14 @@ export const cities: City[] = [
         name: { ko: "팔레르모 대성당", en: "Palermo Cathedral" },
         description: { ko: "노르만·고딕·아랍·바로크 양식이 겹친 대성당으로, 지붕 위를 걸으며 시내를 내려다볼 수 있습니다.", en: "A cathedral layering Norman, Gothic, Arab and Baroque styles—walk its rooftop for views over the city." },
         image: "/highlights/palermo-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Cattedrale%20di%20Palermo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Cattedrale%20Metropolitana%20di%20Palermo",
       },
       {
         id: "palermo-h4",
         name: { ko: "콰트로 칸티", en: "Quattro Canti" },
         description: { ko: "두 큰길이 만나는 네 모서리를 바로크 파사드로 꾸민 교차로입니다.", en: "The crossroads of the two main streets, its four corners dressed in Baroque façades." },
         image: "/highlights/palermo-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Quattro%20Canti",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Quattro%20Canti&query_place_id=ChIJmcmp1orlGRMRoPpbuqeU7yI",
       },
       {
         id: "palermo-h7",
@@ -40374,14 +40374,14 @@ export const cities: City[] = [
         name: { ko: "발라로 시장", en: "Ballarò market" },
         description: { ko: "팔레르모에서 가장 오래된 노천 시장으로, 아란치나·파넬레 등 시칠리아 길거리 음식을 맛봅니다.", en: "Palermo’s oldest street market—try Sicilian street food such as arancina and panelle." },
         image: "/highlights/palermo-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ballar%C3%B2%20market",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mercato%20Ballar%C3%B2&query_place_id=ChIJG10YKgDlGRMRgvss8tSK0oc",
       },
       {
         id: "palermo-h6",
         name: { ko: "마시모 극장", en: "Teatro Massimo" },
         description: { ko: "이탈리아에서 가장 큰 오페라 극장으로, 안내 투어로 객석과 무대를 봅니다.", en: "Italy’s largest opera house, seen on guided tours of the auditorium and stage." },
         image: "/highlights/palermo-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Teatro%20Massimo%20Palermo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Teatro%20Massimo%20di%20Palermo&query_place_id=ChIJSc5EgvXlGRMRLUA6cDzA7I4",
       },
       {
         id: "palermo-h8",
@@ -40425,7 +40425,7 @@ export const cities: City[] = [
         name: { ko: "트라파니 구시가와 북쪽 성벽", en: "Old town & Mura di Tramontana" },
         description: { ko: "바로크 성당이 늘어선 구시가와, 바다를 따라 걷는 북쪽 성벽 산책로입니다.", en: "The old town of Baroque churches and the north-wall promenade along the sea." },
         image: "/highlights/trapani-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mura%20di%20Tramontana%20Trapani",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mura%20di%20Tramontana%20Trapani&query_place_id=ChIJwWOQ_dlhGRMRae_Ak51j-Z8",
       },
       {
         id: "trapani-h2",

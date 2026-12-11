@@ -100,7 +100,7 @@ export const itineraryIt: Record<string, RawItinerary> = {
   lecce: { days: [['', 4, 1, 5, 3, 2]], trips: [['오트란토|Otranto', 6]] },
   tropea: [4, 3, 1, 2],
   taormina: { days: [['', 1, 3, 4, 6, 2]], trips: [['에트나 화산|Mount Etna', 5], ['알칸타라 협곡|Alcantara Gorges', 7]] },
-  catania: [4, 2, 1, 6, 5, 3],
+  catania: [2, 1, 6, 5, 3],
   siracusa: { days: [['', 3, 4, 6, 1, 2, 5]], trips: [['노토|Noto', 7], ['모디카|Modica', 8]] },
   agrigento: { days: [['신전의 계곡|Valley of the Temples', 5, 2, 1, 3]], trips: [['스칼라 데이 투르키|Scala dei Turchi', 4]] },
   cefalu: [2, 1, 4, 3],

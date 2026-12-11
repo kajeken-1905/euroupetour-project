@@ -57,6 +57,50 @@ P = {'rome-h38': ('Terrazza del Gianicolo Roma', '0x132f60401d9c9df9:0xcfd56f4c3
     'matera-h1': ('Chiesa di San Pietro Barisano', '0x13477edf6e48d0e9:0xfc47fbf54d5e77f2'),
 }
 
+# Part 2 (2026-12-11): sights 331-440 and the first 110 places (Lecce to Florence; gmIT, replacements in gmITc3/gmITc4).
+# Piazza San Carlo opens the San Carlo church on it, Piazza Grande (Arezzo) the Logge Vasariane, Via Garibaldi (Genoa)
+# Palazzo Rosso, the Siena contrada lanes Fontebranda, Corso Umberto (Taormina) its clock tower, Costa Smeralda the
+# Capriccioli beach.
+P.update({
+    'lecce-h3': ("Anfiteatro romano di Lecce Piazza Sant'Oronzo", None),
+    'tropea-h3': ('Belvedere Piazza del Cannone Tropea', None),
+    'tropea-h4': ('Cattedrale di Maria Santissima di Romania Tropea', None),
+    'taormina-h3': ("Torre dell'Orologio Taormina", None),
+    'taormina-h7': ('Parco Botanico e Geologico Gole Alcantara', None),
+    'lipari-h8': ('Isola di Stromboli', None),
+    'siracusa-h5': ('Fonte Aretusa', '0x1313cc1900e77043:0x561978acd4286d42'),
+    'cagliari-h1': ('Quartiere Castello Cagliari', '0x12e7340ebe2d1f4f:0xc83e6248ec063a1'),
+    'cagliari-h4': ('Parco Naturale Molentargius Saline', '0x12e733634105786f:0x60a26a76635a9ba1'),
+    'alghero-h1': ('Bastioni Marco Polo', '0x12dcf1e39645aa19:0x6fdc87161606deac'),
+    'alghero-h2': ("Neptune's Grotto", '0x12dce9bebad4a433:0xa1d020076a5bfc21'),
+    'alghero-h5': ('Cattedrale di Santa Maria Immacolata Alghero', '0x12dcf1e0925d7629:0x99df73689147622c'),
+    'positano-h5': ('Punto panoramico Positano', None),
+    'olbia-h1': ('Spiaggia Capriccioli', None),
+    'verona-h2': ('Casa di Giulietta', '0x477f5f49accf88dd:0xb4a2e6793382ceb'),
+    'turin-h3': ('Chiesa di San Carlo Borromeo Torino', None),
+    'turin-h4': ('Parco del Valentino Torino', None),
+    'turin-h7': ('La Pista 500', '0x478813006c07e10b:0xc4bc07e8a37a4889'),
+    'aosta-h2': ('Porta Pretoria Aosta', '0x478920b031b90fa3:0xab21ff63d897edb0'),
+    'amalfi-h2': ('Amalfi Port', '0x133b955c849195fb:0xabb87115062d152d'),
+    'siena-h1': ('Piazza del Campo', '0x132a2cb9f1439513:0x46ab39303192025a'),
+    'siena-h6': ('Palazzo Pubblico Siena', '0x132a2cb0ac5d367d:0x77121015bc6d1da7'),
+    'siena-h3': ('Torre del Mangia Siena', None),
+    'siena-h4': ('Fonte Branda Siena', None),
+    'arezzo-h2': ('Logge Vasariane Arezzo', '0x132bed004c2b6419:0xd9f1b92d486f0d6f'),
+    'genoa-h6': ('Palazzo Rosso Genova', None),
+    'genoa-h5': ('Lanterna di Genova', '0x12d3416c84a3538d:0xcfb7df6fc459bf37'),
+    'palermo-h1': ('Cattedrale Metropolitana di Palermo', None),
+    'palermo-h4': ('Quattro Canti', '0x1319e58ad6a9c999:0x22ef94a7ba5bfaa0'),
+    'palermo-h3': ('Mercato Ballarò', '0x1319e5002a185d1b:0x87d28ad4f22cfb82'),
+    'palermo-h6': ('Teatro Massimo di Palermo', '0x1319e5f58244ce49:0x8eecc03c703a402d'),
+    'trapani-h1': ('Mura di Tramontana Trapani', '0x131961d9fd9063c1:0x9ff9639d93c0ef69'),
+})
+PL = {
+    'rome-bakery-3': ('Antico Forno Roscioli Roma', None),
+    'florence-fine_dining-6': ('Trattoria Dalloste SMN', '0x132a575a38964609:0x1022ac59e594ea5'),
+}
+
+
 
 def pid(h):
     a, b = (int(x, 16) for x in h.split(':'))
@@ -74,4 +118,17 @@ for k, (q, h) in P.items():
     assert c == 1, k
 open('src/data/cities.ts', 'w').write(s)
 
-print(len(P), 'sight links')
+f = 'src/data/places-it-extra.ts'
+t = open(f).read()
+for k, (q, h) in PL.items():
+    u = url(q, h)
+    line = re.search(r"place\('%s',[^\n]*\)" % re.escape(k), t)[0]
+    if 'mapsUrl:' in line:
+        new = re.sub(r"mapsUrl: '[^']*'", "mapsUrl: '%s'" % u, line)
+    elif line.endswith('})'):
+        new = line[:-2].rstrip() + ", mapsUrl: '%s' })" % u
+    else:
+        new = line[:-1] + ", { mapsUrl: '%s' })" % u
+    t = t.replace(line, new)
+open(f, 'w').write(t)
+print(len(P), 'sight links,', len(PL), 'place links')
