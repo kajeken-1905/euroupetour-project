@@ -4951,6 +4951,42 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "sarpsborg",
+    countryId: "no",
+    lat: 59.2858,
+    lng: 11.1119,
+    signatureImage: "/cities/sarpsborg.jpg",
+    name: { ko: "사릅스보르그", en: "Sarpsborg" },
+    nativeName: "Sarpsborg",
+    blurb: {
+      ko: "1016년 성 올라프가 세운 노르웨이에서 손꼽히게 오래된 도시. 글로마강의 거대한 사릅스폭포와 중세 교회 터를 품은 야외 박물관이 있습니다.",
+      en: "One of Norway’s oldest towns, founded by St Olaf in 1016, beside the mighty Sarpsfossen falls on the Glomma, with an open-air museum around medieval church ruins.",
+    },
+    highlights: [
+      {
+        id: "sarpsborg-h1",
+        name: { ko: "보르가르쉬셀 박물관", en: "Borgarsyssel Museum" },
+        description: { ko: "중세 성 니콜라스 교회 터를 중심으로 옛 농가와 건물을 옮겨 놓은 야외 박물관입니다.", en: "An open-air museum of old farmhouses gathered around the ruins of the medieval St Nicholas church." },
+        image: "/highlights/sarpsborg-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Borgarsyssel%20Museum%20Sarpsborg",
+      },
+      {
+        id: "sarpsborg-h2",
+        name: { ko: "사릅스폭포", en: "Sarpsfossen" },
+        description: { ko: "글로마강이 한꺼번에 떨어지는 폭포로, 흐르는 물의 양으로는 유럽에서 손꼽히게 큰 폭포입니다.", en: "The Glomma tumbling over in one great rush — by volume of water, one of Europe’s mightiest falls." },
+        image: "/highlights/sarpsborg-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sarpsfossen",
+      },
+      {
+        id: "sarpsborg-h3",
+        name: { ko: "하프스룬 저택", en: "Hafslund Manor" },
+        description: { ko: "18세기 바로크 저택과 정원으로, 사릅스폭포 위쪽 언덕에 있습니다.", en: "An 18th-century Baroque manor and gardens on the hill above Sarpsfossen." },
+        image: "/highlights/sarpsborg-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hafslund%20hovedg%C3%A5rd",
+      }
+    ],
+  },
+  {
     id: "rjukan",
     countryId: "no",
     lat: 59.8789,
@@ -4991,6 +5027,78 @@ export const cities: City[] = [
         image: "/highlights/rjukan-4.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gaustatoppen",
         group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
+    id: "notodden",
+    countryId: "no",
+    lat: 59.5617,
+    lng: 9.265,
+    signatureImage: "/cities/notodden.jpg",
+    name: { ko: "노토덴", en: "Notodden" },
+    nativeName: "Notodden",
+    blurb: {
+      ko: "노르웨이에서 가장 큰 통널교회 헤달 교회가 있는 곳. 류칸과 함께 수력 발전 산업 유산으로 유네스코 세계유산이고, 여름 블루스 축제로도 알려져 있습니다.",
+      en: "Home of Heddal, Norway’s largest stave church; with Rjukan it forms a UNESCO hydro-industrial heritage site, and it is known for its summer blues festival.",
+    },
+    highlights: [
+      {
+        id: "notodden-h1",
+        name: { ko: "헤달 통널교회", en: "Heddal Stave Church" },
+        description: { ko: "13세기에 지은 노르웨이에서 가장 큰 통널교회로, 층층이 겹친 지붕과 용머리 장식이 있습니다.", en: "Norway’s largest stave church, built in the 13th century, with tiers of shingled roofs and dragon heads." },
+        image: "/highlights/notodden-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Heddal%20stavkirke",
+      },
+      {
+        id: "notodden-h2",
+        name: { ko: "헤달 민속 마을", en: "Heddal Bygdetun" },
+        description: { ko: "통널교회 옆 언덕에 옛 농가 건물을 옮겨 놓은 야외 민속 박물관입니다.", en: "An open-air museum of old farm buildings on the slope beside the stave church." },
+        image: "/highlights/notodden-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Heddal%20Bygdetun&query_place_id=ChIJWRZSt7K1QEYRSgpdzYXoTAI",
+      },
+      {
+        id: "notodden-h3",
+        name: { ko: "노토덴 산업 유산", en: "Notodden industrial heritage" },
+        description: { ko: "20세기 초 노르스크 하이드로가 세운 발전소와 공장, 노동자 주택이 남은 유네스코 세계유산 지역입니다.", en: "The power station, factories and workers’ housing Norsk Hydro built in the early 1900s, part of a UNESCO site." },
+        image: "/highlights/notodden-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Verdensarvsenteret%20Notodden&query_place_id=ChIJ8bmApHvKQEYR4oXbUMPHn3s",
+      }
+    ],
+  },
+  {
+    id: "skien",
+    countryId: "no",
+    lat: 59.2081,
+    lng: 9.5528,
+    signatureImage: "/cities/skien.jpg",
+    name: { ko: "시엔", en: "Skien" },
+    nativeName: "Skien",
+    blurb: {
+      ko: "극작가 헨리크 입센이 태어난 텔레마르크의 중심 도시. 입센이 어린 시절을 보낸 농가 박물관이 있고, 호수와 갑문을 따라 내륙으로 가는 텔레마르크 운하가 여기서 시작합니다.",
+      en: "Telemark’s main town and Henrik Ibsen’s birthplace, with the farm museum of his childhood; the Telemark Canal starts here, climbing inland through lakes and locks.",
+    },
+    highlights: [
+      {
+        id: "skien-h2",
+        name: { ko: "브레케 공원과 텔레마르크 박물관", en: "Brekkeparken & Telemark Museum" },
+        description: { ko: "언덕 위 영국식 정원과 18세기 저택 박물관으로, 옛 농가 건물도 옮겨 놓았습니다.", en: "An English-style hilltop garden and 18th-century manor museum, with old farm buildings moved in." },
+        image: "/highlights/skien-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Brekkeparken%20Skien",
+      },
+      {
+        id: "skien-h3",
+        name: { ko: "텔레마르크 운하", en: "Telemark Canal" },
+        description: { ko: "시엔에서 달렌까지 호수와 18개 갑문을 지나는 19세기 운하로, 여름엔 옛 배가 하루 종일 오갑니다.", en: "The 19th-century canal from Skien to Dalen through lakes and 18 locks, sailed in summer by vintage boats on all-day trips." },
+        image: "/highlights/skien-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Telemarkskanalen%20Skien",
+      },
+      {
+        id: "skien-h4",
+        name: { ko: "시엔 교회", en: "Skien Church" },
+        description: { ko: "시내 언덕 위 1894년 네오고딕 교회로, 높은 쌍둥이 탑이 시내 어디서나 보입니다.", en: "The 1894 neo-Gothic church on the hill, its twin spires visible across town." },
+        image: "/highlights/skien-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Skien%20kirke",
       }
     ],
   },
@@ -5047,6 +5155,42 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "sandefjord",
+    countryId: "no",
+    lat: 59.1313,
+    lng: 10.2223,
+    signatureImage: "/cities/sandefjord.jpg",
+    name: { ko: "산데피오르", en: "Sandefjord" },
+    nativeName: "Sandefjord",
+    blurb: {
+      ko: "20세기 남극 포경의 중심이었던 항구 도시. 포경 박물관과 바다를 향한 포경 기념비, 바이킹 배가 나온 고크스타 고분이 있습니다.",
+      en: "The port that led 20th-century Antarctic whaling, with a whaling museum, a whaling monument facing the sea and the Gokstad mound where a Viking ship was found.",
+    },
+    highlights: [
+      {
+        id: "sandefjord-h1",
+        name: { ko: "포경 박물관", en: "Whaling Museum (Hvalfangstmuseet)" },
+        description: { ko: "산데피오르가 이끈 남극 포경의 역사와 실물 크기 대왕고래 모형을 보여 주는 박물관입니다.", en: "The story of the Antarctic whaling Sandefjord led, with a life-size blue whale model." },
+        image: "/highlights/sandefjord-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hvalfangstmuseet%20Sandefjord",
+      },
+      {
+        id: "sandefjord-h2",
+        name: { ko: "포경 기념비", en: "Whaling Monument" },
+        description: { ko: "항구 가 둥근 분수 위에 고래와 작살잡이 배를 새긴 1960년 기념 조형물입니다.", en: "The 1960 monument on the harbour, a whale and catcher boat rising from a round fountain." },
+        image: "/highlights/sandefjord-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hvalfangstmonumentet%20Sandefjord",
+      },
+      {
+        id: "sandefjord-h3",
+        name: { ko: "고크스타 고분", en: "Gokstad mound" },
+        description: { ko: "1880년 거의 완전한 바이킹 배가 발굴된 9세기 무덤 언덕으로, 배는 지금 오슬로에 있습니다.", en: "The 9th-century burial mound where an almost complete Viking ship was dug up in 1880; the ship is now in Oslo." },
+        image: "/highlights/sandefjord-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gokstadhaugen",
+      }
+    ],
+  },
+  {
     id: "kongsberg",
     countryId: "no",
     lat: 59.6689,
@@ -5087,6 +5231,42 @@ export const cities: City[] = [
         description: { ko: "시내 한가운데 라옌강의 폭포로, 다리 위에서 봅니다.", en: "Falls on the Lågen river in the middle of town, seen from the bridge." },
         image: "/highlights/kongsberg-4.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Nybrufossen",
+      }
+    ],
+  },
+  {
+    id: "drammen",
+    countryId: "no",
+    lat: 59.7378,
+    lng: 10.205,
+    signatureImage: "/cities/drammen.jpg",
+    name: { ko: "드람멘", en: "Drammen" },
+    nativeName: "Drammen",
+    blurb: {
+      ko: "드람멘강 하구의 도시로, 강변 산책로와 광장이 시원합니다. 산속을 나선형으로 파고 올라가는 터널 도로 스피랄렌 끝에서 도시와 피오르가 내려다보입니다.",
+      en: "A river-mouth city with breezy riverside walks and squares; the Spiralen road corkscrews up inside the hill to a view over the town and fjord.",
+    },
+    highlights: [
+      {
+        id: "drammen-h1",
+        name: { ko: "스피랄렌", en: "Spiralen" },
+        description: { ko: "산속에서 여섯 바퀴를 돌며 올라가는 1960년대 터널 도로로, 꼭대기 전망대와 숲길이 있습니다.", en: "A 1960s tunnel road that corkscrews six times inside the hill, with a lookout and forest trails at the top." },
+        image: "/highlights/drammen-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Spiralen%20Drammen",
+      },
+      {
+        id: "drammen-h2",
+        name: { ko: "드람멘 박물관", en: "Drammen Museum" },
+        description: { ko: "18세기 마리엔뤼스트 저택과 정원에 자리한 박물관으로, 이 지방의 생활과 미술을 보여 줍니다.", en: "A museum in the 18th-century Marienlyst manor and gardens, on the region’s life and art." },
+        image: "/highlights/drammen-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Drammens%20Museum",
+      },
+      {
+        id: "drammen-h3",
+        name: { ko: "브라게르네스 광장과 강변", en: "Bragernes Square & riverside" },
+        description: { ko: "분수가 있는 넓은 광장과 강을 따라 이어지는 산책로로, 여름엔 강변 카페가 붐빕니다.", en: "The broad fountain square and the promenades along the river, busy with riverside cafés in summer." },
+        image: "/highlights/drammen-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bragernes%20kirke%20Drammen",
       }
     ],
   },
@@ -5132,6 +5312,64 @@ export const cities: City[] = [
         image: "/highlights/halden-4.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Svinesundsbrua",
         group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
+    id: "drobak",
+    countryId: "no",
+    lat: 59.6633,
+    lng: 10.6303,
+    signatureImage: "/cities/drobak.jpg",
+    name: { ko: "드뢰바크", en: "Drøbak" },
+    nativeName: "Drøbak",
+    blurb: {
+      ko: "오슬로 피오르가 가장 좁아지는 곳의 하얀 목조 가옥 마을. 1940년 독일 순양함 블뤼허를 침몰시킨 오스카르스보르그 요새가 바로 앞 섬에 있습니다.",
+      en: "A village of white wooden houses where the Oslofjord narrows, facing the island fortress of Oscarsborg that sank the German cruiser Blücher in 1940.",
+    },
+    highlights: [
+      {
+        id: "drobak-h1",
+        name: { ko: "드뢰바크 옛 마을과 광장", en: "Drøbak old town & square" },
+        description: { ko: "18~19세기 하얀 목조 가옥이 이어지는 골목과 작은 광장, 항구가 걸어서 한 바퀴입니다.", en: "Lanes of 18th- and 19th-century white wooden houses, a small square and the harbour, all in one short walk." },
+        image: "/highlights/drobak-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dr%C3%B8bak%20kirke",
+      },
+      {
+        id: "drobak-h2",
+        name: { ko: "오스카르스보르그 요새", en: "Oscarsborg Fortress" },
+        description: { ko: "피오르 한가운데 섬의 19세기 요새로, 1940년 4월 9일 오슬로로 향하던 독일 순양함 블뤼허를 침몰시켰습니다.", en: "The 19th-century island fortress in the fjord that sank the German cruiser Blücher on its way to Oslo on 9 April 1940." },
+        image: "/highlights/drobak-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Oscarsborg%20festning",
+      },
+      {
+        id: "drobak-h3",
+        name: { ko: "트레고르덴 크리스마스 하우스", en: "Tregaardens Julehus" },
+        description: { ko: "광장 옆 옛 목조 건물에 1년 내내 문을 여는 크리스마스 가게로, 드뢰바크는 ‘산타의 마을’로 알려져 있습니다.", en: "A year-round Christmas shop in an old wooden house by the square — Drøbak styles itself Father Christmas’s town." },
+        image: "/highlights/drobak-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tregaardens%20Julehus%20Dr%C3%B8bak",
+      }
+    ],
+  },
+  {
+    id: "eidsvoll",
+    countryId: "no",
+    lat: 60.3256,
+    lng: 11.1626,
+    signatureImage: "/cities/eidsvoll.jpg",
+    name: { ko: "에이드스볼", en: "Eidsvoll" },
+    nativeName: "Eidsvoll",
+    blurb: {
+      ko: "1814년 노르웨이 헌법이 만들어진 곳. 헌법 제정 회의가 열린 저택 에이드스볼 건물이 그대로 남아 있고, 미에사 호수를 오가는 오래된 외륜선이 이곳에서 출발합니다.",
+      en: "Where Norway’s constitution was written in 1814: the manor where the assembly met still stands, and an old paddle steamer sets off from here up Lake Mjøsa.",
+    },
+    highlights: [
+      {
+        id: "eidsvoll-h1",
+        name: { ko: "에이드스볼 건물", en: "Eidsvoll House (Eidsvollsbygningen)" },
+        description: { ko: "1814년 헌법 제정 회의가 열린 저택으로, 5월 17일 헌법이 서명된 회의실이 당시 모습으로 복원돼 있습니다.", en: "The manor where the constituent assembly met in 1814; the hall where the constitution was signed on 17 May is restored as it was." },
+        image: "/highlights/eidsvoll-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Eidsvollsbygningen",
       }
     ],
   },
@@ -5183,6 +5421,42 @@ export const cities: City[] = [
         image: "/highlights/lillehammer-5.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hunderfossen%20Familiepark",
         group: { ko: "근교 당일치기", en: "Day trip" },
+      }
+    ],
+  },
+  {
+    id: "hamar",
+    countryId: "no",
+    lat: 60.7945,
+    lng: 11.068,
+    signatureImage: "/cities/hamar.jpg",
+    name: { ko: "하마르", en: "Hamar" },
+    nativeName: "Hamar",
+    blurb: {
+      ko: "노르웨이에서 가장 큰 호수 미에사 가의 도시. 유리 지붕 아래 보존된 중세 대성당 터와 철도 박물관, 1994년 올림픽 빙상장 ‘바이킹 배’가 있습니다.",
+      en: "A town on Lake Mjøsa, Norway’s largest lake, with medieval cathedral ruins under a glass roof, the national railway museum and the “Viking ship” rink of the 1994 Olympics.",
+    },
+    highlights: [
+      {
+        id: "hamar-h1",
+        name: { ko: "돔키르케오덴 (대성당 유적)", en: "Domkirkeodden (cathedral ruins)" },
+        description: { ko: "중세 하마르 대성당의 아치 기둥을 거대한 유리 보호 지붕이 덮고 있으며, 옆에 지방 박물관과 옛 건물들이 있습니다.", en: "The arches of Hamar’s medieval cathedral sheltered under a vast glass roof, with a regional museum and old buildings around it." },
+        image: "/highlights/hamar-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Domkirkeodden%20Hamar",
+      },
+      {
+        id: "hamar-h2",
+        name: { ko: "노르웨이 철도 박물관", en: "Norwegian Railway Museum" },
+        description: { ko: "호숫가에 옛 기관차와 객차, 역사 건물을 모아 놓은 국립 철도 박물관입니다.", en: "The national railway museum by the lake, full of old locomotives, carriages and station buildings." },
+        image: "/highlights/hamar-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Norsk%20jernbanemuseum%20Hamar",
+      },
+      {
+        id: "hamar-h3",
+        name: { ko: "바이킹 배 빙상장", en: "Vikingskipet" },
+        description: { ko: "뒤집힌 바이킹 배 모양의 1994년 릴레함메르 올림픽 스피드스케이트 경기장입니다.", en: "The speed-skating hall of the 1994 Lillehammer Olympics, shaped like an upturned Viking ship." },
+        image: "/highlights/hamar-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vikingskipet%20Hamar",
       }
     ],
   },
@@ -5323,6 +5597,71 @@ export const cities: City[] = [
         image: "/highlights/arendal-4.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Merd%C3%B8",
         group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
+    id: "grimstad",
+    countryId: "no",
+    lat: 58.3405,
+    lng: 8.5934,
+    signatureImage: "/cities/grimstad.jpg",
+    name: { ko: "그림스타드", en: "Grimstad" },
+    nativeName: "Grimstad",
+    blurb: {
+      ko: "하얀 목조 가옥이 바다를 향해 모여 있는 남부 해안 마을. 젊은 입센이 약국 견습생으로 일하며 첫 희곡을 쓴 집이 박물관으로 남아 있습니다.",
+      en: "A southern coast village of white wooden houses facing the sea, where the young Ibsen worked as a pharmacy apprentice and wrote his first play — the house is now a museum.",
+    },
+    highlights: [
+      {
+        id: "grimstad-h2",
+        name: { ko: "그림스타드 옛 마을", en: "Grimstad old town" },
+        description: { ko: "좁은 골목과 하얀 목조 가옥, 작은 항구가 이어지는 옛 선원 마을입니다.", en: "Narrow lanes, white wooden houses and a small harbour in the old sailors’ town." },
+        image: "/highlights/grimstad-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Grimstad%20kirke",
+      },
+      {
+        id: "grimstad-h3",
+        name: { ko: "피에레 교회", en: "Fjære Church" },
+        description: { ko: "12세기 돌 교회로, 입센의 시 ‘테르예 비겐’ 주인공을 기리는 기념비가 묘지에 있습니다.", en: "A 12th-century stone church, its churchyard holding a memorial to Terje Vigen, hero of Ibsen’s poem." },
+        image: "/highlights/grimstad-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fj%C3%A6re%20kirke%20Grimstad",
+      }
+    ],
+  },
+  {
+    id: "mandal",
+    countryId: "no",
+    lat: 58.0268,
+    lng: 7.4535,
+    signatureImage: "/cities/mandal.jpg",
+    name: { ko: "만달", en: "Mandal" },
+    nativeName: "Mandal",
+    blurb: {
+      ko: "노르웨이 본토 최남단의 도시. 하얀 목조 가옥 골목과 긴 모래 해변이 있고, 본토 남쪽 끝의 린데스네스 등대가 가깝습니다.",
+      en: "Mainland Norway’s southernmost town, with lanes of white wooden houses and a long sandy beach, close to Lindesnes lighthouse at the mainland’s southern tip.",
+    },
+    highlights: [
+      {
+        id: "mandal-h1",
+        name: { ko: "린데스네스 등대", en: "Lindesnes Lighthouse" },
+        description: { ko: "노르웨이 본토 남쪽 끝 바위 곶의 등대로, 1655년 처음 불을 밝혔으며 바위 속 전시관이 있습니다.", en: "The lighthouse on the rocky cape at mainland Norway’s southern tip, first lit in 1655, with an exhibition cut into the rock." },
+        image: "/highlights/mandal-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lindesnes%20fyr&query_place_id=ChIJhxZz7-R3N0YRYKbNtWytu-c",
+      },
+      {
+        id: "mandal-h2",
+        name: { ko: "시외산 해변", en: "Sjøsanden" },
+        description: { ko: "소나무 숲 앞으로 펼쳐진 하얀 모래 해변으로, 노르웨이에서 손꼽히는 해변입니다.", en: "A white-sand beach backed by pine woods, one of Norway’s best." },
+        image: "/highlights/mandal-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sj%C3%B8sanden%20Mandal",
+      },
+      {
+        id: "mandal-h3",
+        name: { ko: "만달 옛 마을", en: "Old Mandal" },
+        description: { ko: "강가에 하얀 목조 가옥이 늘어선 옛 동네로, 1821년 지은 큰 목조 교회가 있습니다.", en: "The old quarter of white wooden houses along the river, with a large wooden church of 1821." },
+        image: "/highlights/mandal-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mandal%20kirke",
       }
     ],
   },
@@ -5731,6 +6070,42 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "harstad",
+    countryId: "no",
+    lat: 68.7988,
+    lng: 16.5393,
+    signatureImage: "/cities/harstad.jpg",
+    name: { ko: "하르스타", en: "Harstad" },
+    nativeName: "Harstad",
+    blurb: {
+      ko: "노르웨이 북부의 항구 도시로, 가장 북쪽의 중세 돌 교회 트론데네스 교회가 있습니다. 2차 대전 때 만든 거대한 아돌프 대포가 언덕에 남아 있습니다.",
+      en: "A northern port town with Trondenes, the northernmost medieval stone church, and the giant Adolf gun from the Second World War on the hill.",
+    },
+    highlights: [
+      {
+        id: "harstad-h1",
+        name: { ko: "트론데네스 교회", en: "Trondenes Church" },
+        description: { ko: "15세기 무렵 지은 세계에서 가장 북쪽의 중세 돌 교회로, 안에 중세 제단과 벽화가 남아 있습니다.", en: "The world’s northernmost medieval stone church, from around the 15th century, with medieval altarpieces and wall paintings." },
+        image: "/highlights/harstad-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Trondenes%20kirke",
+      },
+      {
+        id: "harstad-h2",
+        name: { ko: "트론데네스 역사 센터", en: "Trondenes Historical Centre" },
+        description: { ko: "바이킹 족장의 터였던 트론데네스의 역사를 보여 주는 박물관으로, 교회 옆에 있습니다.", en: "The museum of Trondenes, once a Viking chieftain’s seat, next to the church." },
+        image: "/highlights/harstad-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Trondenes%20historiske%20senter",
+      },
+      {
+        id: "harstad-h3",
+        name: { ko: "아돌프 대포", en: "Adolf Gun" },
+        description: { ko: "2차 대전 때 독일군이 설치한 지름 40.6cm의 거대한 해안포로, 안내 관람으로 둘러봅니다.", en: "A colossal 40.6 cm coastal gun installed by German forces in the Second World War, seen on a guided visit." },
+        image: "/highlights/harstad-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Adolfkanonen%20Trondenes",
+      }
+    ],
+  },
+  {
     id: "bodo",
     countryId: "no",
     lat: 67.2804,
@@ -5880,6 +6255,42 @@ export const cities: City[] = [
         image: "/highlights/vesteralen-5.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bukkekjerka%20rasteplass%20And%C3%B8y",
         group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
+    id: "narvik",
+    countryId: "no",
+    lat: 68.4383,
+    lng: 17.4278,
+    signatureImage: "/cities/narvik.jpg",
+    name: { ko: "나르비크", en: "Narvik" },
+    nativeName: "Narvik",
+    blurb: {
+      ko: "스웨덴 철광석을 실어 내는 얼지 않는 항구 도시로, 1940년 격전지였습니다. 국경을 넘는 오포텐 철도와 시내 뒤 산 케이블카가 명물입니다.",
+      en: "The ice-free port that ships Swedish iron ore and the scene of fierce battles in 1940, known for the Ofoten Railway over the border and the cable car up the mountain behind town.",
+    },
+    highlights: [
+      {
+        id: "narvik-h1",
+        name: { ko: "나르비크 전쟁 박물관", en: "Narvik War Museum" },
+        description: { ko: "1940년 나르비크 전투와 점령기, 전쟁 포로의 이야기를 보여 주는 박물관입니다.", en: "A museum on the 1940 battles of Narvik, the occupation and the prisoners of war." },
+        image: "/highlights/narvik-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Narviksenteret%20Narvik",
+      },
+      {
+        id: "narvik-h2",
+        name: { ko: "오포텐 철도", en: "Ofoten Railway" },
+        description: { ko: "피오르 위 절벽을 따라 스웨덴 국경 릭스그렌센까지 오르는 철도로, 창밖 풍경이 장관입니다.", en: "The railway climbing the cliffs above the fjord to the Swedish border at Riksgränsen, with stunning views all the way." },
+        image: "/highlights/narvik-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Narvik%20stasjon&query_place_id=ChIJhQiV4SO-20URS5YCl0Vi8kU",
+      },
+      {
+        id: "narvik-h3",
+        name: { ko: "나르비크 산 케이블카", en: "Narvikfjellet cable car" },
+        description: { ko: "시내 뒤 산으로 오르는 케이블카로, 피오르와 도시가 내려다보이고 겨울엔 스키장, 오로라 명소가 됩니다.", en: "The cable car up the mountain behind town, over the fjord and city — a ski area and northern lights spot in winter." },
+        image: "/highlights/narvik-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Narvik%20Gondol&query_place_id=ChIJhQiV4SO-20URyPoarcy8NMU",
       }
     ],
   },
@@ -6154,6 +6565,42 @@ export const cities: City[] = [
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kjeragbolten",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
+    ],
+  },
+  {
+    id: "haugesund",
+    countryId: "no",
+    lat: 59.4135,
+    lng: 5.268,
+    signatureImage: "/cities/haugesund.jpg",
+    name: { ko: "하우게순", en: "Haugesund" },
+    nativeName: "Haugesund",
+    blurb: {
+      ko: "노르웨이를 처음 하나로 묶은 하랄 미발왕을 기리는 국가 기념비가 있는 해안 도시. 바다 건너 카르뫼이섬엔 바이킹 왕들이 머물던 아발스네스가 있습니다.",
+      en: "A coastal town with the national monument to Harald Fairhair, who first united Norway; across the sound on Karmøy lies Avaldsnes, seat of the Viking kings.",
+    },
+    highlights: [
+      {
+        id: "haugesund-h1",
+        name: { ko: "하랄의 언덕", en: "Haraldshaugen" },
+        description: { ko: "하랄 미발왕의 무덤으로 전해지는 언덕에 1872년 세운 오벨리스크로, 옛 지방을 뜻하는 돌기둥이 둘러싸고 있습니다.", en: "The 1872 obelisk on the mound said to be Harald Fairhair’s grave, ringed by stones for the old counties." },
+        image: "/highlights/haugesund-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Haraldshaugen&query_place_id=ChIJRbIF2iaeO0YRaoDFTpla6BY",
+      },
+      {
+        id: "haugesund-h2",
+        name: { ko: "아발스네스", en: "Avaldsnes" },
+        description: { ko: "13세기 올라프 교회와 노르드베겐 역사 센터, 복원한 바이킹 농장이 있는 옛 왕의 터입니다.", en: "The old royal seat, with the 13th-century St Olav’s church, the Nordvegen history centre and a reconstructed Viking farm." },
+        image: "/highlights/haugesund-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Nordvegen%20Historiesenter%20Avaldsnes",
+      },
+      {
+        id: "haugesund-h3",
+        name: { ko: "스메다순 항구", en: "Smedasundet" },
+        description: { ko: "시내를 가르는 좁은 해협 양쪽 부둣가로, 마릴린 먼로 동상이 서 있습니다.", en: "The quays on both sides of the narrow sound through town, with a statue of Marilyn Monroe." },
+        image: "/highlights/haugesund-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Smedasundet",
+      }
     ],
   },
   {
@@ -6667,6 +7114,49 @@ export const cities: City[] = [
         description: { ko: "시내 언덕 위 전망대로, 섬과 항구가 한눈에 보입니다.", en: "A hilltop lookout over the islands and harbour." },
         image: "/highlights/kristiansund-5.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Varden%20Kristiansund",
+      }
+    ],
+  },
+  {
+    id: "molde",
+    countryId: "no",
+    lat: 62.7375,
+    lng: 7.1591,
+    signatureImage: "/cities/molde.jpg",
+    name: { ko: "몰데", en: "Molde" },
+    nativeName: "Molde",
+    blurb: {
+      ko: "‘장미의 도시’라 불리는 피오르 도시. 바르덴 전망대에서 피오르 건너 200여 개 봉우리가 이어진 롬스달 알프스가 보이고, 7월엔 오랜 역사의 재즈 축제가 열립니다.",
+      en: "The “town of roses” on the fjord: from the Varden lookout some 200 peaks of the Romsdal Alps line the far shore, and July brings one of Europe’s oldest jazz festivals.",
+    },
+    highlights: [
+      {
+        id: "molde-h1",
+        name: { ko: "바르덴 전망대", en: "Varden viewpoint" },
+        description: { ko: "시내 뒤 언덕 전망대로, 피오르 너머 롬스달 산봉우리들이 길게 펼쳐집니다.", en: "The lookout above town, with the Romsdal peaks stretched out across the fjord." },
+        image: "/highlights/molde-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Varden%20Molde&query_place_id=ChIJHzRRKgBREUYRjiHOcwzFZYo",
+      },
+      {
+        id: "molde-h2",
+        name: { ko: "롬스달 박물관", en: "Romsdal Museum" },
+        description: { ko: "옛 농가와 교회, 도시 거리를 옮겨 놓은 야외 박물관입니다.", en: "An open-air museum of old farmhouses, a church and a town street." },
+        image: "/highlights/molde-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Romsdalsmuseet%20Molde",
+      },
+      {
+        id: "molde-h3",
+        name: { ko: "히에르퇴위아 어업 박물관", en: "Fishery Museum on Hjertøya" },
+        description: { ko: "시내 앞바다 섬에 옛 어촌을 옮겨 놓은 박물관으로, 여름에 배로 건너갑니다.", en: "An old fishing hamlet rebuilt on an island off town, reached by boat in summer." },
+        image: "/highlights/molde-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fiskerimuseet%20Hjert%C3%B8ya",
+      },
+      {
+        id: "molde-h4",
+        name: { ko: "몰데 대성당", en: "Molde Cathedral" },
+        description: { ko: "1957년 다시 지은 붉은 벽돌 성당으로, 피오르 가 시내 중심에 있습니다.", en: "The red-brick cathedral rebuilt in 1957, in the centre by the fjord." },
+        image: "/highlights/molde-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Molde%20domkirke",
       }
     ],
   },

@@ -8812,3 +8812,57 @@ cities/bosa.jpg | https://commons.wikimedia.org/wiki/File:%2BDie_Stadt_Bosa_an_d
 highlights/bosa-1.jpg | https://commons.wikimedia.org/wiki/File:Bosa,_castello_malaspina_04.JPG | CC BY-SA 3.0 | Sailko
 highlights/bosa-2.jpg | https://commons.wikimedia.org/wiki/File:Bosa_Sardaigne.jpg | CC BY-SA 3.0 | Gzzz
 highlights/bosa-3.jpg | https://commons.wikimedia.org/wiki/File:Bosa.Panoramica_lungo_Temo,Ponte_vecchio_e_le_conce.jpg | CC BY-SA 3.0 | FAndreaf
+cities/drobak.jpg | https://www.flickr.com/photos/41130978@N06/8168886540 | CC BY-SA 2.0 | Frogn kommune
+highlights/drobak-1.jpg | https://www.flickr.com/photos/41130978@N06/8366204801 | CC BY-SA 2.0 | Frogn kommune
+highlights/drobak-2.jpg | https://commons.wikimedia.org/wiki/File:Oscarsborg_Fortress_festning.JPG | CC BY-SA 3.0 | Øyvind Holmstad
+highlights/drobak-3.jpg | https://commons.wikimedia.org/wiki/File:Jul_p%C3%A5_torget,_Dr%C3%B8bak_(8367249476).jpg | CC BY-SA 2.0 | Frogn kommune from Drøbak, Norway
+cities/eidsvoll.jpg | https://commons.wikimedia.org/wiki/File:Eidsvoll_vorma_Eidsvoll_IMG_6235.JPG | CC BY-SA 3.0 | Bjoertvedt
+highlights/eidsvoll-1.jpg | https://commons.wikimedia.org/wiki/File:School_Trip_to_Eidsvollsbygningen_25.04.2019.jpg | CC BY-SA 4.0 | Sebbog13
+cities/sarpsborg.jpg | https://commons.wikimedia.org/wiki/File:Sarpsborg_station_and_town_centre_from_north_(3).jpg | CC BY-SA 3.0 | Thomas M. Hansen
+highlights/sarpsborg-1.jpg | https://commons.wikimedia.org/wiki/File:Borgarsyssel_Museum-Sarpsborg(1).jpg | CC BY-SA 3.0 | Kvikk
+highlights/sarpsborg-2.jpg | https://commons.wikimedia.org/wiki/File:Wasserfall_Sarpsfossen_Norwegen_317.JPG | CC BY-SA 3.0 | Kvikk
+highlights/sarpsborg-3.jpg | https://commons.wikimedia.org/wiki/File:Hafslund_hovedg%C3%A5rd_(manor).jpg | CC BY-SA 3.0 | Thomas M. Hansen
+cities/drammen.jpg | https://commons.wikimedia.org/wiki/File:URN_NBN_no-nb_digifoto_AE0000020524_0002_F_01_Drammen_aerial.jpg | CC BY 4.0 | Østrem, Bjørn
+highlights/drammen-1.jpg | https://commons.wikimedia.org/wiki/File:Spiralen_cafe_Drammen_(1).jpg | CC BY-SA 4.0 | Peulle
+highlights/drammen-2.jpg | https://commons.wikimedia.org/wiki/File:Drammens_museum.jpg | CC BY-SA 4.0 | Jan-Tore Egge
+highlights/drammen-3.jpg | https://commons.wikimedia.org/wiki/File:A_view_of_Bragernes_Church,_Drammen,_Norway_as_viewed_from_Sankt_Hallvard%27s_(Saint_Hallvard%27s)_fountain_in_Bragernes_Torg.jpg | CC0 | Ridiculopathy
+cities/hamar.jpg | https://commons.wikimedia.org/wiki/File:Hamar_sentrum.jpg | CC BY 2.0 | John Christian Fjellestad
+highlights/hamar-1.jpg | https://commons.wikimedia.org/wiki/File:HamarDomen_church_ruins.jpg | CC BY 2.0 | John Christian Fjellestad
+highlights/hamar-2.jpg | https://commons.wikimedia.org/wiki/File:Norsk_jernbanemuseum_Hamar.jpg | Public domain | Jensens
+highlights/hamar-3.jpg | https://commons.wikimedia.org/wiki/File:Vikingskipet-Hamar.jpg | CC BY-SA 3.0 | Torstein Frogner
+cities/sandefjord.jpg | https://commons.wikimedia.org/wiki/File:Sandefjord_N%C3%A6ringsforening.jpg | CC BY-SA 4.0 | Sandefjord1901
+highlights/sandefjord-1.jpg | https://commons.wikimedia.org/wiki/File:Fra_Hvalfangstmuseet_i_Sandefjord.jpg | CC BY-SA 4.0 | Orf3us
+highlights/sandefjord-2.jpg | https://commons.wikimedia.org/wiki/File:Sandefjord_pomnik_wielorybnikow_1.jpg | CC BY-SA 4.0 | Andrzej Otrębski
+highlights/sandefjord-3.jpg | https://commons.wikimedia.org/wiki/File:Sandefjord_-_Gokstadhaugen_07.jpg | CC BY-SA 3.0 | Paweł 'pbm' Szubert (talk)
+cities/notodden.jpg | https://commons.wikimedia.org/wiki/File:Notodden_2024.jpg | CC BY-SA 4.0 | Krib
+highlights/notodden-1.jpg | https://commons.wikimedia.org/wiki/File:Heddal_stavkirke_04062022_(1).jpg | CC BY-SA 4.0 | The Soul Driver
+highlights/notodden-2.jpg | https://commons.wikimedia.org/wiki/File:Heddal_og_Notodden_Museumslag-1.jpg | CC BY-SA 3.0 no | GuoJunjun
+highlights/notodden-3.jpg | https://commons.wikimedia.org/wiki/File:Rjukan-Notodden_Industrial_Heritage_Site.jpg | CC BY-SA 4.0 | Katherine Weikert
+cities/skien.jpg | https://commons.wikimedia.org/wiki/File:Skien_Hjellevannet_Skien_kirke_Grenland_Telemark_Norway_(2025.10.18).jpg | CC BY 4.0 | Macwhale
+highlights/skien-2.jpg | https://commons.wikimedia.org/wiki/File:Brekkeparken_1_-_Skien.jpg | CC BY-SA 3.0 | Bitjungle
+highlights/skien-3.jpg | https://commons.wikimedia.org/wiki/File:Skien_Hjellevannet_Skien_kirke_Grenland_Telemark_Norway_(2025.10.18).jpg | CC BY 4.0 | Macwhale
+highlights/skien-4.jpg | https://commons.wikimedia.org/wiki/File:Skien_kirke_church_Grenlandskatedralen_Neo-Gothic_nygotisk_1894_68_m_twin_towers_Norway_2019-09-01DSC05713.jpg | CC BY-SA 4.0 | Wolfmann
+cities/grimstad.jpg | https://commons.wikimedia.org/wiki/File:Grimstad_-_panoramio.jpg | CC BY-SA 3.0 | henninghafskjold
+highlights/grimstad-2.jpg | https://commons.wikimedia.org/wiki/File:Grimstad_41.JPG | CC BY-SA 4.0 | Colliekar
+highlights/grimstad-3.jpg | https://commons.wikimedia.org/wiki/File:Grimstad_fjaere_IMG_3872_rk_5976_84152.JPG | CC BY-SA 3.0 no | Bjoertvedt
+cities/mandal.jpg | https://commons.wikimedia.org/wiki/File:Mandal_fra_Uranienborg_2022-06-07.jpg | CC BY-SA 4.0 | Yosh3000
+highlights/mandal-1.jpg | https://commons.wikimedia.org/wiki/File:Lindesnes_fyr_Lindesnes_Lighthouse_Norway.JPG | CC BY-SA 4.0 | Svein-Magne Tunli - tunliweb.no
+highlights/mandal-2.jpg | https://commons.wikimedia.org/wiki/File:Sj%C3%B8sanden_beach_i_Mandal_01.jpg | CC BY 2.0 | Tregde Ferie
+highlights/mandal-3.jpg | https://commons.wikimedia.org/wiki/File:Mandal_kirke_3.jpg | CC BY-SA 3.0 | Stylegar
+cities/haugesund.jpg | https://commons.wikimedia.org/wiki/File:Haugesund,_Norway_-_May_2022.jpg | CC BY-SA 4.0 | Martin Falbisoner
+highlights/haugesund-1.jpg | https://commons.wikimedia.org/wiki/File:Haraldshaugen_(37708).jpg | CC BY-SA 4.0 | Lee Vilenski
+highlights/haugesund-2.jpg | https://commons.wikimedia.org/wiki/File:Nordvegen_Historiesenter,_Avaldsnes.jpg | CC BY-SA 4.0 | Msvea
+highlights/haugesund-3.jpg | https://commons.wikimedia.org/wiki/File:Marilyn_Monroe%27s_Statue_at_the_%27Smedasundet_Waterfront%27_in_the_beautiful_coastal_city_of_Haugesund,_Norway._1.jpg | CC0 | Vintage Fan 5678
+cities/molde.jpg | https://commons.wikimedia.org/wiki/File:2010_10_20_Gulen_Molde_153.jpg | CC BY-SA 3.0 | Frode Inge Helland
+highlights/molde-1.jpg | https://commons.wikimedia.org/wiki/File:Valley_view_westwards_from_Varden_in_Molde,_M%C3%B8re_og_Romsdal,_Norway,_2025_May.jpg | CC BY-SA 4.0 | Ximonic (Simo Räsänen)
+highlights/molde-2.jpg | https://commons.wikimedia.org/wiki/File:Romsdalsmuseet-Molde-2017-HH.jpg | CC BY-SA 4.0 | Halvard Hatlen
+highlights/molde-3.jpg | https://commons.wikimedia.org/wiki/File:Boat_dock_and_fisheries_museum_of_Hjert%C3%B8ya_island,_Molde.JPG | CC BY-SA 4.0 | Mænsard vokser
+highlights/molde-4.jpg | https://www.flickr.com/photos/20113193@N00/4861382274 | CC BY-SA 2.0 | sigurdga
+cities/narvik.jpg | https://commons.wikimedia.org/wiki/File:Stortinden_and_Valletindan_behind_shores_of_Forsahavet,_Narvik,_Nordland,_Norway,_2023_September.jpg | CC BY-SA 4.0 | Ximonic (Simo Räsänen)
+highlights/narvik-1.jpg | https://commons.wikimedia.org/wiki/File:Anchor_of_Norge_in_Narvik.jpg | CC BY-SA 3.0 | Manxruler
+highlights/narvik-2.jpg | https://commons.wikimedia.org/wiki/File:Narvik_stasjon_2022-08-22_04.jpg | CC0 | Leonhard Lenz
+highlights/narvik-3.jpg | https://commons.wikimedia.org/wiki/File:2019-08-11_Narvik_filjet_9.jpg | CC BY-SA 4.0 | Nemo bis
+cities/harstad.jpg | https://commons.wikimedia.org/wiki/File:Harstad_Wikipedia_CreativeCommons_v2_SteveNilsen_01.jpg | CC BY-SA 4.0 | Stevenilsen
+highlights/harstad-1.jpg | https://commons.wikimedia.org/wiki/File:Trondenes_kirke_85673_2024-3.jpg | CC BY-SA 4.0 | Bjørn Erik Pedersen
+highlights/harstad-2.jpg | https://commons.wikimedia.org/wiki/File:Trondenes_Historical_Center.jpg | CC BY-SA 3.0 | Manxruler
+highlights/harstad-3.jpg | https://commons.wikimedia.org/wiki/File:Adolfkanone_Barbara_Norwegen.jpg | CC BY-SA 4.0 | Lars2019

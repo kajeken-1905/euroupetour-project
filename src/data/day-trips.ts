@@ -3326,4 +3326,60 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       tip: '버스로 약 1시간 15분. 강가의 색색 마을과 언덕 위 성을 봅니다.|About 1 hr 15 by bus: the colourful riverside town and its hilltop castle.',
     },
   ],
+  oslo: [
+    {
+      to: 'drobak',
+      tip: '버스로 약 1시간. 피오르 가 목조 마을과 오스카르스보르그 요새를 봅니다.|About 1 hr by bus: the fjord-side wooden village and Oscarsborg Fortress.',
+    },
+    {
+      to: 'eidsvoll',
+      tip: '기차로 약 40분. 1814년 헌법이 만들어진 에이드스볼 건물을 봅니다.|About 40 min by train: Eidsvoll House, where the 1814 constitution was written.',
+    },
+    {
+      to: 'drammen',
+      tip: '기차로 약 35분. 강변 도시와 나선 터널 도로 스피랄렌을 봅니다.|About 35 min by train: the river city and the corkscrew Spiralen road.',
+    },
+  ],
+  fredrikstad: [
+    {
+      to: 'sarpsborg',
+      tip: '기차로 약 15분. 사릅스폭포와 중세 교회 터의 야외 박물관을 봅니다.|About 15 min by train: Sarpsfossen and the open-air museum by the medieval church ruins.',
+    },
+  ],
+  lillehammer: [
+    {
+      to: 'hamar',
+      tip: '기차로 약 40분. 유리 지붕 아래 대성당 유적과 철도 박물관을 봅니다.|About 40 min by train: the glass-roofed cathedral ruins and the railway museum.',
+    },
+  ],
+  tonsberg: [
+    {
+      to: 'sandefjord',
+      tip: '기차로 약 20분. 남극 포경의 역사와 고크스타 바이킹 고분을 봅니다.|About 20 min by train: Antarctic whaling history and the Gokstad Viking mound.',
+    },
+  ],
+  kongsberg: [
+    {
+      to: 'notodden',
+      tip: '버스로 약 40분. 노르웨이에서 가장 큰 헤달 통널교회를 봅니다.|About 40 min by bus: Heddal, Norway’s largest stave church.',
+    },
+  ],
+  arendal: [
+    {
+      to: 'grimstad',
+      tip: '버스로 약 25분. 하얀 목조 마을과 젊은 입센의 집을 봅니다.|About 25 min by bus: the white wooden village and the young Ibsen’s house.',
+    },
+  ],
+  kristiansand: [
+    {
+      to: 'mandal',
+      tip: '버스로 약 45분. 최남단 도시의 해변과 린데스네스 등대를 봅니다.|About 45 min by bus: the southernmost town’s beach and Lindesnes lighthouse.',
+    },
+  ],
+  kristiansund: [
+    {
+      to: 'molde',
+      tip: '버스로 약 1시간 25분. 장미의 도시와 바르덴 전망대의 롬스달 산 풍경을 봅니다.|About 1 hr 25 by bus: the town of roses and the Romsdal panorama from Varden.',
+    },
+  ],
 }

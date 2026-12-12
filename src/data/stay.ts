@@ -1362,6 +1362,53 @@ export const STAY: Record<string, StayArea[]> = {
   longyearbyen: [
     a('롱위에아르뷔엔 시내', 'Longyearbyen centre', 'Longyearbyen', '처음 가는 여행에 추천|Best for a first visit', '숙소와 식당이 모두 마을 안에 있습니다.|All lodgings and restaurants are in the settlement.'),
   ],
+  drobak: [
+    a('드뢰바크에서 묵기', 'In Drøbak', 'Drøbak', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('오슬로에서 다녀오기', 'Base in Oslo', 'Oslo', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간입니다.|About 1 hr by bus.'),
+  ],
+  eidsvoll: [
+    a('에이드스볼에서 묵기', 'In Eidsvoll', 'Eidsvoll', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('오슬로에서 다녀오기', 'Base in Oslo', 'Oslo', '거점에서 다녀오기|Day trip from a base', '기차로 약 40분입니다.|About 40 min by train.'),
+  ],
+  sarpsborg: [
+    a('사릅스보르그 시내', 'Sarpsborg centre', 'Sarpsborg', '처음 가는 여행에 추천|Best for a first visit', '역과 시내가 가깝고, 프레드릭스타드도 기차로 약 15분입니다.|The station is close to town; Fredrikstad is about 15 min by train.'),
+  ],
+  drammen: [
+    a('강변 시내', 'Riverside centre', 'Drammen', '처음 가는 여행에 추천|Best for a first visit', '역과 광장, 강변 산책로가 걸어서 닿습니다.|The station, square and river walks on foot.'),
+  ],
+  hamar: [
+    a('하마르 시내', 'Hamar centre', 'Hamar', '처음 가는 여행에 추천|Best for a first visit', '역과 호숫가, 식당이 가깝습니다.|Near the station, lakeshore and restaurants.'),
+  ],
+  sandefjord: [
+    a('항구 시내', 'Harbour centre', 'Sandefjord', '처음 가는 여행에 추천|Best for a first visit', '역과 항구, 박물관이 걸어서 닿습니다.|The station, harbour and museum on foot.'),
+  ],
+  notodden: [
+    a('노토덴에서 묵기', 'In Notodden', 'Notodden', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('콩스베르그에서 다녀오기', 'Base in Kongsberg', 'Kongsberg', '거점에서 다녀오기|Day trip from a base', '버스로 약 40분입니다.|About 40 min by bus.'),
+  ],
+  skien: [
+    a('시엔 시내', 'Skien centre', 'Skien', '처음 가는 여행에 추천|Best for a first visit', '역과 선착장, 식당이 가깝습니다.|Near the station, boat landing and restaurants.'),
+  ],
+  grimstad: [
+    a('그림스타드에서 묵기', 'In Grimstad', 'Grimstad', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('크리스티안산에서 다녀오기', 'Base in Kristiansand', 'Kristiansand', '거점에서 다녀오기|Day trip from a base', '버스로 약 50분입니다.|About 50 min by bus.'),
+  ],
+  mandal: [
+    a('만달에서 묵기', 'In Mandal', 'Mandal', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('크리스티안산에서 다녀오기', 'Base in Kristiansand', 'Kristiansand', '거점에서 다녀오기|Day trip from a base', '버스로 약 45분입니다.|About 45 min by bus.'),
+  ],
+  haugesund: [
+    a('하우게순 시내', 'Haugesund centre', 'Haugesund', '처음 가는 여행에 추천|Best for a first visit', '버스터미널과 부둣가, 식당이 가깝습니다.|Near the bus terminal, quays and restaurants.'),
+  ],
+  molde: [
+    a('피오르 가 시내', 'Fjord-side centre', 'Molde', '처음 가는 여행에 추천|Best for a first visit', '버스터미널과 항구, 식당이 걸어서 닿습니다.|The bus terminal, harbour and restaurants on foot.'),
+  ],
+  narvik: [
+    a('나르비크 시내', 'Narvik centre', 'Narvik', '처음 가는 여행에 추천|Best for a first visit', '역과 버스터미널, 케이블카가 가깝습니다.|Near the station, bus terminal and cable car.'),
+  ],
+  harstad: [
+    a('하르스타 시내', 'Harstad centre', 'Harstad', '처음 가는 여행에 추천|Best for a first visit', '부두와 버스터미널, 식당이 가깝습니다.|Near the quay, bus terminal and restaurants.'),
+  ],
   oslo: [
     a('시내 중심 (센트룸)', 'Sentrum', 'Sentrum, Oslo', '처음 가는 여행에 추천|Best for a first visit', '박물관, 식당, 교통을 걸어서 이용합니다. 시끄럽고 비싼 편입니다.|Museums, food and transport on foot; noisier and pricier.'),
     a('아케르 브뤼게', 'Aker Brygge', 'Aker Brygge, Oslo', '피오르 물가|On the fjord', '피오르 전망과 식당이 있고 섬으로 가는 배가 뜹니다. 호텔이 적습니다.|Fjord views, restaurants and ferries to the islands; few hotels.'),

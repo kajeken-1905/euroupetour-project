@@ -261,4 +261,6 @@ export const placesNOExtra: Place[] = [
   place('longyearbyen-fine_dining-5', 'longyearbyen', 'fine_dining', 'Restaurant Kroa', 'Longyearbyen 9170, Svalbard', '스테이크 하우스. 구글 지도 평점 4.5(리뷰 1222개).', 'Steakhouse. Rated 4.5 on Google Maps (1222 reviews).'),
   place('longyearbyen-cafe-1', 'longyearbyen', 'cafe', 'Café Huskies', 'Vei 509, Longyearbyen 9170, Svalbard', '카페. 구글 지도 평점 4.8(리뷰 614개).', 'Café. Rated 4.8 on Google Maps (614 reviews).'),
   place('longyearbyen-cafe-2', 'longyearbyen', 'cafe', 'Fruene', 'Lompen Senteret, Longyearbyen 9170, Svalbard', '카페. 구글 지도 평점 4.5(리뷰 583개).', 'Café. Rated 4.5 on Google Maps (583 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Fruene%20Longyearbyen' }),
+  // Norway batch 1 towns — MICHELIN Guide (2026-12-12)
+  place('mandal-fine_dining-1', 'mandal', 'fine_dining', 'Under', 'Bålyveien 50, 4521 Lindesnes', '바다 속으로 반쯤 잠긴 건물의 수중 레스토랑으로, 창 너머 바닷속을 보며 해산물 코스를 먹습니다. 만달에서 차로 약 35분입니다. 미쉐린 1스타.', 'Europe’s first underwater restaurant, half-sunk into the sea, serving seafood menus beside a window onto the seabed; about 35 min by car from Mandal. One MICHELIN star.', { michelin: 'star1', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Under%20Lindesnes' }),
 ]

@@ -2367,6 +2367,74 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     air: [['Svalbard Longyear (LYR)', '스발바르 공항 (LYR)', '오슬로·트롬쇠행 · 솅겐 밖|to Oslo, Tromsø · outside Schengen']],
     bus: [['Longyearbyen', '롱위에아르뷔엔 공항버스', '항공편 시간에 맞춰 운행|timed to flights']],
   },
+  drobak: {
+    air: [['Oslo Gardermoen (OSL)', '오슬로 가르데르모엔 공항 (OSL)']],
+    bus: [['Drøbak', '드뢰바크 버스 정류장', '오슬로행 루테르 버스|Ruter buses to Oslo']],
+    port: [['Drøbak brygge', '드뢰바크 선착장', '여름철 오슬로행 배 · 오스카르스보르그행 배|summer boats to Oslo and Oscarsborg']],
+  },
+  eidsvoll: {
+    air: [['Oslo Gardermoen (OSL)', '오슬로 가르데르모엔 공항 (OSL)']],
+    rail: [['Eidsvoll Verk', '에이드스볼 베르크역', '오슬로행 지역 열차 · 에이드스볼 건물까지 걸어서 약 20분|local trains to Oslo; about 20 min walk to Eidsvoll House']],
+  },
+  sarpsborg: {
+    air: [['Oslo Gardermoen (OSL)', '오슬로 가르데르모엔 공항 (OSL)'], ['Sandefjord Torp (TRF)', '산데피오르 토르프 공항 (TRF)', '저비용 항공|low-cost carriers']],
+    rail: [['Sarpsborg', '사릅스보르그역', '오슬로·할덴·예테보리 방면|trains to Oslo, Halden and Gothenburg']],
+    bus: [['Sarpsborg bussterminal', '사릅스보르그 버스터미널']],
+  },
+  drammen: {
+    air: [['Oslo Gardermoen (OSL)', '오슬로 가르데르모엔 공항 (OSL)'], ['Sandefjord Torp (TRF)', '산데피오르 토르프 공항 (TRF)', '저비용 항공|low-cost carriers']],
+    rail: [['Drammen', '드람멘역', '오슬로·베르겐선·남부선|trains to Oslo, the Bergen Line and the south']],
+    bus: [['Drammen bussterminal', '드람멘 버스터미널']],
+  },
+  hamar: {
+    air: [['Oslo Gardermoen (OSL)', '오슬로 가르데르모엔 공항 (OSL)']],
+    rail: [['Hamar', '하마르역', '오슬로·릴레함메르·트론헤임 방면|trains to Oslo, Lillehammer and Trondheim']],
+    bus: [['Hamar skysstasjon', '하마르 버스 정류장']],
+    port: [['Hamar brygge', '하마르 선착장', '여름철 스키블라드네르 외륜선|Skibladner paddle steamer in summer']],
+  },
+  sandefjord: {
+    air: [['Sandefjord Torp (TRF)', '산데피오르 토르프 공항 (TRF)', '저비용 항공|low-cost carriers'], ['Oslo Gardermoen (OSL)', '오슬로 가르데르모엔 공항 (OSL)']],
+    rail: [['Sandefjord', '산데피오르역', '오슬로·시엔 방면|trains to Oslo and Skien']],
+    bus: [['Sandefjord bussterminal', '산데피오르 버스터미널']],
+    port: [['Sandefjord ferjeterminal', '산데피오르 페리 터미널', '스웨덴 스트룀스타드행|ferries to Strömstad, Sweden']],
+  },
+  notodden: {
+    air: [['Sandefjord Torp (TRF)', '산데피오르 토르프 공항 (TRF)', '저비용 항공|low-cost carriers'], ['Oslo Gardermoen (OSL)', '오슬로 가르데르모엔 공항 (OSL)']],
+    bus: [['Notodden skysstasjon', '노토덴 버스 정류장', '오슬로·류칸·콩스베르그행|to Oslo, Rjukan and Kongsberg']],
+  },
+  skien: {
+    air: [['Sandefjord Torp (TRF)', '산데피오르 토르프 공항 (TRF)', '저비용 항공|low-cost carriers']],
+    rail: [['Skien', '시엔역', '오슬로행 베스트폴선|Vestfold Line trains to Oslo']],
+    bus: [['Skien Landmannstorget', '시엔 버스 정류장']],
+    port: [['Skien Handelstorget', '시엔 선착장', '여름철 텔레마르크 운하 배|Telemark Canal boats in summer']],
+  },
+  grimstad: {
+    air: [['Kristiansand Kjevik (KRS)', '크리스티안산 공항 (KRS)']],
+    bus: [['Grimstad bussterminal', '그림스타드 버스터미널', '크리스티안산·아렌달·오슬로행|to Kristiansand, Arendal and Oslo']],
+  },
+  mandal: {
+    air: [['Kristiansand Kjevik (KRS)', '크리스티안산 공항 (KRS)']],
+    bus: [['Mandal rutebilstasjon', '만달 버스 정류장', '크리스티안산·스타방에르행|to Kristiansand and Stavanger']],
+  },
+  haugesund: {
+    air: [['Haugesund Karmøy (HAU)', '하우게순 공항 (HAU)', '카르뫼이섬|on Karmøy'], ['Stavanger Sola (SVG)', '스타방에르 공항 (SVG)']],
+    bus: [['Haugesund bussterminal', '하우게순 버스터미널', '스타방에르·베르겐행|to Stavanger and Bergen']],
+  },
+  molde: {
+    air: [['Molde Årø (MOL)', '몰데 공항 (MOL)', '시내 동쪽 약 5km|about 5 km east of town']],
+    bus: [['Molde rutebilstasjon', '몰데 버스터미널', '올레순·크리스티안순·온달스네스행|to Ålesund, Kristiansund and Åndalsnes']],
+    port: [['Molde', '몰데 항구', '연안 여객선 후르티그루텐 기항|Hurtigruten coastal ships call']],
+  },
+  narvik: {
+    air: [['Harstad/Narvik Evenes (EVE)', '하르스타·나르비크 에베네스 공항 (EVE)']],
+    rail: [['Narvik', '나르비크역', '오포텐 철도 · 키루나·스톡홀름행|Ofoten Railway to Kiruna and Stockholm']],
+    bus: [['Narvik rutebilstasjon', '나르비크 버스터미널', '트롬쇠·보되·로포텐행|to Tromsø, Bodø and Lofoten']],
+  },
+  harstad: {
+    air: [['Harstad/Narvik Evenes (EVE)', '하르스타·나르비크 에베네스 공항 (EVE)']],
+    bus: [['Harstad bussterminal', '하르스타 버스터미널', '나르비크·베스테롤렌행|to Narvik and Vesterålen']],
+    port: [['Harstad hurtigbåtterminal', '하르스타 쾌속선 터미널', '트롬쇠행 쾌속선 · 후르티그루텐 기항|express boats to Tromsø; Hurtigruten calls']],
+  },
   // —— is ——
   reykjavik: {
     air: [

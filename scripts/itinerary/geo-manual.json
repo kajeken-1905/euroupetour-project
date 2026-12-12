@@ -17675,11 +17675,7 @@
     43.03458,
     "OSM Nominatim: Akdamar Adası, Gevaş, Van, Doğu Anadolu Bölgesi, Türkiye"
   ],
-  "van-h3": [
-    41.09483,
-    29.10128,
-    "OSM Nominatim: Van Kahvaltı Sofrası, Mazi Sokağı, Plazalar, Rüzgarlıbahçe M"
-  ],
+  "van-h3": null,
   "van-h4": [
     38.31715,
     43.80177,
@@ -18919,11 +18915,6 @@
     63.21958,
     7.59365,
     "OSM Nominatim: Grip, Kristiansund, Møre og Romsdal, Norge (Wikipedia 29m)"
-  ],
-  "vesteralen-h3": [
-    69.29572,
-    16.03033,
-    "OSM Nominatim: Spaceship Aurora, Bleiksveien, Toften, Andøy, Nordland, 8481 (Wikipedia 411m)"
   ],
   "senja-h4": [
     69.5442,
@@ -23358,5 +23349,90 @@
     40.2975,
     8.50478,
     "OSM Nominatim: Castello di Serravalle, Scale al Castello, Bosa Marina, Bosa (Wikipedia 4m)"
+  ],
+  "drobak-h2": [
+    59.6763,
+    10.60682,
+    "OSM Nominatim: Oscarsborg Festning, Østre batteri, Seiersten, Drøbak, Frogn (Wikipedia 299m)"
+  ],
+  "eidsvoll-h1": [
+    60.30078,
+    11.17099,
+    "OSM Nominatim: Eidsvollbygningen, Magovegen, Skoglund, Eidsvoll verk, Eidsv (Wikipedia 52m)"
+  ],
+  "sarpsborg-h1": [
+    59.27873,
+    11.12354,
+    "OSM Nominatim: Borgarsyssel museum, Kulåsgata, Østre bydel, Sarpsborg, Østf (Wikipedia 37m)"
+  ],
+  "sarpsborg-h2": [
+    59.27575,
+    11.1319,
+    "OSM Nominatim: Sarpsfossen, Knud Bryns vei, Nordberg, Sarpsborg, Østfold, 1 (Wikipedia 70m)"
+  ],
+  "drammen-h1": [
+    59.75158,
+    10.1997,
+    "OSM Nominatim: Spiralen, Strøtvet, Bragernes, Drammen, Buskerud, 3019, Norg (Wikipedia 62m)"
+  ],
+  "drammen-h3": [
+    59.74377,
+    10.20442,
+    "OSM Nominatim: Bragernes torg, Strøtvet, Bragernes, Drammen, Buskerud, Norg (Wikipedia 16m)"
+  ],
+  "hamar-h3": [
+    60.79293,
+    11.10094,
+    "OSM Nominatim: Vikingskipet, Åkersvikvegen, Espern, Disen, Hamar, Innlandet (Wikipedia 67m)"
+  ],
+  "sandefjord-h2": [
+    59.12744,
+    10.22567,
+    "OSM Nominatim: Hvalfangstmonumentet, 3056, Vestre Rød, Sandefjord, Vestfold (Wikipedia 1m)"
+  ],
+  "notodden-h1": [
+    59.57956,
+    9.17629,
+    "OSM Nominatim: Heddal stavkyrkje, Raud Rygis veg, Bekkhus, Ryi, Heddal, Not (Wikipedia 3m)"
+  ],
+  "skien-h2": [
+    59.20818,
+    9.61394,
+    "OSM Nominatim: Brekkeparken, Bratsberg, Skien, Telemark, Norge (Wikipedia 62m)"
+  ],
+  "skien-h4": [
+    59.21047,
+    9.60607,
+    "OSM Nominatim: Skien kirke, Kirkeplassen, Falkum, Gjerpen, Skien, Telemark, (Wikipedia 5m)"
+  ],
+  "grimstad-h3": [
+    58.36617,
+    8.59487,
+    "OSM Nominatim: Fjære kirke, Tauleveien, Fjære, Grimstad, Agder, 4878, Norge (Wikipedia 11m)"
+  ],
+  "mandal-h2": [
+    58.01955,
+    7.44675,
+    "OSM Nominatim: Sjøsanden, Sanden, Mandal, Lindesnes, Agder, Norge (Wikipedia 152m)"
+  ],
+  "mandal-h3": [
+    58.03114,
+    7.4596,
+    "OSM Nominatim: Mandal kirke, Kirkebakken, Oksevollen, Øvrebyen, Mandal, Lin (Wikipedia 1m)"
+  ],
+  "molde-h2": [
+    62.73968,
+    7.15081,
+    "OSM Nominatim: Romsdalsmuseet - Krona, Per Amdams veg, Bekkevoll, Kringsjå, (Wikipedia 23m)"
+  ],
+  "molde-h4": [
+    62.73837,
+    7.16062,
+    "OSM Nominatim: Molde domkirke, Øvre veg, Granlia, Kringsjå, Molde, Møre og  (Wikipedia 30m)"
+  ],
+  "harstad-h1": [
+    68.82193,
+    16.56293,
+    "OSM Nominatim: Trondenes kirke, Trondenesveien, Trondenes, Harstad, Troms,  (Wikipedia 4m)"
   ]
 }

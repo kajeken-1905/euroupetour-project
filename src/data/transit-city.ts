@@ -11634,6 +11634,132 @@ export const cityTransitById: Record<string, CityTransit> = {
     apps: [
     ],
   },
+  drobak: {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 요새엔 배로 갑니다.',
+      en: 'Walk the village; boats cross to the fortress.',
+    },
+    apps: [
+    ],
+  },
+  eidsvoll: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '역에서 에이드스볼 건물까지 걸어서 갑니다.',
+      en: 'Walk from the station to Eidsvoll House.',
+    },
+    apps: [
+    ],
+  },
+  sarpsborg: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 박물관과 폭포는 버스로도 갑니다.',
+      en: 'Walk the centre; buses reach the museum and the falls.',
+    },
+    apps: [
+    ],
+  },
+  drammen: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 스피랄렌은 버스나 차로 오릅니다.',
+      en: 'Walk the centre; take a bus or car up the Spiralen.',
+    },
+    apps: [
+    ],
+  },
+  hamar: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 대성당 유적은 호숫가 길로 걸어서 약 25분입니다.',
+      en: 'Walk the centre; the cathedral ruins are about 25 min along the lakeshore.',
+    },
+    apps: [
+    ],
+  },
+  sandefjord: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 고크스타 고분은 버스로 갑니다.',
+      en: 'Walk the centre; take a bus to the Gokstad mound.',
+    },
+    apps: [
+    ],
+  },
+  notodden: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 헤달 교회까지는 버스나 차로 약 10분입니다.',
+      en: 'Walk the town; Heddal church is about 10 min by bus or car.',
+    },
+    apps: [
+    ],
+  },
+  skien: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 입센 박물관은 버스나 차로 약 10분입니다.',
+      en: 'Walk the centre; the Ibsen museum is about 10 min by bus or car.',
+    },
+    apps: [
+    ],
+  },
+  grimstad: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the village.',
+    },
+    apps: [
+    ],
+  },
+  mandal: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내와 해변은 걸어서 다니고, 등대는 차로 약 40분입니다.',
+      en: 'Walk the town and beach; the lighthouse is about 40 min by car.',
+    },
+    apps: [
+    ],
+  },
+  haugesund: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 아발스네스는 버스나 차로 약 20분입니다.',
+      en: 'Walk the centre; Avaldsnes is about 20 min by bus or car.',
+    },
+    apps: [
+    ],
+  },
+  molde: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 바르덴은 차나 걸어서 오릅니다.',
+      en: 'Walk the centre; drive or hike up to Varden.',
+    },
+    apps: [
+    ],
+  },
+  narvik: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 케이블카 승강장은 시내에서 걸어서 갑니다.',
+      en: 'Walk the centre; the cable car station is walkable from town.',
+    },
+    apps: [
+    ],
+  },
+  harstad: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 트론데네스는 버스로 약 10분입니다.',
+      en: 'Walk the centre; Trondenes is about 10 min by bus.',
+    },
+    apps: [
+    ],
+  },
   oslo: {
     modes: ['metro', 'tram', 'bus', 'train', 'ferry', 'rideshare', 'taxi', 'walk'],
     airportToCity: {
