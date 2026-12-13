@@ -41,8 +41,8 @@ export const GATEWAYS: Gateway[] = [
     id: 'gw-frankfurt-hbf',
     cityId: 'frankfurt',
     kind: 'rail',
-    highlightId: 'frankfurt-h6',
     name: '프랑크푸르트 중앙역|Frankfurt (Main) Hauptbahnhof',
+    image: '/gateways/gw-frankfurt-hbf.jpg',
     about: '독일 철도의 중심. ICE로 쾰른·베를린·뮌헨, 파리·암스테르담까지 갑니다.|The hub of German rail, with ICEs to Cologne, Berlin, Munich, Paris and Amsterdam.',
     options: [
       {

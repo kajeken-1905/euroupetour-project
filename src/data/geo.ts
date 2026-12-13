@@ -1836,7 +1836,6 @@ export const HIGHLIGHT_GEO: Record<string, [number, number]> = {
   'worms-h2': [49.63228, 8.36007],
   'worms-h3': [49.62927, 8.35544],
   'worms-h4': [49.63373, 8.36638],
-  'frankfurt-h6': [50.10665, 8.66258],
   'frankfurt-h2': [50.11241, 8.67217],
   'frankfurt-h9': [50.11272, 8.68304],
   'frankfurt-h8': [50.11067, 8.68534],

@@ -24440,13 +24440,6 @@ export const cities: City[] = [
     },
     highlights: [
       {
-        id: "frankfurt-h6",
-        name: { ko: "프랑크푸르트 중앙역", en: "Frankfurt Hauptbahnhof" },
-        description: { ko: "웅장한 아치형 유리 지붕의 중앙역입니다.", en: "Central station with a grand arched glass roof." },
-        image: "/highlights/frankfurt-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Frankfurt%20Hauptbahnhof&query_place_id=ChIJ-bKRN_4LvUcRrK86lzLJZkM",
-      },
-      {
         id: "frankfurt-h2",
         name: { ko: "마인 타워", en: "Main Tower" },
         description: { ko: "200m 높이 옥상 전망대에서 고층 빌딩 스카이라인을 봅니다.", en: "An open-air platform 200 m up, looking over the skyscraper skyline." },

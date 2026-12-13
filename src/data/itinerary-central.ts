@@ -182,7 +182,7 @@ export const itineraryCentral: Record<string, RawItinerary> = {
   cologne: { days: [['', 1, 4, 8, 2, 7, 6, 9, 5, 3]], trips: [['브륄 궁전|Brühl palaces', 10]] },
   trier: [1, 2, 3, 4, 5, 6, 7],
   rudesheim: { days: [['', 1, 3, 2, 4]], trips: [['에버바흐 수도원|Eberbach Abbey', 5], ['로렐라이|Loreley', 6]] },
-  frankfurt: [6, 2, 9, 8, 1, 7, 10, 3, 5, 11],
+  frankfurt: [2, 9, 8, 1, 7, 10, 3, 5, 11],
   basel: { days: [['', 5, 2, 1, 3, 8, 4, 9]], trips: [['바이엘러 재단|Fondation Beyeler', 6], ['비트라 캠퍼스|Vitra Campus', 7]] },
   zermatt: {
     days: [
