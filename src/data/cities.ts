@@ -5191,6 +5191,42 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "larvik",
+    countryId: "no",
+    lat: 59.0533,
+    lng: 10.0352,
+    signatureImage: "/cities/larvik.jpg",
+    name: { ko: "라르비크", en: "Larvik" },
+    nativeName: "Larvik",
+    blurb: {
+      ko: "탐험가 토르 헤위에르달이 태어난 항구 도시. 17세기 백작의 저택과 노르웨이 가장 북쪽의 너도밤나무 숲이 있고, 옆 마을 스타베른엔 옛 해군 기지가 남아 있습니다.",
+      en: "The port where explorer Thor Heyerdahl was born, with a 17th-century count’s manor and Norway’s northernmost beech forest; next door, Stavern keeps an old naval base.",
+    },
+    highlights: [
+      {
+        id: "larvik-h1",
+        name: { ko: "라르비크 영주 저택", en: "Larvik Manor (Herregården)" },
+        description: { ko: "1677년 지은 라르비크 백작의 목조 저택으로, 당시 실내가 남아 있습니다.", en: "The Count of Larvik’s timber manor, built in 1677, with its period interiors." },
+        image: "/highlights/larvik-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Herreg%C3%A5rden%20Larvik",
+      },
+      {
+        id: "larvik-h2",
+        name: { ko: "뵈케스코겐 너도밤나무 숲", en: "Bøkeskogen" },
+        description: { ko: "세계에서 가장 북쪽의 너도밤나무 숲으로, 시내 바로 옆에 산책로가 있습니다.", en: "The world’s northernmost beech forest, with trails right beside town." },
+        image: "/highlights/larvik-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=B%C3%B8keskogen%20Larvik",
+      },
+      {
+        id: "larvik-h3",
+        name: { ko: "스타베른과 프레드릭스베른 조선소", en: "Stavern & Fredriksvern" },
+        description: { ko: "여름 휴양 마을 스타베른의 18세기 해군 기지로, 성벽과 옛 건물 사이를 걷습니다.", en: "The 18th-century naval base at the summer resort of Stavern, with ramparts and old buildings to wander." },
+        image: "/highlights/larvik-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fredriksvern%20verft%20Stavern",
+      }
+    ],
+  },
+  {
     id: "kongsberg",
     countryId: "no",
     lat: 59.6689,
@@ -5267,6 +5303,42 @@ export const cities: City[] = [
         description: { ko: "분수가 있는 넓은 광장과 강을 따라 이어지는 산책로로, 여름엔 강변 카페가 붐빕니다.", en: "The broad fountain square and the promenades along the river, busy with riverside cafés in summer." },
         image: "/highlights/drammen-3.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bragernes%20kirke%20Drammen",
+      }
+    ],
+  },
+  {
+    id: "geilo",
+    countryId: "no",
+    lat: 60.5167,
+    lng: 8.2,
+    signatureImage: "/cities/geilo.jpg",
+    name: { ko: "예일로", en: "Geilo" },
+    nativeName: "Geilo",
+    blurb: {
+      ko: "베르겐선 철도가 지나는 산간 휴양 마을로, 겨울엔 스키, 여름엔 하르당에르비다 고원 산행의 거점입니다. 기차로 한 정거장씩 올라가면 빙하가 보이는 핀세가 나옵니다.",
+      en: "A mountain resort on the Bergen Line — skiing in winter, a base for hiking the Hardangervidda plateau in summer — with Finse and its glacier a short train ride up the line.",
+    },
+    highlights: [
+      {
+        id: "geilo-h1",
+        name: { ko: "예일로 스키장", en: "Geilo ski area (Geilolia)" },
+        description: { ko: "마을 양쪽 비탈의 스키장으로, 완만한 코스가 많아 가족 스키와 크로스컨트리에 좋습니다.", en: "Ski slopes on both sides of the village, mostly gentle — good for families and cross-country skiing." },
+        image: "/highlights/geilo-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=SkiGeilo&query_place_id=ChIJ7awDdiS7P0YRoeBSpA8A7eM",
+      },
+      {
+        id: "geilo-h2",
+        name: { ko: "핀세와 하르당에르 빙하", en: "Finse & Hardangerjøkulen" },
+        description: { ko: "베르겐선에서 가장 높은 역(해발 1,222m)으로, 역에서 바로 하르당에르 빙하 쪽 고원 산행이 시작됩니다.", en: "The highest station on the Bergen Line (1,222 m), where hikes towards the Hardangerjøkulen glacier start from the platform." },
+        image: "/highlights/geilo-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Finse%20stasjon",
+      },
+      {
+        id: "geilo-h3",
+        name: { ko: "홀 민속 박물관", en: "Hol Folk Museum" },
+        description: { ko: "할링달 지방의 옛 농가 건물을 모아 놓은 야외 박물관입니다.", en: "An open-air museum of old farm buildings from the Hallingdal valley." },
+        image: "/highlights/geilo-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hol%20bygdemuseum",
       }
     ],
   },
@@ -5871,6 +5943,35 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "rosendal",
+    countryId: "no",
+    lat: 59.9833,
+    lng: 6.0166,
+    signatureImage: "/cities/rosendal.jpg",
+    name: { ko: "로센달", en: "Rosendal" },
+    nativeName: "Rosendal",
+    blurb: {
+      ko: "하르당에르 피오르 남쪽 기슭, 빙하 산 아래의 작은 마을. 1665년 지은 노르웨이 유일의 귀족 영지 저택 바로니에트와 장미 정원이 있습니다.",
+      en: "A small village on the south shore of the Hardangerfjord below glacier peaks, home to the Barony — Norway’s only baronial manor, built in 1665 — and its rose garden.",
+    },
+    highlights: [
+      {
+        id: "rosendal-h1",
+        name: { ko: "바로니에트 로센달", en: "Baroniet Rosendal" },
+        description: { ko: "1665년 지은 귀족 영지 저택으로, 실내와 장미 정원, 온실 정원을 둘러봅니다.", en: "The baronial manor of 1665, with its interiors, rose garden and greenhouse garden." },
+        image: "/highlights/rosendal-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Baroniet%20Rosendal",
+      },
+      {
+        id: "rosendal-h2",
+        name: { ko: "크빈헤라드 교회", en: "Kvinnherad Church" },
+        description: { ko: "13세기 후반에 지은 고딕 돌 교회로, 저택 앞 들판에 있습니다.", en: "A Gothic stone church from the late 13th century, in the fields in front of the manor." },
+        image: "/highlights/rosendal-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kvinnherad%20kyrkje",
+      }
+    ],
+  },
+  {
     id: "eidfjord",
     countryId: "no",
     lat: 60.4669,
@@ -6106,6 +6207,35 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "lyngen",
+    countryId: "no",
+    lat: 69.5763,
+    lng: 20.2188,
+    signatureImage: "/cities/lyngen.jpg",
+    name: { ko: "링엔", en: "Lyngen" },
+    nativeName: "Lyngseidet",
+    blurb: {
+      ko: "피오르 위로 뾰족한 봉우리와 빙하가 솟은 링엔 알프스의 마을. 봄엔 산악 스키, 여름엔 빙하 호수 산행, 겨울엔 오로라를 보러 옵니다.",
+      en: "The village below the Lyngen Alps, whose sharp peaks and glaciers rise straight from the fjord — ski touring in spring, glacier-lake hikes in summer and northern lights in winter.",
+    },
+    highlights: [
+      {
+        id: "lyngen-h1",
+        name: { ko: "링엔 알프스", en: "Lyngen Alps" },
+        description: { ko: "해발 1,800m 넘는 봉우리와 빙하가 피오르에서 바로 솟은 산맥으로, 봄 산악 스키의 명소입니다.", en: "A range of peaks over 1,800 m and glaciers rising straight out of the fjord, famed for spring ski touring." },
+        image: "/highlights/lyngen-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lyngen%20Alps&query_place_id=ChIJv_OM5kUaxUURa4oGSmYU4Kk",
+      },
+      {
+        id: "lyngen-h3",
+        name: { ko: "링엔 교회", en: "Lyngen Church" },
+        description: { ko: "1782년 지은 목조 교회로, 링엔세이데 마을 가운데에 있습니다.", en: "A wooden church of 1782 in the middle of Lyngseidet." },
+        image: "/highlights/lyngen-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lyngen%20kirke%20Parkveien%201%20Lyngseidet&query_place_id=ChIJ5YIyDxU8xUUR2RJeWrU9EGU",
+      }
+    ],
+  },
+  {
     id: "bodo",
     countryId: "no",
     lat: 67.2804,
@@ -6295,6 +6425,85 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "mo-i-rana",
+    countryId: "no",
+    lat: 66.3128,
+    lng: 14.1428,
+    signatureImage: "/cities/mo-i-rana.jpg",
+    name: { ko: "모이라나", en: "Mo i Rana" },
+    nativeName: "Mo i Rana",
+    blurb: {
+      ko: "북극권 바로 남쪽의 피오르 도시로, 스바르티센 빙하와 지하 동굴, 북극권 경계선 센터로 가는 거점입니다. 바다를 바라보는 곰리의 조각 ‘바다 사나이’가 서 있습니다.",
+      en: "A fjord town just south of the Arctic Circle, a base for the Svartisen glacier, show caves and the Arctic Circle Centre, with Antony Gormley’s Havmannen gazing out to sea.",
+    },
+    highlights: [
+      {
+        id: "mo-i-rana-h1",
+        name: { ko: "스바르티센 빙하", en: "Svartisen glacier" },
+        description: { ko: "노르웨이에서 두 번째로 큰 빙하로, 스바르티스바트네트 호수를 배로 건너 빙하 혀 앞까지 걸어갑니다.", en: "Norway’s second-largest glacier: cross Svartisvatnet lake by boat, then walk to the glacier tongue." },
+        image: "/highlights/mo-i-rana-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Svartisvatnet",
+      },
+      {
+        id: "mo-i-rana-h2",
+        name: { ko: "그뢴리 동굴", en: "Grønligrotta" },
+        description: { ko: "지하 강이 흐르는 석회암 동굴로, 조명이 켜진 동굴 안을 가이드와 걷습니다.", en: "A limestone cave with an underground river, toured with a guide along lit passages." },
+        image: "/highlights/mo-i-rana-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gr%C3%B8nligrotta",
+      },
+      {
+        id: "mo-i-rana-h3",
+        name: { ko: "북극권 센터", en: "Arctic Circle Centre" },
+        description: { ko: "살트피엘 고원 위 북극권 경계선(북위 66.5도)에 선 전시관으로, 기념 돌탑이 늘어서 있습니다.", en: "The visitor centre on the Arctic Circle (66.5° N) on the Saltfjellet plateau, ringed by visitors’ cairns." },
+        image: "/highlights/mo-i-rana-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Polarsirkelsenteret",
+      },
+      {
+        id: "mo-i-rana-h4",
+        name: { ko: "바다 사나이 조각", en: "Havmannen" },
+        description: { ko: "안토니 곰리가 만든 높이 11m의 화강암 조각으로, 피오르 물속에 서서 바다를 바라봅니다.", en: "Antony Gormley’s 11 m granite figure, standing in the fjord and looking out to sea." },
+        image: "/highlights/mo-i-rana-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Havmannen%20Mo%20i%20Rana",
+      }
+    ],
+  },
+  {
+    id: "bronnoysund",
+    countryId: "no",
+    lat: 65.4681,
+    lng: 12.2075,
+    signatureImage: "/cities/bronnoysund.jpg",
+    name: { ko: "브뢰뇌이순", en: "Brønnøysund" },
+    nativeName: "Brønnøysund",
+    blurb: {
+      ko: "헬겔란 해안의 항구 마을로, 가운데에 커다란 구멍이 뚫린 산 토르가텐과 유네스코 세계유산 베가 군도로 가는 거점입니다.",
+      en: "A harbour town on the Helgeland coast, the base for Torghatten — the mountain with a hole through it — and the UNESCO-listed Vega archipelago.",
+    },
+    highlights: [
+      {
+        id: "bronnoysund-h1",
+        name: { ko: "토르가텐", en: "Torghatten" },
+        description: { ko: "산 한가운데 길이 160m의 구멍이 뚫린 바위산으로, 산길로 구멍 안까지 올라갑니다.", en: "A rock mountain pierced by a 160 m-long hole, which you hike up into." },
+        image: "/highlights/bronnoysund-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Torghatten&query_place_id=ChIJxfOfiimddEYR4ILbo8xE5lg",
+      },
+      {
+        id: "bronnoysund-h2",
+        name: { ko: "베가 군도", en: "Vega Archipelago" },
+        description: { ko: "솜털오리 둥지를 돌보며 살아온 섬마을 문화로 유네스코 세계유산에 오른 수천 개의 섬입니다.", en: "Thousands of islands on the UNESCO list for their way of life tending eider ducks’ nests." },
+        image: "/highlights/bronnoysund-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Verdensarvsenteret%20E-huset%20Vega",
+      },
+      {
+        id: "bronnoysund-h3",
+        name: { ko: "브뢰뇌이 교회", en: "Brønnøy Church" },
+        description: { ko: "시내 북쪽 옛 교회 터의 19세기 돌 교회로, 중세 교회 벽 일부가 남아 있습니다.", en: "A 19th-century stone church north of town, keeping part of its medieval predecessor’s walls." },
+        image: "/highlights/bronnoysund-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Br%C3%B8nn%C3%B8y%20kirke",
+      }
+    ],
+  },
+  {
     id: "honningsvag",
     countryId: "no",
     lat: 70.9827,
@@ -6384,6 +6593,92 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "hammerfest",
+    countryId: "no",
+    lat: 70.6634,
+    lng: 23.6821,
+    signatureImage: "/cities/hammerfest.jpg",
+    name: { ko: "함메르페스트", en: "Hammerfest" },
+    nativeName: "Hammerfest",
+    blurb: {
+      ko: "세계에서 가장 북쪽에 있는 도시 중 하나로, 2차 대전 때 불탄 뒤 다시 세워졌습니다. 유네스코 세계유산 슈트루베 측지 아크의 북쪽 끝 기념탑이 있습니다.",
+      en: "One of the world’s northernmost towns, rebuilt after being burned in the Second World War, with the northern end point of the UNESCO-listed Struve Geodetic Arc.",
+    },
+    highlights: [
+      {
+        id: "hammerfest-h1",
+        name: { ko: "자오선 기념탑", en: "Meridian Column" },
+        description: { ko: "19세기 지구 크기를 재던 슈트루베 측지 아크의 북쪽 끝을 표시하는 기념탑으로, 유네스코 세계유산입니다.", en: "The column marking the northern end of the Struve Geodetic Arc, the 19th-century survey of the Earth’s size — a UNESCO World Heritage Site." },
+        image: "/highlights/hammerfest-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Meridianst%C3%B8tta%20Hammerfest",
+      },
+      {
+        id: "hammerfest-h2",
+        name: { ko: "재건 박물관", en: "Museum of Reconstruction" },
+        description: { ko: "1944년 독일군이 불태운 핀마르크와 북노르웨이의 피란, 전후 재건 이야기를 보여 줍니다.", en: "The story of Finnmark’s burning by German forces in 1944, the evacuation, and the post-war rebuilding." },
+        image: "/highlights/hammerfest-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gjenreisningsmuseet%20Hammerfest",
+      },
+      {
+        id: "hammerfest-h3",
+        name: { ko: "북극곰 협회", en: "Royal and Ancient Polar Bear Society" },
+        description: { ko: "북극 사냥과 탐험의 역사를 보여 주는 작은 전시관으로, 회원이 되면 증서를 받습니다.", en: "A small exhibition on Arctic hunting and exploration, where you can join and get a membership certificate." },
+        image: "/highlights/hammerfest-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Isbj%C3%B8rnklubben%20Hammerfest",
+      },
+      {
+        id: "hammerfest-h4",
+        name: { ko: "살렌 전망대", en: "Salen viewpoint" },
+        description: { ko: "시내 뒤 언덕 전망대로, 항구와 바다가 내려다보입니다.", en: "The lookout on the hill behind town, over the harbour and sea." },
+        image: "/highlights/hammerfest-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Salen%20Hammerfest&query_place_id=ChIJCXYMFTa6yEURpIdpiyUBmSo",
+      }
+    ],
+  },
+  {
+    id: "karasjok",
+    countryId: "no",
+    lat: 69.4722,
+    lng: 25.5189,
+    signatureImage: "/cities/karasjok.jpg",
+    name: { ko: "카라쇼크", en: "Karasjok" },
+    nativeName: "Kárášjohka",
+    blurb: {
+      ko: "사미족 문화의 중심지로, 노르웨이 사미 의회와 사미 박물관이 있습니다. 순록 썰매와 사미 천막 라부 체험을 하는 내륙 마을입니다.",
+      en: "The heart of Sámi culture, with Norway’s Sámi Parliament and Sámi museum, an inland village for reindeer sledding and nights in a lavvu tent.",
+    },
+    highlights: [
+      {
+        id: "karasjok-h1",
+        name: { ko: "사미 의회", en: "Sámi Parliament (Sámediggi)" },
+        description: { ko: "라부 천막을 본뜬 나무 건물의 사미 의회로, 안내 관람으로 들어가 봅니다.", en: "The Sámi Parliament in a timber building shaped like a lavvu tent, open for guided visits." },
+        image: "/highlights/karasjok-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=S%C3%A1mediggi%20Karasjok",
+      },
+      {
+        id: "karasjok-h2",
+        name: { ko: "사미 박물관", en: "Sámi Collections (RiddoDuottarMuseat)" },
+        description: { ko: "사미족의 전통 의복과 공예, 순록 유목 생활을 보여 주는 박물관입니다.", en: "A museum of Sámi dress, crafts and reindeer-herding life." },
+        image: "/highlights/karasjok-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=S%C3%A1miid%20Vuork%C3%A1-D%C3%A1vvirat%20Karasjok",
+      },
+      {
+        id: "karasjok-h3",
+        name: { ko: "사프미 공원", en: "Sápmi Park" },
+        description: { ko: "사미족 생활과 신화를 체험하는 테마 공원으로, 순록과 라부 천막이 있습니다.", en: "A theme park on Sámi life and myth, with reindeer and lavvu tents." },
+        image: "/highlights/karasjok-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=S%C3%A1pmi%20Park%20Karasjok",
+      },
+      {
+        id: "karasjok-h4",
+        name: { ko: "카라쇼크 옛 교회", en: "Karasjok Old Church" },
+        description: { ko: "1807년 지은 목조 교회로, 1944년 전쟁 때 핀마르크에서 불타지 않은 몇 안 되는 건물입니다.", en: "A wooden church of 1807, one of the few buildings in Finnmark not burned in 1944." },
+        image: "/highlights/karasjok-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Karasjok%20gamle%20kirke",
+      }
+    ],
+  },
+  {
     id: "kirkenes",
     countryId: "no",
     lat: 69.7271,
@@ -6424,6 +6719,42 @@ export const cities: City[] = [
         description: { ko: "2차 대전 폭격 때 주민들이 피신한 바위 속 방공호입니다.", en: "A rock shelter where townspeople hid from bombing in the Second World War." },
         image: "/highlights/kirkenes-4.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Andersgrotta",
+      }
+    ],
+  },
+  {
+    id: "vardo",
+    countryId: "no",
+    lat: 70.3706,
+    lng: 31.1101,
+    signatureImage: "/cities/vardo.jpg",
+    name: { ko: "바르되", en: "Vardø" },
+    nativeName: "Vardø",
+    blurb: {
+      ko: "노르웨이 가장 동쪽의 섬 도시로, 세계에서 가장 북쪽의 요새가 있습니다. 17세기 마녀재판 희생자를 기리는 스테일네세 기념관이 바다 앞에 서 있습니다.",
+      en: "Norway’s easternmost town, on an island, with the world’s northernmost fortress; the Steilneset Memorial to the victims of the 17th-century witch trials stands by the sea.",
+    },
+    highlights: [
+      {
+        id: "vardo-h1",
+        name: { ko: "스테일네세 기념관", en: "Steilneset Memorial" },
+        description: { ko: "17세기 마녀재판으로 처형된 91명을 기리는 기념관으로, 건축가 페터 춤토르와 예술가 루이즈 부르주아가 만들었습니다.", en: "The memorial to the 91 people executed in the 17th-century witch trials, by architect Peter Zumthor and artist Louise Bourgeois." },
+        image: "/highlights/vardo-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Steilneset%20Memorial&query_place_id=ChIJHTXmph_GykURMyQkIPEpMiE",
+      },
+      {
+        id: "vardo-h2",
+        name: { ko: "바르되후스 요새", en: "Vardøhus Fortress" },
+        description: { ko: "1730년대에 지은 별 모양 요새로, 세계에서 가장 북쪽의 요새입니다.", en: "A star-shaped fortress of the 1730s, the world’s northernmost." },
+        image: "/highlights/vardo-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vard%C3%B8hus%20festning",
+      },
+      {
+        id: "vardo-h3",
+        name: { ko: "호르뇌위아 새 섬", en: "Hornøya" },
+        description: { ko: "퍼핀과 바다오리가 둥지를 트는 노르웨이 가장 동쪽의 섬으로, 항구에서 작은 배로 건너갑니다.", en: "Norway’s easternmost island, where puffins and guillemots nest, reached by small boat from the harbour." },
+        image: "/highlights/vardo-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Horn%C3%B8ya",
       }
     ],
   },
@@ -6734,6 +7065,71 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "stiklestad",
+    countryId: "no",
+    lat: 63.796,
+    lng: 11.5588,
+    signatureImage: "/cities/stiklestad.jpg",
+    name: { ko: "스티클레스타", en: "Stiklestad" },
+    nativeName: "Stiklestad",
+    blurb: {
+      ko: "1030년 올라프 하랄손 왕이 전사해 성인이 된 전쟁터로, 노르웨이 그리스도교의 출발점으로 여겨집니다. 7월 말 성 올라프 축일엔 야외 연극이 열립니다.",
+      en: "The battlefield where King Olaf Haraldsson fell in 1030 and became a saint, seen as the birthplace of Christian Norway; an open-air play is staged around St Olaf’s Day in late July.",
+    },
+    highlights: [
+      {
+        id: "stiklestad-h1",
+        name: { ko: "스티클레스타 국립 문화 센터", en: "Stiklestad National Culture Centre" },
+        description: { ko: "전투와 성 올라프 이야기를 보여 주는 전시관과 옛 농가를 옮겨 놓은 야외 박물관입니다.", en: "Exhibitions on the battle and St Olaf, with an open-air museum of old farmhouses." },
+        image: "/highlights/stiklestad-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Stiklestad%20Nasjonale%20Kultursenter",
+      },
+      {
+        id: "stiklestad-h2",
+        name: { ko: "스티클레스타 교회", en: "Stiklestad Church" },
+        description: { ko: "올라프가 쓰러진 자리에 세웠다고 전하는 12세기 돌 교회입니다.", en: "A 12th-century stone church said to stand where Olaf fell." },
+        image: "/highlights/stiklestad-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Stiklestad%20kirke",
+      }
+    ],
+  },
+  {
+    id: "oppdal",
+    countryId: "no",
+    lat: 62.5945,
+    lng: 9.6912,
+    signatureImage: "/cities/oppdal.jpg",
+    name: { ko: "오프달", en: "Oppdal" },
+    nativeName: "Oppdal",
+    blurb: {
+      ko: "도브레선 철도가 지나는 산간 마을로, 겨울엔 스키, 여름엔 도브레피엘 국립공원의 사향소 사파리가 유명합니다. 마을 옆엔 철기 시대 무덤 언덕이 모여 있습니다.",
+      en: "A mountain village on the Dovre Line, known for skiing in winter and musk ox safaris in Dovrefjell National Park in summer, with an Iron Age burial field beside the village.",
+    },
+    highlights: [
+      {
+        id: "oppdal-h1",
+        name: { ko: "도브레피엘 사향소 사파리", en: "Dovrefjell musk ox safari" },
+        description: { ko: "도브레피엘 고원에 사는 사향소를 가이드와 함께 걸어서 찾아가는 투어입니다.", en: "A guided walk across the Dovrefjell plateau to find its musk oxen." },
+        image: "/highlights/oppdal-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dovrefjell%E2%80%93Sunndalsfjella%20nasjonalpark",
+      },
+      {
+        id: "oppdal-h2",
+        name: { ko: "반 고분군", en: "Vang burial ground" },
+        description: { ko: "700개가 넘는 철기 시대 무덤 언덕이 모인 노르웨이에서 손꼽히게 큰 고분군입니다.", en: "More than 700 Iron Age burial mounds, one of Norway’s largest grave fields." },
+        image: "/highlights/oppdal-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vang%20gravfelt%20Oppdal",
+      },
+      {
+        id: "oppdal-h3",
+        name: { ko: "오프달 스키장", en: "Oppdal Skisenter" },
+        description: { ko: "네 개의 산비탈에 걸친 넓은 스키장으로, 노르웨이에서 손꼽히게 큽니다.", en: "A broad ski area spread over four mountainsides, one of Norway’s largest." },
+        image: "/highlights/oppdal-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Oppdal%20Ski%20Center&query_place_id=ChIJe2YiJURRE0YRcN5eUqy-MHk",
+      }
+    ],
+  },
+  {
     id: "alesund",
     countryId: "no",
     lat: 62.4722,
@@ -6789,6 +7185,42 @@ export const cities: City[] = [
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Giske%20kyrkje",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
+    ],
+  },
+  {
+    id: "runde",
+    countryId: "no",
+    lat: 62.4006,
+    lng: 5.6241,
+    signatureImage: "/cities/runde.jpg",
+    name: { ko: "룬데", en: "Runde" },
+    nativeName: "Runde",
+    blurb: {
+      ko: "올레순 남서쪽 바다의 새 섬으로, 봄부터 여름까지 퍼핀 등 수십만 마리 바닷새가 절벽에 둥지를 틉니다. 섬 끝 등대까지 산길이 이어집니다.",
+      en: "A bird island off Ålesund where hundreds of thousands of seabirds, puffins among them, nest on the cliffs from spring to summer, with a trail out to the lighthouse.",
+    },
+    highlights: [
+      {
+        id: "runde-h1",
+        name: { ko: "룬데 새 절벽", en: "Runde bird cliffs" },
+        description: { ko: "퍼핀과 바다오리, 북방가넷이 둥지를 트는 섬 서쪽 절벽으로, 산길 위에서 내려다봅니다.", en: "The western cliffs where puffins, guillemots and gannets nest, seen from the trail above." },
+        image: "/highlights/runde-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Runde&query_place_id=ChIJF2N3e848F0YRUOfjGVP4YHo",
+      },
+      {
+        id: "runde-h2",
+        name: { ko: "룬데 환경 센터", en: "Runde Environmental Centre" },
+        description: { ko: "섬의 새와 바다를 소개하는 전시관으로, 보트 투어 출발지입니다.", en: "An exhibition on the island’s birds and sea, and the departure point for boat trips." },
+        image: "/highlights/runde-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Runde%20Environmental%20Center&query_place_id=ChIJI6oh7DsjF0YRCZRdxc84hV8",
+      },
+      {
+        id: "runde-h3",
+        name: { ko: "룬데 등대", en: "Runde Lighthouse" },
+        description: { ko: "섬 서쪽 끝의 1767년부터 이어진 등대로, 새 절벽을 지나 걸어서 갑니다.", en: "The lighthouse at the island’s western tip, in use since 1767, reached on foot past the bird cliffs." },
+        image: "/highlights/runde-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Runde%20fyr",
+      }
     ],
   },
   {
@@ -6858,6 +7290,42 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "laerdal",
+    countryId: "no",
+    lat: 61.1,
+    lng: 7.4737,
+    signatureImage: "/cities/laerdal.jpg",
+    name: { ko: "레르달", en: "Lærdal" },
+    nativeName: "Lærdalsøyri",
+    blurb: {
+      ko: "송네 피오르 안쪽의 마을로, 목조 가옥이 잘 남은 옛 거리 레르달쇠위리가 있습니다. 계곡 위쪽엔 가장 원래 모습에 가까운 통널교회 보르군 교회가 서 있습니다.",
+      en: "A village at the head of a Sognefjord arm with the well-kept wooden lanes of old Lærdalsøyri; up the valley stands Borgund, the best-preserved stave church of all.",
+    },
+    highlights: [
+      {
+        id: "laerdal-h1",
+        name: { ko: "보르군 통널교회", en: "Borgund Stave Church" },
+        description: { ko: "1180년 무렵 지은 통널교회로, 거의 손대지 않은 원래 모습과 용머리 지붕으로 유명합니다.", en: "A stave church from around 1180, famous for its almost untouched original form and dragon-headed roofs." },
+        image: "/highlights/laerdal-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Borgund%20stavkyrkje&query_place_id=ChIJFTEooQEpPkYRWKZJSqU9-9A",
+      },
+      {
+        id: "laerdal-h2",
+        name: { ko: "옛 레르달쇠위리", en: "Old Lærdalsøyri" },
+        description: { ko: "18~19세기 목조 가옥 160여 채가 남은 옛 거리로, 보존 지구입니다.", en: "Some 160 wooden houses of the 18th and 19th centuries, preserved as a heritage district." },
+        image: "/highlights/laerdal-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gamle%20L%C3%A6rdals%C3%B8yri",
+      },
+      {
+        id: "laerdal-h3",
+        name: { ko: "레르달 터널", en: "Lærdal Tunnel" },
+        description: { ko: "길이 24.5km로 세계에서 가장 긴 도로 터널로, 중간중간 푸른 조명의 동굴 같은 쉼터가 있습니다.", en: "At 24.5 km the world’s longest road tunnel, broken by blue-lit, cave-like rest halls." },
+        image: "/highlights/laerdal-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=L%C3%A6rdal%20Tunnel&query_place_id=ChIJMfTDCRohPkYRF9OtuHiHXxo",
+      }
+    ],
+  },
+  {
     id: "balestrand",
     countryId: "no",
     lat: 61.2096,
@@ -6907,6 +7375,42 @@ export const cities: City[] = [
         image: "/highlights/balestrand-5.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Den%20norske%20bokbyen%20Fj%C3%A6rland",
         group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
+    id: "solvorn",
+    countryId: "no",
+    lat: 61.3013,
+    lng: 7.2475,
+    signatureImage: "/cities/solvorn.jpg",
+    name: { ko: "솔보른", en: "Solvorn" },
+    nativeName: "Solvorn",
+    blurb: {
+      ko: "루스트라 피오르 가의 작은 목조 마을로, 배로 건너편의 가장 오래된 통널교회 우르네스 교회(유네스코 세계유산)에 갑니다. 요스테달 빙하의 니가르 빙하도 가깝습니다.",
+      en: "A tiny wooden village on the Lustrafjord, where a ferry crosses to Urnes, the oldest stave church and a UNESCO World Heritage Site; the Nigardsbreen glacier is close by.",
+    },
+    highlights: [
+      {
+        id: "solvorn-h1",
+        name: { ko: "우르네스 통널교회", en: "Urnes Stave Church" },
+        description: { ko: "12세기 초에 지은 가장 오래된 통널교회로, 바이킹 양식의 정교한 나무 조각이 남아 있습니다. 유네스코 세계유산입니다.", en: "The oldest stave church, from the early 12th century, with intricate Viking-style carvings — a UNESCO World Heritage Site." },
+        image: "/highlights/solvorn-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Urnes%20stavkyrkje&query_place_id=ChIJAy-dvh7yFUYRdF1KHtBgbLw",
+      },
+      {
+        id: "solvorn-h2",
+        name: { ko: "솔보른 마을", en: "Solvorn village" },
+        description: { ko: "피오르 가 하얀 목조 가옥이 모인 작은 마을로, 1640년부터 이어진 옛 여관이 있습니다.", en: "A cluster of white wooden houses on the fjord, with an inn in business since 1640." },
+        image: "/highlights/solvorn-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Solvorn",
+      },
+      {
+        id: "solvorn-h3",
+        name: { ko: "니가르 빙하", en: "Nigardsbreen" },
+        description: { ko: "유럽 본토에서 가장 큰 요스테달 빙하의 한 갈래로, 빙하 호수 앞까지 걸어가거나 가이드와 빙하 위를 걷습니다.", en: "An arm of Jostedalsbreen, mainland Europe’s largest glacier; walk to the lake at its foot or join a guided glacier walk." },
+        image: "/highlights/solvorn-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Nigardsbreen",
       }
     ],
   },

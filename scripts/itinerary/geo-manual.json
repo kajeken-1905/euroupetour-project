@@ -23434,5 +23434,75 @@
     68.82193,
     16.56293,
     "OSM Nominatim: Trondenes kirke, Trondenesveien, Trondenes, Harstad, Troms,  (Wikipedia 4m)"
+  ],
+  "larvik-h2": [
+    59.05832,
+    10.02393,
+    "OSM Nominatim: Bøkeskogen, Sanden, Larvik, Vestfold, Norge (Wikipedia 3m)"
+  ],
+  "rosendal-h1": [
+    59.98969,
+    6.02918,
+    "OSM Nominatim: Baroniet Rosendal, Baronivegen, Hatteberg, Rosendal, Kvinnhe (Wikipedia 35m)"
+  ],
+  "rosendal-h2": [
+    59.9898,
+    6.00675,
+    "OSM Nominatim: Kvinnherad kyrkje, Kyrkjevegen, Kletta, Rosendal, Kvinnherad (Wikipedia 1m)"
+  ],
+  "laerdal-h1": [
+    61.0472,
+    7.81229,
+    "OSM Nominatim: Borgund stavkyrkje, Vindhella, Tråo, Borgund, Lærdal, Vestla (Wikipedia 5m)"
+  ],
+  "solvorn-h1": [
+    61.29811,
+    7.32261,
+    "OSM Nominatim: Urnes stavkyrkje, Ornes, Luster, Vestland, 6870, Norge (Wikipedia 1m)"
+  ],
+  "runde-h3": [
+    62.41377,
+    5.5865,
+    "OSM Nominatim: Runde fyr, Goksøyrvegen, Goksøyr, Herøy, Møre og Romsdal, 60 (Wikipedia 171m)"
+  ],
+  "stiklestad-h1": [
+    63.79546,
+    11.56022,
+    "OSM Nominatim: Stiklestad nasjonale kultursenter, Vukuvegen, Stiklestad, Ve (Wikipedia 128m)"
+  ],
+  "stiklestad-h2": [
+    63.79691,
+    11.56024,
+    "OSM Nominatim: Stiklestad, Leksdalsvegen, Stiklestad, Verdal, Trøndelag, 76 (Wikipedia 5m)"
+  ],
+  "bronnoysund-h1": [
+    65.39834,
+    12.09115,
+    "OSM Nominatim: Torghatten, Brønnøy, Nordland, Norge (Wikipedia 66m)"
+  ],
+  "bronnoysund-h3": [
+    65.46888,
+    12.2065,
+    "OSM Nominatim: Brønnøy kirke, Skolegata, Tautra, Brønnøysund, Brønnøy, Nord (Wikipedia 5m)"
+  ],
+  "lyngen-h3": [
+    69.57555,
+    20.21677,
+    "OSM Nominatim: Lyngen kirke, Parkveien, Lyngseidet, Lyngen, Troms, 9060, No (Wikipedia 0m)"
+  ],
+  "hammerfest-h2": [
+    70.66234,
+    23.67798,
+    "OSM Nominatim: Gjenreisningsmuseet, Corn Moes gate, Elvetun, Hammerfest, Fi (Wikipedia 26m)"
+  ],
+  "vardo-h1": [
+    70.36881,
+    31.09331,
+    "OSM Nominatim: Steilneset Minnested, Andreas Lies gate, Østervågen, Vardø,  (Wikipedia 96m)"
+  ],
+  "vardo-h2": [
+    70.37211,
+    31.09531,
+    "OSM Nominatim: Vardøhus festning, Festnings gata, Østervågen, Vardø, Finnma (Wikipedia 25m)"
   ]
 }

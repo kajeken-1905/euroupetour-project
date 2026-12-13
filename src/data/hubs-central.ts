@@ -2435,6 +2435,73 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     bus: [['Harstad bussterminal', '하르스타 버스터미널', '나르비크·베스테롤렌행|to Narvik and Vesterålen']],
     port: [['Harstad hurtigbåtterminal', '하르스타 쾌속선 터미널', '트롬쇠행 쾌속선 · 후르티그루텐 기항|express boats to Tromsø; Hurtigruten calls']],
   },
+  geilo: {
+    air: [['Oslo Gardermoen (OSL)', '오슬로 가르데르모엔 공항 (OSL)']],
+    rail: [['Geilo', '예일로역', '베르겐선 · 오슬로 약 3시간 30분, 베르겐 약 3시간|Bergen Line · about 3 hrs 30 to Oslo, 3 hrs to Bergen']],
+  },
+  larvik: {
+    air: [['Sandefjord Torp (TRF)', '산데피오르 토르프 공항 (TRF)', '저비용 항공|low-cost carriers'], ['Oslo Gardermoen (OSL)', '오슬로 가르데르모엔 공항 (OSL)']],
+    rail: [['Larvik', '라르비크역', '오슬로·시엔 방면|trains to Oslo and Skien']],
+    bus: [['Larvik bussterminal', '라르비크 버스터미널']],
+    port: [['Larvik ferjeterminal', '라르비크 페리 터미널', '덴마크 히르트스할스행|ferries to Hirtshals, Denmark']],
+  },
+  rosendal: {
+    air: [['Bergen Flesland (BGO)', '베르겐 공항 (BGO)']],
+    bus: [['Rosendal', '로센달 버스 정류장']],
+    port: [['Rosendal kai', '로센달 선착장', '베르겐행 쾌속선 · 약 1시간 45분|express boats to Bergen, about 1 hr 45']],
+  },
+  laerdal: {
+    air: [['Sogndal Haukåsen (SOG)', '송달 공항 (SOG)', '오슬로·베르겐행 소형기|small planes to Oslo and Bergen']],
+    bus: [['Lærdal skysstasjon', '레르달 버스 정류장', '오슬로·베르겐·플롬행|to Oslo, Bergen and Flåm']],
+  },
+  solvorn: {
+    air: [['Sogndal Haukåsen (SOG)', '송달 공항 (SOG)', '오슬로·베르겐행 소형기|small planes to Oslo and Bergen']],
+    bus: [['Solvorn', '솔보른 버스 정류장', '송달행 버스|buses to Sogndal']],
+    port: [['Solvorn ferjekai', '솔보른 선착장', '우르네스행 차량 페리|car ferry to Urnes']],
+  },
+  runde: {
+    air: [['Ålesund Vigra (AES)', '올레순 공항 (AES)']],
+    bus: [['Runde', '룬데 버스 정류장', '올레순행 버스(환승)|buses to Ålesund (with a change)']],
+  },
+  stiklestad: {
+    air: [['Trondheim Værnes (TRD)', '트론헤임 공항 (TRD)']],
+    rail: [['Verdal', '베르달역', '트론헤임행 · 스티클레스타까지 버스로 약 10분|trains to Trondheim; about 10 min by bus to Stiklestad']],
+    bus: [['Stiklestad', '스티클레스타 버스 정류장', '베르달역행 버스|buses to Verdal station']],
+  },
+  oppdal: {
+    air: [['Trondheim Værnes (TRD)', '트론헤임 공항 (TRD)']],
+    rail: [['Oppdal', '오프달역', '도브레선 · 트론헤임·오슬로 방면|Dovre Line trains to Trondheim and Oslo']],
+    bus: [['Oppdal skysstasjon', '오프달 버스 정류장']],
+  },
+  'mo-i-rana': {
+    air: [['Mo i Rana Røssvoll (MQN)', '모이라나 공항 (MQN)', '보되·트론헤임행 소형기|small planes to Bodø and Trondheim']],
+    rail: [['Mo i Rana', '모이라나역', '노를란선 · 보되·트론헤임 방면|Nordland Line trains to Bodø and Trondheim']],
+    bus: [['Mo i Rana rutebilstasjon', '모이라나 버스터미널']],
+  },
+  bronnoysund: {
+    air: [['Brønnøysund Brønnøy (BNN)', '브뢰뇌이순 공항 (BNN)', '보되·트론헤임행 소형기|small planes to Bodø and Trondheim']],
+    bus: [['Brønnøysund', '브뢰뇌이순 버스 정류장', '모셰엔·노를란선행 버스|buses to Mosjøen and the Nordland Line']],
+    port: [['Brønnøysund hurtigrute', '브뢰뇌이순 항구', '후르티그루텐 기항 · 베가행 배|Hurtigruten calls; boats to Vega']],
+  },
+  lyngen: {
+    air: [['Tromsø (TOS)', '트롬쇠 공항 (TOS)']],
+    bus: [['Lyngseidet', '링엔세이데 버스 정류장', '트롬쇠행 버스(페리 포함)|buses to Tromsø, including a ferry']],
+    port: [['Lyngseidet ferjekai', '링엔세이데 선착장', '올데르달렌행 차량 페리|car ferry to Olderdalen']],
+  },
+  hammerfest: {
+    air: [['Hammerfest (HFT)', '함메르페스트 공항 (HFT)', '트롬쇠·알타행 소형기|small planes to Tromsø and Alta'], ['Alta (ALF)', '알타 공항 (ALF)']],
+    bus: [['Hammerfest rutebilstasjon', '함메르페스트 버스터미널', '알타·호닝스보그행|to Alta and Honningsvåg']],
+    port: [['Hammerfest', '함메르페스트 항구', '후르티그루텐 기항|Hurtigruten calls']],
+  },
+  karasjok: {
+    air: [['Lakselv Banak (LKL)', '락셀브 공항 (LKL)', '버스로 약 1시간 15분|about 1 hr 15 by bus'], ['Alta (ALF)', '알타 공항 (ALF)']],
+    bus: [['Karasjok', '카라쇼크 버스 정류장', '락셀브·알타·키르케네스행|to Lakselv, Alta and Kirkenes']],
+  },
+  vardo: {
+    air: [['Vardø Svartnes (VAW)', '바르되 공항 (VAW)', '키르케네스·트롬쇠행 소형기|small planes to Kirkenes and Tromsø']],
+    bus: [['Vardø', '바르되 버스 정류장', '바데쇠·키르케네스행|to Vadsø and Kirkenes']],
+    port: [['Vardø', '바르되 항구', '후르티그루텐 기항|Hurtigruten calls']],
+  },
   // —— is ——
   reykjavik: {
     air: [

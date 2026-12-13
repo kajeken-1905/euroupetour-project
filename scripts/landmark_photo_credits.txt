@@ -8866,3 +8866,59 @@ cities/harstad.jpg | https://commons.wikimedia.org/wiki/File:Harstad_Wikipedia_C
 highlights/harstad-1.jpg | https://commons.wikimedia.org/wiki/File:Trondenes_kirke_85673_2024-3.jpg | CC BY-SA 4.0 | Bjørn Erik Pedersen
 highlights/harstad-2.jpg | https://commons.wikimedia.org/wiki/File:Trondenes_Historical_Center.jpg | CC BY-SA 3.0 | Manxruler
 highlights/harstad-3.jpg | https://commons.wikimedia.org/wiki/File:Adolfkanone_Barbara_Norwegen.jpg | CC BY-SA 4.0 | Lars2019
+cities/geilo.jpg | https://commons.wikimedia.org/wiki/File:Winter_View_over_Geilo,_Norway.jpg | CC BY-SA 3.0 | dokaspar
+highlights/geilo-1.jpg | https://commons.wikimedia.org/wiki/File:Geilo_Ski_Hill.jpg | CC BY 2.0 | Graham Lewis
+highlights/geilo-2.jpg | https://commons.wikimedia.org/wiki/File:Finse,_Norway_-_Flickr_-_randihausken.jpg | CC BY-SA 2.0 | Randi Hausken from Bærum, Norway
+highlights/geilo-3.jpg | https://commons.wikimedia.org/wiki/File:Bygdemuseum%CB%90_Traditional_Norwegian_Building.jpg | CC BY-SA 4.0 | DutchColours
+cities/larvik.jpg | https://commons.wikimedia.org/wiki/File:Larvik_(14387497427).jpg | CC BY-SA 2.0 | Vestfoldmuseene from Sandefjord, Norway
+highlights/larvik-1.jpg | https://commons.wikimedia.org/wiki/File:Herreg%C3%A5rden_i_Larvik.jpg | CC BY-SA 3.0 no | Eaglestein
+highlights/larvik-2.jpg | https://commons.wikimedia.org/wiki/File:B%C3%B8keskogen_i_Larvik.jpg | CC BY-SA 4.0 | Andhar310
+highlights/larvik-3.jpg | https://commons.wikimedia.org/wiki/File:Fredriksvern_Verft_-_naval_base_in_Stavern.jpg | CC BY-SA 3.0 no | Ulaw
+cities/rosendal.jpg | https://commons.wikimedia.org/wiki/File:Rosendal.jpg | CC BY 1.0 | The original uploader was Ekko at Norwegian Nynorsk Wikipedi
+highlights/rosendal-1.jpg | https://commons.wikimedia.org/wiki/File:Baroniet_Rosendal,_Kvinnherad_kommune,_Hordaland.jpg | CC BY-SA 3.0 no | Bohuslen
+highlights/rosendal-2.jpg | https://commons.wikimedia.org/wiki/File:Kvinnheradkirke04.JPG | CC BY-SA 2.5 | Tomasz Halszka
+cities/laerdal.jpg | https://commons.wikimedia.org/wiki/File:Eldrevatnet,_L%C3%A6rdal,_Norway_-_panoramio.jpg | CC BY-SA 3.0 | trolvag
+highlights/laerdal-1.jpg | https://www.flickr.com/photos/69135870@N00/53871067099 | CC BY-SA 2.0 | mendhak
+highlights/laerdal-2.jpg | https://commons.wikimedia.org/wiki/File:Gamle_L%C3%A6rdals%C3%B8yri_skule_(1902-1969).jpg | CC BY-SA 4.0 | Ssu
+highlights/laerdal-3.jpg | https://commons.wikimedia.org/wiki/File:L%C3%A6rdalstunnelen_Norway.JPG | CC BY-SA 3.0 | Svein-Magne Tunli
+cities/solvorn.jpg | https://commons.wikimedia.org/wiki/File:Leaving_Solvorn_(5004323391).jpg | CC BY 2.0 | LASZLO ILYES from Cleveland, Ohio, USA
+highlights/solvorn-1.jpg | https://commons.wikimedia.org/wiki/File:Urnes_Stave_Church_from_north.jpg | CC BY-SA 4.0 | Bjørn Erik Pedersen
+highlights/solvorn-2.jpg | https://commons.wikimedia.org/wiki/File:Solvorn_Wikivoyage_Banner.jpg | CC BY-SA 4.0 | Jan-Tore Egge
+highlights/solvorn-3.jpg | https://commons.wikimedia.org/wiki/File:Nigardsbreen_lodowiec.jpg | CC BY-SA 4.0 | Szczepcia20
+cities/runde.jpg | https://commons.wikimedia.org/wiki/File:Runde_Fyr_-_Her%C3%B8y,_Norway_VI_2023-04-16.jpg | CC BY-SA 4.0 | Wolfgang Hägele
+highlights/runde-1.jpg | https://commons.wikimedia.org/wiki/File:Isle_of_Runde.jpg | CC BY 2.0 | Julian-G. Albert
+highlights/runde-2.jpg | https://commons.wikimedia.org/wiki/File:Goks%C3%B8yr_p%C3%A5_Runde_med_FV18.jpg | CC BY-SA 4.0 | Jan-Tore Egge
+highlights/runde-3.jpg | https://commons.wikimedia.org/wiki/File:Runde_Fyr_-_Her%C3%B8y,_Norway_VI_2023-04-16.jpg | CC BY-SA 4.0 | Wolfgang Hägele
+cities/stiklestad.jpg | https://commons.wikimedia.org/wiki/File:Olavsst%C3%B8tten_p%C3%A5_Stiklestad_Tj%C3%B8nneland.jpg | Public domain | Olav Tjønneland (1914-2003)
+highlights/stiklestad-1.jpg | https://commons.wikimedia.org/wiki/File:Stiklestad_Nasjonale_Kultursenter.jpg | CC BY-SA 4.0 | Pbb
+highlights/stiklestad-2.jpg | https://commons.wikimedia.org/wiki/File:Stiklestad_kirke_21.jpg | CC BY-SA 4.0 | Lars Engerengen
+cities/oppdal.jpg | https://commons.wikimedia.org/wiki/File:Oppdal,_Norsko.jpg | CC BY-SA 4.0 | Marie Čcheidzeová
+highlights/oppdal-1.jpg | https://commons.wikimedia.org/wiki/File:Dovrefjell-Sunndalsfjella_nasjonalpark_08.jpg | CC BY-SA 4.0 | FrDr
+highlights/oppdal-2.jpg | https://commons.wikimedia.org/wiki/File:Vangfeltet,_Vang_Burial_Site,_Norway%27s_largest_burial_field,_iron-Viking_age_(gravfelt_fra_jernalderen),_Oppdal,_Tr%C3%B8ndelag._Memorial_(minnestein)_863-1889._2019-04-25_788.jpg | CC BY-SA 4.0 | Wolfmann
+highlights/oppdal-3.jpg | https://commons.wikimedia.org/wiki/File:Hovden_oppdal.jpg | CC BY-SA 3.0 | KS-U92
+cities/mo-i-rana.jpg | https://commons.wikimedia.org/wiki/File:Mo_i_Rana_18_juni_2024.jpg | CC0 | This image was produced by me, David Castor (user:dcastor). 
+highlights/mo-i-rana-1.jpg | https://commons.wikimedia.org/wiki/File:Norwegen_1998_(576)_Svartisvatnet_(49876265588).jpg | CC BY-SA 2.0 | Rüdiger Stehn from Kiel, Deutschland
+highlights/mo-i-rana-2.jpg | https://www.flickr.com/photos/69570948@N04/49621476491 | CC BY-SA 2.0 | Rüdiger Stehn
+highlights/mo-i-rana-3.jpg | https://commons.wikimedia.org/wiki/File:Rana_Arctic_Circle_Centre_lub_2025-07-25_img01.jpg | CC BY 4.0 | Lukas Beck
+highlights/mo-i-rana-4.jpg | https://commons.wikimedia.org/wiki/File:Movika,_Moholmen,_Ranfjorden,_Mo_i_Rana,_Norway_-_Havmannen_sculpture_by_A._Gormely_-_2017-10-09_-_distorted_panorama_c.jpg | CC BY-SA 4.0 | Wolfmann
+cities/bronnoysund.jpg | https://commons.wikimedia.org/wiki/File:Br%C3%B8nn%C3%B8ysund_Juni_2005.jpg | CC BY-SA 3.0 | Foto. Geir Tore Mjønes
+highlights/bronnoysund-1.jpg | https://commons.wikimedia.org/wiki/File:Torghatten_1.jpg | CC BY-SA 2.0 | Rosino
+highlights/bronnoysund-2.jpg | https://commons.wikimedia.org/wiki/File:Vega_islands.jpg | CC BY-SA 3.0 | Finnbakk
+highlights/bronnoysund-3.jpg | https://commons.wikimedia.org/wiki/File:Br%C3%B8nn%C3%B8y_kirke,_2024_(4).jpg | CC BY-SA 4.0 | Wolfgang Hägele
+cities/lyngen.jpg | https://commons.wikimedia.org/wiki/File:Lenangstindane_and_J%C3%A6gervasstindane_in_Lyngen,_2012_March.jpg | CC BY-SA 3.0 | Ximonic (Simo Räsänen)
+highlights/lyngen-1.jpg | https://commons.wikimedia.org/wiki/File:Aurora_borealis_above_Storfjorden_and_the_Lyngen_Alps_in_moonlight,_2012_March.jpg | CC BY-SA 3.0 | Ximonic (Simo Räsänen)
+highlights/lyngen-3.jpg | https://commons.wikimedia.org/wiki/File:Lyngen_kirkested_2.jpg | CC BY-SA 4.0 | Siri Uldal
+cities/hammerfest.jpg | https://commons.wikimedia.org/wiki/File:Hammerfest_Juni_2005.jpg | CC BY-SA 3.0 | User:Clemensfranz
+highlights/hammerfest-1.jpg | https://commons.wikimedia.org/wiki/File:Hammerfest,_fuglenes,_memoriale_per_l%27arco_geodetico_di_struve,_misurato_a_partire_da_qui,_colonna_00.jpg | CC BY-SA 4.0 | Francesco Bini
+highlights/hammerfest-2.jpg | https://commons.wikimedia.org/wiki/File:Museum_of_Reconstruction_by_Kirkegata_in_Hammerfest,_Troms_og_Finnmark,_Norway,_2022_August.jpg | CC BY-SA 4.0 | Ximonic (Simo Räsänen)
+highlights/hammerfest-3.jpg | https://commons.wikimedia.org/wiki/File:Hammerfest,_museo_della_reale_e_antica_societ%C3%A0_dell%27orso_polare,_esemplari_tassidermici_01.jpg | CC BY-SA 4.0 | Francesco Bini
+highlights/hammerfest-4.jpg | https://commons.wikimedia.org/wiki/File:Few_reindeer_on_Salen,_Hammerfest,_Troms_og_Finnmark,_Norway,_2022_August.jpg | CC BY-SA 4.0 | Ximonic (Simo Räsänen)
+cities/karasjok.jpg | https://commons.wikimedia.org/wiki/File:Karasjok_kirke.JPG | CC BY-SA 3.0 | Helge Høifødt
+highlights/karasjok-1.jpg | https://commons.wikimedia.org/wiki/File:SamediggiNorway02.jpg | Public domain | Utilisateur:Vberger
+highlights/karasjok-2.jpg | https://commons.wikimedia.org/wiki/File:Exhibit_in_S%C3%A1miid_Vuork%C3%A1-D%C3%A1vvirat.jpg | CC BY-SA 4.0 | Ymblanter
+highlights/karasjok-3.jpg | https://commons.wikimedia.org/wiki/File:S%C3%A1pmi_park_K%C3%A1r%C3%A1%C5%A1johka_2022-09-13_02.jpg | CC0 | Leonhard Lenz
+highlights/karasjok-4.jpg | https://commons.wikimedia.org/wiki/File:Karasjok_gamle_kirke_2022-09-13_05.jpg | CC0 | Leonhard Lenz
+cities/vardo.jpg | https://commons.wikimedia.org/wiki/File:Vard%C3%B8_Finnmark_Norway_Harbour_(Flickr_album_Hurtigruten_March_2015)_Paul.horsefield_-_17369534012.jpg | CC BY-SA 2.0 | paul.horsefield
+highlights/vardo-1.jpg | https://commons.wikimedia.org/wiki/File:Steilneset_Memorial_in_Vard%C3%B8_seen_from_above.jpg | CC BY-SA 4.0 | Frankemann
+highlights/vardo-2.jpg | https://commons.wikimedia.org/wiki/File:Vard%C3%B8hus_festning_-_109883_06.jpg | CC BY-SA 4.0 | Siri Uldal
+highlights/vardo-3.jpg | https://commons.wikimedia.org/wiki/File:Horn%C3%B8ya2.jpg | Public domain | Olavfin

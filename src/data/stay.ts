@@ -1409,6 +1409,54 @@ export const STAY: Record<string, StayArea[]> = {
   harstad: [
     a('하르스타 시내', 'Harstad centre', 'Harstad', '처음 가는 여행에 추천|Best for a first visit', '부두와 버스터미널, 식당이 가깝습니다.|Near the quay, bus terminal and restaurants.'),
   ],
+  geilo: [
+    a('역 주변 마을', 'Village by the station', 'Geilo', '처음 가는 여행에 추천|Best for a first visit', '역과 스키장, 호텔이 걸어서 닿습니다.|The station, slopes and hotels on foot.'),
+  ],
+  larvik: [
+    a('라르비크 시내', 'Larvik centre', 'Larvik', '처음 가는 여행에 추천|Best for a first visit', '역과 항구, 저택이 가깝습니다. 여름엔 스타베른도 좋습니다.|Near the station, harbour and manor; Stavern is lovely in summer.'),
+  ],
+  rosendal: [
+    a('로센달에서 묵기', 'In Rosendal', 'Rosendal', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('베르겐에서 다녀오기', 'Base in Bergen', 'Bergen', '거점에서 다녀오기|Day trip from a base', '쾌속선으로 약 1시간 45분입니다.|About 1 hr 45 by express boat.'),
+  ],
+  laerdal: [
+    a('레르달에서 묵기', 'In Lærdal', 'Lærdalsøyri', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('플롬에서 다녀오기', 'Base in Flåm', 'Flåm', '거점에서 다녀오기|Day trip from a base', '버스로 약 40분입니다.|About 40 min by bus.'),
+  ],
+  solvorn: [
+    a('솔보른에서 묵기', 'In Solvorn', 'Solvorn', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('발레스트란에서 다녀오기', 'Base in Balestrand', 'Balestrand', '거점에서 다녀오기|Day trip from a base', '차로 약 1시간입니다.|About 1 hr by car.'),
+  ],
+  runde: [
+    a('룬데에서 묵기', 'In Runde', 'Runde', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('올레순에서 다녀오기', 'Base in Ålesund', 'Ålesund', '거점에서 다녀오기|Day trip from a base', '버스나 차로 약 2시간입니다.|About 2 hrs by bus or car.'),
+  ],
+  stiklestad: [
+    a('스티클레스타에서 묵기', 'In Stiklestad', 'Stiklestad', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('트론헤임에서 다녀오기', 'Base in Trondheim', 'Trondheim', '거점에서 다녀오기|Day trip from a base', '기차와 버스로 약 1시간 30분입니다.|About 1 hr 30 by train and bus.'),
+  ],
+  oppdal: [
+    a('오프달 마을', 'Oppdal village', 'Oppdal', '처음 가는 여행에 추천|Best for a first visit', '역과 스키장, 투어 출발지가 가깝습니다.|Near the station, slopes and tour departures.'),
+  ],
+  'mo-i-rana': [
+    a('모이라나 시내', 'Mo i Rana centre', 'Mo i Rana', '처음 가는 여행에 추천|Best for a first visit', '역과 버스터미널, 식당이 가깝습니다.|Near the station, bus terminal and restaurants.'),
+  ],
+  bronnoysund: [
+    a('항구 마을', 'Harbour town', 'Brønnøysund', '처음 가는 여행에 추천|Best for a first visit', '항구와 버스 정류장, 식당이 가깝습니다.|Near the harbour, bus stop and restaurants.'),
+  ],
+  lyngen: [
+    a('링엔에서 묵기', 'In Lyngen', 'Lyngseidet', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('트롬쇠에서 다녀오기', 'Base in Tromsø', 'Tromsø', '거점에서 다녀오기|Day trip from a base', '버스와 페리로 약 2시간입니다.|About 2 hrs by bus and ferry.'),
+  ],
+  hammerfest: [
+    a('함메르페스트 시내', 'Hammerfest centre', 'Hammerfest', '처음 가는 여행에 추천|Best for a first visit', '항구와 버스터미널, 박물관이 걸어서 닿습니다.|The harbour, bus terminal and museums on foot.'),
+  ],
+  karasjok: [
+    a('카라쇼크 마을', 'Karasjok village', 'Karasjok', '처음 가는 여행에 추천|Best for a first visit', '박물관과 의회, 숙소가 가깝습니다.|Near the museums, parliament and lodgings.'),
+  ],
+  vardo: [
+    a('바르되 시내', 'Vardø centre', 'Vardø', '처음 가는 여행에 추천|Best for a first visit', '항구와 요새, 기념관이 걸어서 닿습니다.|The harbour, fortress and memorial on foot.'),
+  ],
   oslo: [
     a('시내 중심 (센트룸)', 'Sentrum', 'Sentrum, Oslo', '처음 가는 여행에 추천|Best for a first visit', '박물관, 식당, 교통을 걸어서 이용합니다. 시끄럽고 비싼 편입니다.|Museums, food and transport on foot; noisier and pricier.'),
     a('아케르 브뤼게', 'Aker Brygge', 'Aker Brygge, Oslo', '피오르 물가|On the fjord', '피오르 전망과 식당이 있고 섬으로 가는 배가 뜹니다. 호텔이 적습니다.|Fjord views, restaurants and ferries to the islands; few hotels.'),

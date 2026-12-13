@@ -11760,6 +11760,132 @@ export const cityTransitById: Record<string, CityTransit> = {
     apps: [
     ],
   },
+  geilo: {
+    modes: ['walk', 'train', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 핀세엔 기차로 갑니다.',
+      en: 'Walk the village; take the train up to Finse.',
+    },
+    apps: [
+    ],
+  },
+  larvik: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 스타베른은 버스로 갑니다.',
+      en: 'Walk the centre; take a bus to Stavern.',
+    },
+    apps: [
+    ],
+  },
+  rosendal: {
+    modes: ['walk', 'ferry'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the village.',
+    },
+    apps: [
+    ],
+  },
+  laerdal: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '옛 거리는 걸어서 다니고, 보르군 교회는 버스나 차로 갑니다.',
+      en: 'Walk the old town; take a bus or car to Borgund.',
+    },
+    apps: [
+    ],
+  },
+  solvorn: {
+    modes: ['walk', 'ferry', 'bus'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 우르네스엔 배, 빙하엔 차로 갑니다.',
+      en: 'Walk the village; ferry to Urnes, car to the glacier.',
+    },
+    apps: [
+    ],
+  },
+  runde: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '섬은 걸어서 다닙니다. 버스는 하루 몇 편뿐이라 차가 편합니다.',
+      en: 'Walk the island; buses are few, so a car is easier.',
+    },
+    apps: [
+    ],
+  },
+  stiklestad: {
+    modes: ['walk', 'bus'],
+    howTo: {
+      ko: '센터와 교회는 걸어서 둘러봅니다.',
+      en: 'Walk between the centre and the church.',
+    },
+    apps: [
+    ],
+  },
+  oppdal: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 사파리는 투어 차량으로 갑니다.',
+      en: 'Walk the village; safaris include transport.',
+    },
+    apps: [
+    ],
+  },
+  'mo-i-rana': {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 빙하와 동굴, 북극권 센터는 차로 갑니다.',
+      en: 'Walk the centre; drive to the glacier, caves and Arctic Circle Centre.',
+    },
+    apps: [
+    ],
+  },
+  bronnoysund: {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 토르가텐은 버스나 차, 베가는 배로 갑니다.',
+      en: 'Walk the town; bus or car to Torghatten, boat to Vega.',
+    },
+    apps: [
+    ],
+  },
+  lyngen: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 산과 호수는 차로 갑니다.',
+      en: 'Walk the village; drive to the trailheads.',
+    },
+    apps: [
+    ],
+  },
+  hammerfest: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다.',
+      en: 'Walk around town.',
+    },
+    apps: [
+    ],
+  },
+  karasjok: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk around the village.',
+    },
+    apps: [
+    ],
+  },
+  vardo: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '섬은 걸어서 다닙니다.',
+      en: 'Walk around the island.',
+    },
+    apps: [
+    ],
+  },
   oslo: {
     modes: ['metro', 'tram', 'bus', 'train', 'ferry', 'rideshare', 'taxi', 'walk'],
     airportToCity: {

@@ -3382,4 +3382,40 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       tip: '버스로 약 1시간 25분. 장미의 도시와 바르덴 전망대의 롬스달 산 풍경을 봅니다.|About 1 hr 25 by bus: the town of roses and the Romsdal panorama from Varden.',
     },
   ],
+  sandefjord: [
+    {
+      to: 'larvik',
+      tip: '기차로 약 15분. 백작의 저택과 너도밤나무 숲, 스타베른을 봅니다.|About 15 min by train: the count’s manor, the beech forest and Stavern.',
+    },
+  ],
+  bergen: [
+    {
+      to: 'rosendal',
+      tip: '쾌속선으로 약 1시간 45분. 피오르 가 귀족 저택 바로니에트와 장미 정원을 봅니다.|About 1 hr 45 by express boat: the fjord-side Barony and its rose garden.',
+    },
+  ],
+  flam: [
+    {
+      to: 'laerdal',
+      tip: '버스로 약 40분. 세계에서 가장 긴 도로 터널을 지나 옛 거리와 보르군 통널교회를 봅니다.|About 40 min by bus through the world’s longest road tunnel: the old town and Borgund stave church.',
+    },
+  ],
+  alesund: [
+    {
+      to: 'runde',
+      tip: '버스나 차로 약 2시간. 퍼핀이 둥지를 트는 새 섬의 절벽을 걷습니다.|About 2 hrs by bus or car: walk the cliffs of the puffin island.',
+    },
+  ],
+  trondheim: [
+    {
+      to: 'stiklestad',
+      tip: '기차와 버스로 약 1시간 30분. 성 올라프가 전사한 전쟁터와 교회를 봅니다.|About 1 hr 30 by train and bus: the battlefield where St Olaf fell, and its church.',
+    },
+  ],
+  tromso: [
+    {
+      to: 'lyngen',
+      tip: '버스와 페리로 약 2시간. 피오르 위로 솟은 링엔 알프스를 봅니다.|About 2 hrs by bus and ferry: the Lyngen Alps rising from the fjord.',
+    },
+  ],
 }
