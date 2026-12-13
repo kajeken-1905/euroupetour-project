@@ -55,7 +55,7 @@ export const placesPart4: Place[] = [
       en: 'Classic Stockholm café-bakery—princess cake landmark.',
     },
     address: 'Kungsgatan 55, 111 22 Stockholm',
-    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Vete-Katten+Stockholm',
+    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Vete-Katten%20Stockholm&query_place_id=ChIJCSWNMWedX0YR52I_TTl8Pv8',
     priceLevel: '€€',
     image: '/places/sto-bk-1.jpg',
   },
@@ -122,7 +122,7 @@ export const placesPart4: Place[] = [
       en: 'Beloved for brunch, bakery items, and coffee.',
     },
     address: 'Norrtullsgatan 4, 113 29 Stockholm',
-    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Cafe+Pascal+Stockholm',
+    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Pascal%20Stockholm&query_place_id=ChIJy8mqQ_d3X0YRTsBt6D4db8E',
     priceLevel: '€€',
   },
   {

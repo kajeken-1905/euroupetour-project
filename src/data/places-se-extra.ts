@@ -35,7 +35,7 @@ export const placesSEExtra: Place[] = [
   place('uppsala-cafe-3', 'uppsala', 'cafe', 'Stationen', 'Olof Palmes plats 6, 753 19 Uppsala, Sweden', '에스프레소를 내는 웁살라의 카페 겸 브라스리.', 'Uppsala café-brasserie serving espresso.'),
 
   // —— kiruna ——
-  place('kiruna-fine_dining-1', 'kiruna', 'fine_dining', 'Icehotel Restaurant', 'Marknadsvägen 63, 981 91 Jukkasjärvi', '아이스호텔의 레스토랑. 라플란드 지역 재료로 요리하며 미리 예약해야 합니다.', 'Icehotel’s restaurant, cooking with Lapland produce; book well ahead.'),
+  place('kiruna-fine_dining-1', 'kiruna', 'fine_dining', 'Icehotel Restaurant', 'Marknadsvägen 63, 981 91 Jukkasjärvi', '아이스호텔의 레스토랑. 라플란드 지역 재료로 요리하며 미리 예약해야 합니다.', 'Icehotel’s restaurant, cooking with Lapland produce; book well ahead.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=ICEHOTEL%20Restaurant&query_place_id=ChIJJ7mkR2vH0EUR7vmRw9SSyTM' }),
 
   // —— kiruna: bakeries and cafés (2026-11-04) ——
   place('kiruna-cafe-1', 'kiruna', 'cafe', 'DET café', 'Stadshustorget 1, 981 30 Kiruna', '새 시청 광장의 커피숍.', 'Coffee shop on the new town-hall square.'),

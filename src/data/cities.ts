@@ -9284,7 +9284,7 @@ export const cities: City[] = [
         name: { ko: "지하철역 예술", en: "Metro station art" },
         description: { ko: "100개 남짓한 지하철역 대부분을 예술가들이 꾸며, 바위를 그대로 드러낸 T-센트랄렌·쿵스트레드고르덴역 등이 미술관 같습니다.", en: "Artists have decorated most of the metro’s 100-odd stations; bare-rock caverns such as T-Centralen and Kungsträdgården feel like galleries." },
         image: "/highlights/stockholm-13.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kungstr%C3%A4dg%C3%A5rden%20metro%20station",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kungstr%C3%A4dg%C3%A5rden&query_place_id=ChIJaw4sb1mdX0YRAtuVtfg1C8g",
         group: { ko: "감라스탄·노르말름", en: "Gamla Stan & Norrmalm" },
       },
       {
@@ -9417,7 +9417,7 @@ export const cities: City[] = [
         name: { ko: "그린다섬", en: "Grinda" },
         description: { ko: "군도 한가운데 숲과 바위 해변이 있는 섬으로, 여름엔 헤엄치고 걷기 좋습니다.", en: "An island in the middle archipelago with woods and rocky beaches, good for swimming and walks in summer." },
         image: "/highlights/vaxholm-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Grinda",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Grinda%20naturreservat&query_place_id=ChIJwS8d_g999UYRl3SxWuohkrw",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -9448,14 +9448,14 @@ export const cities: City[] = [
         name: { ko: "스토라 가탄과 옛 시가지", en: "Stora gatan & old town" },
         description: { ko: "스웨덴에서 가장 오래된 거리로 꼽히는 중심가로, 낮은 목조 가옥과 카페가 늘어서 있습니다.", en: "The main street, counted as Sweden’s oldest, lined with low wooden houses and cafés." },
         image: "/highlights/sigtuna-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Stora%20gatan%20Sigtuna",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sigtuna%20r%C3%A5dhus%20Stora%20Gatan",
       },
       {
         id: "sigtuna-h2",
         name: { ko: "마리아 교회", en: "St Mary’s Church (Mariakyrkan)" },
         description: { ko: "13세기 도미니코회 수도원의 붉은 벽돌 교회로, 지금도 교구 교회로 쓰입니다.", en: "The red-brick church of a 13th-century Dominican friary, still the parish church." },
         image: "/highlights/sigtuna-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mariakyrkan%20Sigtuna",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mariakyrkan%20Olofsgatan%204%20Sigtuna&query_place_id=ChIJJZY37Fa6X0YRMBTl6Qt4Sxs",
       },
       {
         id: "sigtuna-h3",
@@ -9539,7 +9539,7 @@ export const cities: City[] = [
         name: { ko: "슬로츠스코겐 공원", en: "Slottsskogen" },
         description: { ko: "시내 서쪽의 큰 숲 공원으로, 물개와 엘크·순록을 볼 수 있는 무료 동물원과 자연사 박물관이 있습니다.", en: "The big wooded park west of the centre, with a free zoo of seals, elk and reindeer, and the natural history museum." },
         image: "/highlights/gothenburg-9.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Slottsskogen",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Slottsskogen&query_place_id=ChIJY8pTyD_zT0YRX05kXoy8zyI",
         group: { ko: "하가와 슬롯스코겐", en: "Haga & Slottsskogen" },
       },
       {
@@ -9755,7 +9755,7 @@ export const cities: City[] = [
         name: { ko: "왕궁 공원과 쿵스파르켄", en: "Castle parks" },
         description: { ko: "말뫼 성을 둘러싼 두 공원으로, 풍차와 연못, 정원이 이어지는 산책로입니다.", en: "The two parks around Malmö Castle, with a windmill, ponds and gardens along the paths." },
         image: "/highlights/malmo-10.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Slottsparken%20Malm%C3%B6",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Slottsparken%20Malm%C3%B6&query_place_id=ChIJcfIgkSmhU0YRnV9kOmuMJ4w",
         group: { ko: "말뫼후스 성과 공원", en: "Malmöhus & the parks" },
       },
       {
@@ -9817,7 +9817,7 @@ export const cities: City[] = [
         name: { ko: "글리밍에후스", en: "Glimmingehus" },
         description: { ko: "1499년에 지은, 스칸디나비아에서 가장 잘 남은 중세 성으로 꼽힙니다.", en: "Built in 1499 and counted as Scandinavia’s best-preserved medieval castle." },
         image: "/highlights/simrishamn-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Glimmingehus",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Glimmingehus&query_place_id=ChIJEf7h0qxdVEYRCVPufnHLSW8",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -10039,7 +10039,7 @@ export const cities: City[] = [
         name: { ko: "유리 왕국", en: "Kingdom of Crystal" },
         description: { ko: "코스타·오레포르스 등 숲속 유리 공방이 모인 지역으로, 장인이 유리를 부는 모습을 보고 공방 가게에 들릅니다.", en: "The forest region of glassworks such as Kosta and Orrefors; watch glassblowers at work and browse the factory shops." },
         image: "/highlights/kalmar-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kosta%20Glasbruk",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kosta%20Glasbruk&query_place_id=ChIJq6qeaBUGV0YRImQogehv5Rs",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -10069,21 +10069,21 @@ export const cities: City[] = [
         name: { ko: "스몰란드 문화 공원", en: "Kulturparken Småland" },
         description: { ko: "스웨덴 유리 박물관과 이민자의 집(미국 이민 역사)이 함께 있는 박물관 단지입니다.", en: "A museum complex with the Swedish Glass Museum and the House of Emigrants, on emigration to America." },
         image: "/highlights/vaxjo-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kulturparken%20Sm%C3%A5land",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sm%C3%A5lands%20museum%20V%C3%A4xj%C3%B6&query_place_id=ChIJ6ZaVc-0jV0YRLsS_yMPqiAw",
       },
       {
         id: "vaxjo-h3",
         name: { ko: "텔레보리성", en: "Teleborg Castle" },
         description: { ko: "1900년 무렵 호숫가에 지은 동화 같은 성으로, 바깥에서 보며 호숫가를 걷습니다.", en: "A storybook castle built by a lake around 1900, admired from the lakeside path." },
         image: "/highlights/vaxjo-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Teleborgs%20slott",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Teleborgs%20slott&query_place_id=ChIJ5agfOAAjV0YRP6IAPnU86bY",
       },
       {
         id: "vaxjo-h4",
         name: { ko: "코스타 유리 공방", en: "Kosta glassworks" },
         description: { ko: "1742년에 문을 연 유리 공방 마을로, 유리 부는 모습을 보고 아울렛에서 살 수 있습니다.", en: "A glassworks village founded in 1742, where you can watch glassblowing and shop at the outlet." },
         image: "/highlights/vaxjo-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kosta%20Glasbruk",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kosta%20Glasbruk&query_place_id=ChIJq6qeaBUGV0YRImQogehv5Rs",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -10136,7 +10136,7 @@ export const cities: City[] = [
         name: { ko: "브라헤후스", en: "Brahehus" },
         description: { ko: "호수를 내려다보는 언덕 위 17세기 성 폐허로, 전망이 좋습니다.", en: "A 17th-century castle ruin on a hill above the lake, with wide views." },
         image: "/highlights/jonkoping-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Brahehus",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Brahehus&query_place_id=ChIJ6QHidlQ4WkYRJfxLNIiP5Jg",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -10174,7 +10174,7 @@ export const cities: City[] = [
         name: { ko: "감라 린셰핑", en: "Gamla Linköping" },
         description: { ko: "옛 목조 가옥을 옮겨 모은 마을 박물관으로, 공방과 가게가 문을 엽니다.", en: "An open-air town of relocated wooden houses, with craft workshops and shops." },
         image: "/highlights/linkoping-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gamla%20Link%C3%B6ping",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gamla%20Link%C3%B6ping&query_place_id=ChIJxyYfcGpvWUYREXGDnVJZwVk",
       },
       {
         id: "linkoping-h3",
@@ -10197,7 +10197,7 @@ export const cities: City[] = [
         name: { ko: "노르셰핑 산업 경관", en: "Norrköping industrial landscape" },
         description: { ko: "강을 따라 옛 방직 공장 건물이 모인 거리로, 노동 박물관이 있습니다.", en: "Old textile mills along the river, with the Museum of Work." },
         image: "/highlights/linkoping-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Industrilandskapet%20Norrk%C3%B6ping",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Arbetets%20museum%20Norrk%C3%B6ping",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -10241,7 +10241,7 @@ export const cities: City[] = [
         name: { ko: "뢰크 룬 문자 돌", en: "Rök runestone" },
         description: { ko: "9세기 돌로, 세상에서 가장 긴 룬 문자 글이 새겨져 있습니다.", en: "A 9th-century stone carrying the world’s longest runic inscription." },
         image: "/highlights/vadstena-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=R%C3%B6kstenen",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=R%C3%B6kstenen&query_place_id=ChIJT6OaA_bMW0YRXfLcw-h7Au8",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -10279,7 +10279,7 @@ export const cities: City[] = [
         name: { ko: "대광장과 두 교회", en: "Stortorget & its churches" },
         description: { ko: "북유럽에서 손꼽히게 큰 광장으로, 테신이 설계한 프레드릭 교회와 삼위일체 교회가 마주 섭니다.", en: "One of the largest squares in the Nordic countries, flanked by Tessin’s Fredrik Church and Trinity Church." },
         image: "/highlights/karlskrona-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Stortorget%20Karlskrona",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fredrikskyrkan%20Karlskrona",
       },
       {
         id: "karlskrona-h3",
@@ -10381,7 +10381,7 @@ export const cities: City[] = [
         name: { ko: "구스타비아눔", en: "Gustavianum" },
         description: { ko: "1620년대 대학 건물의 박물관으로, 꼭대기의 17세기 해부학 강당과 아우크스부르크 미술 진열장, 바이킹 유물이 있습니다.", en: "The university museum in a 1620s building, with a 17th-century anatomical theatre under the dome, the Augsburg Art Cabinet and Viking finds." },
         image: "/highlights/uppsala-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gustavianum",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gustavianum&query_place_id=ChIJERlnTfHLX0YRgcwmIXDjnbk",
       },
       {
         id: "uppsala-h9",
@@ -10461,7 +10461,7 @@ export const cities: City[] = [
         name: { ko: "루그네트 스키 점프대", en: "Lugnet ski jumps" },
         description: { ko: "세계 스키 선수권 대회가 열린 스포츠 단지의 스키 점프대로, 위에 오르면 시내와 호수가 보입니다.", en: "The ski jumps of the sports complex that has hosted the Nordic World Ski Championships, with views over town and lake from the top." },
         image: "/highlights/falun-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lugnet%20Falun",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lugnet%20Falun&query_place_id=ChIJCbV8dhVwZ0YRc97g7t5f4Mc",
       },
       {
         id: "falun-h4",
@@ -10608,7 +10608,7 @@ export const cities: City[] = [
         name: { ko: "아눈스회그", en: "Anundshög" },
         description: { ko: "스웨덴에서 가장 큰 고분으로 꼽히는 무덤 언덕으로, 배 모양 돌 배치와 룬 문자 돌이 함께 있습니다.", en: "Counted as Sweden’s largest burial mound, with ship-shaped stone settings and a runestone beside it." },
         image: "/highlights/vasteras-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Anundsh%C3%B6g",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Anundsh%C3%B6g&query_place_id=ChIJPwtleEZnXkYR0Ya2DUeVBIk",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -10688,7 +10688,7 @@ export const cities: City[] = [
         name: { ko: "LKAB 광산 투어", en: "Mine tour" },
         description: { ko: "세계 최대 지하 철광산 LKAB의 땅속 540m 견학 시설에 버스로 내려가, 철광석 채굴과 도시 이전 이야기를 듣습니다.", en: "Descend by bus to the visitor centre 540 m underground in LKAB’s mine, the world’s largest underground iron mine, to hear about mining and the town move." },
         image: "/highlights/kiruna-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=LKAB%20InfoMine%20Kiruna",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=LKAB%20Visitor%20Centre%20Kiruna&query_place_id=ChIJwe8T03660EURd2otDKpqOYM",
       },
       {
         id: "kiruna-h2",
@@ -10756,7 +10756,7 @@ export const cities: City[] = [
         name: { ko: "쿵스레덴 산길", en: "Kungsleden" },
         description: { ko: "아비스코에서 남쪽으로 이어지는 440km 산길로, 하루 구간만 걸어도 산과 계곡 풍경이 좋습니다.", en: "The 440 km trail heading south from Abisko; even a day’s stretch gives fine mountain and valley scenery." },
         image: "/highlights/abisko-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kungsleden%20Abisko",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kungsleden%20Abisko&query_place_id=ChIJ5w5uiFpF2kUR7bQKLN4Skpo",
       },
       {
         id: "abisko-h4",
@@ -10894,7 +10894,7 @@ export const cities: City[] = [
         name: { ko: "텐포르센 폭포", en: "Tännforsen" },
         description: { ko: "높이 약 32m로 쏟아지는 스웨덴에서 손꼽히게 큰 폭포로, 겨울엔 얼어붙습니다.", en: "One of Sweden’s largest waterfalls, plunging about 32 m, and frozen in winter." },
         image: "/highlights/are-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=T%C3%A4nnforsen",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=T%C3%A4nnforsen&query_place_id=ChIJq9JBVvvmbUYRQM59rmXfVtY",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -10976,7 +10976,7 @@ export const cities: City[] = [
         name: { ko: "북극권 표지", en: "Arctic Circle marker" },
         description: { ko: "마을 남쪽 도로가에 북극권 선을 표시한 곳입니다.", en: "The roadside spot south of the village marking the Arctic Circle." },
         image: "/highlights/jokkmokk-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Polcirkeln%20Jokkmokk",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Polcirkeln%20Jokkmokk&query_place_id=ChIJn6ZJVbC310URWF0vDKabKzE",
         group: { ko: "근교", en: "Nearby" },
       },
       {
