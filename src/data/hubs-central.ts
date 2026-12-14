@@ -2035,6 +2035,77 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     air: [['Luleå (LLA)', '룰레오 공항 (LLA)', '버스로 약 3시간|About 3 hr by bus']],
     bus: [['Jokkmokk busstation', '요크모크 버스 정류장', '룰레오·옐리바레행|to Luleå, Gällivare']],
   },
+  nykoping: {
+    air: [['Stockholm Skavsta (NYO)', '스톡홀름 스카브스타 공항 (NYO)', '저비용 항공|low-cost carriers'], ['Stockholm Arlanda (ARN)', '스톡홀름 알란다 공항 (ARN)']],
+    rail: [['Nyköping C', '뉘셰핑 중앙역', '스톡홀름·노르셰핑행|trains to Stockholm and Norrköping']],
+    bus: [['Nyköping resecentrum', '뉘셰핑 버스터미널']],
+  },
+  mariefred: {
+    air: [['Stockholm Arlanda (ARN)', '스톡홀름 알란다 공항 (ARN)']],
+    rail: [['Läggesta', '레게스타역', '스톡홀름행 지역 열차 · 마을까지 버스 약 10분|regional trains to Stockholm; about 10 min by bus to town']],
+    bus: [['Mariefred busshållplats', '마리에프레드 버스 정류장', '레게스타역행|to Läggesta station']],
+    port: [['Mariefred ångbåtsbrygga', '마리에프레드 증기선 선착장', '여름철 스톡홀름행 증기선 마리에프레드호|summer steamboat Mariefred to Stockholm']],
+  },
+  norrkoping: {
+    air: [['Norrköping Kungsängen (NRK)', '노르셰핑 공항 (NRK)'], ['Stockholm Arlanda (ARN)', '스톡홀름 알란다 공항 (ARN)']],
+    rail: [['Norrköping C', '노르셰핑 중앙역', '스톡홀름·린셰핑·말뫼행|trains to Stockholm, Linköping and Malmö']],
+    bus: [['Norrköping resecentrum', '노르셰핑 버스터미널']],
+  },
+  kristianstad: {
+    air: [['Kristianstad Österlen (KID)', '크리스티안스타드 공항 (KID)'], ['Copenhagen (CPH)', '코펜하겐 공항 (CPH)', '외레순 다리 건너 기차로 연결|by train across the Øresund Bridge']],
+    rail: [['Kristianstad C', '크리스티안스타드 중앙역', '말뫼·코펜하겐·칼스크로나행|trains to Malmö, Copenhagen and Karlskrona']],
+    bus: [['Kristianstad resecentrum', '크리스티안스타드 버스터미널']],
+  },
+  halmstad: {
+    air: [['Halmstad (HAD)', '할름스타드 공항 (HAD)'], ['Göteborg Landvetter (GOT)', '예테보리 란드베테르 공항 (GOT)']],
+    rail: [['Halmstad C', '할름스타드 중앙역', '예테보리·말뫼·코펜하겐행|trains to Gothenburg, Malmö and Copenhagen']],
+    bus: [['Halmstad Österskans', '할름스타드 버스터미널']],
+  },
+  falkenberg: {
+    air: [['Halmstad (HAD)', '할름스타드 공항 (HAD)'], ['Göteborg Landvetter (GOT)', '예테보리 란드베테르 공항 (GOT)']],
+    rail: [['Falkenberg', '팔켄베리역', '예테보리·말뫼행|trains to Gothenburg and Malmö']],
+    bus: [['Falkenberg busstation', '팔켄베리 버스 정류장']],
+  },
+  varberg: {
+    air: [['Göteborg Landvetter (GOT)', '예테보리 란드베테르 공항 (GOT)'], ['Halmstad (HAD)', '할름스타드 공항 (HAD)']],
+    rail: [['Varberg', '바르베리역', '예테보리·말뫼·코펜하겐행|trains to Gothenburg, Malmö and Copenhagen']],
+    bus: [['Varberg resecentrum', '바르베리 버스터미널']],
+    port: [['Varberg färjeterminal', '바르베리 페리 터미널', '덴마크 그레나행 페리|ferries to Grenaa, Denmark']],
+  },
+  boras: {
+    air: [['Göteborg Landvetter (GOT)', '예테보리 란드베테르 공항 (GOT)']],
+    rail: [['Borås C', '보로스 중앙역', '예테보리행|trains to Gothenburg']],
+    bus: [['Borås resecentrum', '보로스 버스터미널', '예테보리·란드베테르 공항행 버스|buses to Gothenburg and Landvetter airport']],
+  },
+  trollhattan: {
+    air: [['Göteborg Landvetter (GOT)', '예테보리 란드베테르 공항 (GOT)'], ['Trollhättan-Vänersborg (THN)', '트롤헤탄·베네르스보리 공항 (THN)']],
+    rail: [['Trollhättan C', '트롤헤탄 중앙역', '예테보리행|trains to Gothenburg']],
+    bus: [['Trollhättan resecentrum', '트롤헤탄 버스터미널']],
+  },
+  marstrand: {
+    air: [['Göteborg Landvetter (GOT)', '예테보리 란드베테르 공항 (GOT)']],
+    bus: [['Marstrands färjeläge', '마르스트란드 페리 선착장(코외섬)', '예테보리행 버스|buses to Gothenburg']],
+    port: [['Marstrand färja', '마르스트란드 페리', '코외섬에서 약 3분|about 3 min from Koön']],
+  },
+  solvesborg: {
+    air: [['Ronneby (RNB)', '론네뷔 공항 (RNB)'], ['Kristianstad Österlen (KID)', '크리스티안스타드 공항 (KID)']],
+    rail: [['Sölvesborg', '쇨베스보리역', '말뫼·칼스크로나행|trains to Malmö and Karlskrona']],
+    bus: [['Sölvesborg busstation', '쇨베스보리 버스 정류장', '헬레비크행|to Hällevik']],
+  },
+  ostersund: {
+    air: [['Åre Östersund (OSD)', '오레·외스테르순드 공항 (OSD)', '프뢰쇠섬|on Frösön'], ['Stockholm Arlanda (ARN)', '스톡홀름 알란다 공항 (ARN)']],
+    rail: [['Östersund C', '외스테르순드 중앙역', '스톡홀름·오레·트론헤임행|trains to Stockholm, Åre and Trondheim']],
+    bus: [['Östersund busstation', '외스테르순드 버스터미널']],
+  },
+  sundsvall: {
+    air: [['Sundsvall-Timrå (SDL)', '순스발·티므로 공항 (SDL)'], ['Stockholm Arlanda (ARN)', '스톡홀름 알란다 공항 (ARN)']],
+    rail: [['Sundsvall C', '순스발 중앙역', '스톡홀름·우메오·외스테르순드행|trains to Stockholm, Umeå and Östersund']],
+    bus: [['Sundsvall busstation', '순스발 버스터미널', '회가쿠스텐·우메오행|to the High Coast and Umeå']],
+  },
+  skelleftea: {
+    air: [['Skellefteå (SFT)', '셸레프테오 공항 (SFT)']],
+    bus: [['Skellefteå busstation', '셸레프테오 버스터미널', '우메오·룰레오행|to Umeå and Luleå']],
+  },
   // —— fi ——
   helsinki: {
     air: [['Helsinki-Vantaa (HEL)', '헬싱키 반타 공항 (HEL)']],

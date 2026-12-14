@@ -900,6 +900,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'uppsala',
       tip: '대성당과 대학, 옛 웁살라의 왕릉 언덕을 봅니다.|The cathedral, the university and the royal mounds of Old Uppsala.',
     },
+    {
+      to: 'mariefred',
+      tip: '기차와 버스로 약 1시간. 그립스홀름 성과 목조 마을을 보고, 여름엔 증기선으로 돌아옵니다.|About 1 hr by train and bus: Gripsholm Castle and the wooden town, with a steamboat back in summer.',
+    },
   ],
   copenhagen: [
     {
@@ -3416,6 +3420,38 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'lyngen',
       tip: '버스와 페리로 약 2시간. 피오르 위로 솟은 링엔 알프스를 봅니다.|About 2 hrs by bus and ferry: the Lyngen Alps rising from the fjord.',
+    },
+  ],
+  linkoping: [
+    {
+      to: 'norrkoping',
+      tip: '기차로 약 25분. 강가의 옛 방직 공장 거리와 노동 박물관을 봅니다.|About 25 min by train: the riverside textile mills and the Museum of Work.',
+    },
+  ],
+  malmo: [
+    {
+      to: 'kristianstad',
+      tip: '기차로 약 1시간. 르네상스 교회와 습지 방문자 센터를 봅니다.|About 1 hr by train: the Renaissance church and the wetland visitor centre.',
+    },
+  ],
+  gothenburg: [
+    {
+      to: 'varberg',
+      tip: '기차로 약 45분. 바다 위 요새와 목조 해수욕장을 봅니다.|About 45 min by train: the seaside fortress and the wooden sea-bath.',
+    },
+    {
+      to: 'trollhattan',
+      tip: '기차로 약 40분. 여름 낮 물을 쏟는 폭포와 운하 갑문을 봅니다.|About 40 min by train: the falls let loose on summer days and the canal locks.',
+    },
+    {
+      to: 'marstrand',
+      tip: '버스와 페리로 약 1시간. 자동차 없는 섬 마을과 카를스텐 요새를 봅니다.|About 1 hr by bus and ferry: the car-free island village and Carlsten Fortress.',
+    },
+  ],
+  are: [
+    {
+      to: 'ostersund',
+      tip: '기차로 약 1시간 15분. 야외 박물관 얌틀리와 호숫가 도시를 봅니다.|About 1 hr 15 min by train: the Jamtli open-air museum and the lakeside town.',
     },
   ],
 }

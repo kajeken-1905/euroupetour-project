@@ -9781,11 +9781,6 @@
     11.83855,
     "OSM Nominatim: Nya Älvsborgs fästning, Nordsjön, Älvsborgshamnen, Arendal, "
   ],
-  "gothenburg-h12": [
-    57.88676,
-    11.5888,
-    "OSM Nominatim: Marstrand, Kungälvs kommun, Västra Götalands län, 442 67, Sv (Wikipedia 500m)"
-  ],
   "malmo-h6": [
     55.60509,
     12.99877,
@@ -19156,11 +19151,6 @@
     11.2816,
     "OSM Nominatim: Kungsklyftan, Fjällbacka, Tanums kommun, Västra Götalands lä (Wikipedia 412m)"
   ],
-  "smogen-h4": [
-    57.88622,
-    11.57716,
-    "OSM Nominatim: Carlstens Fästning, Kungsgatan, Marstrand, Kungälvs kommun,  (Wikipedia 70m)"
-  ],
   "karlstad-h2": [
     59.38153,
     13.50651,
@@ -23504,5 +23494,108 @@
     70.37211,
     31.09531,
     "OSM Nominatim: Vardøhus festning, Festnings gata, Østervågen, Vardø, Finnma (Wikipedia 25m)"
+  ],
+  "marstrand-h1": [
+    57.88622,
+    11.57716
+  ],
+  "marstrand-h2": [
+    57.88676,
+    11.5888
+  ],
+  "nykoping-h1": [
+    58.74865,
+    17.0117,
+    "OSM Nominatim: Nyköpingshus, Vallgatan, Spelhagen, Nyköping, Nyköpings komm (Wikipedia 36m)"
+  ],
+  "nykoping-h2": [
+    58.74588,
+    17.0139,
+    "OSM Nominatim: Sörmlands museum, Tolagsgatan, Spelhagen, Nyköping, Nyköping (Wikipedia 51m)"
+  ],
+  "mariefred-h1": [
+    59.25601,
+    17.21999,
+    "OSM Nominatim: Gripsholms slott, Gripsholmsvägen, Ekhov, Mariefred, Strängn (Wikipedia 48m)"
+  ],
+  "mariefred-h2": [
+    59.25859,
+    17.22443,
+    "OSM Nominatim: Mariefreds kyrka, Klostergatan, Ekhov, Mariefred, Strängnäs  (Wikipedia 7m)"
+  ],
+  "kristianstad-h3": [
+    56.03192,
+    14.15623,
+    "OSM Nominatim: Regionmuseet Kristianstad, Tyggårdsgatan, Norreport, Kristia (Wikipedia 41m)"
+  ],
+  "halmstad-h1": [
+    56.67154,
+    12.85729,
+    "OSM Nominatim: Halmstads slott, Slottskajen, Östra Förstaden, Halmstad, Hal (Wikipedia 33m)"
+  ],
+  "halmstad-h2": [
+    56.64854,
+    12.73178,
+    "OSM Nominatim: Tylosand, Hallbergsvägen, Görvik, Tylösand, Halmstads kommun (Wikipedia 188m)"
+  ],
+  "halmstad-h3": [
+    56.67897,
+    12.77393,
+    "OSM Nominatim: Mjellby Konstmuseum, N 606, Mjällby, Halmstad, Halmstads kom (Wikipedia 8m)"
+  ],
+  "falkenberg-h3": [
+    56.90102,
+    12.49426,
+    "OSM Nominatim: Sankt Laurentii kyrka, Sankt Lars kyrkogata, Skrea Strand, F (Wikipedia 2m)"
+  ],
+  "varberg-h1": [
+    57.10604,
+    12.24001,
+    "OSM Nominatim: Varbergs Fästning, Albert Sandklefs promenad, Brunnsberg, Va (Wikipedia 70m)"
+  ],
+  "varberg-h2": [
+    57.10882,
+    12.24102,
+    "OSM Nominatim: Varbergs Kallbadhus, 7, Otto Torells gata, Brunnsberg, Varbe (Wikipedia 26m)"
+  ],
+  "trollhattan-h1": [
+    58.28175,
+    12.27798,
+    "OSM Nominatim: Trollhättefallen, Trollhättan, Trollhättans kommun, Västra G (Wikipedia 23m)"
+  ],
+  "trollhattan-h3": [
+    58.27215,
+    12.27646,
+    "OSM Nominatim: Saab Car Museum, 18, Åkerssjövägen, Nohabs Industriområde, K (Wikipedia 58m)"
+  ],
+  "solvesborg-h1": [
+    56.05327,
+    14.5849,
+    "OSM Nominatim: Sankt Nicolai kyrka, Västra Storgatan, Centrum, Sölvesborg,  (Wikipedia 2m)"
+  ],
+  "solvesborg-h2": [
+    56.05062,
+    14.59426,
+    "OSM Nominatim: Sölvesborgsbron, Centrum, Sölvesborg, Sölvesborgs kommun, Bl (Wikipedia 28m)"
+  ],
+  "ostersund-h1": [
+    63.18714,
+    14.63635,
+    "OSM Nominatim: Jamtli, 2, Museiplan, Hornsberg, Östersund, Östersunds kommu (Wikipedia 74m)"
+  ],
+  "ostersund-h2": [
+    63.1834,
+    14.61866,
+    "OSM Nominatim: Frösöstenen, Fjällgatan, Frösön, Hornsberg, Östersund, Öster (Wikipedia 14m)"
+  ],
+  "skelleftea-h2": [
+    64.75158,
+    20.92878,
+    "OSM Nominatim: Bonnstan, Kyrkstadsvägen, Prästbordet, Skellefteå, Skellefte (Wikipedia 28m)"
+  ],
+  "skelleftea-h3": [
+    64.75172,
+    20.91883,
+    "OSM Nominatim: Landskyrkan, Parkvägen, Prästbordet, Skellefteå, Skellefteå  (Wikipedia 2m)"
   ]
 }

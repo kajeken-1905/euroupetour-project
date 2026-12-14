@@ -11322,6 +11322,132 @@ export const cityTransitById: Record<string, CityTransit> = {
     apps: [
     ],
   },
+  nykoping: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다. 스카브스타 공항까지는 버스로 약 10분입니다.',
+      en: 'Walk the centre; Skavsta airport is about 10 min by bus.',
+    },
+    apps: [
+    ],
+  },
+  mariefred: {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '마을과 성은 걸어서 다닙니다.',
+      en: 'Walk the village and the castle.',
+    },
+    apps: [
+    ],
+  },
+  norrkoping: {
+    modes: ['walk', 'tram', 'bus'],
+    howTo: {
+      ko: '시내는 걸어서 다니고 트램도 있습니다. 콜모르덴은 버스로 약 30분입니다.',
+      en: 'Walk or take the tram; Kolmården is about 30 min by bus.',
+    },
+    apps: [
+    ],
+  },
+  kristianstad: {
+    modes: ['walk', 'bus', 'bike'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다.',
+      en: 'Walk the centre.',
+    },
+    apps: [
+    ],
+  },
+  halmstad: {
+    modes: ['walk', 'bus', 'bike'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 튈뢰산드는 버스로 갑니다.',
+      en: 'Walk the centre; take the bus to Tylösand.',
+    },
+    apps: [
+    ],
+  },
+  falkenberg: {
+    modes: ['walk', 'bus', 'bike'],
+    howTo: {
+      ko: '시내와 해변은 걸어서나 자전거로 다닙니다.',
+      en: 'Walk or cycle between the town and the beach.',
+    },
+    apps: [
+    ],
+  },
+  varberg: {
+    modes: ['walk', 'bus', 'bike'],
+    howTo: {
+      ko: '시내와 요새, 해변은 걸어서 다닙니다.',
+      en: 'Walk between the town, the fortress and the beaches.',
+    },
+    apps: [
+    ],
+  },
+  boras: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 동물원은 버스로 갑니다.',
+      en: 'Walk the centre; take a bus to the zoo.',
+    },
+    apps: [
+    ],
+  },
+  trollhattan: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '폭포와 갑문은 걸어서 다닙니다.',
+      en: 'Walk to the falls and locks.',
+    },
+    apps: [
+    ],
+  },
+  marstrand: {
+    modes: ['walk', 'ferry'],
+    howTo: {
+      ko: '섬은 걸어서 다닙니다. 자동차는 다니지 않습니다.',
+      en: 'Walk the island; there are no cars.',
+    },
+    apps: [
+    ],
+  },
+  solvesborg: {
+    modes: ['walk', 'bus', 'bike'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 헬레비크는 버스로 약 15분입니다.',
+      en: 'Walk the town; Hällevik is about 15 min by bus.',
+    },
+    apps: [
+    ],
+  },
+  ostersund: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 얌틀리와 프뢰쇠섬은 버스로 갑니다.',
+      en: 'Walk the centre; buses reach Jamtli and Frösön.',
+    },
+    apps: [
+    ],
+  },
+  sundsvall: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 언덕은 버스나 걸어서 오릅니다.',
+      en: 'Walk the centre; walk or bus up the hill.',
+    },
+    apps: [
+    ],
+  },
+  skelleftea: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내와 본스탄은 걸어서 다닙니다.',
+      en: 'Walk between the centre and Bonnstan.',
+    },
+    apps: [
+    ],
+  },
   stockholm: {
     modes: ['metro', 'tram', 'bus', 'train', 'ferry', 'rideshare', 'taxi', 'walk'],
     airportToCity: {

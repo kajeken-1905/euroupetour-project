@@ -788,6 +788,50 @@ export const STAY: Record<string, StayArea[]> = {
   jokkmokk: [
     a('요크모크 마을', 'Jokkmokk village', 'Jokkmokk', '처음 가는 여행에 추천|Best for a first visit', '박물관과 버스 정류장이 가깝습니다. 겨울 시장 주간엔 일찍 예약하세요.|Near the museum and buses; book early for market week.'),
   ],
+  nykoping: [
+    a('뉘셰핑 시내', 'Nyköping centre', 'Nyköping', '처음 가는 여행에 추천|Best for a first visit', '역과 성, 항구가 걸어서 닿습니다.|The station, castle and harbour on foot.'),
+  ],
+  mariefred: [
+    a('마리에프레드에서 묵기', 'In Mariefred', 'Mariefred', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('스톡홀름에서 다녀오기', 'Base in Stockholm', 'Stockholm', '거점에서 다녀오기|Day trip from a base', '기차와 버스로 약 1시간, 여름엔 증기선으로 약 3시간 30분입니다.|About 1 hr by train and bus, or about 3 hr 30 min by summer steamboat.'),
+  ],
+  norrkoping: [
+    a('노르셰핑 시내', 'Norrköping centre', 'Norrköping', '처음 가는 여행에 추천|Best for a first visit', '역에서 공장 거리와 미술관까지 걸어서 닿습니다.|The mill district and art museum are walkable from the station.'),
+  ],
+  kristianstad: [
+    a('크리스티안스타드 시내', 'Kristianstad centre', 'Kristianstad', '처음 가는 여행에 추천|Best for a first visit', '역과 교회, 나투룸이 걸어서 닿습니다.|The station, church and naturum on foot.'),
+  ],
+  halmstad: [
+    a('할름스타드 시내', 'Halmstad centre', 'Halmstad', '처음 가는 여행에 추천|Best for a first visit', '역과 성, 강변 산책로가 가깝고, 해변까지는 버스로 약 20분입니다.|Near the station, castle and river walks; the beach is about 20 min by bus.'),
+  ],
+  falkenberg: [
+    a('옛 마을 주변', 'Around the old quarter', 'Falkenberg', '처음 가는 여행에 추천|Best for a first visit', '다리와 교회, 강변이 걸어서 닿습니다.|The bridge, church and river on foot.'),
+  ],
+  varberg: [
+    a('바르베리 시내', 'Varberg centre', 'Varberg', '처음 가는 여행에 추천|Best for a first visit', '역과 요새, 해수욕장이 걸어서 닿습니다.|The station, fortress and sea-bath on foot.'),
+  ],
+  boras: [
+    a('보로스 시내', 'Borås centre', 'Borås', '처음 가는 여행에 추천|Best for a first visit', '역과 박물관, 벽화 거리가 걸어서 닿습니다.|The station, museum and mural streets on foot.'),
+  ],
+  trollhattan: [
+    a('트롤헤탄 시내', 'Trollhättan centre', 'Trollhättan', '처음 가는 여행에 추천|Best for a first visit', '역에서 폭포와 갑문까지 걸어서 약 15분입니다.|The falls and locks are about 15 min on foot from the station.'),
+  ],
+  marstrand: [
+    a('마르스트란드에서 묵기', 'In Marstrand', 'Marstrand', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('예테보리에서 다녀오기', 'Base in Gothenburg', 'Gothenburg', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간에 짧은 페리를 탑니다.|About 1 hr by bus, then a short ferry.'),
+  ],
+  solvesborg: [
+    a('쇨베스보리 시내', 'Sölvesborg centre', 'Sölvesborg', '처음 가는 여행에 추천|Best for a first visit', '역과 옛 마을, 다리가 걸어서 닿습니다.|The station, old town and bridge on foot.'),
+  ],
+  ostersund: [
+    a('외스테르순드 시내', 'Östersund centre', 'Östersund', '처음 가는 여행에 추천|Best for a first visit', '역과 호숫가, 식당이 가깝습니다.|Near the station, lakeshore and restaurants.'),
+  ],
+  sundsvall: [
+    a('순스발 시내', 'Sundsvall centre', 'Sundsvall', '처음 가는 여행에 추천|Best for a first visit', '역과 석조 거리, 문화 센터가 걸어서 닿습니다.|The station, stone streets and culture centre on foot.'),
+  ],
+  skelleftea: [
+    a('셸레프테오 시내', 'Skellefteå centre', 'Skellefteå', '처음 가는 여행에 추천|Best for a first visit', '사라 문화 센터와 강변이 가깝습니다.|Near the Sara Cultural Centre and the river.'),
+  ],
   stockholm: [
     a('감라스탄', 'Gamla Stan', 'Gamla Stan, Stockholm', '옛 시가지 분위기|Old-town atmosphere', '왕궁과 노벨 박물관을 걸어서 갑니다. 숙소가 비싸고 관광객이 많습니다.|The Royal Palace and Nobel Museum on foot; rooms are pricey and it gets crowded.'),
     a('노르말름', 'Norrmalm', 'Norrmalm, Stockholm', '교통과 편리함|Transport and convenience', '중앙역이 있어 공항 열차와 모든 지하철 노선이 편합니다.|Around Central Station, with the airport train and every metro line.'),
