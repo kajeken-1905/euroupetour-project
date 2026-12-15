@@ -6374,56 +6374,6 @@
  },
  {
   "league": "no-elite",
-  "qid": "Q214992",
-  "title": "Aalesunds FK",
-  "en": "Aalesunds FK",
-  "ko": "올레순 FK",
-  "kowiki": "올레순 FK",
-  "inception": "1914",
-  "site": "https://www.aafk.no/",
-  "wdVenues": [
-   "Q777466"
-  ],
-  "wpVenues": [
-   "Color Line Stadion"
-  ],
-  "loc": "Ålesund",
-  "cap": "10,778[2]",
-  "venueQ": "Q777466",
-  "venueAgree": true,
-  "venue": {
-   "en": "Color Line Stadion",
-   "ko": null,
-   "kowiki": null,
-   "cap": 10778,
-   "coord": [
-    62.46944444,
-    6.1875
-   ],
-   "site": null
-  },
-  "near": [
-   [
-    2.0,
-    "alesund"
-   ],
-   [
-    185.3,
-    "flam"
-   ]
-  ],
-  "city": "alesund",
-  "dist": 2.0,
-  "suburb": false,
-  "infoboxGround": [
-   "Color Line Stadion",
-   "Ålesund (town)"
-  ],
-  "homepage": "https://www.aafk.no/",
-  "tour": null
- },
- {
-  "league": "no-elite",
   "qid": "Q205685",
   "title": "SK Brann",
   "en": "SK Brann",
@@ -16189,6 +16139,358 @@
    "Strandvallen"
   ],
   "homepage": "https://maif.se/",
+  "tour": null
+ },
+ {
+  "league": "no-elite",
+  "qid": "Q478167",
+  "title": "FK Bodø/Glimt",
+  "en": "FK Bodø/Glimt",
+  "ko": "FK 보되/글림트",
+  "kowiki": "FK 보되/글림트",
+  "inception": "1916",
+  "site": "https://www.glimt.no/",
+  "wdVenues": [
+   "Q376674"
+  ],
+  "wpVenues": [
+   "Aspmyra Stadion"
+  ],
+  "loc": "",
+  "cap": "8270",
+  "venueQ": "Q376674",
+  "venueAgree": true,
+  "venue": {
+   "en": "Aspmyra Stadion",
+   "ko": null,
+   "kowiki": null,
+   "cap": 8270,
+   "coord": [
+    67.2775,
+    14.384166666667
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    0.9,
+    "bodo"
+   ]
+  ],
+  "city": "bodo",
+  "dist": 0.9,
+  "infoboxGround": [
+   "Aspmyra Stadion"
+  ],
+  "homepage": "https://www.glimt.no/",
+  "tour": null
+ },
+ {
+  "league": "no-elite",
+  "qid": "Q216131",
+  "title": "Fredrikstad FK",
+  "en": "Fredrikstad FK",
+  "ko": "프레드릭스타드 FK",
+  "kowiki": "프레드릭스타드 FK",
+  "inception": "1903",
+  "site": "https://www.fredrikstadfk.no/",
+  "wdVenues": [
+   "Q1116314"
+  ],
+  "wpVenues": [
+   "Fredrikstad Stadion"
+  ],
+  "loc": "",
+  "cap": "12565",
+  "venueQ": "Q1116314",
+  "venueAgree": true,
+  "venue": {
+   "en": "Fredrikstad Stadion",
+   "ko": null,
+   "kowiki": null,
+   "cap": 12565,
+   "coord": [
+    59.213049,
+    10.92732
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    0.6,
+    "fredrikstad"
+   ]
+  ],
+  "city": "fredrikstad",
+  "dist": 0.6,
+  "infoboxGround": [
+   "Fredrikstad Stadion"
+  ],
+  "homepage": "https://www.fredrikstadfk.no/",
+  "tour": null
+ },
+ {
+  "league": "no-elite",
+  "qid": "Q208552",
+  "title": "Molde FK",
+  "en": "Molde FK",
+  "ko": "몰데 FK",
+  "kowiki": "몰데 FK",
+  "inception": "1911",
+  "site": "https://www.moldefk.no/",
+  "wdVenues": [
+   "Q417367"
+  ],
+  "wpVenues": [
+   "Aker Stadion"
+  ],
+  "loc": "",
+  "cap": "11249",
+  "venueQ": "Q417367",
+  "venueAgree": true,
+  "venue": {
+   "en": "Aker Stadion",
+   "ko": null,
+   "kowiki": null,
+   "cap": 11249,
+   "coord": [
+    62.73341,
+    7.14813
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    0.7,
+    "molde"
+   ]
+  ],
+  "city": "molde",
+  "dist": 0.7,
+  "infoboxGround": [
+   "Aker Stadion"
+  ],
+  "homepage": "https://www.moldefk.no/",
+  "tour": null
+ },
+ {
+  "league": "no-elite",
+  "qid": "Q1151909",
+  "title": "Sarpsborg 08 FF",
+  "en": "Sarpsborg 08 FF",
+  "ko": "사릅스보르그 08 FF",
+  "kowiki": "사릅스보르그 08 FF",
+  "inception": "2003",
+  "site": "https://www.sarpsborg08.no/",
+  "wdVenues": [
+   "Q1632929"
+  ],
+  "wpVenues": [
+   "Sarpsborg Stadion"
+  ],
+  "loc": "",
+  "cap": "8022",
+  "venueQ": "Q1632929",
+  "venueAgree": true,
+  "venue": {
+   "en": "Sarpsborg Stadion",
+   "ko": null,
+   "kowiki": null,
+   "cap": 8022,
+   "coord": [
+    59.286217,
+    11.097608
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    0.8,
+    "sarpsborg"
+   ]
+  ],
+  "city": "sarpsborg",
+  "dist": 0.8,
+  "infoboxGround": [
+   "Sarpsborg Stadion"
+  ],
+  "homepage": "https://www.sarpsborg08.no/",
+  "tour": null
+ },
+ {
+  "league": "no-elite",
+  "qid": "Q861524",
+  "title": "Sandefjord Fotball",
+  "en": "Sandefjord Fotball",
+  "ko": "산네피오르 포트발",
+  "kowiki": "사네피오르 포트발",
+  "inception": "1998",
+  "site": "https://www.sandefjordfotball.no/",
+  "wdVenues": [
+   "Q1130652"
+  ],
+  "wpVenues": [
+   "Jotun Arena"
+  ],
+  "loc": "",
+  "cap": "6582",
+  "venueQ": "Q1130652",
+  "venueAgree": true,
+  "venue": {
+   "en": "Jotun Arena",
+   "ko": null,
+   "kowiki": null,
+   "cap": 6582,
+   "coord": [
+    59.13725,
+    10.17969
+   ],
+   "site": "http://www.sandefjordfotball.no/om-stadion/"
+  },
+  "near": [
+   [
+    2.5,
+    "sandefjord"
+   ]
+  ],
+  "city": "sandefjord",
+  "dist": 2.5,
+  "infoboxGround": [
+   "Jotun Arena"
+  ],
+  "homepage": "https://www.sandefjordfotball.no/",
+  "tour": null
+ },
+ {
+  "league": "no-elite",
+  "qid": "Q638288",
+  "title": "Strømsgodset IF",
+  "en": "Strømsgodset IF",
+  "ko": "스트룀스고드세 IF",
+  "kowiki": null,
+  "inception": "1907",
+  "site": "https://www.godset.no/",
+  "wdVenues": [
+   "Q1684431"
+  ],
+  "wpVenues": [
+   "Marienlyst Stadion"
+  ],
+  "loc": "",
+  "cap": "7500",
+  "venueQ": "Q1684431",
+  "venueAgree": true,
+  "venue": {
+   "en": "Marienlyst Stadion",
+   "ko": null,
+   "kowiki": null,
+   "cap": 7500,
+   "coord": [
+    59.734392,
+    10.201333
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    0.4,
+    "drammen"
+   ]
+  ],
+  "city": "drammen",
+  "dist": 0.4,
+  "infoboxGround": [
+   "Marienlyst Stadion"
+  ],
+  "homepage": "https://www.godset.no/",
+  "tour": null
+ },
+ {
+  "league": "no-elite",
+  "qid": "Q750097",
+  "title": "FK Haugesund",
+  "en": "FK Haugesund",
+  "ko": "FK 헤우게순",
+  "kowiki": "FK 헤우게순",
+  "inception": "1993",
+  "site": "https://www.fkh.no/",
+  "wdVenues": [
+   "Q1589274"
+  ],
+  "wpVenues": [
+   "Haugesund Sparebank Arena"
+  ],
+  "loc": "",
+  "cap": "8754",
+  "venueQ": "Q1589274",
+  "venueAgree": true,
+  "venue": {
+   "en": "Haugesund Sparebank Arena",
+   "ko": null,
+   "kowiki": null,
+   "cap": 8754,
+   "coord": [
+    59.413068,
+    5.279379
+   ],
+   "site": "http://www.haugesund.kommune.no/stadion/category2142.html"
+  },
+  "near": [
+   [
+    0.6,
+    "haugesund"
+   ]
+  ],
+  "city": "haugesund",
+  "dist": 0.6,
+  "infoboxGround": [
+   "Haugesund Sparebank Arena"
+  ],
+  "homepage": "https://www.fkh.no/",
+  "tour": null
+ },
+ {
+  "league": "no-elite",
+  "qid": "Q496190",
+  "title": "Kristiansund BK",
+  "en": "Kristiansund BK",
+  "ko": null,
+  "kowiki": null,
+  "inception": "2003",
+  "site": "https://www.kristiansundbk.no/",
+  "wdVenues": [
+   "Q17778488"
+  ],
+  "wpVenues": [
+   "Kristiansund Stadion"
+  ],
+  "loc": "",
+  "cap": "4444",
+  "venueQ": "Q17778488",
+  "venueAgree": true,
+  "venue": {
+   "en": "Kristiansund Stadion",
+   "ko": null,
+   "kowiki": null,
+   "cap": 4444,
+   "coord": [
+    63.125,
+    7.7192222
+   ],
+   "site": "http://www.cfk.no/"
+  },
+  "near": [
+   [
+    1.7,
+    "kristiansund"
+   ]
+  ],
+  "city": "kristiansund",
+  "dist": 1.7,
+  "infoboxGround": [
+   "Kristiansund Stadion"
+  ],
+  "homepage": "https://www.kristiansundbk.no/",
   "tour": null
  }
 ]

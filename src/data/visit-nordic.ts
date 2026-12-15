@@ -670,7 +670,7 @@ export const visitNordic: Record<string, HighlightVisit> = {
   'arendal-h3': v(15, 20, { b: 'no', n: '무료입니다.|Free.' }),
   'arendal-h4': v(180, 240, { n: '여름철 위주로 운영합니다.|Mainly in summer.' }),
   'rjukan-h1': v(90, 120),
-  'rjukan-h2': v(0, 0, { s: 'https://snl.no/Krossobanen', n: '2024년 6월 철도 감독청 점검에서 결함이 나와 운행이 멈췄고, 수리·개량 중입니다. 다시 여는 날짜는 아직 발표되지 않았습니다.|Stopped in June 2024 after the rail authority found faults at inspection; it is being repaired and upgraded, with no reopening date announced yet.', z: true }),
+  'rjukan-h2': v(0, 0, { s: 'https://snl.no/Krossobanen', n: '2024년 6월 철도 감독청 점검에서 결함이 나와 운행이 멈췄고, 수리·개량 중입니다. 다시 여는 날짜는 아직 발표되지 않았습니다.|Stopped in June 2024 after the rail authority found faults at inspection; it is being repaired and upgraded, with no reopening date announced yet.', k: '2026-12', z: true }),
   'rjukan-h3': v(30, 45, { n: '크로스바넨을 타고 올라가 걸어갑니다.|Reached on foot from the top of Krossobanen.' }),
   'rjukan-h4': v(180, 300, { n: '여름철 위주로 운영합니다.|Mainly in summer.' }),
   'tonsberg-h1': v(45, 60, { b: 'no', n: '무료입니다.|Free.' }),

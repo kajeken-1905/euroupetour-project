@@ -94,3 +94,8 @@ VENUE_KO.update({'Mendizorrotza Stadium':'멘디소로사 경기장','Balaídos 
 VENUE_EN.update({'Idrottsparken':'Nya Parken'})
 VENUE_KO.update({'Idrottsparken':'뉘아 파르켄','Guldfågeln Arena':'굴드포겔른 아레나','Hitachi Energy Arena':'히타치 에너지 아레나','Falcon Alkoholfri Arena':'팔콘 알코홀프리 아레나','Strandvallen':'스트란드발렌'})
 SUBURB.update({'Mjällby AIF':('헬레비크','Hällevik')})
+# 2026-12-15: Eliteserien 2027 (relegated Aalesund, Start; promoted Strømsgodset, Haugesund; HamKam in the play-off
+# against Kongsvinger 17/21 Dec — add only if it stays up) — clubs in app cities; Bodø/Glimt, Fredrikstad, Molde,
+# Sarpsborg 08, Sandefjord and Kristiansund were missing before. Capacities from the English Wikipedia infoboxes.
+CLUB_KO.update({'Sandefjord Fotball':'산데피오르 포트발','FK Haugesund':'FK 하우게순','Kristiansund BK':'크리스티안순 BK','Strømsgodset IF':'스트룀스고세 IF'})
+VENUE_KO.update({'Aspmyra Stadion':'아스퓌라 스타디온','Fredrikstad Stadion':'프레드릭스타드 스타디온','Aker Stadion':'아케르 스타디온','Sarpsborg Stadion':'사릅스보르그 스타디온','Jotun Arena':'요툰 아레나','Marienlyst Stadion':'마리엔뤼스트 스타디온','Haugesund Sparebank Arena':'하우게순 스파레방크 아레나','Kristiansund Stadion':'크리스티안순 스타디온'})

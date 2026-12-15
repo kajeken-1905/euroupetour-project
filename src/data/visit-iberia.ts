@@ -259,7 +259,7 @@ export const visitIberia: Record<string, HighlightVisit> = {
   'nerja-h5': v(15, 20),
   // Gibraltar
   'gibraltar-h1': v(180, 240, { n: '바위산 위쪽은 자연보호구역 입장권이 필요합니다. 국경을 넘을 때 여권을 가져가세요.|The Upper Rock needs a Nature Reserve ticket. Carry your passport for the border.' }),
-  'gibraltar-h2': v(0, 0, { s: 'https://naturereserve.gi/experiences/cable-car/', n: '2025년 11월부터 케이블카 전체를 다시 짓는 공사로 운휴 중이며 2027년에 다시 열 예정입니다. 그동안은 미니버스 투어나 걸어서 올라갑니다.|Closed since November 2025 for a complete rebuild, expected to reopen in 2027. Until then, go up by minibus tour or on foot.', k: '2026-10', z: true }),
+  'gibraltar-h2': v(0, 0, { s: 'https://naturereserve.gi/experiences/cable-car/', n: '2025년 11월부터 케이블카 전체를 다시 짓는 공사로 운휴 중이며 2027년에 다시 열 예정입니다. 그동안은 미니버스 투어나 걸어서 올라갑니다.|Closed since November 2025 for a complete rebuild, expected to reopen in 2027. Until then, go up by minibus tour or on foot.', k: '2026-12', z: true }),
   'gibraltar-h3': v(30, 45, { c: 'daily', b: 'no', s: 'https://visitgibraltar.gi/see-and-do/st-michaels-cave', t: 'https://naturereserve.gi', n: '자연보호구역 입장권에 포함됩니다. 10~4월 9:00~18:15, 5~9월 9:30~19:15.|Included in the Nature Reserve ticket. Open 9:00–18:15 October–April, 9:30–19:15 May–September.', k: '2026-10' }),
   'gibraltar-h4': v(20, 30, { n: '원숭이에게 먹이를 주면 벌금을 뭅니다. 가방과 음식을 조심하세요.|Feeding the monkeys is fined. Watch your bags and food.' }),
   'gibraltar-h5': v(20, 30),
@@ -731,7 +731,7 @@ export const visitIberia: Record<string, HighlightVisit> = {
   'lisbon-h16': v(10, 15),
   'lisbon-h17': v(10, 15),
   'lisbon-h18': v(120, 150, { c: 'tue', s: 'https://www.palaciomafra.gov.pt/', n: '화요일과 1월 1일·부활절·5월 1일·12월 25일에 쉽니다. 리스본 캄푸 그란드에서 급행버스로 약 35분입니다.|Closed on Tuesdays and on 1 January, Easter Sunday, 1 May and 25 December. About 35 min by express bus from Campo Grande in Lisbon.', k: '2026-10' }),
-  'lisbon-h19': v(0, 0, { s: 'https://www.museudoazulejo.gov.pt/', n: '2025년 11월부터 수도원 회랑·지붕·외벽을 고치는 공사로 휴관 중입니다. 2026년 하반기 재개관 예정이지만 날짜는 발표되지 않았습니다.|Closed since November 2025 for work on the cloister, roofs and façades; due to reopen in the second half of 2026, with no date announced.', k: '2026-10', z: true }),
+  'lisbon-h19': v(0, 0, { s: 'https://www.museunacionaldoazulejo.gov.pt/', n: '2025년 11월부터 수도원 회랑·지붕·외벽을 고치는 공사로 휴관 중입니다. 2026년 12월에도 닫혀 있고 다시 여는 날짜는 발표되지 않았습니다.|Closed since November 2025 for work on the cloister, roofs and façades; still closed in December 2026, with no reopening date announced.', k: '2026-12', z: true }),
   'lisbon-h20': v(120, 150, { c: 'tue', s: 'https://gulbenkian.pt/museu/en/', n: '화요일에 쉬고 10:00~18:00에 엽니다. 18개월 보수를 마치고 2026년 7월 다시 열었습니다.|Closed on Tuesdays, open 10:00–18:00; reopened in July 2026 after an 18-month renovation.' }),
   'lisbon-h21': v(120, 150, { c: 'daily', b: 'rec', s: 'https://www.oceanario.pt/en', n: '매일 10:00~20:00(마지막 입장 19:00)에 엽니다. 온라인으로 사면 10% 할인됩니다.|Open daily 10:00–20:00 (last entry 19:00); tickets are 10% cheaper online.', k: '2026-10' }),
   'lisbon-h22': v(90, 150, { s: 'https://www.visitlisboa.com/en/regions/lisboa-centro', n: '바이후 알투는 저녁 이후가 가장 활기찹니다.|Bairro Alto comes alive in the evening.' }),

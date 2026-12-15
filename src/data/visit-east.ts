@@ -324,7 +324,7 @@ export const visitEast: Record<string, HighlightVisit> = {
   // Antalya
   'antalya-h1': v(90, 120),
   'antalya-h2': v(45, 60),
-  'antalya-h3': v(0, 0, { s: 'https://muze.gov.tr/muze-detay?SectionId=ANT01&DistId=ANT', t: MUZE, n: '옛 건물을 헐고 새 박물관을 짓느라 문을 닫았습니다(공식 상태: 관람 중단). 다시 여는 날짜는 아직 발표되지 않았습니다.|Closed while the old building is replaced by a new museum (official status: closed to visitors); no reopening date has been announced yet.', k: '2026-10', z: true }),
+  'antalya-h3': v(0, 0, { s: 'https://muze.gov.tr/muze-detay?SectionId=ANT01&DistId=ANT', t: MUZE, n: '옛 건물을 헐고 새 박물관을 짓느라 문을 닫았습니다(공식 상태: 관람 중단). 다시 여는 날짜는 아직 발표되지 않았습니다.|Closed while the old building is replaced by a new museum (official status: closed to visitors); no reopening date has been announced yet.', k: '2026-12', z: true }),
   'antalya-h4': v(120, 240),
   'antalya-h5': v(60, 75, { c: 'daily', t: MUZE, n: '안탈리아에서 차로 45분쯤 걸립니다.|About 45 minutes by road from Antalya.', k: '2026-10' }),
   'antalya-h6': v(10, 15),

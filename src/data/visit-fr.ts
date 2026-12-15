@@ -362,7 +362,7 @@ export const visitFr: Record<string, HighlightVisit> = {
   'collioure-h1': v(15, 30),
   'collioure-h2': v(90, 120),
   'collioure-h3': v(45, 60),
-  'collioure-h4': v(0, 0, { n: '공사로 내부 관람이 닫혀 있어 밖에서만 볼 수 있습니다. 다시 여는 날짜는 발표되지 않았습니다.|Closed to visitors for works and visible only from outside; no reopening date has been announced.', k: '2026-10', z: true }),
+  'collioure-h4': v(0, 0, { n: '공사로 내부 관람이 닫혀 있어 밖에서만 볼 수 있습니다. 다시 여는 날짜는 발표되지 않았습니다.|Closed to visitors for works and visible only from outside; no reopening date has been announced.', k: '2026-12', z: true }),
   'collioure-h5': v(45, 60),
   'collioure-h6': v(60, 120, { b: 'no' }),
   'perpignan-h1': v(60, 90),
