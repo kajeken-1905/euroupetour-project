@@ -12641,6 +12641,132 @@ export const cityTransitById: Record<string, CityTransit> = {
     ],
   },
   // —— is ——
+  seinajoki: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 퇴르내베는 버스나 자전거로 갑니다.',
+      en: 'Walk the centre; bus or cycle to Törnävä.',
+    },
+    apps: [
+    ],
+  },
+  jakobstad: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내와 스카타는 걸어서 다닙니다.',
+      en: 'Walk the centre and Skata.',
+    },
+    apps: [
+    ],
+  },
+  kokkola: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다.',
+      en: 'Walk the centre.',
+    },
+    apps: [
+    ],
+  },
+  raahe: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '옛 시가지는 걸어서 다닙니다.',
+      en: 'Walk the old town.',
+    },
+    apps: [
+    ],
+  },
+  kajaani: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다.',
+      en: 'Walk the centre.',
+    },
+    apps: [
+    ],
+  },
+  espoo: {
+    modes: ['walk', 'bus', 'metro'],
+    howTo: {
+      ko: '메트로가 헬싱키 시내와 타피올라, 오타니에미를 잇습니다.',
+      en: 'The metro links central Helsinki with Tapiola and Otaniemi.',
+    },
+    apps: [
+    ],
+  },
+  jarvenpaa: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '역에서 아이놀라까지 걸어서 약 30분, 버스나 자전거도 좋습니다.',
+      en: 'About 30 min on foot from the station to Ainola; buses and bikes also work.',
+    },
+    apps: [
+    ],
+  },
+  loviisa: {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '옛 시가지는 걸어서 다니고, 요새는 항구에서 배로 갑니다.',
+      en: 'Walk the old town; take the boat from the harbour to the fortress.',
+    },
+    apps: [
+    ],
+  },
+  parainen: {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '섬 사이는 무료 연락선으로 건넙니다. 차나 자전거가 편합니다.',
+      en: 'Free ferries link the islands; a car or bike is easiest.',
+    },
+    apps: [
+    ],
+  },
+  uusikaupunki: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '옛 시가지는 걸어서 다닙니다.',
+      en: 'Walk the old town.',
+    },
+    apps: [
+    ],
+  },
+  hamina: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '요새 도시는 걸어서 다닙니다.',
+      en: 'Walk the fortress town.',
+    },
+    apps: [
+    ],
+  },
+  kouvola: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다. 베를라와 레포베시는 차가 편하고, 여름엔 버스도 다닙니다.',
+      en: 'Walk the centre; Verla and Repovesi are easiest by car, with some summer buses.',
+    },
+    apps: [
+    ],
+  },
+  joensuu: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다.',
+      en: 'Walk the centre.',
+    },
+    apps: [
+    ],
+  },
+  tornio: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내와 국경은 걸어서 다닙니다.',
+      en: 'Walk the town and across the border.',
+    },
+    apps: [
+    ],
+  },
   reykjanesbaer: {
     modes: ['walk', 'bus', 'taxi'],
     howTo: {

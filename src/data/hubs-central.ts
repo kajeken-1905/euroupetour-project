@@ -2640,6 +2640,70 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     bus: [['Vardø', '바르되 버스 정류장', '바데쇠·키르케네스행|to Vadsø and Kirkenes']],
     port: [['Vardø', '바르되 항구', '후르티그루텐 기항|Hurtigruten calls']],
   },
+  seinajoki: {
+    air: [['Vaasa (VAA)', '바사 공항 (VAA)'], HEL()],
+    rail: [['Seinäjoki', '세이네요키역', '헬싱키·오울루·바사행|trains to Helsinki, Oulu and Vaasa']],
+    bus: [['Seinäjoen matkakeskus', '세이네요키 버스터미널']],
+  },
+  jakobstad: {
+    air: [['Kokkola-Pietarsaari (KOK)', '코콜라·피에타르사리 공항 (KOK)'], ['Vaasa (VAA)', '바사 공항 (VAA)']],
+    rail: [['Bennäs (Pännäinen)', '벤네스역', '시내까지 버스 약 15분|about 15 min by bus to town']],
+    bus: [['Jakobstad busstation', '야콥스타드 버스터미널']],
+  },
+  kokkola: {
+    air: [['Kokkola-Pietarsaari (KOK)', '코콜라·피에타르사리 공항 (KOK)'], ['Oulu (OUL)', '오울루 공항 (OUL)']],
+    rail: [['Kokkola', '코콜라역', '헬싱키·오울루행|trains to Helsinki and Oulu']],
+    bus: [['Kokkolan linja-autoasema', '코콜라 버스터미널']],
+  },
+  raahe: {
+    air: [['Oulu (OUL)', '오울루 공항 (OUL)']],
+    bus: [['Raahen linja-autoasema', '라헤 버스터미널', '오울루행|to Oulu']],
+  },
+  kajaani: {
+    air: [['Kajaani (KAJ)', '카야니 공항 (KAJ)'], ['Oulu (OUL)', '오울루 공항 (OUL)']],
+    rail: [['Kajaani', '카야니역', '오울루·쿠오피오·헬싱키행|trains to Oulu, Kuopio and Helsinki']],
+    bus: [['Kajaanin linja-autoasema', '카야니 버스터미널']],
+  },
+  espoo: {
+    air: [HEL()],
+    rail: [['Espoon keskus', '에스포역'], ['Leppävaara', '레패배라역']],
+    bus: [['Tapiola', '타피올라 버스터미널']],
+  },
+  jarvenpaa: {
+    air: [HEL()],
+    rail: [['Järvenpää', '예르벤페역', '헬싱키행 근교 열차|commuter trains to Helsinki']],
+  },
+  loviisa: {
+    air: [HEL()],
+    bus: [['Loviisan linja-autoasema', '로비사 버스터미널', '헬싱키·포르보행|to Helsinki and Porvoo']],
+  },
+  parainen: {
+    air: [['Turku (TKU)', '투르쿠 공항 (TKU)'], HEL()],
+    bus: [['Paraisten linja-autoasema', '파라이넨 버스터미널', '투르쿠행|to Turku']],
+    port: [['Lillmälö', '릴멜뢰 선착장', '나우보행 연락선|ferries to Nagu']],
+  },
+  uusikaupunki: {
+    air: [['Turku (TKU)', '투르쿠 공항 (TKU)'], HEL()],
+    bus: [['Uudenkaupungin linja-autoasema', '우시카우풍키 버스터미널', '투르쿠행|to Turku']],
+  },
+  hamina: {
+    air: [HEL()],
+    bus: [['Haminan linja-autoasema', '하미나 버스터미널', '코트카·헬싱키행|to Kotka and Helsinki']],
+  },
+  kouvola: {
+    air: [HEL()],
+    rail: [['Kouvola', '코우볼라역', '헬싱키·쿠오피오·요엔수행|trains to Helsinki, Kuopio and Joensuu']],
+    bus: [['Kouvolan matkakeskus', '코우볼라 버스터미널']],
+  },
+  joensuu: {
+    air: [['Joensuu (JOE)', '요엔수 공항 (JOE)'], HEL()],
+    rail: [['Joensuu', '요엔수역', '헬싱키·쿠오피오행|trains to Helsinki and Kuopio']],
+    bus: [['Joensuun matkakeskus', '요엔수 버스터미널']],
+  },
+  tornio: {
+    air: [['Kemi-Tornio (KEM)', '케미·토르니오 공항 (KEM)'], ['Oulu (OUL)', '오울루 공항 (OUL)']],
+    bus: [['Tornion linja-autoasema', '토르니오 버스터미널', '케미·하파란다행|to Kemi and Haparanda']],
+  },
   // —— is ——
   reykjavik: {
     air: [

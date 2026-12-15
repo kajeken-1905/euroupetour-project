@@ -7824,6 +7824,86 @@ export const cities: City[] = [
 ],
   },
   {
+    id: "espoo",
+    countryId: "fi",
+    lat: 60.2055,
+    lng: 24.6559,
+    signatureImage: "/cities/espoo.jpg",
+    name: { ko: "에스포", en: "Espoo" },
+    nativeName: "Espoo / Esbo",
+    blurb: {
+      ko: "헬싱키 서쪽에 붙은 핀란드 제2의 도시. 현대 미술관 EMMA와 전원도시 타피올라, 알토가 설계한 대학 캠퍼스가 있고 숲과 바다가 가깝습니다.",
+      en: "Finland’s second-largest city, just west of Helsinki, with the EMMA modern art museum, the garden city of Tapiola and a university campus designed by Aalto.",
+    },
+    highlights: [
+      {
+        id: "espoo-h1",
+        name: { ko: "EMMA 에스포 현대 미술관", en: "EMMA – Espoo Museum of Modern Art" },
+        description: { ko: "옛 인쇄소 건물을 고친 문화 센터 WeeGee 안의 큰 현대 미술관입니다.", en: "A large modern art museum in WeeGee, a culture centre made from an old printing works." },
+        image: "/highlights/espoo-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=EMMA%20Espoo%20Museum%20of%20Modern%20Art",
+      },
+      {
+        id: "espoo-h2",
+        name: { ko: "타피올라 전원도시", en: "Tapiola garden city" },
+        description: { ko: "1950~60년대 숲속에 지은 전원도시로, 분수 연못과 문화 센터, 루수부오리가 설계한 콘크리트 교회가 있습니다.", en: "A garden city built in the woods in the 1950s–60s, with a fountain pool, culture centre and Ruusuvuori’s concrete church." },
+        image: "/highlights/espoo-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tapiolan%20kirkko",
+      },
+      {
+        id: "espoo-h3",
+        name: { ko: "알토 대학교 오타니에미 캠퍼스", en: "Aalto University, Otaniemi" },
+        description: { ko: "알바르 알토가 설계한 붉은 벽돌 본관과 강당이 있는 캠퍼스로, 숲속 오타니에미 예배당도 가깝습니다.", en: "The campus whose red-brick main building and auditorium were designed by Alvar Aalto; the woodland Otaniemi chapel is nearby." },
+        image: "/highlights/espoo-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Aalto%20University%20Undergraduate%20Centre",
+      },
+      {
+        id: "espoo-h4",
+        name: { ko: "비트레스크", en: "Hvitträsk" },
+        description: { ko: "엘리엘 사리넨 등 세 건축가가 1903년 호숫가에 지은 집 겸 작업실로, 지금은 박물관입니다.", en: "The lakeside home and studio built in 1903 by Eliel Saarinen and two partners, now a museum." },
+        image: "/highlights/espoo-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hvittr%C3%A4sk",
+        group: { ko: "근교 당일치기", en: "Day trip" },
+      }
+    ],
+  },
+  {
+    id: "jarvenpaa",
+    countryId: "fi",
+    lat: 60.4737,
+    lng: 25.0899,
+    signatureImage: "/cities/jarvenpaa.jpg",
+    name: { ko: "예르벤페", en: "Järvenpää" },
+    nativeName: "Järvenpää",
+    blurb: {
+      ko: "투술라 호숫가의 도시. 장 시벨리우스가 반세기를 산 집 ‘아이놀라’가 있고, 호숫가를 따라 20세기 초 화가·작가들의 집이 이어집니다.",
+      en: "A town by Lake Tuusula, home to Ainola, where Jean Sibelius lived for half a century, with the homes of early-20th-century painters and writers along the shore.",
+    },
+    highlights: [
+      {
+        id: "jarvenpaa-h1",
+        name: { ko: "아이놀라", en: "Ainola" },
+        description: { ko: "시벨리우스가 1904년부터 아내 아이노와 산 목조 주택으로, 정원에 두 사람이 묻혀 있습니다.", en: "The wooden house where Sibelius lived with his wife Aino from 1904; both are buried in the garden." },
+        image: "/highlights/jarvenpaa-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ainola",
+      },
+      {
+        id: "jarvenpaa-h2",
+        name: { ko: "할로센니에미", en: "Halosenniemi" },
+        description: { ko: "화가 페카 할로넨이 호숫가에 지은 통나무 화실 겸 집으로, 지금은 미술관입니다.", en: "Painter Pekka Halonen’s log studio-home on the lakeshore, now a museum." },
+        image: "/highlights/jarvenpaa-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Halosenniemi",
+      },
+      {
+        id: "jarvenpaa-h3",
+        name: { ko: "투술라 호수 길", en: "Tuusula Lake Road" },
+        description: { ko: "아이놀라와 할로센니에미, 작가 유하니 아호의 집 아홀라를 잇는 호숫가 문화 길입니다.", en: "The lakeside road linking Ainola, Halosenniemi and Ahola, the home of writer Juhani Aho." },
+        image: "/highlights/jarvenpaa-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ahola%20J%C3%A4rvenp%C3%A4%C3%A4",
+      }
+    ],
+  },
+  {
     id: "kilpisjarvi",
     countryId: "fi",
     lat: 69.0469,
@@ -7988,6 +8068,78 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "raahe",
+    countryId: "fi",
+    lat: 64.6846,
+    lng: 24.4794,
+    signatureImage: "/cities/raahe.jpg",
+    name: { ko: "라헤", en: "Raahe" },
+    nativeName: "Raahe",
+    blurb: {
+      ko: "17세기 페르 브라헤 백작이 세운 항구 도시로, 바둑판 길에 목조 가옥이 늘어선 옛 시가지가 잘 남아 있습니다.",
+      en: "A port town founded in the 17th century by Count Per Brahe, whose grid-plan old town of wooden houses is well preserved.",
+    },
+    highlights: [
+      {
+        id: "raahe-h1",
+        name: { ko: "라헤 옛 시가지", en: "Old Raahe" },
+        description: { ko: "바둑판처럼 반듯한 길에 18~19세기 목조 가옥이 이어지는 동네로, 핀란드 목조 도시 중 손꼽힙니다.", en: "Straight grid streets of 18th- and 19th-century wooden houses, one of Finland’s best wooden towns." },
+        image: "/highlights/raahe-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pekkatori%20Raahe",
+      },
+      {
+        id: "raahe-h2",
+        name: { ko: "라헤 박물관", en: "Raahe Museum" },
+        description: { ko: "옛 세관 건물의 박물관으로, 항구 도시의 무역과 범선 시대를 보여 줍니다.", en: "A museum in the old customs house, on the port’s trade and the age of sail." },
+        image: "/highlights/raahe-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Raahen%20museo",
+      },
+      {
+        id: "raahe-h3",
+        name: { ko: "라헤 교회", en: "Raahe Church" },
+        description: { ko: "19세기에 지은 돌 교회로, 옛 시가지 남쪽 언덕에 있습니다.", en: "A 19th-century stone church on the rise south of the old town." },
+        image: "/highlights/raahe-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Raahen%20kirkko",
+      }
+    ],
+  },
+  {
+    id: "kajaani",
+    countryId: "fi",
+    lat: 64.2273,
+    lng: 27.7285,
+    signatureImage: "/cities/kajaani.jpg",
+    name: { ko: "카야니", en: "Kajaani" },
+    nativeName: "Kajaani",
+    blurb: {
+      ko: "카이누 지방의 중심 도시. 강 한가운데 섬에 17세기 성터가 남아 있고, 숲과 호수가 많은 동부 내륙 여행의 거점입니다.",
+      en: "The main town of Kainuu, with 17th-century castle ruins on an island in the river; a base for the forests and lakes of the eastern interior.",
+    },
+    highlights: [
+      {
+        id: "kajaani-h1",
+        name: { ko: "카야니 성터", en: "Kajaani Castle ruins" },
+        description: { ko: "17세기 초 강 가운데 섬에 지은 성으로, 대북방 전쟁 때 무너져 돌담만 남았습니다. 다리 위에서 내려다봅니다.", en: "An early-17th-century castle on a river island, ruined in the Great Northern War; its walls are seen from the bridge above." },
+        image: "/highlights/kajaani-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kajaanin%20linna",
+      },
+      {
+        id: "kajaani-h2",
+        name: { ko: "카야니 교회", en: "Kajaani Church" },
+        description: { ko: "1896년 지은 네오고딕 목조 교회로, 높은 첨탑이 시내에서 보입니다.", en: "A Neo-Gothic wooden church of 1896 whose tall spire stands over the town." },
+        image: "/highlights/kajaani-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kajaanin%20kirkko",
+      },
+      {
+        id: "kajaani-h3",
+        name: { ko: "카이누 박물관", en: "Kainuu Museum" },
+        description: { ko: "카이누 지방의 역사와 숲의 생활, 시인 엘리아스 뢴로트와 이 지방의 인연을 보여 주는 박물관입니다.", en: "The museum of Kainuu’s history and forest life, and of the region’s links with Elias Lönnrot, who compiled the Kalevala." },
+        image: "/highlights/kajaani-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kainuun%20museo",
+      }
+    ],
+  },
+  {
     id: "mantta",
     countryId: "fi",
     lat: 62.03,
@@ -8104,6 +8256,42 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "joensuu",
+    countryId: "fi",
+    lat: 62.601,
+    lng: 29.7636,
+    signatureImage: "/cities/joensuu.jpg",
+    name: { ko: "요엔수", en: "Joensuu" },
+    nativeName: "Joensuu",
+    blurb: {
+      ko: "북카렐리아의 중심 도시이자 대학 도시. 엘리엘 사리넨이 설계한 시청과 카렐리아 문화를 보여 주는 박물관, 열대 식물원이 있습니다.",
+      en: "North Karelia’s main town and a university town, with a town hall by Eliel Saarinen, a museum of Karelian culture and a tropical botanic garden.",
+    },
+    highlights: [
+      {
+        id: "joensuu-h1",
+        name: { ko: "카렐리쿰과 북카렐리아 박물관", en: "Carelicum" },
+        description: { ko: "카렐리아 지방의 역사와 국경의 삶을 보여 주는 박물관으로, 관광 안내소도 함께 있습니다.", en: "The museum of Karelia’s history and borderland life, with the tourist office in the same building." },
+        image: "/highlights/joensuu-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Carelicum%20Joensuu",
+      },
+      {
+        id: "joensuu-h2",
+        name: { ko: "요엔수 시청", en: "Joensuu Town Hall" },
+        description: { ko: "1914년 엘리엘 사리넨이 설계한 시청으로, 시장 광장 옆에 서 있습니다.", en: "The town hall designed by Eliel Saarinen in 1914, beside the market square." },
+        image: "/highlights/joensuu-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Joensuun%20kaupungintalo",
+      },
+      {
+        id: "joensuu-h3",
+        name: { ko: "보타니아 식물원", en: "Botania" },
+        description: { ko: "대학 식물원으로, 온실 안에 열대 식물과 나비가 있습니다.", en: "The university botanic garden, with tropical plants and butterflies in its glasshouses." },
+        image: "/highlights/joensuu-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Botania%20Joensuu",
+      }
+    ],
+  },
+  {
     id: "vaasa",
     countryId: "fi",
     lat: 63.0951,
@@ -8146,6 +8334,71 @@ export const cities: City[] = [
         image: "/highlights/vaasa-4.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gamla%20Vasa%20ruins",
         group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
+    id: "jakobstad",
+    countryId: "fi",
+    lat: 63.675,
+    lng: 22.7028,
+    signatureImage: "/cities/jakobstad.jpg",
+    name: { ko: "야콥스타드", en: "Jakobstad" },
+    nativeName: "Jakobstad / Pietarsaari",
+    blurb: {
+      ko: "스웨덴어를 쓰는 주민이 많은 해안 도시로, 핀란드어 이름은 피에타르사리입니다. 18세기 목조 가옥이 모인 스카타 지구와 옛 범선을 되살린 배가 있습니다.",
+      en: "A largely Swedish-speaking coastal town, Pietarsaari in Finnish, with the Skata district of 18th-century wooden houses and a rebuilt old sailing ship.",
+    },
+    highlights: [
+      {
+        id: "jakobstad-h1",
+        name: { ko: "스카타 목조 마을", en: "Skata" },
+        description: { ko: "선원과 노동자가 살던 18~19세기 목조 가옥 수백 채가 남은 동네로, 핀란드에서 손꼽히는 목조 지구입니다.", en: "Hundreds of 18th- and 19th-century wooden houses of sailors and workers, one of Finland’s finest wooden districts." },
+        image: "/highlights/jakobstad-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Skata%20Jakobstad",
+      },
+      {
+        id: "jakobstad-h3",
+        name: { ko: "페데르쇠레 교회", en: "Pedersöre Church" },
+        description: { ko: "15세기 돌 교회로, 1985년 불탔다가 옛 모습대로 다시 지었습니다.", en: "A 15th-century stone church, burned in 1985 and rebuilt as it was." },
+        image: "/highlights/jakobstad-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Peders%C3%B6re%20kyrka",
+      }
+    ],
+  },
+  {
+    id: "kokkola",
+    countryId: "fi",
+    lat: 63.8385,
+    lng: 23.1307,
+    signatureImage: "/cities/kokkola.jpg",
+    name: { ko: "코콜라", en: "Kokkola" },
+    nativeName: "Kokkola / Karleby",
+    blurb: {
+      ko: "중앙포흐얀마의 항구 도시. 목조 가옥이 늘어선 옛 동네 네리스탄과 1854년 크림 전쟁 때 빼앗은 영국 상륙정을 둔 ‘영국 공원’이 있습니다.",
+      en: "Central Ostrobothnia’s port town, with Neristan, its old wooden quarter, and the English Park, where a British landing boat captured in the Crimean War of 1854 is kept.",
+    },
+    highlights: [
+      {
+        id: "kokkola-h1",
+        name: { ko: "네리스탄", en: "Neristan" },
+        description: { ko: "어부와 선원이 살던 옛 동네로, 좁은 골목에 18~19세기 목조 가옥이 이어집니다.", en: "The old quarter of fishermen and sailors, with 18th- and 19th-century wooden houses along narrow lanes." },
+        image: "/highlights/kokkola-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Neristan%20Kokkola",
+      },
+      {
+        id: "kokkola-h2",
+        name: { ko: "영국 공원", en: "English Park" },
+        description: { ko: "1854년 영국 해군의 상륙을 막아내고 빼앗은 보트가 정자 안에 보관된 공원입니다.", en: "A park whose pavilion holds a boat seized when a British naval landing was beaten off in 1854." },
+        image: "/highlights/kokkola-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Englantilainen%20puisto%20Kokkola",
+      },
+      {
+        id: "kokkola-h3",
+        name: { ko: "K.H. 렌룬드 박물관", en: "K.H. Renlund Museum" },
+        description: { ko: "지역 역사와 미술을 보여 주는 박물관으로, 네리스탄 근처 옛 건물들에 나뉘어 있습니다.", en: "The museum of local history and art, spread over old buildings near Neristan." },
+        image: "/highlights/kokkola-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=K.H.%20Renlundin%20museo",
       }
     ],
   },
@@ -8405,6 +8658,80 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "hamina",
+    countryId: "fi",
+    lat: 60.5697,
+    lng: 27.1981,
+    signatureImage: "/cities/hamina.jpg",
+    name: { ko: "하미나", en: "Hamina" },
+    nativeName: "Hamina",
+    blurb: {
+      ko: "둥근 광장을 중심으로 길이 바큇살처럼 뻗은 팔각형 요새 도시. 18세기 요새 성벽 안에 시청과 두 교회가 광장을 둘러쌉니다.",
+      en: "An octagonal fortress town whose streets radiate like spokes from a round square, where the town hall and two churches stand inside 18th-century ramparts.",
+    },
+    highlights: [
+      {
+        id: "hamina-h1",
+        name: { ko: "하미나 요새", en: "Hamina Fortress" },
+        description: { ko: "18세기에 쌓은 별 모양 요새로, 성벽 안 보루에서 여름마다 군악 축제가 열립니다.", en: "An 18th-century star-shaped fortress whose bastions host a military music festival in summer." },
+        image: "/highlights/hamina-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Haminan%20linnoitus",
+      },
+      {
+        id: "hamina-h2",
+        name: { ko: "시청 광장", en: "Town Hall Square" },
+        description: { ko: "팔각형 도시 한가운데의 둥근 광장으로, 1789년 지은 시청이 서 있습니다.", en: "The round square at the heart of the octagonal town, with the town hall of 1789." },
+        image: "/highlights/hamina-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Haminan%20raatihuone",
+      },
+      {
+        id: "hamina-h3",
+        name: { ko: "하미나 교회와 정교회", en: "Hamina Church & Orthodox Church" },
+        description: { ko: "광장을 사이에 둔 신고전 양식 루터교회와 정교회로, 요새 도시의 두 얼굴을 보여 줍니다.", en: "A Neoclassical Lutheran church and an Orthodox church facing each other across the square." },
+        image: "/highlights/hamina-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Haminan%20kirkko",
+      }
+    ],
+  },
+  {
+    id: "kouvola",
+    countryId: "fi",
+    lat: 60.8681,
+    lng: 26.7042,
+    signatureImage: "/cities/kouvola.jpg",
+    name: { ko: "코우볼라", en: "Kouvola" },
+    nativeName: "Kouvola",
+    blurb: {
+      ko: "철도 교차점 도시로, 근처에 유네스코 세계유산 베를라 제지 공장과 바위 절벽과 호수가 어우러진 레포베시 국립공원이 있습니다.",
+      en: "A railway junction town near the Verla mill, a UNESCO World Heritage Site, and Repovesi National Park’s cliffs and lakes.",
+    },
+    highlights: [
+      {
+        id: "kouvola-h1",
+        name: { ko: "베를라 제지 공장", en: "Verla Groundwood and Board Mill" },
+        description: { ko: "1882년 세운 목재 펄프·판지 공장으로, 옛 모습 그대로 남아 1996년 유네스코 세계유산이 되었습니다.", en: "A groundwood and board mill founded in 1882, preserved intact and listed as a UNESCO World Heritage Site in 1996." },
+        image: "/highlights/kouvola-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Verla%20Groundwood%20and%20Board%20Mill",
+        group: { ko: "근교 당일치기", en: "Day trip" },
+      },
+      {
+        id: "kouvola-h2",
+        name: { ko: "레포베시 국립공원", en: "Repovesi National Park" },
+        description: { ko: "바위 절벽과 호수 사이를 걷는 국립공원으로, 출렁다리 라핀살미가 명소입니다.", en: "A national park of cliffs and lakes, best known for the Lapinsalmi suspension bridge." },
+        image: "/highlights/kouvola-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lapinsalmen%20riippusilta",
+        group: { ko: "근교 당일치기", en: "Day trip" },
+      },
+      {
+        id: "kouvola-h3",
+        name: { ko: "포이킬로 미술관", en: "Poikilo Museums" },
+        description: { ko: "역 근처의 미술관·박물관으로, 지역 역사와 현대 미술 전시가 열립니다.", en: "The art and history museums near the station, with local history and modern art shows." },
+        image: "/highlights/kouvola-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Poikilo-museot",
+      }
+    ],
+  },
+  {
     id: "lahti",
     countryId: "fi",
     lat: 60.9827,
@@ -8575,14 +8902,6 @@ export const cities: City[] = [
         image: "/highlights/turku-1.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Turku%20Castle%20turku",
       },
-      {
-        id: "turku-h8",
-        name: { ko: "투르쿠 군도", en: "Turku archipelago" },
-        description: { ko: "2만 개 남짓한 섬이 이어지는 군도로, 다리와 배로 섬을 잇는 ‘군도 순환로’를 따라 섬마을에 다녀옵니다.", en: "An archipelago of some 20,000 islands; follow the Archipelago Trail of bridges and ferries out to the island villages." },
-        image: "/highlights/turku-8.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Parainen",
-        group: { ko: "근교 당일치기", en: "Day trip" },
-      },
     ],
   },
   {
@@ -8625,6 +8944,78 @@ export const cities: City[] = [
         description: { ko: "핀란드 대통령의 여름 별장으로, 장미 정원이 유명한 넓은 정원을 여름 가이드 투어로 봅니다.", en: "The Finnish President’s summer residence, whose large gardens, famous for roses, are seen on guided tours in summer." },
         image: "/highlights/naantali-4.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kultaranta%20Naantali",
+      }
+    ],
+  },
+  {
+    id: "parainen",
+    countryId: "fi",
+    lat: 60.3036,
+    lng: 22.2989,
+    signatureImage: "/cities/parainen.jpg",
+    name: { ko: "파라이넨", en: "Parainen" },
+    nativeName: "Parainen / Pargas",
+    blurb: {
+      ko: "투르쿠 군도로 들어가는 첫 섬마을. 다리와 배로 섬을 잇는 ‘군도 순환로’의 출발점이며, 중세 돌 교회가 있습니다.",
+      en: "The first island town of the Turku archipelago and the start of the Archipelago Trail of bridges and ferries, with a medieval stone church.",
+    },
+    highlights: [
+      {
+        id: "parainen-h1",
+        name: { ko: "군도 순환로", en: "Archipelago Trail" },
+        description: { ko: "2만 개 남짓한 섬이 이어지는 군도로, 다리와 배로 섬을 잇는 ‘군도 순환로’를 따라 섬마을에 다녀옵니다.", en: "An archipelago of some 20,000 islands; follow the Archipelago Trail of bridges and ferries out to the island villages." },
+        image: "/highlights/parainen-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Parainen",
+      },
+      {
+        id: "parainen-h2",
+        name: { ko: "파라이넨 교회", en: "Parainen Church" },
+        description: { ko: "14세기에 지은 돌 교회로, 안쪽 벽돌 아치와 오래된 벽화가 남아 있습니다.", en: "A 14th-century stone church with brick vaults and old wall paintings inside." },
+        image: "/highlights/parainen-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Paraisten%20kirkko",
+      },
+      {
+        id: "parainen-h3",
+        name: { ko: "나우보 항구", en: "Nagu harbour" },
+        description: { ko: "군도 순환로 다음 섬 나우보의 항구로, 여름엔 요트와 카페로 붐빕니다.", en: "The harbour of Nagu, the next island on the trail, busy with yachts and cafés in summer." },
+        image: "/highlights/parainen-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Nagu%20g%C3%A4sthamn",
+      }
+    ],
+  },
+  {
+    id: "uusikaupunki",
+    countryId: "fi",
+    lat: 60.8,
+    lng: 21.4083,
+    signatureImage: "/cities/uusikaupunki.jpg",
+    name: { ko: "우시카우풍키", en: "Uusikaupunki" },
+    nativeName: "Uusikaupunki",
+    blurb: {
+      ko: "1617년 세운 해안 도시로, 목조 가옥이 늘어선 옛 시가지와 가상의 회사 ‘봉크’를 꾸며 낸 유머러스한 박물관이 있습니다.",
+      en: "A coastal town founded in 1617, with a wooden old town and a tongue-in-cheek museum devoted to the fictional Bonk company.",
+    },
+    highlights: [
+      {
+        id: "uusikaupunki-h1",
+        name: { ko: "봉크 박물관", en: "Bonk Museum" },
+        description: { ko: "세상에 없는 ‘봉크 회사’의 엉뚱한 기계들을 진짜처럼 전시한 박물관입니다.", en: "A museum showing the absurd machines of the imaginary Bonk company as if they were real." },
+        image: "/highlights/uusikaupunki-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bonk%20Museum%20Uusikaupunki",
+      },
+      {
+        id: "uusikaupunki-h2",
+        name: { ko: "옛 교회와 목조 시가지", en: "Old church & wooden town" },
+        description: { ko: "1629년 지은 옛 교회 주변으로 목조 가옥이 이어지는 옛 시가지입니다.", en: "The wooden old town around the old church of 1629." },
+        image: "/highlights/uusikaupunki-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Uudenkaupungin%20vanha%20kirkko",
+      },
+      {
+        id: "uusikaupunki-h3",
+        name: { ko: "우시카우풍키 문화사 박물관", en: "Uusikaupunki Museum of Cultural History" },
+        description: { ko: "19세기 선주의 저택에 바다 무역 도시의 생활을 보여 주는 박물관입니다.", en: "A 19th-century shipowner’s house showing life in the seafaring town." },
+        image: "/highlights/uusikaupunki-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Uudenkaupungin%20kulttuurihistoriallinen%20museo",
       }
     ],
   },
@@ -8841,6 +9232,42 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "seinajoki",
+    countryId: "fi",
+    lat: 62.7903,
+    lng: 22.8403,
+    signatureImage: "/cities/seinajoki.jpg",
+    name: { ko: "세이네요키", en: "Seinäjoki" },
+    nativeName: "Seinäjoki",
+    blurb: {
+      ko: "남포흐얀마의 철도 교차점 도시. 알바르 알토가 교회와 시청, 도서관, 극장을 한데 설계한 ‘알토 센터’가 있어 건축 여행지로 손꼽힙니다.",
+      en: "South Ostrobothnia’s railway junction town, known for the Aalto Centre, where Alvar Aalto designed the church, town hall, library and theatre as one ensemble.",
+    },
+    highlights: [
+      {
+        id: "seinajoki-h1",
+        name: { ko: "라케우덴 리스티 교회", en: "Lakeuden Risti Church" },
+        description: { ko: "1960년 완성된 알토의 교회로, 65m 높이의 흰 종탑이 평원 어디서나 보여 ‘평원의 십자가’라 불립니다.", en: "Aalto’s church of 1960, whose 65 m white bell tower can be seen across the plains, hence its name, the “Cross of the Plains”." },
+        image: "/highlights/seinajoki-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lakeuden%20Risti",
+      },
+      {
+        id: "seinajoki-h2",
+        name: { ko: "알토 센터", en: "Aalto Centre" },
+        description: { ko: "교회 앞 광장을 둘러싼 시청과 도서관, 극장으로, 알토가 설계한 공공건물이 이만큼 모인 곳은 드뭅니다.", en: "The town hall, library and theatre around the square by the church, a rare complete group of Aalto’s civic buildings." },
+        image: "/highlights/seinajoki-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sein%C3%A4joen%20kaupungintalo",
+      },
+      {
+        id: "seinajoki-h3",
+        name: { ko: "퇴르내베 박물관 지구", en: "Törnävä museum area" },
+        description: { ko: "강가 옛 영지에 남포흐얀마 지방 박물관과 옛 화약 공장 건물이 모인 공원입니다.", en: "A riverside former estate with the South Ostrobothnia regional museum and the buildings of an old gunpowder works." },
+        image: "/highlights/seinajoki-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=T%C3%B6rn%C3%A4v%C3%A4n%20museoalue",
+      }
+    ],
+  },
+  {
     id: "kuopio",
     countryId: "fi",
     lat: 62.8924,
@@ -8999,14 +9426,42 @@ export const cities: City[] = [
         description: { ko: "해마다 겨울 바닷가에 눈과 얼음으로 새로 짓는 성으로, 얼음 식당과 예배당, 객실이 있습니다.", en: "The castle built anew of snow and ice on the shore each winter, with an ice restaurant, chapel and rooms." },
         image: "/highlights/kemi-2.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=SnowCastle%20of%20Kemi",
-      },
+      }
+    ],
+  },
+  {
+    id: "tornio",
+    countryId: "fi",
+    lat: 65.8481,
+    lng: 24.1466,
+    signatureImage: "/cities/tornio.jpg",
+    name: { ko: "토르니오", en: "Tornio" },
+    nativeName: "Tornio",
+    blurb: {
+      ko: "토르니오강을 사이에 두고 스웨덴 하파란다와 붙어 있는 국경 도시. 걸어서 국경을 넘고, 17세기 목조 교회와 강 계곡 박물관이 있습니다.",
+      en: "A border town facing Haparanda in Sweden across the Torne river: walk across the border, and see a 17th-century wooden church and the river valley museum.",
+    },
+    highlights: [
       {
-        id: "kemi-h3",
+        id: "tornio-h1",
         name: { ko: "토르니오–하파란다", en: "Tornio–Haparanda" },
         description: { ko: "국경을 사이에 둔 핀란드·스웨덴 쌍둥이 도시로, 걸어서 국경을 넘고 두 나라에 걸친 골프장도 있습니다.", en: "Twin Finnish and Swedish towns on either side of the border, which you can cross on foot; even the golf course spans both countries." },
-        image: "/highlights/kemi-3.jpg",
+        image: "/highlights/tornio-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rajalla%20P%C3%A5%20Gr%C3%A4nsen%20Tornio",
+      },
+      {
+        id: "tornio-h2",
+        name: { ko: "토르니오 교회", en: "Tornio Church" },
+        description: { ko: "1686년 지은 목조 교회로, 높은 종탑과 화려한 내부가 핀란드에서 손꼽힙니다.", en: "A wooden church of 1686, with a tall bell tower and one of Finland’s finest interiors." },
+        image: "/highlights/tornio-2.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tornion%20kirkko",
-        group: { ko: "근교 당일치기", en: "Day trip" },
+      },
+      {
+        id: "tornio-h3",
+        name: { ko: "토르니오 계곡 박물관", en: "Tornio Valley Museum" },
+        description: { ko: "국경을 넘나든 강 계곡 사람들의 역사와 생활을 보여 주는 지방 박물관입니다.", en: "The regional museum of the river valley people who lived on both sides of the border." },
+        image: "/highlights/tornio-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tornionlaakson%20maakuntamuseo",
       }
     ],
   },
@@ -9224,6 +9679,43 @@ export const cities: City[] = [
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Albert%20Edelfelt%20Studio%20Museum",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
+    ],
+  },
+  {
+    id: "loviisa",
+    countryId: "fi",
+    lat: 60.4569,
+    lng: 26.225,
+    signatureImage: "/cities/loviisa.jpg",
+    name: { ko: "로비사", en: "Loviisa" },
+    nativeName: "Loviisa / Lovisa",
+    blurb: {
+      ko: "1745년 세운 해안 도시로, 목조 가옥이 이어지는 옛 시가지와 바다 위 스바르톨마 요새가 있습니다. 여름 피서지로 사랑받아 왔습니다.",
+      en: "A coastal town founded in 1745, with a wooden old town and Svartholm sea fortress offshore; a long-loved summer resort.",
+    },
+    highlights: [
+      {
+        id: "loviisa-h1",
+        name: { ko: "로비사 옛 시가지", en: "Loviisa old town" },
+        description: { ko: "큰 화재를 피한 18~19세기 목조 가옥이 언덕 길을 따라 남아 있습니다.", en: "18th- and 19th-century wooden houses that escaped the great fire, lining the hillside lanes." },
+        image: "/highlights/loviisa-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Loviisan%20kirkko",
+      },
+      {
+        id: "loviisa-h2",
+        name: { ko: "스바르톨마 요새", en: "Svartholm Fortress" },
+        description: { ko: "18세기 스웨덴이 지은 바다 요새로, 여름엔 항구에서 배가 다닙니다.", en: "An 18th-century Swedish sea fortress, reached by boat from the harbour in summer." },
+        image: "/highlights/loviisa-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Svartholma",
+      },
+      {
+        id: "loviisa-h3",
+        name: { ko: "스트룀포르스 제철소 마을", en: "Strömfors Ironworks" },
+        description: { ko: "강가에 붉은 목조 건물이 모인 옛 제철소 마을로, 공방과 카페가 있습니다.", en: "An old ironworks village of red wooden buildings by the river, with craft shops and a café." },
+        image: "/highlights/loviisa-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Str%C3%B6mforsin%20ruukki",
+        group: { ko: "근교 당일치기", en: "Day trip" },
+      }
     ],
   },
   {

@@ -10081,11 +10081,6 @@
     25.66354,
     "OSM Nominatim: J. L. Runebergin koti, 3, Aleksanterinkatu, Keskusta, Porvoo"
   ],
-  "turku-h8": [
-    60.30091,
-    22.30208,
-    "OSM Nominatim: Pargas, Åboland, Varsinais-Suomi, Manner-Suomi, Suomi / Finl (Wikipedia 153m)"
-  ],
   "tampere-h9": [
     61.51536,
     23.78669,
@@ -10205,11 +10200,6 @@
     65.01378,
     24.72923,
     "OSM Nominatim: Hailuoto, Oulun seutukunta, Pohjois-Pohjanmaa, Manner-Suomi,"
-  ],
-  "kemi-h3": [
-    65.84576,
-    24.1464,
-    "OSM Nominatim: Tornio, Kemi-Tornion seutukunta, Lappi, Manner-Suomi, Suomi "
   ],
   "levi-h1": [
     67.78562,
@@ -23636,5 +23626,103 @@
     59.92261,
     16.61032,
     "OSM Nominatim: Aguélimuseet, Vasagatan, Klampenborg, Tallbacken, Sala, Sala (Wikipedia 12m)"
+  ],
+  "parainen-h1": [
+    60.30091,
+    22.30208
+  ],
+  "tornio-h1": [
+    65.84576,
+    24.1464
+  ],
+  "seinajoki-h1": [
+    62.78683,
+    22.84534,
+    "OSM Nominatim: Lakeuden Risti, 24, Koulukatu, Aalto-keskus, Uppa, Kantakaup (Wikipedia 67m)"
+  ],
+  "jakobstad-h3": [
+    63.66425,
+    22.70062,
+    "OSM Nominatim: Pedersöre kyrka, Vasavägen, Lappfjärden, Skata, Jakobstad, J (Wikipedia 10m)"
+  ],
+  "kokkola-h3": [
+    63.83724,
+    23.12997,
+    "OSM Nominatim: K. H. Renlundin museo, Pitkänsillankatu, Neristan, Keskusta, (Wikipedia 9m)"
+  ],
+  "raahe-h2": [
+    64.68749,
+    24.47141,
+    "OSM Nominatim: Raahen museo, 33, Rantakatu, Velkaperä, Katinhäntä, Raahe, R (Wikipedia 12m)"
+  ],
+  "raahe-h3": [
+    64.6891,
+    24.47863,
+    "OSM Nominatim: Raahen kirkko, Kirkkokatu, Velkaperä, Katinhäntä, Raahe, Raa (Wikipedia 16m)"
+  ],
+  "kajaani-h1": [
+    64.22922,
+    27.73281,
+    "OSM Nominatim: Kajaanin linna, Ahontie, Teppana, Kajaani, Kajaanin seutukun (Wikipedia 7m)"
+  ],
+  "kajaani-h2": [
+    64.22505,
+    27.729,
+    "OSM Nominatim: Kajaanin kirkko, 19, Kirkkokatu, Teppana, Kajaani, Kajaanin  (Wikipedia 8m)"
+  ],
+  "espoo-h1": [
+    60.17889,
+    24.79432,
+    "OSM Nominatim: Emma - Espoon modernin taiteen museo, 5, Ahertajantie, Ahert (Wikipedia 10m)"
+  ],
+  "espoo-h2": [
+    60.17762,
+    24.80852,
+    "OSM Nominatim: Tapiolan kirkko, 6, Kirkkopolku, Tapiolan keskus, Tapiola, S (Wikipedia 25m)"
+  ],
+  "espoo-h4": [
+    60.18135,
+    24.51976,
+    "OSM Nominatim: Hvitträsk, 166, Hvitträskintie, Tallmo, Rauhala, Luoma, Kirk (Wikipedia 14m)"
+  ],
+  "jarvenpaa-h1": [
+    60.45365,
+    25.08741,
+    "OSM Nominatim: Ainola, 1, Ainolankatu, Lepola, Järvenpää, Helsingin seutuku (Wikipedia 11m)"
+  ],
+  "jarvenpaa-h2": [
+    60.4355,
+    25.05474,
+    "OSM Nominatim: Halosenniemi, 6, Halosenniementie, Rantatie, Tuusula, Helsin (Wikipedia 6m)"
+  ],
+  "parainen-h2": [
+    60.30122,
+    22.30567,
+    "OSM Nominatim: Pargas kyrka, Kyrkoesplanaden, Gamla Malmen, Centrum, Pargas (Wikipedia 4m)"
+  ],
+  "uusikaupunki-h2": [
+    60.79916,
+    21.40464,
+    "OSM Nominatim: Uudenkaupungin vanha kirkko, 44, Alinenkatu, Janhua, Sorvakk (Wikipedia 3m)"
+  ],
+  "hamina-h2": [
+    60.56964,
+    27.19801,
+    "OSM Nominatim: Haminan raatihuone, 1, Raatihuoneentori, Meltti, Hevoshaka,  (Wikipedia 17m)"
+  ],
+  "hamina-h3": [
+    60.57029,
+    27.19732,
+    "OSM Nominatim: Johanneksenkirkko, 1, Raatihuoneentori, Meltti, Hevoshaka, H (Wikipedia 6m)"
+  ],
+  "kouvola-h1": [
+    61.06249,
+    26.63747,
+    "OSM Nominatim: Verla, Kouvola, Kouvolan seutukunta, Kymenlaakso, Manner-Suo (Wikipedia 191m)"
+  ],
+  "joensuu-h2": [
+    62.59993,
+    29.76509,
+    "OSM Nominatim: Eliel, 20, Rantakatu, Keskusta, II, Joensuun kantakaupunki,  (Wikipedia 12m)"
   ]
 }

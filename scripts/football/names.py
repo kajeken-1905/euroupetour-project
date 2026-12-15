@@ -99,3 +99,7 @@ SUBURB.update({'Mjällby AIF':('헬레비크','Hällevik')})
 # Sarpsborg 08, Sandefjord and Kristiansund were missing before. Capacities from the English Wikipedia infoboxes.
 CLUB_KO.update({'Sandefjord Fotball':'산데피오르 포트발','FK Haugesund':'FK 하우게순','Kristiansund BK':'크리스티안순 BK','Strømsgodset IF':'스트룀스고세 IF'})
 VENUE_KO.update({'Aspmyra Stadion':'아스퓌라 스타디온','Fredrikstad Stadion':'프레드릭스타드 스타디온','Aker Stadion':'아케르 스타디온','Sarpsborg Stadion':'사릅스보르그 스타디온','Jotun Arena':'요툰 아레나','Marienlyst Stadion':'마리엔뤼스트 스타디온','Haugesund Sparebank Arena':'하우게순 스파레방크 아레나','Kristiansund Stadion':'크리스티안순 스타디온'})
+# 2026-12-15: Veikkausliiga 2027 (champions Inter Turku; relegated IFK Mariehamn; promoted KTP; Jaro kept its place
+# in the play-off against PK-35, 1–1 and 1–0) — clubs in app cities; capacities from the English Wikipedia infoboxes.
+CLUB_KO.update({'Kuopion Palloseura':'KuPS','AC Oulu':'AC 오울루','Vaasan Palloseura':'VPS','FC Lahti':'FC 라티','FC Inter Turku':'FC 인테르 투르쿠','IF Gnistan':'IF 그니스탄','Kotkan Työväen Palloilijat':'KTP','Seinäjoen Jalkapallokerho':'SJK','FF Jaro':'FF 야로'})
+VENUE_KO.update({'Väre Areena':'배레 아레나','Heinäpää Football Stadium':'헤이내패 축구 경기장','Hietalahti Stadium':'히에탈라티 경기장','Lahti Stadium':'라티 경기장','Veritas Stadion':'베리타스 스타디온','Oulunkylä Football Stadium':'오울룬퀼레 축구 경기장','Arto Tolsa Areena':'아르토 톨사 아레나','OmaSP Stadion':'오마SP 스타디온','Project Liv Arena':'프로젝트 리브 아레나'})

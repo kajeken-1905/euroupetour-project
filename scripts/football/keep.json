@@ -16492,5 +16492,313 @@
   ],
   "homepage": "https://www.kristiansundbk.no/",
   "tour": null
+ },
+ {
+  "league": "fi-veik",
+  "qid": "Q382324",
+  "title": "Kuopion Palloseura",
+  "en": "Kuopion Palloseura",
+  "ko": "쿠오피온 팔로세우라",
+  "kowiki": "쿠오피온 팔로세우라",
+  "inception": "1923",
+  "site": "https://kups.fi/",
+  "wdVenues": [
+   "Q545321"
+  ],
+  "wpVenues": [
+   "Väre Areena"
+  ],
+  "loc": "",
+  "cap": "5000",
+  "venueQ": "Q545321",
+  "venueAgree": true,
+  "venue": {
+   "en": "Väre Areena",
+   "ko": null,
+   "kowiki": null,
+   "cap": 5000,
+   "coord": [
+    62.884444,
+    27.670833
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    0.9,
+    "kuopio"
+   ]
+  ],
+  "city": "kuopio",
+  "dist": 0.9,
+  "infoboxGround": [
+   "Väre Areena"
+  ],
+  "homepage": "https://kups.fi/",
+  "tour": null
+ },
+ {
+  "league": "fi-veik",
+  "qid": "Q289516",
+  "title": "AC Oulu",
+  "en": "AC Oulu",
+  "ko": "AC 오울루",
+  "kowiki": "AC 오울루",
+  "inception": "2002",
+  "site": "https://acoulu.fi/",
+  "wdVenues": [
+   "Q133458659"
+  ],
+  "wpVenues": [
+   "Heinäpää Football Stadium"
+  ],
+  "loc": "",
+  "cap": "5080",
+  "venueQ": "Q133458659",
+  "venueAgree": true,
+  "venue": {
+   "en": "Heinäpää Football Stadium",
+   "ko": null,
+   "kowiki": null,
+   "cap": 5080,
+   "coord": [
+    65.00111111111111,
+    25.45138888888889
+   ],
+   "site": "https://otcstadion.fi/"
+  },
+  "near": [
+   [
+    1.4,
+    "oulu"
+   ]
+  ],
+  "city": "oulu",
+  "dist": 1.4,
+  "infoboxGround": [
+   "Heinäpää Football Stadium"
+  ],
+  "homepage": "https://acoulu.fi/",
+  "tour": null
+ },
+ {
+  "league": "fi-veik",
+  "qid": "Q726266",
+  "title": "Vaasan Palloseura",
+  "en": "Vaasan Palloseura",
+  "ko": "바산 팔로세우라",
+  "kowiki": "바산 팔로세우라",
+  "inception": "1924",
+  "site": "https://www.vepsu.fi/",
+  "wdVenues": [
+   "Q1759119"
+  ],
+  "wpVenues": [
+   "Hietalahti Stadium"
+  ],
+  "loc": "",
+  "cap": "6009",
+  "venueQ": "Q1759119",
+  "venueAgree": true,
+  "venue": {
+   "en": "Hietalahti Stadium",
+   "ko": null,
+   "kowiki": null,
+   "cap": 6009,
+   "coord": [
+    63.085278,
+    21.627778
+   ],
+   "site": "http://elisastadion.com/"
+  },
+  "near": [
+   [
+    1.2,
+    "vaasa"
+   ]
+  ],
+  "city": "vaasa",
+  "dist": 1.2,
+  "infoboxGround": [
+   "Hietalahti Stadium"
+  ],
+  "homepage": "https://www.vepsu.fi/",
+  "tour": null
+ },
+ {
+  "league": "fi-veik",
+  "qid": "Q476880",
+  "title": "FC Lahti",
+  "en": "FC Lahti",
+  "ko": "FC 라티",
+  "kowiki": "FC 라흐티",
+  "inception": "1996",
+  "site": "https://www.fclahti.fi/",
+  "wdVenues": [
+   "Q952432"
+  ],
+  "wpVenues": [
+   "Lahti Stadium"
+  ],
+  "loc": "",
+  "cap": "14500",
+  "venueQ": "Q952432",
+  "venueAgree": true,
+  "venue": {
+   "en": "Lahti Stadium",
+   "ko": null,
+   "kowiki": null,
+   "cap": 14500,
+   "coord": [
+    60.983056,
+    25.634167
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    1.5,
+    "lahti"
+   ]
+  ],
+  "city": "lahti",
+  "dist": 1.5,
+  "infoboxGround": [
+   "Lahti Stadium"
+  ],
+  "homepage": "https://www.fclahti.fi/",
+  "tour": null
+ },
+ {
+  "league": "fi-veik",
+  "qid": "Q368117",
+  "title": "Kotkan Työväen Palloilijat",
+  "en": "Kotkan Työväen Palloilijat",
+  "ko": null,
+  "kowiki": null,
+  "inception": "1927",
+  "site": "https://fcktp.fi/",
+  "wdVenues": [
+   "Q269541"
+  ],
+  "wpVenues": [
+   "Arto Tolsa Areena"
+  ],
+  "loc": "",
+  "cap": "4780",
+  "venueQ": "Q269541",
+  "venueAgree": true,
+  "venue": {
+   "en": "Arto Tolsa Areena",
+   "ko": null,
+   "kowiki": null,
+   "cap": 4780,
+   "coord": [
+    60.4575,
+    26.939722
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    1.0,
+    "kotka"
+   ]
+  ],
+  "city": "kotka",
+  "dist": 1.0,
+  "infoboxGround": [
+   "Arto Tolsa Areena"
+  ],
+  "homepage": "https://fcktp.fi/",
+  "tour": null
+ },
+ {
+  "league": "fi-veik",
+  "qid": "Q2185704",
+  "title": "Seinäjoen Jalkapallokerho",
+  "en": "Seinäjoen Jalkapallokerho",
+  "ko": "세이내요엔 얄카팔로케르호",
+  "kowiki": "세이내요엔 얄카팔로케르호",
+  "inception": "2007",
+  "site": "https://sjk.fi/",
+  "wdVenues": [
+   "Q21140589"
+  ],
+  "wpVenues": [
+   "OmaSP Stadion"
+  ],
+  "loc": "",
+  "cap": "5817",
+  "venueQ": "Q21140589",
+  "venueAgree": true,
+  "venue": {
+   "en": "OmaSP Stadion",
+   "ko": null,
+   "kowiki": null,
+   "cap": 5817,
+   "coord": [
+    62.778469444444,
+    22.815588888889
+   ],
+   "site": "https://omaspstadion.fi"
+  },
+  "near": [
+   [
+    1.8,
+    "seinajoki"
+   ]
+  ],
+  "city": "seinajoki",
+  "dist": 1.8,
+  "infoboxGround": [
+   "OmaSP Stadion"
+  ],
+  "homepage": "https://sjk.fi/",
+  "tour": null
+ },
+ {
+  "league": "fi-veik",
+  "qid": "Q746853",
+  "title": "FF Jaro",
+  "en": "FF Jaro",
+  "ko": "FF 야로",
+  "kowiki": "FF 야로",
+  "inception": "1965",
+  "site": "https://ffjaro.fi/",
+  "wdVenues": [
+   "Q1759134"
+  ],
+  "wpVenues": [
+   "Project Liv Arena"
+  ],
+  "loc": "",
+  "cap": "3616",
+  "venueQ": "Q1759134",
+  "venueAgree": true,
+  "venue": {
+   "en": "Project Liv Arena",
+   "ko": null,
+   "kowiki": null,
+   "cap": 3616,
+   "coord": [
+    63.673611,
+    22.695
+   ],
+   "site": null
+  },
+  "near": [
+   [
+    0.4,
+    "jakobstad"
+   ]
+  ],
+  "city": "jakobstad",
+  "dist": 0.4,
+  "infoboxGround": [
+   "Project Liv Arena"
+  ],
+  "homepage": "https://ffjaro.fi/",
+  "tour": null
  }
 ]

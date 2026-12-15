@@ -894,6 +894,14 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'tallinn',
       tip: '배로 건너가 중세 구시가를 봅니다.|Ferry over for the medieval old town.',
     },
+    {
+      to: 'espoo',
+      tip: '메트로로 약 15분. EMMA 미술관과 타피올라 전원도시를 봅니다.|About 15 min by metro: the EMMA museum and the Tapiola garden city.',
+    },
+    {
+      to: 'jarvenpaa',
+      tip: '근교 열차로 약 30분. 시벨리우스의 집 아이놀라와 투술라 호수의 화가 집을 봅니다(아이놀라는 5~9월).|About 30 min by commuter train: Sibelius’s home Ainola and the painters’ houses on Lake Tuusula (Ainola May–September).',
+    },
   ],
   stockholm: [
     {
@@ -3492,6 +3500,46 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'sala',
       tip: '기차로 약 35분. 지하 갱도를 걸어 내려가는 살라 은광을 봅니다.|About 35 min by train: walk down into the Sala Silver Mine.',
+    },
+  ],
+  vaasa: [
+    {
+      to: 'jakobstad',
+      tip: '버스로 약 1시간 40분. 스카타 목조 마을과 범선을 봅니다.|About 1 hr 40 min by bus: the Skata wooden district and the sailing ship.',
+    },
+  ],
+  oulu: [
+    {
+      to: 'raahe',
+      tip: '버스로 약 1시간 10분. 목조 옛 시가지와 항구 박물관을 봅니다.|About 1 hr 10 min by bus: the wooden old town and the port museum.',
+    },
+  ],
+  porvoo: [
+    {
+      to: 'loviisa',
+      tip: '버스로 약 35분. 목조 옛 시가지와 여름 요새 배를 봅니다.|About 35 min by bus: the wooden old town and, in summer, the fortress boat.',
+    },
+  ],
+  turku: [
+    {
+      to: 'parainen',
+      tip: '버스로 약 30~40분. 군도 순환로의 첫 섬마을과 중세 교회를 봅니다.|About 30–40 min by bus: the first island town of the Archipelago Trail and its medieval church.',
+    },
+    {
+      to: 'uusikaupunki',
+      tip: '버스로 약 1시간 10분. 목조 옛 시가지와 봉크 박물관을 봅니다(박물관은 여름).|About 1 hr 10 min by bus: the wooden old town and the Bonk Museum (summer).',
+    },
+  ],
+  kotka: [
+    {
+      to: 'hamina',
+      tip: '버스로 약 30분. 팔각형 요새 도시와 둥근 광장을 봅니다.|About 30 min by bus: the octagonal fortress town and its round square.',
+    },
+  ],
+  kemi: [
+    {
+      to: 'tornio',
+      tip: '버스로 약 30분. 걸어서 국경을 넘어 스웨덴 하파란다까지 다녀옵니다.|About 30 min by bus: walk across the border to Haparanda in Sweden.',
     },
   ],
 }
