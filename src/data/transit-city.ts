@@ -12767,6 +12767,132 @@ export const cityTransitById: Record<string, CityTransit> = {
     apps: [
     ],
   },
+  punkaharju: {
+    modes: ['walk', 'bike', 'bus'],
+    howTo: {
+      ko: '능선과 박물관 사이는 걷거나 자전거로 다닙니다.',
+      en: 'Walk or cycle between the ridge and the museum.',
+    },
+    apps: [
+    ],
+  },
+  iisalmi: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 아호 박물관은 버스나 택시로 갑니다.',
+      en: 'Walk the centre; bus or taxi to the Aho museum.',
+    },
+    apps: [
+    ],
+  },
+  nurmes: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다.',
+      en: 'Walk the town.',
+    },
+    apps: [
+    ],
+  },
+  lieksa: {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 루나아는 차나 투어로 갑니다.',
+      en: 'Walk the town; Ruunaa by car or on a tour.',
+    },
+    apps: [
+    ],
+  },
+  ilomantsi: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 하투바라는 차로 갑니다.',
+      en: 'Walk the village; Hattuvaara by car.',
+    },
+    apps: [
+    ],
+  },
+  kristinestad: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the town.',
+    },
+    apps: [
+    ],
+  },
+  heinola: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다닙니다.',
+      en: 'Walk the town.',
+    },
+    apps: [
+    ],
+  },
+  kalajoki: {
+    modes: ['walk', 'bike', 'bus'],
+    howTo: {
+      ko: '해변과 시내 사이는 버스나 자전거로 다닙니다.',
+      en: 'Bus or cycle between the beach and the town.',
+    },
+    apps: [
+    ],
+  },
+  kuhmo: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 곰 관찰은 투어 차량으로 갑니다.',
+      en: 'Walk the town; bear-watching tours provide transport.',
+    },
+    apps: [
+    ],
+  },
+  sodankyla: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 루오스토는 차로 갑니다.',
+      en: 'Walk the village; Luosto by car.',
+    },
+    apps: [
+    ],
+  },
+  hetta: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the village.',
+    },
+    apps: [
+    ],
+  },
+  utsjoki: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 케보는 차로 갑니다.',
+      en: 'Walk the village; Kevo by car.',
+    },
+    apps: [
+    ],
+  },
+  salla: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '마을과 스키장 사이는 차가 편합니다.',
+      en: 'A car is easiest between the village and the fells.',
+    },
+    apps: [
+    ],
+  },
+  eckero: {
+    modes: ['walk', 'bike', 'bus'],
+    howTo: {
+      ko: '마을은 걷거나 자전거로 다닙니다.',
+      en: 'Walk or cycle around the village.',
+    },
+    apps: [
+    ],
+  },
   reykjanesbaer: {
     modes: ['walk', 'bus', 'taxi'],
     howTo: {

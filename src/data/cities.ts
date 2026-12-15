@@ -7942,6 +7942,42 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "hetta",
+    countryId: "fi",
+    lat: 68.3833,
+    lng: 23.6167,
+    signatureImage: "/cities/hetta.jpg",
+    name: { ko: "헤타", en: "Hetta (Enontekiö)" },
+    nativeName: "Hetta / Enontekiö",
+    blurb: {
+      ko: "에논테키외 마을 중심의 호숫가 마을로, 팔라스까지 이어지는 55km 트레일의 출발점이자 사미 문화가 남은 툰투리 라플란드의 관문입니다.",
+      en: "The lakeside centre of Enontekiö, start of the 55 km trail to Pallas and gateway to Fell Lapland and its Sámi culture.",
+    },
+    highlights: [
+      {
+        id: "hetta-h1",
+        name: { ko: "툰투리 라플란드 자연 센터", en: "Fell Lapland Nature Centre" },
+        description: { ko: "팔라스–윌래스툰투리 국립공원의 북쪽 안내 센터로, 전시와 트레일 정보가 있습니다.", en: "The northern visitor centre of Pallas-Yllästunturi National Park, with exhibitions and trail advice." },
+        image: "/highlights/hetta-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tunturi-Lapin%20luontokeskus",
+      },
+      {
+        id: "hetta-h2",
+        name: { ko: "헤타–팔라스 트레일", en: "Hetta–Pallas trail" },
+        description: { ko: "툰투리 능선을 따라 팔라스까지 55km 이어지는 핀란드의 대표 트레일로, 보통 3~4일 걷습니다.", en: "Finland’s classic 55 km trail along the fells to Pallas, usually walked in three or four days." },
+        image: "/highlights/hetta-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hetta-Pallas%20trail",
+      },
+      {
+        id: "hetta-h3",
+        name: { ko: "에논테키외 교회", en: "Enontekiö Church" },
+        description: { ko: "1952년 지은 교회로, 사미 생활을 담은 큰 제단 벽화가 있습니다.", en: "A church of 1952 with a large altar fresco of Sámi life." },
+        image: "/highlights/hetta-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Enonteki%C3%B6n%20kirkko",
+      }
+    ],
+  },
+  {
     id: "akaslompolo",
     countryId: "fi",
     lat: 67.6033,
@@ -8104,6 +8140,43 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "kalajoki",
+    countryId: "fi",
+    lat: 64.26,
+    lng: 23.9486,
+    signatureImage: "/cities/kalajoki.jpg",
+    name: { ko: "칼라요키", en: "Kalajoki" },
+    nativeName: "Kalajoki",
+    blurb: {
+      ko: "보스니아만의 해변 휴양지로, 모래 언덕이 이어지는 ‘칼라요키 모래톱’과 여름 휴양 마을이 유명합니다.",
+      en: "A Gulf of Bothnia beach resort, known for the sand dunes of Kalajoki’s Hiekkasärkät and its summer holiday village.",
+    },
+    highlights: [
+      {
+        id: "kalajoki-h1",
+        name: { ko: "히에카새르캣 모래 언덕", en: "Hiekkasärkät dunes" },
+        description: { ko: "바닷가를 따라 모래 언덕과 넓은 해변이 이어지는 휴양지입니다.", en: "A resort of sand dunes and wide beaches along the shore." },
+        image: "/highlights/kalajoki-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kalajoen%20Hiekkas%C3%A4rk%C3%A4t",
+      },
+      {
+        id: "kalajoki-h2",
+        name: { ko: "칼라요키 교회", en: "Kalajoki Church" },
+        description: { ko: "강가의 18세기 교회로, 옛 시가지의 중심에 있습니다.", en: "An 18th-century church by the river at the heart of the old town." },
+        image: "/highlights/kalajoki-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kalajoen%20kirkko",
+      },
+      {
+        id: "kalajoki-h3",
+        name: { ko: "마칼라섬", en: "Maakalla" },
+        description: { ko: "바다 위 작은 섬마을로, 여름에만 배가 다니고 목조 교회와 어부 오두막이 있습니다.", en: "A tiny island village out at sea, with a wooden church and fishermen’s huts, reached by boat in summer only." },
+        image: "/highlights/kalajoki-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Maakalla",
+        group: { ko: "근교 당일치기", en: "Day trip" },
+      }
+    ],
+  },
+  {
     id: "kajaani",
     countryId: "fi",
     lat: 64.2273,
@@ -8136,6 +8209,43 @@ export const cities: City[] = [
         description: { ko: "카이누 지방의 역사와 숲의 생활, 시인 엘리아스 뢴로트와 이 지방의 인연을 보여 주는 박물관입니다.", en: "The museum of Kainuu’s history and forest life, and of the region’s links with Elias Lönnrot, who compiled the Kalevala." },
         image: "/highlights/kajaani-3.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kainuun%20museo",
+      }
+    ],
+  },
+  {
+    id: "kuhmo",
+    countryId: "fi",
+    lat: 64.125,
+    lng: 29.5167,
+    signatureImage: "/cities/kuhmo.jpg",
+    name: { ko: "쿠모", en: "Kuhmo" },
+    nativeName: "Kuhmo",
+    blurb: {
+      ko: "러시아 국경 가까운 숲의 마을. 칼레발라와 카렐리아 문화를 다루는 유민케코와 7월의 실내악 축제, 숲속 곰 관찰로 유명합니다.",
+      en: "A forest town near the Russian border, known for Juminkeko’s Kalevala and Karelian culture, its July chamber music festival and bear watching in the woods.",
+    },
+    highlights: [
+      {
+        id: "kuhmo-h1",
+        name: { ko: "유민케코", en: "Juminkeko" },
+        description: { ko: "칼레발라와 카렐리아 문화를 소개하는 문화 센터로, 큰 통나무 건물에 있습니다.", en: "A centre for the Kalevala and Karelian culture, in a large log building." },
+        image: "/highlights/kuhmo-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Juminkeko",
+      },
+      {
+        id: "kuhmo-h2",
+        name: { ko: "쿠모 아트 센터", en: "Kuhmo Arts Centre" },
+        description: { ko: "목재로 지은 공연장으로, 매년 7월 쿠모 실내악 축제가 열립니다.", en: "A timber concert hall, home of the Kuhmo Chamber Music festival every July." },
+        image: "/highlights/kuhmo-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kuhmo-talo",
+      },
+      {
+        id: "kuhmo-h3",
+        name: { ko: "곰 관찰", en: "Bear watching" },
+        description: { ko: "국경 숲의 은신 오두막에서 밤새 야생 불곰과 늑대를 기다리는 투어입니다.", en: "Tours that wait through the night in forest hides near the border for wild brown bears and wolves." },
+        image: "/highlights/kuhmo-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kuhmo%20bear%20watching",
+        group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
   },
@@ -8292,6 +8402,116 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "nurmes",
+    countryId: "fi",
+    lat: 63.544,
+    lng: 29.1347,
+    signatureImage: "/cities/nurmes.jpg",
+    name: { ko: "누르메스", en: "Nurmes" },
+    nativeName: "Nurmes",
+    blurb: {
+      ko: "피엘리넨 호수 북쪽 끝의 작은 도시. 카렐리아식 큰 농가를 되살린 봄바 하우스와 자작나무 길에 목조 가옥이 늘어선 옛 동네가 있습니다.",
+      en: "A small town at the north end of Lake Pielinen, with the Bomba house, a rebuilt Karelian farmhouse, and an old quarter of wooden houses on birch-lined streets.",
+    },
+    highlights: [
+      {
+        id: "nurmes-h1",
+        name: { ko: "봄바 하우스", en: "Bomba House" },
+        description: { ko: "1855년 카렐리아 농가를 본떠 1978년 지은 큰 목조 집으로, 둘레에 카렐리아 마을과 식당이 있습니다.", en: "A large wooden house built in 1978 after a Karelian farmhouse of 1855, with a Karelian village and restaurant around it." },
+        image: "/highlights/nurmes-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bomban%20talo",
+      },
+      {
+        id: "nurmes-h2",
+        name: { ko: "푸누르메스 목조 마을", en: "Puu-Nurmes" },
+        description: { ko: "자작나무 가로수 길에 19~20세기 초 목조 가옥이 이어지는 옛 동네입니다.", en: "The old quarter of 19th- and early-20th-century wooden houses on birch-lined streets." },
+        image: "/highlights/nurmes-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Puu-Nurmes",
+      },
+      {
+        id: "nurmes-h3",
+        name: { ko: "누르메스 교회", en: "Nurmes Church" },
+        description: { ko: "목조 시가지 옆 언덕에 선 19세기 말 교회입니다.", en: "A late-19th-century church on the rise by the wooden quarter." },
+        image: "/highlights/nurmes-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Nurmeksen%20kirkko",
+      }
+    ],
+  },
+  {
+    id: "lieksa",
+    countryId: "fi",
+    lat: 63.3167,
+    lng: 30.0167,
+    signatureImage: "/cities/lieksa.jpg",
+    name: { ko: "리에크사", en: "Lieksa" },
+    nativeName: "Lieksa",
+    blurb: {
+      ko: "피엘리넨 호수 동쪽의 숲 도시. 카렐리아 야외 박물관과 급류 래프팅으로 이름난 루나아 자연 지역이 가깝고, 여름엔 콜리까지 배가 다닙니다.",
+      en: "A forest town east of Lake Pielinen, near a Karelian open-air museum and the Ruunaa rapids, famous for rafting; in summer a boat crosses to Koli.",
+    },
+    highlights: [
+      {
+        id: "lieksa-h1",
+        name: { ko: "피엘리넨 박물관", en: "Pielinen Museum" },
+        description: { ko: "옛 카렐리아 농가와 오두막 수십 채를 옮겨 놓은 야외 박물관입니다.", en: "An open-air museum of dozens of old Karelian farm buildings and cabins." },
+        image: "/highlights/lieksa-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pielisen%20museo",
+      },
+      {
+        id: "lieksa-h2",
+        name: { ko: "루나아 급류", en: "Ruunaa rapids" },
+        description: { ko: "숲속 강의 급류 여섯 곳을 따라 걷는 길과 래프팅이 있는 자연 지역입니다.", en: "A nature area of six forest rapids, with trails along them and rafting trips." },
+        image: "/highlights/lieksa-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ruunaan%20luontokeskus",
+        group: { ko: "근교 당일치기", en: "Day trip" },
+      },
+      {
+        id: "lieksa-h3",
+        name: { ko: "리에크사 교회", en: "Lieksa Church" },
+        description: { ko: "1982년 유하 레이비스케가 설계한 현대 교회로, 옛 교회 종탑이 옆에 남아 있습니다.", en: "A modern church designed by Juha Leiviskä in 1982, with the old church’s bell tower beside it." },
+        image: "/highlights/lieksa-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lieksan%20kirkko",
+      }
+    ],
+  },
+  {
+    id: "ilomantsi",
+    countryId: "fi",
+    lat: 62.6713,
+    lng: 30.9283,
+    signatureImage: "/cities/ilomantsi.jpg",
+    name: { ko: "일로만치", en: "Ilomantsi" },
+    nativeName: "Ilomantsi",
+    blurb: {
+      ko: "러시아 국경 가까운 핀란드 동쪽 끝의 정교회 마을. 칼레발라의 노래를 이어 온 룬 가수들의 언덕 마을과 목조 정교회가 있습니다.",
+      en: "An Orthodox village near the Russian border in Finland’s far east, with a hill village of the rune singers who kept the Kalevala songs alive and a wooden Orthodox church.",
+    },
+    highlights: [
+      {
+        id: "ilomantsi-h1",
+        name: { ko: "파르페인바라 룬 가수 마을", en: "Parppeinvaara" },
+        description: { ko: "칼레발라 시가를 전한 룬 가수들을 기리는 언덕 마을로, 카렐리아 집과 칸텔레 연주, 전통 음식이 있습니다.", en: "A hilltop village honouring the rune singers who passed on the Kalevala poems, with Karelian houses, kantele music and local food." },
+        image: "/highlights/ilomantsi-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Parppeinvaara",
+      },
+      {
+        id: "ilomantsi-h2",
+        name: { ko: "예언자 엘리야 정교회", en: "Church of the Prophet Elijah" },
+        description: { ko: "1892년 지은 목조 정교회로, 숲속 묘지와 함께 호숫가 언덕에 있습니다.", en: "A wooden Orthodox church of 1892 on a lakeside hill with its forest graveyard." },
+        image: "/highlights/ilomantsi-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ilomantsin%20Pyh%C3%A4n%20profeetta%20Elian%20kirkko",
+      },
+      {
+        id: "ilomantsi-h3",
+        name: { ko: "하투바라", en: "Hattuvaara" },
+        description: { ko: "핀란드와 EU의 가장 동쪽 마을로, 전쟁 박물관과 핀란드에서 가장 오래된 정교회 기도소가 있습니다.", en: "The easternmost village of Finland and the EU, with a war museum and Finland’s oldest Orthodox chapel." },
+        image: "/highlights/ilomantsi-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hattuvaaran%20tsasouna",
+        group: { ko: "근교 당일치기", en: "Day trip" },
+      }
+    ],
+  },
+  {
     id: "vaasa",
     countryId: "fi",
     lat: 63.0951,
@@ -8363,6 +8583,42 @@ export const cities: City[] = [
         description: { ko: "15세기 돌 교회로, 1985년 불탔다가 옛 모습대로 다시 지었습니다.", en: "A 15th-century stone church, burned in 1985 and rebuilt as it was." },
         image: "/highlights/jakobstad-3.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Peders%C3%B6re%20kyrka",
+      }
+    ],
+  },
+  {
+    id: "kristinestad",
+    countryId: "fi",
+    lat: 62.2733,
+    lng: 21.375,
+    signatureImage: "/cities/kristinestad.jpg",
+    name: { ko: "크리스티넨카우풍키", en: "Kristinestad" },
+    nativeName: "Kristinestad / Kristiinankaupunki",
+    blurb: {
+      ko: "1649년 세운 바닷가 목조 도시로, ‘느린 도시(치타슬로)’에 든 조용한 골목과 1700년 지은 목조 교회가 있습니다.",
+      en: "A seaside wooden town founded in 1649, a Cittaslow member with quiet lanes and a wooden church of 1700.",
+    },
+    highlights: [
+      {
+        id: "kristinestad-h1",
+        name: { ko: "목조 시가지", en: "Wooden old town" },
+        description: { ko: "바둑판 골목에 알록달록한 목조 가옥이 이어지는 옛 시가지입니다.", en: "A grid of lanes lined with colourful wooden houses." },
+        image: "/highlights/kristinestad-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kristinestad%20torg",
+      },
+      {
+        id: "kristinestad-h2",
+        name: { ko: "울리카 엘레오노라 교회", en: "Ulrika Eleonora Church" },
+        description: { ko: "1700년에 지은 목조 교회로, 배 모형이 천장에 걸린 소박한 내부가 남아 있습니다.", en: "A wooden church of 1700, its simple interior hung with votive ship models." },
+        image: "/highlights/kristinestad-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ulrika%20Eleonora%20kyrka%20Kristinestad",
+      },
+      {
+        id: "kristinestad-h3",
+        name: { ko: "레벨 상인 저택", en: "Lebell Merchant House" },
+        description: { ko: "18~19세기 상인 가족의 집을 그대로 보존한 박물관입니다.", en: "A museum keeping an 18th- and 19th-century merchant family’s home as it was." },
+        image: "/highlights/kristinestad-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lebellska%20k%C3%B6pmansg%C3%A5rden",
       }
     ],
   },
@@ -8782,6 +9038,42 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "heinola",
+    countryId: "fi",
+    lat: 61.205,
+    lng: 26.0381,
+    signatureImage: "/cities/heinola.jpg",
+    name: { ko: "헤이놀라", en: "Heinola" },
+    nativeName: "Heinola",
+    blurb: {
+      ko: "강과 호수 사이의 작은 휴양 도시로, 다친 새를 돌보는 새 보호 공원과 팔각형 목조 교회, 능선 위 공원이 있습니다.",
+      en: "A small resort town between river and lakes, with a sanctuary caring for injured birds, an octagonal wooden church and a ridge-top park.",
+    },
+    highlights: [
+      {
+        id: "heinola-h1",
+        name: { ko: "헤이놀라 새 보호 공원", en: "Heinola Bird Sanctuary" },
+        description: { ko: "다친 야생 새를 돌보는 곳으로, 부엉이와 맹금류를 가까이에서 볼 수 있습니다. 무료입니다.", en: "A centre that cares for injured wild birds, where owls and birds of prey can be seen up close; free." },
+        image: "/highlights/heinola-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Heinolan%20lintutarha",
+      },
+      {
+        id: "heinola-h2",
+        name: { ko: "헤이놀라 교회", en: "Heinola Church" },
+        description: { ko: "1810년대에 지은 팔각형 목조 교회로, 따로 선 종탑이 있습니다.", en: "An octagonal wooden church of the 1810s with a free-standing bell tower." },
+        image: "/highlights/heinola-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Heinolan%20kirkko",
+      },
+      {
+        id: "heinola-h3",
+        name: { ko: "하르유 공원", en: "Harju Park" },
+        description: { ko: "시내 옆 능선 위 공원으로, 여름엔 야외 극장 공연이 열립니다.", en: "A ridge-top park by the centre, with open-air theatre in summer." },
+        image: "/highlights/heinola-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Heinolan%20harju",
+      }
+    ],
+  },
+  {
     id: "hameenlinna",
     countryId: "fi",
     lat: 60.9959,
@@ -9109,6 +9401,42 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "eckero",
+    countryId: "fi",
+    lat: 60.225,
+    lng: 19.5875,
+    signatureImage: "/cities/eckero.jpg",
+    name: { ko: "에케뢰", en: "Eckerö" },
+    nativeName: "Eckerö",
+    blurb: {
+      ko: "올란드 서쪽 끝 마을로, 스웨덴행 페리가 떠나고 1828년 지은 웅장한 우체국·세관 건물과 어촌 항구가 있습니다.",
+      en: "Åland’s westernmost village, where ferries leave for Sweden, with a grand post and customs house of 1828 and a fishing harbour.",
+    },
+    highlights: [
+      {
+        id: "eckero-h1",
+        name: { ko: "우체국·세관 건물", en: "Post and Customs House" },
+        description: { ko: "1828년 러시아 제국이 서쪽 국경에 위엄 있게 지은 건물로, 옛 우편 항로 박물관과 카페가 있습니다.", en: "A stately building put up in 1828 on the Russian Empire’s western edge, with a museum of the old mail route and a café." },
+        image: "/highlights/eckero-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Post-%20och%20tullhuset%20Ecker%C3%B6",
+      },
+      {
+        id: "eckero-h2",
+        name: { ko: "케링순드 어촌", en: "Käringsund" },
+        description: { ko: "빨간 보트 창고가 늘어선 작은 어촌 항구로, 여름엔 사냥·어업 박물관이 엽니다.", en: "A small fishing harbour lined with red boathouses, with a hunting and fishing museum in summer." },
+        image: "/highlights/eckero-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=K%C3%A4ringsund",
+      },
+      {
+        id: "eckero-h3",
+        name: { ko: "에케뢰 교회", en: "Eckerö Church" },
+        description: { ko: "13세기 무렵 지은 중세 돌 교회입니다.", en: "A medieval stone church from around the 13th century." },
+        image: "/highlights/eckero-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ecker%C3%B6%20kyrka",
+      }
+    ],
+  },
+  {
     id: "tampere",
     countryId: "fi",
     lat: 61.4978,
@@ -9311,6 +9639,42 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "iisalmi",
+    countryId: "fi",
+    lat: 63.5592,
+    lng: 27.1897,
+    signatureImage: "/cities/iisalmi.jpg",
+    name: { ko: "이이살미", en: "Iisalmi" },
+    nativeName: "Iisalmi",
+    blurb: {
+      ko: "북사보의 호숫가 도시로, 작가 유하니 아호의 생가 박물관과 맥주 회사 올비, 세계에서 가장 작은 식당으로 알려진 ‘쿠아피’가 있습니다.",
+      en: "A lakeside town in North Savo with the birthplace museum of writer Juhani Aho, the Olvi brewery and Kuappi, billed as the world’s smallest restaurant.",
+    },
+    highlights: [
+      {
+        id: "iisalmi-h1",
+        name: { ko: "유하니 아호 박물관", en: "Juhani Aho Museum" },
+        description: { ko: "핀란드 근대 문학을 연 작가 유하니 아호가 자란 목사관 농가로, 옛 건물이 그대로 남아 있습니다.", en: "The parsonage farm where Juhani Aho, a pioneer of modern Finnish literature, grew up, with its old buildings intact." },
+        image: "/highlights/iisalmi-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Juhani%20Ahon%20museo",
+      },
+      {
+        id: "iisalmi-h2",
+        name: { ko: "쿠아피", en: "Kuappi" },
+        description: { ko: "두 사람만 앉을 수 있는 작은 오두막 식당으로, ‘세계에서 가장 작은 식당’으로 알려져 있습니다. 여름에만 엽니다.", en: "A tiny cabin restaurant seating just two, billed as the world’s smallest restaurant; open only in summer." },
+        image: "/highlights/iisalmi-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kuappi%20Iisalmi",
+      },
+      {
+        id: "iisalmi-h3",
+        name: { ko: "이이살미 교회", en: "Iisalmi Church" },
+        description: { ko: "시내 호숫가 반도에 선 이이살미의 주 교회로, 시내 산책길에 있습니다.", en: "Iisalmi’s main church, on a lakeside headland in the centre, on the town walk." },
+        image: "/highlights/iisalmi-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Iisalmen%20kirkko",
+      }
+    ],
+  },
+  {
     id: "savonlinna",
     countryId: "fi",
     lat: 61.8687,
@@ -9352,6 +9716,42 @@ export const cities: City[] = [
         image: "/highlights/savonlinna-4.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Linnansaari%20National%20Park",
         group: { ko: "투어로 다녀오기", en: "On a tour" },
+      }
+    ],
+  },
+  {
+    id: "punkaharju",
+    countryId: "fi",
+    lat: 61.757,
+    lng: 29.388,
+    signatureImage: "/cities/punkaharju.jpg",
+    name: { ko: "푼카하르유", en: "Punkaharju" },
+    nativeName: "Punkaharju",
+    blurb: {
+      ko: "빙하가 남긴 좁은 모래 능선이 호수 사이로 7km 이어지는 핀란드의 대표 풍경지. 숲 박물관 루스토와 1845년 문을 연 핀란드에서 가장 오래된 호텔이 있습니다.",
+      en: "One of Finland’s classic landscapes, a narrow glacial ridge running 7 km between lakes, with the Lusto forest museum and Finland’s oldest hotel, opened in 1845.",
+    },
+    highlights: [
+      {
+        id: "punkaharju-h1",
+        name: { ko: "푼카하르유 능선", en: "Punkaharju Ridge" },
+        description: { ko: "빙하기에 쌓인 모래 능선이 양쪽 호수 사이로 이어지는 길로, 소나무 숲 사이를 걷거나 자전거로 달립니다.", en: "An esker left by the Ice Age running between lakes on both sides; walk or cycle through the pine forest along its crest." },
+        image: "/highlights/punkaharju-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Punkaharjun%20harju",
+      },
+      {
+        id: "punkaharju-h2",
+        name: { ko: "루스토 핀란드 숲 박물관", en: "Lusto – Finnish Forest Museum" },
+        description: { ko: "숲과 나무, 임업이 핀란드 사람들의 삶에 어떤 의미인지 보여 주는 국립 숲 박물관입니다.", en: "The national forest museum, on what forests, wood and forestry mean to life in Finland." },
+        image: "/highlights/punkaharju-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lusto%20Finnish%20Forest%20Museum",
+      },
+      {
+        id: "punkaharju-h3",
+        name: { ko: "푼카하르유 호텔", en: "Hotel Punkaharju" },
+        description: { ko: "1845년 문을 연 핀란드에서 가장 오래된 호텔로, 능선 위 숲속에 목조 건물이 서 있습니다.", en: "Finland’s oldest hotel, opened in 1845, a wooden building in the forest on the ridge." },
+        image: "/highlights/punkaharju-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hotelli%20Punkaharju",
       }
     ],
   },
@@ -9534,6 +9934,42 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "salla",
+    countryId: "fi",
+    lat: 66.8333,
+    lng: 28.6667,
+    signatureImage: "/cities/salla.jpg",
+    name: { ko: "살라", en: "Salla" },
+    nativeName: "Salla",
+    blurb: {
+      ko: "러시아 국경 가까운 동부 라플란드의 마을. 2022년 생긴 살라 국립공원과 순록 공원, 전쟁과 재건의 역사를 보여 주는 박물관이 있습니다.",
+      en: "An eastern Lapland village near the Russian border, with Salla National Park (founded 2022), a reindeer park and a museum of the war and rebuilding.",
+    },
+    highlights: [
+      {
+        id: "salla-h1",
+        name: { ko: "살라 국립공원", en: "Salla National Park" },
+        description: { ko: "2022년 지정된 국립공원으로, 툰투리 언덕과 오래된 숲 사이로 트레일이 이어집니다. 겨울엔 스키장이 엽니다.", en: "A national park created in 2022, with trails among fells and old forest; in winter there is a ski resort." },
+        image: "/highlights/salla-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sallan%20kansallispuisto",
+      },
+      {
+        id: "salla-h2",
+        name: { ko: "살라 순록 공원", en: "Salla Reindeer Park" },
+        description: { ko: "순록에게 먹이를 주고 썰매를 타 보는 체험 농장입니다.", en: "A farm where you can feed reindeer and try a sleigh ride." },
+        image: "/highlights/salla-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sallan%20Poropuisto",
+      },
+      {
+        id: "salla-h3",
+        name: { ko: "살라 전쟁·재건 박물관", en: "Salla Museum of War and Reconstruction" },
+        description: { ko: "겨울 전쟁으로 영토를 잃고 다시 일어선 살라의 역사를 보여 주는 박물관입니다.", en: "A museum of how Salla lost land in the Winter War and rebuilt afterwards." },
+        image: "/highlights/salla-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sallan%20museo",
+      }
+    ],
+  },
+  {
     id: "levi",
     countryId: "fi",
     lat: 67.804,
@@ -9580,6 +10016,43 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "sodankyla",
+    countryId: "fi",
+    lat: 67.4167,
+    lng: 26.5833,
+    signatureImage: "/cities/sodankyla.jpg",
+    name: { ko: "소단퀼레", en: "Sodankylä" },
+    nativeName: "Sodankylä",
+    blurb: {
+      ko: "라플란드 한가운데의 마을로, 1689년 지은 목조 교회와 사미 화가 알라리에스토의 미술관이 있습니다. 6월엔 백야 영화제가 열립니다.",
+      en: "A village in the heart of Lapland with a wooden church of 1689 and the gallery of the Lapland painter Alariesto; the Midnight Sun Film Festival is held in June.",
+    },
+    highlights: [
+      {
+        id: "sodankyla-h1",
+        name: { ko: "소단퀼레 옛 교회", en: "Sodankylä Old Church" },
+        description: { ko: "1689년 지은 핀란드에서 가장 오래된 목조 교회 가운데 하나로, 장식 없는 통나무 내부가 남아 있습니다.", en: "Built in 1689, one of Finland’s oldest wooden churches, with its plain log interior intact." },
+        image: "/highlights/sodankyla-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sodankyl%C3%A4n%20vanha%20kirkko",
+      },
+      {
+        id: "sodankyla-h2",
+        name: { ko: "안드레아스 알라리에스토 미술관", en: "Andreas Alariesto Gallery" },
+        description: { ko: "라플란드의 옛 생활을 그린 화가 알라리에스토의 그림을 모은 미술관입니다.", en: "A gallery of Andreas Alariesto’s paintings of old Lapland life." },
+        image: "/highlights/sodankyla-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Andreas%20Alariesto%20Galleria",
+      },
+      {
+        id: "sodankyla-h3",
+        name: { ko: "루오스토 자수정 광산", en: "Lampivaara Amethyst Mine" },
+        description: { ko: "루오스토 언덕 위의 자수정 광산으로, 직접 자수정을 찾아볼 수 있습니다.", en: "An amethyst mine on a fell near Luosto, where you can dig for a stone of your own." },
+        image: "/highlights/sodankyla-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lampivaara%20Amethyst%20Mine",
+        group: { ko: "근교 당일치기", en: "Day trip" },
+      }
+    ],
+  },
+  {
     id: "inari",
     countryId: "fi",
     lat: 68.9065,
@@ -9620,6 +10093,43 @@ export const cities: City[] = [
         image: "/highlights/inari-4.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pielpaj%C3%A4rven%20er%C3%A4maakirkko",
         group: { ko: "근교 당일치기", en: "Day trip" },
+      }
+    ],
+  },
+  {
+    id: "utsjoki",
+    countryId: "fi",
+    lat: 69.9078,
+    lng: 27.0264,
+    signatureImage: "/cities/utsjoki.jpg",
+    name: { ko: "우츠요키", en: "Utsjoki" },
+    nativeName: "Utsjoki / Ohcejohka",
+    blurb: {
+      ko: "핀란드 최북단 마을로, 노르웨이와 맞닿은 연어의 강 테노강과 사미 사람들이 다수인 지역입니다. 깊은 협곡 케보가 가깝습니다.",
+      en: "Finland’s northernmost municipality, where most people are Sámi, on the salmon river Teno along the Norwegian border, near the deep Kevo canyon.",
+    },
+    highlights: [
+      {
+        id: "utsjoki-h1",
+        name: { ko: "우츠요키 교회와 교회 오두막", en: "Utsjoki Church & church huts" },
+        description: { ko: "1853년 지은 교회 옆에 먼 데서 온 신자들이 묵던 작은 오두막들이 남아 있습니다.", en: "A church of 1853 with the little huts where worshippers from far away once stayed." },
+        image: "/highlights/utsjoki-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Utsjoen%20kirkko",
+      },
+      {
+        id: "utsjoki-h2",
+        name: { ko: "케보 협곡", en: "Kevo canyon" },
+        description: { ko: "케보 엄정 자연 보호 구역의 깊은 협곡으로, 63km 트레일이 이어집니다.", en: "The deep canyon of the Kevo Strict Nature Reserve, followed by a 63 km trail." },
+        image: "/highlights/utsjoki-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kevo%20Strict%20Nature%20Reserve",
+        group: { ko: "근교 당일치기", en: "Day trip" },
+      },
+      {
+        id: "utsjoki-h3",
+        name: { ko: "테노강", en: "Teno River" },
+        description: { ko: "노르웨이와 국경을 이루는 연어의 강으로, 다리 건너 노르웨이로 갈 수 있습니다.", en: "The salmon river forming the border with Norway, crossed by a bridge into Norway." },
+        image: "/highlights/utsjoki-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Utsjoki%20bridge%20Teno",
       }
     ],
   },

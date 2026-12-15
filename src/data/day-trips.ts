@@ -3507,6 +3507,10 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'jakobstad',
       tip: '버스로 약 1시간 40분. 스카타 목조 마을과 범선을 봅니다.|About 1 hr 40 min by bus: the Skata wooden district and the sailing ship.',
     },
+    {
+      to: 'kristinestad',
+      tip: '버스로 약 1시간 40분. 목조 시가지와 1700년의 교회를 봅니다.|About 1 hr 40 min by bus: the wooden town and its church of 1700.',
+    },
   ],
   oulu: [
     {
@@ -3540,6 +3544,36 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
     {
       to: 'tornio',
       tip: '버스로 약 30분. 걸어서 국경을 넘어 스웨덴 하파란다까지 다녀옵니다.|About 30 min by bus: walk across the border to Haparanda in Sweden.',
+    },
+  ],
+  savonlinna: [
+    {
+      to: 'punkaharju',
+      tip: '기차로 약 30분. 호수 사이 모래 능선을 걷고 숲 박물관 루스토를 봅니다.|About 30 min by train: walk the ridge between the lakes and see the Lusto forest museum.',
+    },
+  ],
+  kuopio: [
+    {
+      to: 'iisalmi',
+      tip: '기차로 약 1시간. 유하니 아호 박물관과 여름의 작은 식당 쿠아피를 봅니다.|About 1 hr by train: the Juhani Aho Museum and, in summer, the tiny Kuappi restaurant.',
+    },
+  ],
+  joensuu: [
+    {
+      to: 'ilomantsi',
+      tip: '버스로 약 1시간 15분. 룬 가수 마을과 목조 정교회를 봅니다.|About 1 hr 15 min by bus: the rune singers’ village and the wooden Orthodox church.',
+    },
+  ],
+  lahti: [
+    {
+      to: 'heinola',
+      tip: '버스로 약 35분. 새 보호 공원과 팔각형 목조 교회를 봅니다.|About 35 min by bus: the bird sanctuary and the octagonal wooden church.',
+    },
+  ],
+  mariehamn: [
+    {
+      to: 'eckero',
+      tip: '버스로 약 40분. 1828년의 우체국·세관 건물과 어촌 항구를 봅니다.|About 40 min by bus: the post and customs house of 1828 and the fishing harbour.',
     },
   ],
 }

@@ -2704,6 +2704,67 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     air: [['Kemi-Tornio (KEM)', '케미·토르니오 공항 (KEM)'], ['Oulu (OUL)', '오울루 공항 (OUL)']],
     bus: [['Tornion linja-autoasema', '토르니오 버스터미널', '케미·하파란다행|to Kemi and Haparanda']],
   },
+  punkaharju: {
+    air: [['Savonlinna (SVL)', '사본린나 공항 (SVL)'], HEL()],
+    rail: [['Punkaharju', '푼카하르유역', '사본린나·파리칼라행|trains to Savonlinna and Parikkala']],
+  },
+  iisalmi: {
+    air: [['Kuopio (KUO)', '쿠오피오 공항 (KUO)'], HEL()],
+    rail: [['Iisalmi', '이이살미역', '쿠오피오·오울루·카야니행|trains to Kuopio, Oulu and Kajaani']],
+    bus: [['Iisalmen linja-autoasema', '이이살미 버스터미널']],
+  },
+  nurmes: {
+    air: [['Joensuu (JOE)', '요엔수 공항 (JOE)'], ['Kajaani (KAJ)', '카야니 공항 (KAJ)']],
+    rail: [['Nurmes', '누르메스역', '요엔수행|trains to Joensuu']],
+    bus: [['Nurmeksen linja-autoasema', '누르메스 버스터미널']],
+  },
+  lieksa: {
+    air: [['Joensuu (JOE)', '요엔수 공항 (JOE)']],
+    rail: [['Lieksa', '리에크사역', '요엔수·누르메스행|trains to Joensuu and Nurmes']],
+    bus: [['Lieksan linja-autoasema', '리에크사 버스터미널']],
+    port: [['Lieksan satama', '리에크사 항구', '여름철 콜리행 배|summer boat to Koli']],
+  },
+  ilomantsi: {
+    air: [['Joensuu (JOE)', '요엔수 공항 (JOE)']],
+    bus: [['Ilomantsin linja-autoasema', '일로만치 버스 정류장', '요엔수행|to Joensuu']],
+  },
+  kristinestad: {
+    air: [['Vaasa (VAA)', '바사 공항 (VAA)']],
+    bus: [['Kristinestad busstation', '크리스티넨카우풍키 버스 정류장', '바사·포리행|to Vaasa and Pori']],
+  },
+  heinola: {
+    air: [HEL()],
+    bus: [['Heinolan linja-autoasema', '헤이놀라 버스터미널', '라티·헬싱키행|to Lahti and Helsinki']],
+  },
+  kalajoki: {
+    air: [['Oulu (OUL)', '오울루 공항 (OUL)'], ['Kokkola-Pietarsaari (KOK)', '코콜라·피에타르사리 공항 (KOK)']],
+    bus: [['Kalajoen linja-autoasema', '칼라요키 버스 정류장', '오울루·코콜라행|to Oulu and Kokkola']],
+  },
+  kuhmo: {
+    air: [['Kajaani (KAJ)', '카야니 공항 (KAJ)'], ['Oulu (OUL)', '오울루 공항 (OUL)']],
+    bus: [['Kuhmon linja-autoasema', '쿠모 버스터미널', '카야니행|to Kajaani']],
+  },
+  sodankyla: {
+    air: [['Rovaniemi (RVN)', '로바니에미 공항 (RVN)'], ['Kittilä (KTT)', '키틸레 공항 (KTT)']],
+    bus: [['Sodankylän linja-autoasema', '소단퀼레 버스 정류장', '로바니에미·이발로행|to Rovaniemi and Ivalo']],
+  },
+  hetta: {
+    air: [['Enontekiö (ENF)', '에논테키외 공항 (ENF)', '겨울철 위주 운항|mainly winter flights'], ['Kittilä (KTT)', '키틸레 공항 (KTT)']],
+    bus: [['Hetta', '헤타 버스 정류장', '로바니에미·킬피스예르비행|to Rovaniemi and Kilpisjärvi']],
+  },
+  utsjoki: {
+    air: [['Ivalo (IVL)', '이발로 공항 (IVL)']],
+    bus: [['Utsjoki', '우츠요키 버스 정류장', '이발로·로바니에미행|to Ivalo and Rovaniemi']],
+  },
+  salla: {
+    air: [['Rovaniemi (RVN)', '로바니에미 공항 (RVN)']],
+    bus: [['Salla', '살라 버스 정류장', '로바니에미·케미예르비행|to Rovaniemi and Kemijärvi']],
+  },
+  eckero: {
+    air: [['Mariehamn (MHQ)', '마리에함 공항 (MHQ)']],
+    bus: [['Eckerö', '에케뢰 버스 정류장', '마리에함행|to Mariehamn']],
+    port: [['Eckerö hamn (Storby)', '에케뢰 항구', '스웨덴 그리슬레함행 페리|ferries to Grisslehamn, Sweden']],
+  },
   // —— is ——
   reykjavik: {
     air: [

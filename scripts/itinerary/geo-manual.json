@@ -23724,5 +23724,75 @@
     62.59993,
     29.76509,
     "OSM Nominatim: Eliel, 20, Rantakatu, Keskusta, II, Joensuun kantakaupunki,  (Wikipedia 12m)"
+  ],
+  "punkaharju-h3": [
+    61.80104,
+    29.30743,
+    "OSM Nominatim: Hotelli Punkaharju, 596, Punkaharjun harjutie, Punkaharju, S (Wikipedia 23m)"
+  ],
+  "iisalmi-h1": [
+    63.59555,
+    27.16874,
+    "OSM Nominatim: Juhani Ahon museo, Ouluntie, Pihlajaharju, Iisalmi, Ylä-Savo (Wikipedia 52m)"
+  ],
+  "iisalmi-h3": [
+    63.55859,
+    27.1821,
+    "OSM Nominatim: Iisalmen uusikirkko, 10b, Haukiniemenkatu, Luuniemi, Iisalmi (Wikipedia 1m)"
+  ],
+  "nurmes-h1": [
+    63.53375,
+    29.17088,
+    "OSM Nominatim: Bomban talo, 1, Suojärvenkatu, Bomba, Ritoniemi, Nurmes, Pie (Wikipedia 3m)"
+  ],
+  "nurmes-h3": [
+    63.54539,
+    29.13584,
+    "OSM Nominatim: Nurmeksen kirkko, 17, Kirkkokatu, Kauppala, Nurmes, Pielisen (Wikipedia 12m)"
+  ],
+  "lieksa-h1": [
+    63.31059,
+    30.0319,
+    "OSM Nominatim: Pielisen museo, 2, Pappilantie, Hovila, Lieksa, Pielisen Kar (Wikipedia 64m)"
+  ],
+  "lieksa-h3": [
+    63.31329,
+    30.03029,
+    "OSM Nominatim: Lieksan kirkko, 1, Kirkkokatu, Brahea, Lieksa, Pielisen Karj (Wikipedia 5m)"
+  ],
+  "heinola-h2": [
+    61.20176,
+    26.03677,
+    "OSM Nominatim: Heinolan kirkko, Siltakatu, Asemantaus, Pyhätön, Heinola, La (Wikipedia 3m)"
+  ],
+  "kalajoki-h2": [
+    64.25426,
+    23.93763,
+    "OSM Nominatim: Kalajoen kirkko, 1, Etelänkyläntie, Plassi, Kalajoki, Ylivie (Wikipedia 12m)"
+  ],
+  "kuhmo-h2": [
+    64.13001,
+    29.52012,
+    "OSM Nominatim: Kuhmo-talo, 1, Koulukatu, Kontio, Ydinkeskusta, Kuhmo, Kehys (Wikipedia 6m)"
+  ],
+  "sodankyla-h1": [
+    67.41462,
+    26.59685,
+    "OSM Nominatim: Sodankylän vanha kirkko, 6, Kirkkotie, Kylälaakso, Sodankylä (Wikipedia 4m)"
+  ],
+  "hetta-h3": [
+    68.38451,
+    23.63223,
+    "OSM Nominatim: Hetan kirkko, 1, Ounastie, Hetta, Enontekiö, Tunturi-Lapin s (Wikipedia 4m)"
+  ],
+  "utsjoki-h1": [
+    69.8637,
+    27.00622,
+    "OSM Nominatim: Utsjoen kirkko, 564, Utsjoentie, Utsjoki, Pohjois-Lapin seut (Wikipedia 11m)"
+  ],
+  "eckero-h3": [
+    60.20778,
+    19.61242,
+    "OSM Nominatim: Eckerö kyrka, 43, Kyrkgatan, Överby, Eckerö, Ålands landsbyg (Wikipedia 5m)"
   ]
 }

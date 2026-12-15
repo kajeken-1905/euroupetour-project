@@ -3514,6 +3514,54 @@ export const STAY: Record<string, StayArea[]> = {
   tornio: [
     a('토르니오 시내', 'Tornio centre', 'Tornio', '처음 가는 여행에 추천|Best for a first visit', '교회와 국경이 걸어서 닿습니다.|The church and the border on foot.'),
   ],
+  punkaharju: [
+    a('푼카하르유에서 묵기', 'In Punkaharju', 'Punkaharju', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('사본린나에서 다녀오기', 'Base in Savonlinna', 'Savonlinna', '거점에서 다녀오기|Day trip from a base', '기차나 버스로 약 30분입니다.|About 30 min by train or bus.'),
+  ],
+  iisalmi: [
+    a('이이살미에서 묵기', 'In Iisalmi', 'Iisalmi', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('쿠오피오에서 다녀오기', 'Base in Kuopio', 'Kuopio', '거점에서 다녀오기|Day trip from a base', '기차로 약 1시간입니다.|About 1 hr by train.'),
+  ],
+  nurmes: [
+    a('누르메스 시내', 'Nurmes centre', 'Nurmes', '처음 가는 여행에 추천|Best for a first visit', '역과 목조 마을, 봄바 하우스가 가깝습니다.|Near the station, the wooden quarter and the Bomba house.'),
+  ],
+  lieksa: [
+    a('리에크사 시내', 'Lieksa centre', 'Lieksa', '처음 가는 여행에 추천|Best for a first visit', '역과 박물관이 가깝습니다.|Near the station and the museum.'),
+  ],
+  ilomantsi: [
+    a('일로만치에서 묵기', 'In Ilomantsi', 'Ilomantsi', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('요엔수에서 다녀오기', 'Base in Joensuu', 'Joensuu', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간 15분입니다.|About 1 hr 15 min by bus.'),
+  ],
+  kristinestad: [
+    a('크리스티넨카우풍키에서 묵기', 'In Kristinestad', 'Kristinestad / Kristiinankaupunki', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('바사에서 다녀오기', 'Base in Vaasa', 'Vaasa', '거점에서 다녀오기|Day trip from a base', '버스로 약 1시간 40분입니다.|About 1 hr 40 min by bus.'),
+  ],
+  heinola: [
+    a('헤이놀라에서 묵기', 'In Heinola', 'Heinola', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('라티에서 다녀오기', 'Base in Lahti', 'Lahti', '거점에서 다녀오기|Day trip from a base', '버스로 약 35분입니다.|About 35 min by bus.'),
+  ],
+  kalajoki: [
+    a('히에카새르캣', 'Hiekkasärkät', 'Kalajoen Hiekkasärkät', '처음 가는 여행에 추천|Best for a first visit', '해변과 휴양 시설이 모여 있습니다.|Beside the beach and holiday facilities.'),
+  ],
+  kuhmo: [
+    a('쿠모 시내', 'Kuhmo centre', 'Kuhmo', '처음 가는 여행에 추천|Best for a first visit', '유민케코와 아트 센터가 가깝습니다.|Near Juminkeko and the arts centre.'),
+  ],
+  sodankyla: [
+    a('소단퀼레 마을', 'Sodankylä village', 'Sodankylä', '처음 가는 여행에 추천|Best for a first visit', '교회와 미술관이 걸어서 닿습니다.|The church and gallery on foot.'),
+  ],
+  hetta: [
+    a('헤타 마을', 'Hetta village', 'Hetta', '처음 가는 여행에 추천|Best for a first visit', '자연 센터와 호숫가가 가깝습니다.|Near the nature centre and the lake.'),
+  ],
+  utsjoki: [
+    a('우츠요키 마을', 'Utsjoki village', 'Utsjoki', '처음 가는 여행에 추천|Best for a first visit', '교회와 강, 다리가 가깝습니다.|Near the church, river and bridge.'),
+  ],
+  salla: [
+    a('살라 툰투리', 'Sallatunturi', 'Sallatunturi', '처음 가는 여행에 추천|Best for a first visit', '스키장과 국립공원 트레일이 가깝습니다.|Near the ski slopes and park trails.'),
+  ],
+  eckero: [
+    a('에케뢰에서 묵기', 'In Eckerö', 'Eckerö', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('마리에함에서 다녀오기', 'Base in Mariehamn', 'Mariehamn', '거점에서 다녀오기|Day trip from a base', '버스로 약 40분입니다.|About 40 min by bus.'),
+  ],
   uppsala: [
     a('스톡홀름에서 다녀오기', 'Base in Stockholm', 'Stockholm Central Station', '당일치기|Day trip', '기차로 40~50분입니다. 스톡홀름 교통 구역 밖이라 요금을 더 내야 합니다.|40–50 minutes by train; it lies outside the Stockholm fare zone, so the ticket costs extra.'),
     a('대성당·퓌리스강 주변', 'Around the cathedral and Fyris river', 'Uppsala centrum', '걸어서 대학 도시 구경|The university town on foot', '대성당과 박물관, 정원, 대학 건물을 걸어서 다닙니다.|The cathedral, museums, gardens and university buildings on foot.'),
