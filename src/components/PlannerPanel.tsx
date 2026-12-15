@@ -24,7 +24,7 @@ function parseDate(value: string) {
 }
 
 /** Builds a day-by-day plan for the city from a few conditions; saving it makes it the traveller's own plan. */
-export function PlannerPanel({ city }: { city: City }) {
+export function PlannerPanel({ city, planKey = city.id }: { city: City; planKey?: string }) {
   const { lang } = useLanguage()
   const trip = useTrip()
   const [open, setOpen] = useState(false)
@@ -115,11 +115,11 @@ export function PlannerPanel({ city }: { city: City }) {
     return holidays.find((h) => h.date === day)
   }
   const filled = result?.days.filter((d) => d.stops.length > 0) ?? []
-  const hasPlan = city.id in trip.plans
+  const hasPlan = planKey in trip.plans
   const save = () => {
     if (!result) return
     setPlan(
-      city.id,
+      planKey,
       result.days.flatMap((d, i) => {
         if (d.stops.length === 0) return []
         const label = dateLabel(i)

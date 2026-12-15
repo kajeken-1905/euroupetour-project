@@ -7,7 +7,7 @@ import { getCity, getPlace, loadedCities, useCountryData } from '../data/country
 import { loadAllGateways } from '../data/gateways'
 import { t } from '../i18n/ui'
 import type { City, CityHighlight, Gateway, Place } from '../types'
-import { mergeTrip, parseTrip, removeFavorites, setRoute, useTrip } from '../trip/store'
+import { mergeTrip, parseTrip, removeFavorites, setRoute, useTrip, planCityId } from '../trip/store'
 import { mergeVisits, parseVisits, useVisitedPlaces } from '../hooks/useVisitedPlaces'
 
 let highlightCity: Map<string, City> | undefined
@@ -41,7 +41,7 @@ function TripView() {
   }, [hasGateways])
 
   const plans = Object.entries(trip.plans)
-    .map(([cityId, days]) => ({ city: getCity(cityId), days }))
+    .map(([key, days]) => ({ city: getCity(planCityId(key)), days }))
     .filter((p): p is { city: City; days: typeof p.days } => !!p.city)
 
   const groups = new Map<string, { city: City; highlights: CityHighlight[]; places: Place[]; gateways: Gateway[] }>()

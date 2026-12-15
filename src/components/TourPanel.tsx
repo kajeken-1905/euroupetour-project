@@ -4,7 +4,7 @@ import { useLanguage } from '../contexts/LanguageContext'
 import { getCity } from '../data/countryData'
 import { getCityRoutes, getRoutesBetween, getSurfacePath } from '../data/routes'
 import { t } from '../i18n/ui'
-import { clearPlans, setRoute, setRouteDate, useTrip } from '../trip/store'
+import { clearPlans, setRoute, setRouteDate, useTrip, visitAt, visitPlanKey } from '../trip/store'
 import type { City, CityRoute, Lang } from '../types'
 import { search } from '../utils/search'
 import { shareUrl } from '../trip/share'
@@ -121,9 +121,12 @@ export function TourPanel() {
     const nextDates = [...dates]
     const [id] = next.splice(index, 1)
     const [date] = nextDates.splice(index, 1)
+    const order = ids.map((_, i) => i)
+    const [moved] = order.splice(index, 1)
     next.splice(index + by, 0, id)
     nextDates.splice(index + by, 0, date)
-    setRoute(next, nextDates)
+    order.splice(index + by, 0, moved)
+    setRoute(next, nextDates, order)
   }
 
   let known = 0
@@ -137,11 +140,12 @@ export function TourPanel() {
   }
   const legs = Math.max(stops.length - 1, 0)
   const hasPlans = Object.keys(trip.plans).length > 0
-  // A city on the route twice shows its plan at its first stop only.
-  const planAt = (i: number) => ids.indexOf(ids[i]) === i && ids[i] in trip.plans
+  // A city on the route twice has a plan for each visit: the city id for the first, `cityId@n` after that.
+  const keyAt = (i: number) => visitPlanKey(ids[i], visitAt(ids, i))
+  const planAt = (i: number) => keyAt(i) in trip.plans
   const legKey = (i: number) => `leg:${ids[i - 1]}>${ids[i]}`
   const toggleKeys = [
-    ...stops.flatMap((_, i) => [...(planAt(i) ? [`plan:${ids[i]}`] : []), ...(i > 0 ? [legKey(i)] : [])]),
+    ...stops.flatMap((_, i) => [...(planAt(i) ? [`plan:${keyAt(i)}`] : []), ...(i > 0 ? [legKey(i)] : [])]),
     ...planned.map((c) => `plan:${c.id}`),
   ]
   const allOpen = toggleKeys.length > 0 && toggleKeys.every(openKeys.isOpen)
@@ -250,20 +254,25 @@ export function TourPanel() {
                       type="button"
                       className="plan-icon-btn"
                       aria-label={`${city.name[lang]} — ${t('tourRemove', lang)}`}
-                      onClick={() => setRoute(ids.filter((_, n) => n !== i), dates.filter((_, n) => n !== i))}
+                      onClick={() =>
+                        setRoute(
+                          ids.filter((_, n) => n !== i),
+                          dates.filter((_, n) => n !== i),
+                          ids.map((_, n) => n).filter((n) => n !== i),
+                        )
+                      }
                     >
                       ×
                     </button>
                   </div>
-                  {ids.indexOf(city.id) === i ? (
-                    <div className="tour-stop-plan">
-                      <TripCityPlan
-                        city={city}
-                        open={openKeys.isOpen(`plan:${city.id}`)}
-                        onToggle={() => openKeys.toggle(`plan:${city.id}`)}
-                      />
-                    </div>
-                  ) : null}
+                  <div className="tour-stop-plan">
+                    <TripCityPlan
+                      city={city}
+                      visit={visitAt(ids, i)}
+                      open={openKeys.isOpen(`plan:${keyAt(i)}`)}
+                      onToggle={() => openKeys.toggle(`plan:${keyAt(i)}`)}
+                    />
+                  </div>
                 </li>
               )
             })}

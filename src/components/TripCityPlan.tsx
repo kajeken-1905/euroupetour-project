@@ -4,7 +4,7 @@ import type { City } from '../types'
 import { useLanguage } from '../contexts/LanguageContext'
 import { getPlace } from '../data/countryData'
 import { t } from '../i18n/ui'
-import { setPlan, useTrip } from '../trip/store'
+import { setPlan, useTrip, visitPlanKey } from '../trip/store'
 import { directionsUrl } from '../utils/directions'
 import { MyPlanPanel } from './MyPlanPanel'
 
@@ -52,18 +52,31 @@ export function useOpenKeys() {
 /**
  * A city's own plan inside the trip timeline on the home screen: a one-line summary that opens to the days, an edit
  * mode with the same editor as the city screen, and delete. Without a plan it links to the city to make one.
+ * `visit` (1-based) picks the plan of a repeat visit when the city is on the route more than once.
  */
-export function TripCityPlan({ city, open, onToggle }: { city: City; open: boolean; onToggle: () => void }) {
+export function TripCityPlan({
+  city,
+  visit = 1,
+  open,
+  onToggle,
+}: {
+  city: City
+  visit?: number
+  open: boolean
+  onToggle: () => void
+}) {
   const { lang } = useLanguage()
   const trip = useTrip()
   const navigate = useNavigate()
   const [editing, setEditing] = useState(false)
   const [confirming, setConfirming] = useState(false)
-  const days = trip.plans[city.id]
+  const planKey = visitPlanKey(city.id, visit)
+  const days = trip.plans[planKey]
+  const cityLink = visit > 1 ? `/city/${city.id}?visit=${visit}` : `/city/${city.id}`
 
   if (!days) {
     return (
-      <Link className="trip-plan-make" to={`/city/${city.id}`}>
+      <Link className="trip-plan-make" to={cityLink}>
         ＋ {t('tripMakePlan', lang)} →
       </Link>
     )
@@ -73,7 +86,7 @@ export function TripCityPlan({ city, open, onToggle }: { city: City; open: boole
   const mapsUrls = new Map<string, string>(city.highlights.map((h) => [h.id, h.mapsUrl]))
   const stopCount = days.reduce((n, d) => n + d.stops.length, 0)
   const openStop = (id: string) =>
-    names.has(id) ? navigate(`/city/${city.id}`, { state: { highlightId: id } }) : navigate(`/place/${id}`)
+    names.has(id) ? navigate(cityLink, { state: { highlightId: id } }) : navigate(`/place/${id}`)
 
   return (
     <div className="trip-plan-block">
@@ -83,7 +96,7 @@ export function TripCityPlan({ city, open, onToggle }: { city: City; open: boole
       </button>
       {!open ? null : editing ? (
         <>
-          <MyPlanPanel city={city} embedded onStop={openStop} />
+          <MyPlanPanel city={city} planKey={planKey} embedded onStop={openStop} />
           <div className="plan-actions">
             <button type="button" className="plan-btn" onClick={() => setEditing(false)}>
               {t('tripEditDone', lang)}
@@ -125,7 +138,7 @@ export function TripCityPlan({ city, open, onToggle }: { city: City; open: boole
                   type="button"
                   className="plan-btn plan-btn-danger"
                   onClick={() => {
-                    setPlan(city.id, undefined)
+                    setPlan(planKey, undefined)
                     setConfirming(false)
                   }}
                 >

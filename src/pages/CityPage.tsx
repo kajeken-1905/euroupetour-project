@@ -34,6 +34,7 @@ import { SeasonPanel } from '../components/SeasonPanel'
 import { CityFestivals } from '../components/FestivalsPanel'
 import { ForecastPanel } from '../components/ForecastPanel'
 import { MyPlanPanel } from '../components/MyPlanPanel'
+import { visitPlanKey } from '../trip/store'
 import { FootballClubsPanel } from '../components/FootballPanel'
 import { t } from '../i18n/ui'
 import { bilingualName, titleNames } from '../utils/placeNames'
@@ -61,7 +62,11 @@ function CityView() {
   const gateways = (useGateways(city?.countryId ?? '') ?? []).filter((g) => g.cityId === cityId)
 
   // Arriving from search: jump to the highlight once the shell has reset its scroll position.
-  const highlightId = (useLocation().state as { highlightId?: string } | null)?.highlightId
+  const location = useLocation()
+  const highlightId = (location.state as { highlightId?: string } | null)?.highlightId
+  // `?visit=n` (from the home route, n ≥ 2): the plan panels work on that repeat visit's own plan.
+  const visit = Math.max(1, Math.floor(Number(new URLSearchParams(location.search).get('visit')) || 1))
+  const planKey = visitPlanKey(cityId, visit)
   useEffect(() => {
     if (!highlightId) return
     const timer = setTimeout(() => {
@@ -116,15 +121,17 @@ function CityView() {
       <ForecastPanel city={city} />
       <SeasonPanel city={city} />
 
-      <MyPlanPanel city={city} />
+      {visit > 1 ? <p className="phase-note plan-visit-note">{t('planVisitNote', lang).replace('{n}', String(visit))}</p> : null}
 
-      <ItineraryPanel city={city} />
+      <MyPlanPanel city={city} planKey={planKey} />
 
-      <PlannerPanel city={city} />
+      <ItineraryPanel city={city} planKey={planKey} />
+
+      <PlannerPanel city={city} planKey={planKey} />
 
       <DayTripsPanel cityId={city.id} />
 
-      <CityMap city={city} />
+      <CityMap city={city} planKey={planKey} />
 
       <p className="section-label">{t('highlights', lang)}</p>
       <p className="phase-note" style={{ marginTop: 0 }}>

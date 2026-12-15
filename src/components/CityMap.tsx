@@ -10,13 +10,13 @@ import type { MapPin } from './CityMapView'
 const CityMapView = lazy(() => import('./CityMapView'))
 
 /** Highlights of one city on a street map; only places whose position two sources agree on get a pin. */
-export function CityMap({ city }: { city: City }) {
+export function CityMap({ city, planKey = city.id }: { city: City; planKey?: string }) {
   const { lang } = useLanguage()
   const [open, setOpen] = useState(false)
   const [geo, setGeo] = useState<Record<string, [number, number]> | null>(null)
   const [clubs, setClubs] = useState<FootballClub[]>([])
   const [day, setDay] = useState(-1)
-  const plan = useTrip().plans[city.id]
+  const plan = useTrip().plans[planKey]
 
   useEffect(() => {
     setOpen(false)

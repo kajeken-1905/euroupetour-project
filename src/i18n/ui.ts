@@ -431,6 +431,7 @@ export const ui = {
   tourCollapseAll: { ko: '모두 접기', en: 'Collapse all' },
   tripPlansOffRoute: { ko: '경로에 없는 도시의 일정', en: 'Plans for cities not on the route' },
   tripMakePlan: { ko: '이 도시 일정 만들기', en: 'Make a plan for this city' },
+  planVisitNote: { ko: '여행 경로의 {n}번째 방문 일정을 만들고 고칩니다.', en: 'You are making and editing the plan for visit {n} on your route.' },
   tripPlanSummary: { ko: '내 일정 {n}일 · {s}곳', en: '{n}-day plan · {s} stops' },
   tripEditPlan: { ko: '일정 편집', en: 'Edit plan' },
   tripEditDone: { ko: '편집 끝', en: 'Done' },

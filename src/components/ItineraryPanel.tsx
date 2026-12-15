@@ -51,9 +51,9 @@ export function jump(id: string) {
   document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'center' })
 }
 
-export function ItineraryPanel({ city }: { city: City }) {
+export function ItineraryPanel({ city, planKey = city.id }: { city: City; planKey?: string }) {
   const { lang } = useLanguage()
-  const hasPlan = city.id in useTrip().plans
+  const hasPlan = planKey in useTrip().plans
   const itinerary = getCityItinerary(city.id)
   if (!itinerary) return null
 
@@ -140,7 +140,7 @@ export function ItineraryPanel({ city }: { city: City }) {
             <button
               type="button"
               className="plan-btn"
-              onClick={() => setPlan(city.id, days.map((d) => ({ ...(d.title ? { title: d.title } : {}), stops: d.stops })))}
+              onClick={() => setPlan(planKey, days.map((d) => ({ ...(d.title ? { title: d.title } : {}), stops: d.stops })))}
             >
               {t('planImport', lang)}
             </button>

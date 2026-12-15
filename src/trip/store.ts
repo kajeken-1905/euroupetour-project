@@ -11,7 +11,8 @@ export interface TripData {
   highlights: string[]
   /** Saved place ids. */
   places: string[]
-  /** City id → the user's own day-by-day plan. */
+  /** Plan key → the user's own day-by-day plan. The key is the city id, or `cityId@n` for the nth visit (n ≥ 2) of a
+   * city that is on the route more than once. */
   plans: Record<string, PlanDay[]>
   /** City ids in travel order; a city may appear twice (a round trip). */
   route: string[]
@@ -144,7 +145,24 @@ export function toggleBeen(kind: FavoriteKind, id: string) {
   commit({ ...data, [key]: list.includes(id) ? list.filter((v) => v !== id) : [...list, id] })
 }
 
-/** Save a city's plan, or drop it when `days` is undefined. */
+/** Plan key of the nth visit (1-based) to a city: the city id itself for the first visit, `cityId@n` after that. */
+export function visitPlanKey(cityId: string, visit = 1): string {
+  return visit > 1 ? `${cityId}@${visit}` : cityId
+}
+
+/** The city id a plan key belongs to. */
+export function planCityId(key: string): string {
+  return key.split('@')[0]
+}
+
+/** Which visit (1-based) to its city the route stop at `index` is. */
+export function visitAt(route: string[], index: number): number {
+  let n = 0
+  for (let i = 0; i <= index; i += 1) if (route[i] === route[index]) n += 1
+  return n
+}
+
+/** Save a plan (by city id or visit plan key), or drop it when `days` is undefined. */
 export function setPlan(cityId: string, days: PlanDay[] | undefined) {
   const plans = { ...data.plans }
   if (days) plans[cityId] = days
@@ -161,9 +179,36 @@ export function clearPlans() {
  * Replace the multi-city route. Without `dates`, a stop keeps its visit date when the same city stays in the same
  * position (adding cities at the end keeps every date); other stops start without one.
  */
-export function setRoute(route: string[], dates?: string[]) {
+export function setRoute(route: string[], dates?: string[], from?: number[]) {
   const routeDates = route.map((id, i) => (dates ? (dates[i] ?? '') : data.route[i] === id ? (data.routeDates[i] ?? '') : ''))
-  commit({ ...data, route, routeDates })
+  commit({ ...data, route, routeDates, plans: from ? movePlans(data.route, route, from) : data.plans })
+}
+
+/**
+ * Keep each visit's plan with its stop when stops are moved or removed. `from[i]` is the old index of new stop `i`.
+ * Only cities with a repeat visit (before or after) are touched; a plan of a visit that was removed is dropped,
+ * except a first-visit plan whose city has left the route, which stays as a plan off the route.
+ */
+function movePlans(oldRoute: string[], route: string[], from: number[]): Record<string, PlanDay[]> {
+  const count = (list: string[], id: string) => list.filter((v) => v === id).length
+  const repeated = new Set(oldRoute.filter((id) => count(oldRoute, id) > 1 || count(route, id) > 1))
+  if (repeated.size === 0) return data.plans
+  const plans = { ...data.plans }
+  for (const id of repeated) {
+    if (!route.includes(id)) {
+      for (const key of Object.keys(plans)) if (key.startsWith(`${id}@`)) delete plans[key]
+      continue
+    }
+    const kept: Record<string, PlanDay[]> = {}
+    route.forEach((cityId, i) => {
+      if (cityId !== id) return
+      const old = data.plans[visitPlanKey(id, visitAt(oldRoute, from[i]))]
+      if (old) kept[visitPlanKey(id, visitAt(route, i))] = old
+    })
+    for (const key of Object.keys(plans)) if (key === id || key.startsWith(`${id}@`)) delete plans[key]
+    Object.assign(plans, kept)
+  }
+  return plans
 }
 
 /** Set or clear ('') the visit date of the route stop at `index`. */

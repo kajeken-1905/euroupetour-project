@@ -31,10 +31,13 @@ function moveStop(days: PlanDay[], d: number, i: number, dir: -1 | 1): PlanDay[]
     where `onStop` opens a stop instead of scrolling to it. */
 export function MyPlanPanel({
   city,
+  planKey = city.id,
   embedded = false,
   onStop = jump,
 }: {
   city: City
+  /** Which plan to show: the city id, or `cityId@n` for a repeat visit. */
+  planKey?: string
   embedded?: boolean
   onStop?: (id: string) => void
 }) {
@@ -42,7 +45,7 @@ export function MyPlanPanel({
   const trip = useTrip()
   const [confirming, setConfirming] = useState(false)
   const [startDate, setStartDate] = useState('')
-  const days = trip.plans[city.id]
+  const days = trip.plans[planKey]
   if (!days) return null
 
   const highlightById = new Map(city.highlights.map((h) => [h.id, h]))
@@ -56,7 +59,7 @@ export function MyPlanPanel({
   const otherHighlights = city.highlights.filter((h) => !used.has(h.id) && !trip.highlights.includes(h.id))
   const canAdd = savedHighlights.length + savedPlaces.length + otherHighlights.length > 0
 
-  const save = (next: PlanDay[]) => setPlan(city.id, next)
+  const save = (next: PlanDay[]) => setPlan(planKey, next)
   const update = (d: number, stops: string[]) => save(days.map((day, i) => (i === d ? { ...day, stops } : day)))
 
   return (
@@ -180,7 +183,7 @@ export function MyPlanPanel({
           </button>
           {confirming ? (
             <>
-              <button type="button" className="plan-btn plan-btn-danger" onClick={() => setPlan(city.id, undefined)}>
+              <button type="button" className="plan-btn plan-btn-danger" onClick={() => setPlan(planKey, undefined)}>
                 {t('planClearConfirm', lang)}
               </button>
               <button type="button" className="plan-btn" onClick={() => setConfirming(false)}>
