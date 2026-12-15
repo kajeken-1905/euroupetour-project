@@ -7706,7 +7706,7 @@ export const cities: City[] = [
         name: { ko: "우스펜스키 대성당", en: "Uspenski Cathedral" },
         description: { ko: "카타야노카 언덕 위의 1868년 붉은 벽돌 정교회 성당으로, 서유럽에서 가장 큰 정교회 성당으로 꼽힙니다.", en: "The red-brick Orthodox cathedral of 1868 on the Katajanokka hill, often called the largest Orthodox church in Western Europe." },
         image: "/highlights/helsinki-8.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Uspenski%20Cathedral",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Uspenski%20Cathedral%20Helsinki",
         group: { ko: "원로원 광장과 항구", en: "Senate Square & harbour" },
       },
       {
@@ -7722,7 +7722,7 @@ export const cities: City[] = [
         name: { ko: "디자인 디스트릭트", en: "Design District" },
         description: { ko: "시내 남쪽 25개 남짓 거리에 핀란드 디자이너 가게와 빈티지, 갤러리가 모인 지구로, 디자인 박물관도 있습니다.", en: "Some 25 streets south of the centre packed with Finnish designer shops, vintage stores and galleries, plus the Design Museum." },
         image: "/highlights/helsinki-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Design%20District%20Helsinki",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Design%20District%20Helsinki&query_place_id=ChIJcUtXbckLkkYR0Zwn7BR2FAM",
         group: { ko: "원로원 광장과 항구", en: "Senate Square & harbour" },
       },
       {
@@ -7746,7 +7746,7 @@ export const cities: City[] = [
         name: { ko: "키아스마 현대 미술관", en: "Kiasma" },
         description: { ko: "건축가 스티븐 홀이 설계한 1998년 곡선 건물의 현대 미술관으로, 핀란드와 북유럽 현대 미술을 전시합니다.", en: "The contemporary art museum in Steven Holl’s curving 1998 building, showing Finnish and Nordic contemporary art." },
         image: "/highlights/helsinki-11.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kiasma%20Museum%20of%20Contemporary%20Art",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kiasma%20Helsinki",
         group: { ko: "중앙역과 퇴욀뢰", en: "Central Station & Töölö" },
       },
       {
@@ -7794,7 +7794,7 @@ export const cities: City[] = [
         name: { ko: "세우라사리 야외 박물관", en: "Seurasaari Open-Air Museum" },
         description: { ko: "다리로 건너는 숲 섬에 전국에서 옮겨 온 옛 농가와 교회를 모은 야외 박물관으로, 섬은 1년 내내 무료로 걸을 수 있습니다.", en: "An open-air museum of old farmhouses and a church moved from across Finland, on a wooded island reached by footbridge; the island itself is free to walk year-round." },
         image: "/highlights/helsinki-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Seurasaari",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Seurasaari%20Open-Air%20Museum",
         group: { ko: "중앙역과 퇴욀뢰", en: "Central Station & Töölö" },
       },
       {
@@ -7848,7 +7848,7 @@ export const cities: City[] = [
         name: { ko: "세 나라 국경 표석", en: "Three-Country Cairn" },
         description: { ko: "핀란드·스웨덴·노르웨이 국경이 만나는 호수 위 표석으로, 여름 배와 짧은 산행으로 갑니다.", en: "The cairn in the lake where Finland, Sweden and Norway meet, reached by summer boat and a short hike." },
         image: "/highlights/kilpisjarvi-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Treriksr%C3%B6set",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Three%20Country%20Cairn",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -7886,7 +7886,7 @@ export const cities: City[] = [
         name: { ko: "자연 센터 켈로카스", en: "Kellokas Nature Centre" },
         description: { ko: "국립공원 남쪽 안내센터로, 라플란드 자연 전시와 산책로 정보가 있습니다.", en: "The park’s southern visitor centre, with Lapland nature exhibits and trail information." },
         image: "/highlights/akaslompolo-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Luontokeskus%20Kellokas",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kellokas%20%C3%84k%C3%A4slompolo",
       },
       {
         id: "akaslompolo-h3",
@@ -7916,7 +7916,7 @@ export const cities: City[] = [
         name: { ko: "카우니스패 펠", en: "Kaunispää fell" },
         description: { ko: "마을 바로 위 펠 정상으로, 툰드라 언덕과 숲이 끝없이 펼쳐집니다.", en: "The fell top right above the village, with rolling tundra and forest all around." },
         image: "/highlights/saariselka-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kaunisp%C3%A4%C3%A4",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kaunisp%C3%A4%C3%A4%20Saariselk%C3%A4",
       },
       {
         id: "saariselka-h2",
@@ -7960,14 +7960,14 @@ export const cities: City[] = [
         name: { ko: "루카 펠과 스키장", en: "Ruka fell & ski resort" },
         description: { ko: "마을 위 펠의 스키장으로, 핀란드에서 시즌이 가장 일찍 열리는 곳 가운데 하나입니다.", en: "The ski area on the fell above the village, one of Finland’s earliest to open each season." },
         image: "/highlights/ruka-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ruka%20ski%20resort",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ruka%20Ski%20Resort&query_place_id=ChIJAQAAALRUKUQRpBCCausW1Pg",
       },
       {
         id: "ruka-h2",
         name: { ko: "작은 곰의 길", en: "Little Bear’s Ring (Pieni Karhunkierros)" },
         description: { ko: "유우마에서 시작하는 약 12km 순환 산책로로, 흔들다리와 뮐뤼코스키 물레방앗간을 지납니다.", en: "A roughly 12 km loop from Juuma over suspension bridges and past the Myllykoski mill." },
         image: "/highlights/ruka-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pieni%20Karhunkierros",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pieni%20Karhunkierros%20Circle%20Trail",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -8005,7 +8005,7 @@ export const cities: City[] = [
         name: { ko: "세를라키우스 미술관 괴스타", en: "Serlachius Museum Gösta" },
         description: { ko: "호숫가 영주 저택과 2014년 지은 목조 별관에 핀란드 황금기 회화와 현대 미술을 전시합니다.", en: "A lakeside manor and a timber pavilion added in 2014, showing Finnish Golden Age painting and contemporary art." },
         image: "/highlights/mantta-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Serlachius%20G%C3%B6sta",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=G%C3%B6sta%20Serlachius%20Museum%2C%20Museum%20of%20Art&query_place_id=ChIJs4gzi0Fnj0YRPFcQ5eCS6Y0",
       },
       {
         id: "mantta-h2",
@@ -8062,7 +8062,7 @@ export const cities: City[] = [
         name: { ko: "아스투반살미 암각화", en: "Astuvansalmi rock paintings" },
         description: { ko: "호숫가 절벽에 붉은 흙으로 그린 선사시대 암각화로, 배로 가까이 볼 수 있습니다.", en: "Prehistoric paintings in red ochre on a lakeside cliff, best seen up close by boat." },
         image: "/highlights/mikkeli-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Astuvansalmen%20kalliomaalaukset",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Astuvansalmi%20rock%20paintings&query_place_id=ChIJ--wTaiB6kEYRvdhj_6BVX2Y",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -8085,7 +8085,7 @@ export const cities: City[] = [
         name: { ko: "우코콜리 정상", en: "Ukko-Koli summit" },
         description: { ko: "해발 347m 바위 정상으로, 피엘리넨 호수와 섬들이 한눈에 보입니다.", en: "The 347 m rocky summit, with the whole of Lake Pielinen and its islands below." },
         image: "/highlights/koli-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ukko-Koli",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ukko-Koli&query_place_id=ChIJv5uyTACNnEYRwHGMJwEgYgk",
       },
       {
         id: "koli-h2",
@@ -8121,7 +8121,7 @@ export const cities: City[] = [
         name: { ko: "살트카레트 전망탑", en: "Saltkaret observation tower" },
         description: { ko: "뵈르쾨섬 스베드예함의 전망탑으로, 바위섬이 흩어진 크바르켄 군도가 내려다보입니다.", en: "A lookout tower at Svedjehamn on Björkö, looking over the boulder-strewn islands of the Kvarken." },
         image: "/highlights/vaasa-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Saltkaret%20Svedjehamn",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Saltkaret%20Observation%20Tower",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -8144,7 +8144,7 @@ export const cities: City[] = [
         name: { ko: "옛 바사", en: "Old Vaasa" },
         description: { ko: "1852년 큰불로 사라진 옛 도시 터로, 교회 폐허와 옛 항소법원 건물이 남아 있습니다.", en: "The site of the old town destroyed by fire in 1852, with church ruins and the former court of appeal." },
         image: "/highlights/vaasa-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vanha%20Vaasa",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gamla%20Vasa%20ruins",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -8181,14 +8181,14 @@ export const cities: City[] = [
         name: { ko: "포리 미술관", en: "Pori Art Museum" },
         description: { ko: "강변의 옛 세관 건물을 쓰는 현대 미술관입니다.", en: "A contemporary art museum in the former customs house on the river." },
         image: "/highlights/pori-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Porin%20taidemuseo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pori%20Art%20Museum",
       },
       {
         id: "pori-h4",
         name: { ko: "위테리 해변", en: "Yyteri beach" },
         description: { ko: "수 km 이어지는 모래 해변과 모래언덕으로, 여름 휴양지입니다.", en: "Several kilometres of sandy beach and dunes, a summer resort." },
         image: "/highlights/pori-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Yyterin%20hiekkarannat",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Yyterin%20sannat&query_place_id=ChIJXWmug8WjiUYRvkU_f_UW6Qg",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -8211,21 +8211,21 @@ export const cities: City[] = [
         name: { ko: "항코 빌라 거리", en: "Hanko villas" },
         description: { ko: "해변 공원을 따라 휴양지 시절의 장식 목조 빌라가 줄지어 있습니다.", en: "Ornate wooden villas from the resort era lined up along the seaside park." },
         image: "/highlights/hanko-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Appelgrenintie%20Hanko",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Villa%20Tellina%20Hanko",
       },
       {
         id: "hanko-h2",
         name: { ko: "항코 급수탑 전망대", en: "Hanko Water Tower" },
         description: { ko: "언덕 위 급수탑 꼭대기 전망대에서 섬과 바다가 내려다보입니다.", en: "A lookout at the top of the hilltop water tower over the islands and sea." },
         image: "/highlights/hanko-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hangon%20vesitorni",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hangon%20vesitorni%20Vartiovuori",
       },
       {
         id: "hanko-h3",
         name: { ko: "항코 해변", en: "Hanko beaches" },
         description: { ko: "30km 넘게 이어지는 모래 해변으로, 시내 가까운 플라겐이 가장 붐빕니다.", en: "More than 30 km of sandy beaches, the busiest being Plagen near the centre." },
         image: "/highlights/hanko-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plagen%20Hanko",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plagen%20Beach&query_place_id=ChIJj9ukn2TjjEYRRTNDNZIzRIM",
       },
       {
         id: "hanko-h4",
@@ -8276,7 +8276,7 @@ export const cities: City[] = [
         name: { ko: "에케네스 옛 시가지", en: "Ekenäs old town" },
         description: { ko: "바닷가 목조 가옥 골목이 남은 라세보리 시의 옛 중심가입니다.", en: "Lanes of wooden houses by the sea in the old centre of Raseborg town." },
         image: "/highlights/fiskars-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Eken%C3%A4s%20gamla%20stan",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Eken%C3%A4s%20kyrka%20Raseborg",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -8422,7 +8422,7 @@ export const cities: City[] = [
         name: { ko: "라티 스키 점프대와 스포츠 센터", en: "Lahti ski jumps & Sports Centre" },
         description: { ko: "노르딕 스키 대회가 열리는 살파우셀캐 능선의 스키 점프대로, 도시 어디서나 보입니다.", en: "Ski jumps on the Salpausselkä ridge where the Nordic ski events are held, visible from all over town." },
         image: "/highlights/lahti-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lahden%20hyppyrim%C3%A4et",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Salpausselk%C3%A4%20Ski%20Jumps",
       },
       {
         id: "lahti-h2",
@@ -8436,7 +8436,7 @@ export const cities: City[] = [
         name: { ko: "말바 미술관", en: "Malva" },
         description: { ko: "옛 양조장 건물을 고쳐 2023년에 문을 연 미술관으로, 포스터 미술관 소장품도 함께 보여 줍니다.", en: "An art museum opened in 2023 in a converted brewery building, including the Poster Museum’s collection." },
         image: "/highlights/lahti-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Malva%20Lahti",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lahti%20Museum%20of%20Visual%20Arts%20Malva",
       },
       {
         id: "lahti-h4",
@@ -8450,7 +8450,7 @@ export const cities: City[] = [
         name: { ko: "라티 항구", en: "Lahti harbour" },
         description: { ko: "베시예르비 호숫가 산책로로, 여름엔 유람선과 카페가 붐빕니다.", en: "The lakeside promenade on Vesijärvi, busy with cruise boats and cafés in summer." },
         image: "/highlights/lahti-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lahden%20satama",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lahti%20Harbour&query_place_id=ChIJN-arwAApjkYRZ60yhenm24A",
       }
     ],
   },
@@ -8493,7 +8493,7 @@ export const cities: City[] = [
         name: { ko: "하투라 성 십자가 교회", en: "Hattula Church of the Holy Cross" },
         description: { ko: "14세기 붉은 벽돌 교회로, 안쪽 벽과 천장이 중세 벽화로 덮여 있습니다.", en: "A 14th-century red-brick church whose walls and vaults are covered in medieval paintings." },
         image: "/highlights/hameenlinna-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hattulan%20Pyh%C3%A4n%20Ristin%20kirkko",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Holy%20Cross%20Church%20Hattula",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -8545,14 +8545,14 @@ export const cities: City[] = [
         name: { ko: "루오스타린매키 수공예 박물관", en: "Luostarinmäki Handicrafts Museum" },
         description: { ko: "1827년 대화재에서 살아남은 목조 동네를 그대로 박물관으로 만든 곳으로, 옛 공방에서 장인들이 일하는 모습을 봅니다.", en: "The one wooden neighbourhood that survived the Great Fire of 1827, kept as a museum where craftspeople work in the old workshops." },
         image: "/highlights/turku-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Luostarinm%C3%A4ki",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Luostarinm%C3%A4ki%20Museum%20Quarter",
       },
       {
         id: "turku-h3",
         name: { ko: "아우라 강", en: "Aura River" },
         description: { ko: "시내를 가로지르는 강으로, 둑을 따라 카페와 배 식당이 이어지고 1904년부터 다닌 무료 나룻배 푀리로 건넙니다.", en: "The river through the centre, lined with cafés and boat restaurants; cross on the Föri, a free ferry running since 1904." },
         image: "/highlights/turku-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Aura%20River%20turku",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=F%C3%B6ri%20Turku",
       },
       {
         id: "turku-h9",
@@ -8610,7 +8610,7 @@ export const cities: City[] = [
         name: { ko: "난탈리 구시가", en: "Naantali Old Town" },
         description: { ko: "18~19세기 목조 집이 자갈길을 따라 늘어선 구시가로, 항구 산책로의 카페와 이어집니다.", en: "Cobbled lanes of 18th- and 19th-century wooden houses running down to the cafés of the harbour promenade." },
         image: "/highlights/naantali-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=60.46732,22.01738",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Naantalin%20vanha%20kaupunki",
       },
       {
         id: "naantali-h3",
@@ -8624,7 +8624,7 @@ export const cities: City[] = [
         name: { ko: "쿨타란타", en: "Kultaranta" },
         description: { ko: "핀란드 대통령의 여름 별장으로, 장미 정원이 유명한 넓은 정원을 여름 가이드 투어로 봅니다.", en: "The Finnish President’s summer residence, whose large gardens, famous for roses, are seen on guided tours in summer." },
         image: "/highlights/naantali-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kultaranta",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kultaranta%20Naantali",
       }
     ],
   },
@@ -8660,7 +8660,7 @@ export const cities: City[] = [
         name: { ko: "옛 시청과 마렐라", en: "Old Town Hall & Marela" },
         description: { ko: "라우마 박물관이 운영하는 1776년 옛 시청과 선주의 저택 마렐라로, 레이스와 항해의 역사를 봅니다.", en: "The 1776 Old Town Hall and the shipowner’s house Marela, run by the Rauma Museum, telling the story of lace and seafaring." },
         image: "/highlights/rauma-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rauman%20museo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rauma%20Museum%20Old%20Town%20Hall",
       },
       {
         id: "rauma-h4",
@@ -8712,7 +8712,7 @@ export const cities: City[] = [
         name: { ko: "보마르순드 요새 유적", en: "Bomarsund Fortress" },
         description: { ko: "19세기 러시아가 쌓다가 1854년 크림 전쟁 때 영국·프랑스 함대에 무너진 요새의 폐허입니다.", en: "The ruins of a 19th-century Russian fortress destroyed by British and French ships in 1854 during the Crimean War." },
         image: "/highlights/mariehamn-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bomarsund",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bomarsund%20f%C3%A4stningsruin%20Sund",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -8742,7 +8742,7 @@ export const cities: City[] = [
         name: { ko: "핀레이슨 지구", en: "Finlayson area" },
         description: { ko: "1820년 스코틀랜드인 핀레이슨이 세운 면직 공장 단지로, 지금은 박물관과 영화관, 카페가 들어 있습니다.", en: "The cotton-mill complex founded by the Scot James Finlayson in 1820, now filled with museums, a cinema and cafés." },
         image: "/highlights/tampere-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Finlayson%20Tampere",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Finlaysonin%20alue%20Tampere",
       },
       {
         id: "tampere-h6",
@@ -8770,7 +8770,7 @@ export const cities: City[] = [
         name: { ko: "피니키 전망탑", en: "Pyynikki tower" },
         description: { ko: "빙하가 남긴 긴 언덕 위의 1929년 전망탑으로, 두 호수를 내려다보고 1층 카페의 도넛이 유명합니다.", en: "A 1929 observation tower on a glacial ridge looking over two lakes, famous for the doughnuts in its café." },
         image: "/highlights/tampere-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pyynikki%20Observation%20Tower",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%ED%93%8C%EB%8B%89%ED%82%A4%20%EC%A0%84%EB%A7%9D%ED%83%91&query_place_id=ChIJDaXWYbvZjkYR1eW2YTpGZsU",
       },
       {
         id: "tampere-h8",
@@ -8784,14 +8784,14 @@ export const cities: City[] = [
         name: { ko: "라우하니에미 공중 사우나", en: "Rauhaniemi folk spa" },
         description: { ko: "1929년부터 이어 온 호숫가 공중 사우나로, 사우나 뒤 1년 내내 호수에 들어갑니다. 겨울엔 얼음 구멍입니다.", en: "A lakeside public sauna running since 1929; after the sauna, dip in the lake all year round—through a hole in the ice in winter." },
         image: "/highlights/tampere-9.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rauhaniemi%20kansankylpyl%C3%A4",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rauhaniemi%20Folk%20Spa",
       },
       {
         id: "tampere-h5",
         name: { ko: "사라스톤니에미", en: "Särkänniemi" },
         description: { ko: "호숫가의 놀이공원 단지로, 168m 전망탑 내시넬라와 수족관, 천문관이 있습니다. 놀이기구는 여름에만 엽니다.", en: "A lakeside amusement park with the 168 m Näsinneula tower, an aquarium and a planetarium; the rides open in summer only." },
         image: "/highlights/tampere-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=S%C3%A4rk%C3%A4nniemi%20tampere",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=S%C3%A4rk%C3%A4nniemi%20Amusement%20Park",
       },
     ],
   },
@@ -8828,7 +8828,7 @@ export const cities: City[] = [
         name: { ko: "페테예베시 옛 교회", en: "Petäjävesi Old Church" },
         description: { ko: "1760년대 통나무로 지은 시골 교회로 세계유산입니다.", en: "A country church built of logs in the 1760s, a World Heritage Site." },
         image: "/highlights/jyvaskyla-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pet%C3%A4j%C3%A4veden%20vanha%20kirkko",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pet%C3%A4j%C3%A4vesi%20Old%20Church",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -8836,7 +8836,7 @@ export const cities: City[] = [
         name: { ko: "하리우 언덕과 베실린나 전망탑", en: "Harju ridge & Vesilinna" },
         description: { ko: "시내 뒤 빙하 언덕의 숲길과 계단을 올라 옛 급수탑 베실린나 위에서 호수와 시내를 봅니다.", en: "Climb the forest paths and steps of the glacial ridge behind the centre to the old water tower, Vesilinna, for views over lake and town." },
         image: "/highlights/jyvaskyla-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vesilinna%20Jyv%C3%A4skyl%C3%A4",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vesilinna%20Observation%20Tower%20Jyv%C3%A4skyl%C3%A4",
       }
     ],
   },
@@ -8865,7 +8865,7 @@ export const cities: City[] = [
         name: { ko: "예트캔캠파 스모크 사우나", en: "Jätkänkämppä smoke sauna" },
         description: { ko: "호숫가의 대형 전통 스모크 사우나로, 사우나 뒤 호수에 들어가고 벌목꾼 오두막에서 핀란드 저녁을 먹습니다.", en: "A large traditional smoke sauna on the lakeshore; dip in the lake afterwards and eat a Finnish supper in the loggers’ cabin." },
         image: "/highlights/kuopio-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=J%C3%A4tk%C3%A4nk%C3%A4mpp%C3%A4",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=J%C3%A4tk%C3%A4nk%C3%A4mpp%C3%A4%20Lumberjack%20Lodge%20Kuopio",
       },
       {
         id: "kuopio-h3",
@@ -8879,7 +8879,7 @@ export const cities: City[] = [
         name: { ko: "정교회 박물관 리이사", en: "Orthodox Church Museum RIISA" },
         description: { ko: "카렐리아 수도원에서 옮겨 온 성화와 보물을 모은 핀란드 정교회 박물관입니다.", en: "The Finnish Orthodox Church museum, with icons and treasures brought from Karelian monasteries." },
         image: "/highlights/kuopio-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=RIISA%20Orthodox%20Church%20Museum",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Riisa%20Orthodox%20Church%20Museum%20Kuopio",
       }
     ],
   },
@@ -8908,7 +8908,7 @@ export const cities: City[] = [
         name: { ko: "리이히사리 사이마 박물관", en: "Riihisaari Lake Saimaa museum" },
         description: { ko: "성 옆 섬의 옛 곡물 창고에 사이마 호수의 자연과 물범, 호수 위 생활사를 전시합니다.", en: "An old granary on the island next to the castle, showing Lake Saimaa’s nature, its seals and life on the lake." },
         image: "/highlights/savonlinna-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Riihisaari",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Riihisaari%20%E2%80%93%20Savonlinnan%20museo&query_place_id=ChIJfzMduPZPmkYRAEknpn6BfWY",
       },
       {
         id: "savonlinna-h3",
@@ -8990,7 +8990,7 @@ export const cities: City[] = [
         name: { ko: "쇄빙선 삼포호 투어", en: "Icebreaker Sampo cruise" },
         description: { ko: "퇴역 쇄빙선을 타고 얼어붙은 바다를 깨며 나아간 뒤, 방수복을 입고 얼음 사이 바다에 떠 봅니다.", en: "Ride a retired icebreaker as it smashes through the frozen sea, then float among the ice floes in a survival suit." },
         image: "/highlights/kemi-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Icebreaker%20Sampo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sampo%20icebreaker%20Ajos%20Kemi",
         group: { ko: "투어로 다녀오기", en: "On a tour" },
       },
       {
@@ -9005,7 +9005,7 @@ export const cities: City[] = [
         name: { ko: "토르니오–하파란다", en: "Tornio–Haparanda" },
         description: { ko: "국경을 사이에 둔 핀란드·스웨덴 쌍둥이 도시로, 걸어서 국경을 넘고 두 나라에 걸친 골프장도 있습니다.", en: "Twin Finnish and Swedish towns on either side of the border, which you can cross on foot; even the golf course spans both countries." },
         image: "/highlights/kemi-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tornio",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tornion%20kirkko",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -9028,7 +9028,7 @@ export const cities: City[] = [
         name: { ko: "아르크티쿰", en: "Arktikum" },
         description: { ko: "강가로 뻗은 긴 유리 복도가 상징인 박물관으로, 북극 자연과 사미 문화, 라플란드 역사를 다룹니다.", en: "A museum known for its long glass corridor reaching towards the river, covering Arctic nature, Sámi culture and Lapland’s history." },
         image: "/highlights/rovaniemi-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Arktikum%20rovaniemi",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Arktikum%20Rovaniemi%20Pohjoisranta%204",
       },
       {
         id: "rovaniemi-h5",
@@ -9065,7 +9065,7 @@ export const cities: City[] = [
         name: { ko: "라누아 야생동물원", en: "Ranua Wildlife Park" },
         description: { ko: "시내 남쪽 약 80km의 북극 동물원으로, 북극곰과 순록, 스라소니 등 북극권 동물을 숲길을 따라 봅니다.", en: "An Arctic wildlife park about 80 km south of town, where forest paths lead past polar bears, reindeer, lynx and other northern animals." },
         image: "/highlights/rovaniemi-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ranua%20Wildlife%20Park",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ranua%20Zoo",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -9111,7 +9111,7 @@ export const cities: City[] = [
         name: { ko: "허스키·순록 썰매", en: "Husky & reindeer safari" },
         description: { ko: "허스키나 순록이 끄는 썰매를 타고 눈 덮인 숲을 달립니다.", en: "Glide through snowy forest on a sled pulled by huskies or reindeer." },
         image: "/highlights/levi-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Levi%20husky%20safari",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=husky%20safaris%20Levi%20Kittil%C3%A4",
         group: { ko: "투어로 다녀오기", en: "On a tour" },
       },
       {
@@ -9207,7 +9207,7 @@ export const cities: City[] = [
         name: { ko: "구시청 광장과 포르보 박물관", en: "Old Town Hall & Porvoo Museum" },
         description: { ko: "구시가 중심 광장의 1764년 옛 시청 건물로, 지금은 도시 역사와 미술을 보여 주는 포르보 박물관입니다.", en: "The 1764 Old Town Hall on the main square of the old town, now the Porvoo Museum of local history and art." },
         image: "/highlights/porvoo-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Porvoo%20old%20town%20shops",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Porvoo%20Old%20Town",
       },
       {
         id: "porvoo-h5",

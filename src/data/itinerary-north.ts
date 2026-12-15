@@ -138,7 +138,7 @@ export const itineraryNorth: Record<string, RawItinerary> = {
   helsinki: {
     days: [
       ['원로원 광장과 항구|Senate Square & harbour', 4, 18, 1, 8, 7, 3],
-      ['중앙역과 퇴욀뢰|Central Station & Töölö', 10, 9, 11, 17, 12, 16, 5, 14, 6],
+      ['중앙역과 퇴욀뢰|Central Station & Töölö', 10, 9, 11, 12, 16, 5, 14, 6],
       ['수오멘린나와 바닷가|Suomenlinna & seafront', 2, 13],
     ],
     trips: [['누크시오 국립공원|Nuuksio National Park', 15]],

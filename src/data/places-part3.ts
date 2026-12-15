@@ -321,19 +321,6 @@ export const placesPart3: Place[] = [
     image: '/places/hel-cf-2.jpg',
   },
   {
-    id: 'hel-cf-3',
-    cityId: 'helsinki',
-    category: 'cafe',
-    name: 'Good Life Coffee',
-    description: {
-      ko: '캘리오 지구의 스페셜티 커피 바.',
-      en: 'Specialty coffee bar in Kallio.',
-    },
-    address: 'Kolmas linja 17, 00530 Helsinki',
-    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Good+Life+Coffee+Helsinki',
-    priceLevel: '€€',
-  },
-  {
     id: 'hel-cf-4',
     cityId: 'helsinki',
     category: 'cafe',

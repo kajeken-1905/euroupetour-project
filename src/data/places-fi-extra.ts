@@ -13,7 +13,6 @@ export const placesFIExtra: Place[] = [
   place('turku-bakery-4', 'turku', 'bakery', 'Rebelle - Café Bakery Bistro', 'Eerikinkatu 7b, 20100 Turku', '직접 만든 케이크와 종일 브런치를 내는 카페 비스트로. 일·월요일은 쉬고 반려견 동반이 됩니다.', 'Café-bistro with house-made cakes and all-day brunch; closed Sundays and Mondays; dog-friendly.'),
   place('turku-cafe-1', 'turku', 'cafe', 'Café Art', 'Läntinen Rantakatu 5, 20100 Turku, Finland', '1992년에 문을 연 아우라 강변 극장 다리 옆 카페. 그림이 걸린 작은 방들이 이어지고, 여름엔 강가 테라스가 열립니다.', 'Café by the Theatre Bridge on the Aura river since 1992, with small rooms hung with paintings and a riverside summer terrace.'),
   place('turku-cafe-2', 'turku', 'cafe', 'Frukt Coffee Roasters', 'Graniittilinnankatu 2 k, 20100 Turku', '옛 카콜라 교도소 건물의 소규모 스페셜티 커피 로스터리. 시내 쇼룸·커피바도 있습니다.', 'Small-batch specialty roastery in the former Kakola prison, with a showroom and coffee bar downtown.'),
-  place('turku-korean-2', 'turku', 'korean', 'Yummy Korean Turku', 'Hämeenkatu 10, 20500 Turku', '투르쿠 중심가의 아시아식 뷔페 식당(탐페레의 Yummy Korean과 같은 계열).', 'All-you-can-eat Asian buffet in central Turku, related to Yummy Korean in Tampere.'),
 
   // —— tampere ——
   place('tampere-fine_dining-1', 'tampere', 'fine_dining', 'Kajo', 'Rautatienkatu 12, Tampere', '기차역 근처의 창작 요리 레스토랑. 미쉐린 가이드에 실려 있고 핀란드 제철 재료로 코스를 냅니다.', 'Creative tasting-menu restaurant near the station, listed in the MICHELIN Guide, using seasonal Finnish produce.'),
@@ -28,8 +27,6 @@ export const placesFIExtra: Place[] = [
   place('tampere-cafe-2', 'tampere', 'cafe', 'Thé Hidden', 'Hatanpään valtatie 6B, 33100 Tampere', '케이크와 라테·말차를 내는 작은 카페.', 'Small café with cakes, lattes and iced matcha.'),
   place('tampere-cafe-3', 'tampere', 'cafe', 'The Waffle Cafe Tampere', 'Ojakatu 2, 33100 Tampere', '탐메르 공원 옆 탐페레에서 가장 작은 석조 건물의 와플 카페. 단·짠 와플과 비건·글루텐프리 메뉴가 있습니다.', 'Waffle café in Tampere’s smallest stone house by Tammerpuisto, with sweet and savoury, vegan and gluten-free waffles.'),
   place('tampere-cafe-4', 'tampere', 'cafe', 'Café Metsonkulma', 'Puutarhakatu 20, 33230 Tampere', '샐러드와 케이크·커피를 내는 동네 카페. 비건 메뉴가 있고 야외석이 있습니다.', 'Neighbourhood café with salads, coffee and cake, vegan options and outdoor seating.'),
-  place('tampere-korean-2', 'tampere', 'korean', 'Han Guk Tampere', 'Puutarhakatu 12, Tampere', '탐페레 중심가 푸타르하카투의 한식당.', 'Korean restaurant on Puutarhakatu in central Tampere.'),
-  place('tampere-korean-3', 'tampere', 'korean', 'Yummy Korean Tampere', 'Hämeenkatu 10, Tampere', '하메엔카투의 한식당.', 'Korean restaurant on Hämeenkatu.'),
 
   // —— rovaniemi ——
   place('rovaniemi-fine_dining-1', 'rovaniemi', 'fine_dining', 'Ravintola Roka - Street Bistro', 'Ainonkatu 3, 96200 Rovaniemi', '2015년에 문을 연 25석짜리 동네 비스트로. 연어·훈제 송어·순록 요리가 있고 예약은 당일 전화로만 받습니다.', '25-seat neighbourhood bistro opened in 2015, with salmon, smoked vendace and reindeer; same-day phone bookings only.'),
@@ -44,7 +41,7 @@ export const placesFIExtra: Place[] = [
   // —— porvoo ——
   place('porvoo-fine_dining-1', 'porvoo', 'fine_dining', 'Restaurant VÅR', 'Papinkatu 17, 06100 Porvoo', '1920년대 초콜릿 공장 건물의 미쉐린 1스타 레스토랑. 지역 제철 재료로 코스를 냅니다. 예약이 어렵습니다.', 'Michelin one-star restaurant in a 1920s chocolate factory, serving tasting menus of local seasonal produce; hard to book.', { michelin: 'star1' }),
   place('porvoo-fine_dining-2', 'porvoo', 'fine_dining', 'Bistro Sinne', 'Läntinen Aleksanterinkatu 1, 06100 Porvoo', '제철 지역 식재료로 6코스 테이스팅 메뉴를 내는 비스트로. 여름~가을엔 가재 디너도 있고 예약을 권합니다.', 'Bistro serving a six-course tasting menu of seasonal local produce, with crayfish dinners late summer to autumn; booking recommended.'),
-  place('porvoo-bakery-1', 'porvoo', 'bakery', 'Brunberg Old Town Shop', 'Välikatu 4, 06100 Porvoo', '포르보 초콜릿·사탕 회사 브룬베리의 구시가 매장. 초콜릿 키스와 트러플이 있습니다.', 'Old Town shop of Porvoo sweets maker Brunberg, selling chocolate kisses and truffles.'),
+  place('porvoo-bakery-1', 'porvoo', 'bakery', 'Brunberg Old Town Shop', 'Välikatu 4, 06100 Porvoo', '포르보 초콜릿·사탕 회사 브룬베리의 구시가 매장. 초콜릿 키스와 트러플이 있습니다.', 'Old Town shop of Porvoo sweets maker Brunberg, selling chocolate kisses and truffles.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Brunberg%20V%C3%A4likatu%204%20Porvoo' }),
   place('porvoo-bakery-3', 'porvoo', 'bakery', 'PetriS Chocolate', 'Jokikatu 16, 06100 Porvoo', '구시가 요키카투의 수제 초콜릿 가게 겸 카페. 트러플과 케이크가 있고 시식할 수 있습니다.', 'Handmade chocolate shop and café on Jokikatu in the Old Town with truffles and cakes; tasting samples offered.'),
   place('porvoo-cafe-1', 'porvoo', 'cafe', 'Porvoon Paahtimo Bar & Café', 'Mannerheiminkatu 2, 06100 Porvoo', '100년 넘은 벽돌 창고 건물의 카페 겸 바. 직접 커피를 볶습니다.', 'Café and bar in a brick warehouse over 100 years old, roasting its own coffee.'),
   place('porvoo-cafe-2', 'porvoo', 'cafe', 'Café Fanny', 'Välikatu 13, 06100 Porvoo', '구시가 광장의 작은 카페. 루네베리 케이크를 1년 내내 팔고 시나몬롤도 있습니다.', 'Small café on the Old Town square selling Runeberg cake year-round, plus cinnamon buns.'),

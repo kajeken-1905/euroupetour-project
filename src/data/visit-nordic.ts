@@ -454,7 +454,7 @@ export const visitNordic: Record<string, HighlightVisit> = {
   'helsinki-h14': v(15, 30),
   'helsinki-h15': v(240, 360, { n: '에스포역에서 버스를 갈아타 시내에서 약 1시간입니다.|About an hour from the centre by train to Espoo and then a bus.' }),
   'helsinki-h16': v(60, 90),
-  'helsinki-h17': v(90, 120),
+  'helsinki-h17': v(90, 120, { s: 'https://www.kansallismuseo.fi/en/kansallismuseo', n: '보수·확장 공사로 2023년 가을부터 휴관 중이며 2027년 4월 3일에 다시 엽니다.|Closed for renovation and extension since autumn 2023; reopens on 3 April 2027.', k: '2026-12', z: true }),
   'helsinki-h18': v(20, 45, { b: 'no' }),
   // Turku
   'turku-h1': v(120, 180, { c: 'mon', b: 'no', s: 'https://turunlinna.fi/en/opening-times-and-prices/', n: '화~일 10:00~17:00(6~8월 18:00까지)에 엽니다. 6월 19~21일·12월 6일에도 쉽니다.|Tue–Sun 10:00–17:00 (to 18:00 June–August); also closed 19–21 June and 6 December.', k: '2026-10' }),
