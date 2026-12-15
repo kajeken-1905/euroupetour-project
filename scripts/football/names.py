@@ -89,3 +89,8 @@ VENUE_KO.update({'Stadion Rujevica':'스타디온 루예비차','Opus Arena':'�
 VENUE_KO.update({'Gradski stadion Koprivnica':'코프리브니차 시립 경기장'})
 # 2026-12-10: LaLiga 2026-27 (relegated Oviedo, Girona, Mallorca; promoted Racing, Deportivo, Málaga) — clubs in app cities
 VENUE_KO.update({'Mendizorrotza Stadium':'멘디소로사 경기장','Balaídos Stadium':'발라이도스 경기장','El Sadar Stadium':'엘 사다르 경기장','Campos de Sport de El Sardinero':'엘 사르디네로 경기장','Estadio Riazor':'리아소르 경기장'})
+# 2026-12-14: Allsvenskan 2027 (relegated Halmstad, Degerfors; promoted IFK Norrköping, Falkenberg; Örgryte won the
+# play-off) — clubs in app cities: Kalmar FF and Västerås SK (missing before), Elfsborg, Norrköping, Falkenberg, Mjällby
+VENUE_EN.update({'Idrottsparken':'Nya Parken'})
+VENUE_KO.update({'Idrottsparken':'뉘아 파르켄','Guldfågeln Arena':'굴드포겔른 아레나','Hitachi Energy Arena':'히타치 에너지 아레나','Falcon Alkoholfri Arena':'팔콘 알코홀프리 아레나','Strandvallen':'스트란드발렌'})
+SUBURB.update({'Mjällby AIF':('헬레비크','Hällevik')})

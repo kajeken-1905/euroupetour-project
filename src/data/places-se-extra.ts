@@ -194,7 +194,7 @@ export const placesSEExtra: Place[] = [
 
   // —— linkoping: restaurants, bakeries and cafés (2026-11-27) ——
   place('linkoping-fine_dining-1', 'linkoping', 'fine_dining', 'JORD', 'Johannesborgsparken 1A, 582 49 Linköping, Sweden', '레스토랑. 미쉐린 가이드 소개. 구글 지도 평점 4.7(리뷰 360개).', 'Restaurant. Listed in the MICHELIN Guide. Rated 4.7 on Google Maps (360 reviews).'),
-  place('linkoping-fine_dining-2', 'linkoping', 'fine_dining', 'Restaurant Alfama', 'Apotekaregatan 8, Linköping, Sweden', '포르투갈 요리 레스토랑. 구글 지도 평점 4.7(리뷰 715개).', 'Portuguese restaurant. Rated 4.7 on Google Maps (715 reviews).'),
+  place('linkoping-fine_dining-2', 'linkoping', 'fine_dining', 'Restaurant Alfama', 'Apotekaregatan 8, Linköping, Sweden', '포르투갈 요리 레스토랑. 구글 지도 평점 4.7(리뷰 715개).', 'Portuguese restaurant. Rated 4.7 on Google Maps (715 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Restaurant%20Alfama%20Link%C3%B6ping' }),
   place('linkoping-fine_dining-3', 'linkoping', 'fine_dining', 'Dahlboms Mat & Bar', 'Nygatan 29, Linköping, Sweden', '레스토랑. 구글 지도 평점 4.6(리뷰 439개).', 'Restaurant. Rated 4.6 on Google Maps (439 reviews).'),
   place('linkoping-fine_dining-4', 'linkoping', 'fine_dining', 'Stångs Magasin', 'Södra Stånggatan 1, Linköping, Sweden', '레스토랑. 구글 지도 평점 4.4(리뷰 992개).', 'Restaurant. Rated 4.4 on Google Maps (992 reviews).'),
   place('linkoping-bakery-1', 'linkoping', 'bakery', 'Bakery Normandie', 'Torggatan 1B, Linköping, Sweden', '빵집. 구글 지도 평점 4.9(리뷰 235개).', 'Bakery. Rated 4.9 on Google Maps (235 reviews).'),
@@ -236,7 +236,7 @@ export const placesSEExtra: Place[] = [
   // —— helsingborg: restaurants, bakeries and cafés (2026-11-27) ——
   place('helsingborg-fine_dining-1', 'helsingborg', 'fine_dining', 'Restaurang Stubinen', 'Drottninggatan 30, Helsingborg, Sweden', '스칸디나비아 요리 레스토랑. 구글 지도 평점 4.9(리뷰 210개).', 'Scandinavian restaurant. Rated 4.9 on Google Maps (210 reviews).'),
   place('helsingborg-fine_dining-2', 'helsingborg', 'fine_dining', 'Le Coq Rouge', 'Bruksgatan 19, Helsingborg, Sweden', '프랑스 요리 레스토랑. 구글 지도 평점 4.6(리뷰 473개).', 'French restaurant. Rated 4.6 on Google Maps (473 reviews).'),
-  place('helsingborg-fine_dining-3', 'helsingborg', 'fine_dining', 'Vibes', 'Ängelholmsvägen 16, Helsingborg, Sweden', '레스토랑. 구글 지도 평점 4.8(리뷰 240개).', 'Restaurant. Rated 4.8 on Google Maps (240 reviews).'),
+  place('helsingborg-fine_dining-3', 'helsingborg', 'fine_dining', 'Vibes', 'Ängelholmsvägen 16, Helsingborg, Sweden', '레스토랑. 구글 지도 평점 4.8(리뷰 240개).', 'Restaurant. Rated 4.8 on Google Maps (240 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Vibes%20Helsingborg%20restaurant' }),
   place('helsingborg-fine_dining-4', 'helsingborg', 'fine_dining', 'Madame Mustache', 'Norra Storgatan 9, Helsingborg, Sweden', '프랑스 요리 레스토랑. 구글 지도 평점 4.4(리뷰 945개).', 'French restaurant. Rated 4.4 on Google Maps (945 reviews).'),
   place('helsingborg-fine_dining-5', 'helsingborg', 'fine_dining', 'Olsons skafferi', 'Mariagatan 6, Helsingborg, Sweden', '이탈리아 요리 레스토랑. 구글 지도 평점 4.4(리뷰 1612개).', 'Italian restaurant. Rated 4.4 on Google Maps (1612 reviews).'),
   place('helsingborg-bakery-1', 'helsingborg', 'bakery', 'Backhaus Bageri & Café', 'Järnvägsgatan 13, Helsingborg, Sweden', '빵집. 구글 지도 평점 4.5(리뷰 1027개).', 'Bakery. Rated 4.5 on Google Maps (1027 reviews).'),
@@ -248,7 +248,7 @@ export const placesSEExtra: Place[] = [
   place('helsingborg-cafe-4', 'helsingborg', 'cafe', 'Sweet House Cafe', 'Södergatan 18, Helsingborg, Sweden', '카페. 구글 지도 평점 4.4(리뷰 710개).', 'Café. Rated 4.4 on Google Maps (710 reviews).'),
 
   // —— simrishamn: restaurants, bakeries and cafés (2026-11-27) ——
-  place('simrishamn-fine_dining-1', 'simrishamn', 'fine_dining', 'VYN', 'Höga vägen 72, 272 92 Simrishamn, Sweden', '창작 요리 레스토랑. 미쉐린 2스타. 구글 지도 평점 4.8(리뷰 410개).', 'Creative restaurant. Two MICHELIN stars. Rated 4.8 on Google Maps (410 reviews).', { michelin: 'star2' }),
+  place('simrishamn-fine_dining-1', 'simrishamn', 'fine_dining', 'VYN', 'Höga vägen 72, 272 92 Simrishamn, Sweden', '창작 요리 레스토랑. 미쉐린 2스타. 구글 지도 평점 4.8(리뷰 410개).', 'Creative restaurant. Two MICHELIN stars. Rated 4.8 on Google Maps (410 reviews).', { michelin: 'star2', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Vyn%20Restaurant%20Simrishamn' }),
   place('simrishamn-fine_dining-2', 'simrishamn', 'fine_dining', 'Sjöfolket - Ekströms Fisk & Restaurang', 'Svartehallsvägen 11, Simrishamn, Sweden', '해산물 레스토랑. 구글 지도 평점 4.5(리뷰 1380개).', 'Seafood restaurant. Rated 4.5 on Google Maps (1380 reviews).'),
   place('simrishamn-fine_dining-3', 'simrishamn', 'fine_dining', 'Restaurang Cimbris', 'Storgatan 10, Simrishamn, Sweden', '레스토랑. 구글 지도 평점 4.5(리뷰 137개).', 'Restaurant. Rated 4.5 on Google Maps (137 reviews).'),
   place('simrishamn-fine_dining-4', 'simrishamn', 'fine_dining', 'Restaurang Vibe', 'Storgatan 8, Simrishamn, Sweden', '레스토랑. 구글 지도 평점 4.5(리뷰 163개).', 'Restaurant. Rated 4.5 on Google Maps (163 reviews).'),
@@ -266,7 +266,7 @@ export const placesSEExtra: Place[] = [
   place('karlstad-fine_dining-2', 'karlstad', 'fine_dining', 'Fenan Kök & Bar', 'Tynäsgatan 10, Karlstad, Sweden', '해산물 레스토랑. 구글 지도 평점 4.8(리뷰 101개).', 'Seafood restaurant. Rated 4.8 on Google Maps (101 reviews).'),
   place('karlstad-fine_dining-3', 'karlstad', 'fine_dining', 'Sultan Kolgrill', 'Blockgatan 9, Karlstad, Sweden', '튀르키예 요리 레스토랑. 구글 지도 평점 4.8(리뷰 728개).', 'Turkish restaurant. Rated 4.8 on Google Maps (728 reviews).'),
   place('karlstad-fine_dining-4', 'karlstad', 'fine_dining', 'Restaurang Baran', 'Stenhagsgatan 12, Karlstad, Sweden', '바비큐 식당. 구글 지도 평점 4.7(리뷰 300개).', 'Barbecue restaurant. Rated 4.7 on Google Maps (300 reviews).'),
-  place('karlstad-fine_dining-5', 'karlstad', 'fine_dining', 'Blackstone Steakhouse Karlstad', 'Tynäsgatan 10, Karlstad, Sweden', '스테이크 하우스. 구글 지도 평점 4.5(리뷰 519개).', 'Steakhouse. Rated 4.5 on Google Maps (519 reviews).'),
+  place('karlstad-fine_dining-5', 'karlstad', 'fine_dining', 'Blackstone Steakhouse Karlstad', 'Tynäsgatan 10, Karlstad, Sweden', '스테이크 하우스. 구글 지도 평점 4.5(리뷰 519개).', 'Steakhouse. Rated 4.5 on Google Maps (519 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Blackstone%20Steakhouse%20Karlstad' }),
   place('karlstad-bakery-1', 'karlstad', 'bakery', 'Artisan Bread', 'Kasernhöjden 4, Karlstad, Sweden', '빵집. 구글 지도 평점 4.6(리뷰 1372개).', 'Bakery. Rated 4.6 on Google Maps (1372 reviews).'),
   place('karlstad-bakery-2', 'karlstad', 'bakery', 'Zahraa Cake', 'Nygatan 8, Karlstad, Sweden', '케이크 가게. 구글 지도 평점 4.9(리뷰 163개).', 'Cake shop. Rated 4.9 on Google Maps (163 reviews).'),
   place('karlstad-bakery-3', 'karlstad', 'bakery', 'V Lindhés Bageri & Konditori', 'Vikengatan 5, Karlstad, Sweden', '과자점. 구글 지도 평점 4.4(리뷰 189개).', 'Pastry shop. Rated 4.4 on Google Maps (189 reviews).'),
@@ -281,7 +281,6 @@ export const placesSEExtra: Place[] = [
   place('mora-bakery-1', 'mora', 'bakery', 'Mora Kaffestuga', 'Kyrkogatan 8, Mora, Sweden', '과자점. 구글 지도 평점 4.4(리뷰 1392개).', 'Pastry shop. Rated 4.4 on Google Maps (1392 reviews).'),
   place('mora-cafe-1', 'mora', 'cafe', 'Korsnäsgården', 'Moragatan 9, Mora, Sweden', '카페. 구글 지도 평점 4.7(리뷰 212개).', 'Café. Rated 4.7 on Google Maps (212 reviews).'),
   place('mora-cafe-2', 'mora', 'cafe', 'Café Zorn', 'Vasagatan 34c, Mora, Sweden', '카페. 구글 지도 평점 4.5(리뷰 462개).', 'Café. Rated 4.5 on Google Maps (462 reviews).'),
-  place('mora-cafe-3', 'mora', 'cafe', 'Geci Coffee', 'Kyrkogatan 4, Mora, Sweden', '카페. 구글 지도 평점 4.4(리뷰 498개).', 'Café. Rated 4.4 on Google Maps (498 reviews).'),
 
   // —— gavle: restaurants, bakeries and cafés (2026-11-27) ——
   place('gavle-fine_dining-1', 'gavle', 'fine_dining', 'Matildas', 'Timmermansgatan 23, Gävle, Sweden', '스웨덴 요리 레스토랑. 구글 지도 평점 4.7(리뷰 438개).', 'Swedish restaurant. Rated 4.7 on Google Maps (438 reviews).'),
@@ -317,4 +316,7 @@ export const placesSEExtra: Place[] = [
   // Sweden batch 1 towns — MICHELIN Guide (2026-12-13)
   place('halmstad-fine_dining-1', 'halmstad', 'fine_dining', 'Fyr', 'Tjuvahålsvägen 9, 302 73 Halmstad', '튈뢰산드 해변 끝 등대 옆의 레스토랑으로, 서해안 해산물과 제철 재료로 요리합니다. 미쉐린 가이드 선정.', 'A restaurant by the lighthouse at the end of Tylösand beach, cooking west-coast seafood and seasonal produce. Listed in the MICHELIN Guide.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Fyr%20Tjuvah%C3%A5lsv%C3%A4gen%209%20Halmstad' }),
   place('varberg-fine_dining-1', 'varberg', 'fine_dining', 'ÄNG', 'Ästad Vingård, Ästad 10, 432 77 Tvååker', '바르베리 남쪽 약 15km, 아스타드 와이너리의 유리 온실 레스토랑으로, 농장 재료로 코스를 냅니다. 미쉐린 1스타.', 'A glasshouse restaurant at the Ästad vineyard about 15 km south of Varberg, serving farm-to-table tasting menus. One MICHELIN star.', { michelin: 'star1', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=%C3%84NG%20%C3%84stad%20Ving%C3%A5rd%20Tv%C3%A5%C3%A5ker' }),
+  // Sweden batch 2 towns — MICHELIN Guide (2026-12-15)
+  place('borgholm-fine_dining-1', 'borgholm', 'fine_dining', 'Hotell Borgholm', 'Trädgårdsgatan 15, 387 31 Borgholm', '외란드섬 보리홀름 시내의 호텔 레스토랑으로, 섬의 야생 허브와 제철 재료로 현대 요리를 냅니다. 미쉐린 가이드 선정.', 'A hotel restaurant in Borgholm town, cooking modern dishes with Öland’s wild herbs and seasonal produce. Listed in the MICHELIN Guide.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Hotell%20Borgholm%20Tr%C3%A4dg%C3%A5rdsgatan%2015%20Borgholm' }),
+  place('bastad-fine_dining-1', 'bastad', 'fine_dining', 'Pensionat Furuhem', 'Östermalmsvägen 1, 269 36 Båstad', '보스타드의 옛 하숙집을 살린 레스토랑으로, 스웨덴 전통 요리를 냅니다. 미쉐린 가이드 선정.', 'A restaurant in an old Båstad guesthouse, serving traditional Swedish cooking. Listed in the MICHELIN Guide.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Pensionat%20Furuhem%20%C3%96stermalmsv%C3%A4gen%201%20B%C3%A5stad' }),
 ]

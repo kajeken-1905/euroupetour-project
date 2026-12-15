@@ -9617,7 +9617,7 @@ export const cities: City[] = [
         name: { ko: "걸어가는 피노키오", en: "Walking to Borås (Pinocchio)" },
         description: { ko: "미국 작가 짐 다인이 2008년 만든 약 9m 높이의 청동 피노키오로, 역 앞에 서 있습니다.", en: "Jim Dine’s 2008 bronze Pinocchio, about 9 m tall, by the station." },
         image: "/highlights/boras-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Walking%20to%20Bor%C3%A5s",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pinocchio%20statue%20Bor%C3%A5s",
       },
       {
         id: "boras-h3",
@@ -9653,7 +9653,7 @@ export const cities: City[] = [
         name: { ko: "트롤헤탄 운하 갑문", en: "Trollhätte Canal locks" },
         description: { ko: "1800년부터 여러 차례 만든 옛 갑문과 지금의 갑문이 언덕을 따라 이어집니다.", en: "Generations of canal locks, the oldest from 1800, stepping down the hillside beside today’s locks." },
         image: "/highlights/trollhattan-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Slussomr%C3%A5det%20Trollh%C3%A4ttan",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Trollh%C3%A4ttan%20Locks",
       },
       {
         id: "trollhattan-h3",
@@ -9661,6 +9661,42 @@ export const cities: City[] = [
         description: { ko: "사브 자동차의 첫 시제품부터 마지막 모델까지 모아 놓은 박물관입니다.", en: "A museum of Saab cars, from the first prototype to the last models." },
         image: "/highlights/trollhattan-3.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Saab%20Car%20Museum%20Trollh%C3%A4ttan",
+      }
+    ],
+  },
+  {
+    id: "lidkoping",
+    countryId: "se",
+    lat: 58.5052,
+    lng: 13.1577,
+    signatureImage: "/cities/lidkoping.jpg",
+    name: { ko: "리드셰핑", en: "Lidköping" },
+    nativeName: "Lidköping",
+    blurb: {
+      ko: "스웨덴에서 가장 큰 호수 베네른 가의 도시. 호수로 튀어나온 곶 위에 17세기 레쾨 성이 서 있고, 도자기 회사 뢰르스트란드의 박물관이 있습니다.",
+      en: "A town on Lake Vänern, Sweden’s largest lake, with the 17th-century Läckö Castle on a point in the lake and the Rörstrand porcelain museum.",
+    },
+    highlights: [
+      {
+        id: "lidkoping-h1",
+        name: { ko: "레쾨 성", en: "Läckö Castle" },
+        description: { ko: "베네른 호수로 튀어나온 곶 위의 하얀 바로크 성으로, 여름엔 전시와 정원을 엽니다.", en: "A white Baroque castle on a point in Lake Vänern, with exhibitions and gardens open in summer." },
+        image: "/highlights/lidkoping-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=L%C3%A4ck%C3%B6%20slott",
+      },
+      {
+        id: "lidkoping-h2",
+        name: { ko: "뢰르스트란드 박물관", en: "Rörstrand Museum" },
+        description: { ko: "1726년 시작한 스웨덴 도자기 회사 뢰르스트란드의 그릇을 시대별로 보여 줍니다.", en: "Tableware from Rörstrand, the Swedish porcelain maker founded in 1726, shown era by era." },
+        image: "/highlights/lidkoping-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=R%C3%B6rstrand%20Museum%20Lidk%C3%B6ping",
+      },
+      {
+        id: "lidkoping-h3",
+        name: { ko: "킨네쿨레", en: "Kinnekulle" },
+        description: { ko: "평평한 평야 위로 솟은 테이블 모양의 산으로, 석회암 계단과 꽃밭, 전망대가 있습니다.", en: "A table mountain rising from the plain, with limestone terraces, wildflower meadows and a lookout tower." },
+        image: "/highlights/lidkoping-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kinnekulle",
       }
     ],
   },
@@ -9712,6 +9748,35 @@ export const cities: City[] = [
         image: "/highlights/karlstad-5.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vildmark%20i%20V%C3%A4rmland",
         group: { ko: "근교 당일치기", en: "Day trip" },
+      }
+    ],
+  },
+  {
+    id: "sunne",
+    countryId: "se",
+    lat: 59.8372,
+    lng: 13.1431,
+    signatureImage: "/cities/sunne.jpg",
+    name: { ko: "순네", en: "Sunne" },
+    nativeName: "Sunne",
+    blurb: {
+      ko: "프뤼켄 호숫가의 마을로, 노벨 문학상을 받은 첫 여성 작가 셀마 라겔뢰프의 집 모르바카와 조각 공원이 있는 로트네로스 정원이 가깝습니다.",
+      en: "A village on Lake Fryken near Mårbacka, home of Selma Lagerlöf, the first woman to win the Nobel Prize in Literature, and the sculpture gardens of Rottneros.",
+    },
+    highlights: [
+      {
+        id: "sunne-h1",
+        name: { ko: "모르바카", en: "Mårbacka" },
+        description: { ko: "셀마 라겔뢰프가 태어나고 다시 사들여 살았던 저택으로, 그가 살던 모습 그대로 안내 관람합니다.", en: "The manor where Selma Lagerlöf was born and later bought back; guided tours show it as she lived in it." },
+        image: "/highlights/sunne-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=M%C3%A5rbacka%20herrg%C3%A5rd",
+      },
+      {
+        id: "sunne-h2",
+        name: { ko: "로트네로스 정원", en: "Rottneros Park" },
+        description: { ko: "호숫가 저택 정원에 북유럽 조각가들의 작품이 놓인 조각 공원입니다.", en: "Manor gardens by the lake set with works by Nordic sculptors." },
+        image: "/highlights/sunne-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rottneros%20Park",
       }
     ],
   },
@@ -9783,6 +9848,64 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "kungalv",
+    countryId: "se",
+    lat: 57.8708,
+    lng: 11.9805,
+    signatureImage: "/cities/kungalv.jpg",
+    name: { ko: "쿵엘브", en: "Kungälv" },
+    nativeName: "Kungälv",
+    blurb: {
+      ko: "예테보리 북쪽 강가의 작은 도시로, 1308년부터 쌓은 거대한 보후스 요새 터가 강 위에 솟아 있습니다. 강변 옛 거리엔 목조 가옥이 남아 있습니다.",
+      en: "A small river town north of Gothenburg, overlooked by the vast ruin of Bohus Fortress, begun in 1308, with wooden houses along its old street.",
+    },
+    highlights: [
+      {
+        id: "kungalv-h1",
+        name: { ko: "보후스 요새", en: "Bohus Fortress" },
+        description: { ko: "1308년 노르웨이 왕이 쌓기 시작한 요새로, 둥근 탑 ‘아버지의 탑’에 오르면 강과 도시가 보입니다.", en: "A fortress begun by the Norwegian king in 1308; climb the round “Father’s Tower” for a view over the river and town." },
+        image: "/highlights/kungalv-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bohus%20f%C3%A4stning",
+      },
+      {
+        id: "kungalv-h2",
+        name: { ko: "쿵엘브 교회와 옛 거리", en: "Kungälv Church & old street" },
+        description: { ko: "17세기 목조 교회 안의 화려한 천장 그림과 베스트라 거리의 목조 가옥들입니다.", en: "A 17th-century timber church with a richly painted ceiling, and the wooden houses of Västra gatan." },
+        image: "/highlights/kungalv-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kung%C3%A4lvs%20kyrka",
+      }
+    ],
+  },
+  {
+    id: "stromstad",
+    countryId: "se",
+    lat: 58.939,
+    lng: 11.1724,
+    signatureImage: "/cities/stromstad.jpg",
+    name: { ko: "스트룀스타드", en: "Strömstad" },
+    nativeName: "Strömstad",
+    blurb: {
+      ko: "노르웨이 국경 가까운 서해안 끝의 항구 도시로, 스웨덴 첫 해양 국립공원 코스테르하베트의 섬들로 가는 배가 떠납니다.",
+      en: "A harbour town at the end of the west coast near Norway, where boats leave for the islands of Kosterhavet, Sweden’s first marine national park.",
+    },
+    highlights: [
+      {
+        id: "stromstad-h1",
+        name: { ko: "코스테르 섬", en: "Koster Islands" },
+        description: { ko: "해양 국립공원 코스테르하베트의 섬으로, 자동차가 없어 자전거와 걸어서 바위 해안을 돕니다.", en: "Car-free islands in the Kosterhavet marine national park, explored on foot or by bike along rocky shores." },
+        image: "/highlights/stromstad-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kosterhavets%20nationalpark",
+      },
+      {
+        id: "stromstad-h2",
+        name: { ko: "스트룀스타드 항구", en: "Strömstad harbour" },
+        description: { ko: "해산물 가게와 식당이 늘어선 항구로, 새우와 랍스터가 유명합니다.", en: "The harbour lined with seafood shops and restaurants, known for prawns and lobster." },
+        image: "/highlights/stromstad-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Str%C3%B6mstad%20Guest%20Harbor",
+      }
+    ],
+  },
+  {
     id: "malmo",
     countryId: "se",
     lat: 55.605,
@@ -9808,7 +9931,7 @@ export const cities: City[] = [
         name: { ko: "릴라 광장", en: "Lilla Torg" },
         description: { ko: "16세기 반목조 집에 둘러싸인 작은 광장으로, 식당과 바의 바깥 자리가 가득합니다.", en: "A small square ringed by 16th-century half-timbered houses, full of restaurant and bar terraces." },
         image: "/highlights/malmo-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lilla%20Torg%20Malm%C3%B6",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Malm%C3%B6%20-%20Lilla%20Torg",
         group: { ko: "구시가", en: "Old Town" },
       },
       {
@@ -9963,7 +10086,43 @@ export const cities: City[] = [
         name: { ko: "지역 박물관", en: "Regionmuseet Kristianstad" },
         description: { ko: "크리스티안 4세 시절 왕실 마구간 건물에 자리한 스코네 지방 박물관입니다.", en: "The regional museum of Skåne, in a royal stable building from Christian IV’s day." },
         image: "/highlights/kristianstad-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Regionmuseet%20Kristianstad",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Regionmuseet%20Sk%C3%A5ne%20%E2%80%93%20Huvudkontoret",
+      }
+    ],
+  },
+  {
+    id: "bastad",
+    countryId: "se",
+    lat: 56.4264,
+    lng: 12.8514,
+    signatureImage: "/cities/bastad.jpg",
+    name: { ko: "보스타드", en: "Båstad" },
+    nativeName: "Båstad",
+    blurb: {
+      ko: "라홀름 만 가의 휴양 마을로, 여름 테니스 대회로 유명합니다. 바다를 내려다보는 노르비켄 정원과 뷔에르 반도의 바다 절벽 호브스 할라르가 있습니다.",
+      en: "A resort village on Laholm Bay, famous for its summer tennis tournament, with the Norrviken Gardens above the sea and the coastal cliffs of Hovs hallar on the Bjäre peninsula.",
+    },
+    highlights: [
+      {
+        id: "bastad-h1",
+        name: { ko: "노르비켄 정원", en: "Norrviken Gardens" },
+        description: { ko: "바다를 내려다보는 언덕에 이탈리아식·일본식 등 여러 양식으로 꾸민 정원입니다.", en: "Gardens laid out in Italian, Japanese and other styles on a hillside above the sea." },
+        image: "/highlights/bastad-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Norrviken%20Gardens%20B%C3%A5stad",
+      },
+      {
+        id: "bastad-h2",
+        name: { ko: "호브스 할라르", en: "Hovs hallar" },
+        description: { ko: "붉은 바위 절벽이 바다로 떨어지는 자연 보호 구역으로, 해안 산책로가 이어집니다.", en: "A nature reserve of red rock cliffs dropping to the sea, with a coastal path." },
+        image: "/highlights/bastad-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hovs%20Hallar%20Nature%20Reserve",
+      },
+      {
+        id: "bastad-h3",
+        name: { ko: "보스타드 항구", en: "Båstad harbour" },
+        description: { ko: "요트 항구와 해변 산책로로, 여름엔 테니스 대회와 함께 붐빕니다.", en: "The yacht harbour and beach promenade, busy in summer around the tennis tournament." },
+        image: "/highlights/bastad-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=B%C3%A5stad%20hamn",
       }
     ],
   },
@@ -10028,7 +10187,7 @@ export const cities: City[] = [
         name: { ko: "스크레아 해변", en: "Skrea strand" },
         description: { ko: "시내 남쪽으로 약 3km 이어지는 모래 해변입니다.", en: "A sandy beach running for about 3 km south of the centre." },
         image: "/highlights/falkenberg-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Skrea%20strand",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Skrea%20strand%20Falkenberg",
       },
       {
         id: "falkenberg-h3",
@@ -10256,20 +10415,48 @@ export const cities: City[] = [
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kalmar%20l%C3%A4ns%20museum",
       },
       {
-        id: "kalmar-h4",
-        name: { ko: "욀란드섬과 보리홀름 성터", en: "Öland & Borgholm Castle" },
-        description: { ko: "약 6km의 욀란드 다리를 건너 섬에 가서, 바위 언덕 위 보리홀름 성의 거대한 폐허와 세계유산 남부 욀란드 평원을 봅니다.", en: "Cross the 6 km Öland Bridge to the island for the vast ruin of Borgholm Castle on its ridge and the World Heritage landscape of southern Öland." },
-        image: "/highlights/kalmar-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Borgholm%20Castle",
-        group: { ko: "근교 당일치기", en: "Day trip" },
-      },
-      {
         id: "kalmar-h5",
         name: { ko: "유리 왕국", en: "Kingdom of Crystal" },
         description: { ko: "코스타·오레포르스 등 숲속 유리 공방이 모인 지역으로, 장인이 유리를 부는 모습을 보고 공방 가게에 들릅니다.", en: "The forest region of glassworks such as Kosta and Orrefors; watch glassblowers at work and browse the factory shops." },
         image: "/highlights/kalmar-5.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kosta%20Glasbruk&query_place_id=ChIJq6qeaBUGV0YRImQogehv5Rs",
         group: { ko: "근교 당일치기", en: "Day trip" },
+      }
+    ],
+  },
+  {
+    id: "borgholm",
+    countryId: "se",
+    lat: 56.8792,
+    lng: 16.6553,
+    signatureImage: "/cities/borgholm.jpg",
+    name: { ko: "보리홀름", en: "Borgholm" },
+    nativeName: "Borgholm",
+    blurb: {
+      ko: "욀란드섬의 중심 마을로, 거대한 성터와 왕실 여름 별궁 솔리덴이 있습니다. 섬 남쪽엔 유네스코 세계유산인 석회암 평원 알바레트가 펼쳐집니다.",
+      en: "Öland’s main town, with a vast castle ruin and Solliden, the royal summer villa; the island’s south holds the UNESCO-listed limestone plain of the Alvar.",
+    },
+    highlights: [
+      {
+        id: "borgholm-h1",
+        name: { ko: "보리홀름 성터", en: "Borgholm Castle" },
+        description: { ko: "바위 언덕 위에 선 17세기 성의 거대한 폐허로, 안의 박물관과 성벽을 걸어서 둘러봅니다.", en: "The colossal ruin of a 17th-century castle on a limestone ridge; walk the walls and the museum inside." },
+        image: "/highlights/borgholm-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Borgholm%20Castle",
+      },
+      {
+        id: "borgholm-h2",
+        name: { ko: "솔리덴 궁전 정원", en: "Solliden Palace gardens" },
+        description: { ko: "스웨덴 왕실의 여름 별궁으로, 여름엔 정원과 전시를 볼 수 있습니다.", en: "The Swedish royal family’s summer villa; its gardens and exhibitions open in summer." },
+        image: "/highlights/borgholm-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sollidens%20slott",
+      },
+      {
+        id: "borgholm-h3",
+        name: { ko: "스토라 알바레트", en: "Stora Alvaret" },
+        description: { ko: "욀란드 남쪽의 석회암 평원으로, 유네스코 세계유산 ‘남부 욀란드 농업 경관’의 중심입니다.", en: "The limestone plain of southern Öland, heart of the UNESCO-listed Agricultural Landscape of Southern Öland." },
+        image: "/highlights/borgholm-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Stora%20Alvaret",
       }
     ],
   },
@@ -10379,6 +10566,35 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "eksjo",
+    countryId: "se",
+    lat: 57.6664,
+    lng: 14.9718,
+    signatureImage: "/cities/eksjo.jpg",
+    name: { ko: "엑셰", en: "Eksjö" },
+    nativeName: "Eksjö",
+    blurb: {
+      ko: "큰불을 피해 17~19세기 목조 가옥이 고스란히 남은 스몰란드의 나무 도시. 근처 숲속엔 깊게 갈라진 바위 협곡 스쿠루가타가 있습니다.",
+      en: "A wooden town in Småland that escaped the great fires, keeping its 17th- to 19th-century timber houses, with the deep rock cleft of Skurugata in the forest nearby.",
+    },
+    highlights: [
+      {
+        id: "eksjo-h1",
+        name: { ko: "엑셰 목조 옛 마을", en: "Eksjö wooden old town" },
+        description: { ko: "광장 남쪽 포른스타덴에 17세기 목조 가옥과 마당이 골목마다 남아 있습니다.", en: "In Fornstaden, south of the square, lanes of 17th-century wooden houses and courtyards survive." },
+        image: "/highlights/eksjo-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Eksj%C3%B6%20museum",
+      },
+      {
+        id: "eksjo-h2",
+        name: { ko: "스쿠루가타 협곡", en: "Skurugata ravine" },
+        description: { ko: "숲속 바위가 길게 갈라진 약 800m 협곡으로, 바위 사이를 걸어서 지납니다.", en: "A cleft in the forest rock about 800 m long, walked between its sheer walls." },
+        image: "/highlights/eksjo-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Skurugata%20naturreservat",
+      }
+    ],
+  },
+  {
     id: "linkoping",
     countryId: "se",
     lat: 58.4108,
@@ -10456,6 +10672,78 @@ export const cities: City[] = [
         description: { ko: "시내에서 북동쪽 약 30km, 브로비켄 만 가의 큰 동물원으로, 케이블카를 타고 동물 위를 지납니다.", en: "A large wildlife park about 30 km north-east of town on the Bråviken bay, with a cable car over the animals." },
         image: "/highlights/norrkoping-3.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kolm%C3%A5rdens%20djurpark",
+      }
+    ],
+  },
+  {
+    id: "soderkoping",
+    countryId: "se",
+    lat: 58.4812,
+    lng: 16.3236,
+    signatureImage: "/cities/soderkoping.jpg",
+    name: { ko: "쇠데르셰핑", en: "Söderköping" },
+    nativeName: "Söderköping",
+    blurb: {
+      ko: "예타 운하가 발트해로 나가기 직전의 중세 도시. 운하 갑문 옆 아이스크림 가게와 목조 골목, 운하를 내려다보는 람운데르 언덕이 있습니다.",
+      en: "A medieval town just before the Göta Canal reaches the Baltic, with ice-cream kiosks by the locks, wooden lanes and the Ramunder hill above the canal.",
+    },
+    highlights: [
+      {
+        id: "soderkoping-h1",
+        name: { ko: "예타 운하 갑문", en: "Göta Canal locks" },
+        description: { ko: "여름이면 배들이 줄지어 갑문을 지나고, 운하를 따라 산책로와 카페가 이어집니다.", en: "Boats queue through the locks in summer, with towpaths and cafés along the canal." },
+        image: "/highlights/soderkoping-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=G%C3%B6ta%20kanal%20S%C3%B6derk%C3%B6ping",
+      },
+      {
+        id: "soderkoping-h2",
+        name: { ko: "람운데르 언덕", en: "Ramunderberget" },
+        description: { ko: "운하 옆 바위 언덕으로, 꼭대기에서 도시와 운하가 내려다보입니다.", en: "A rocky hill beside the canal with a view over the town and the water from the top." },
+        image: "/highlights/soderkoping-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ramunderberget",
+      },
+      {
+        id: "soderkoping-h3",
+        name: { ko: "성 라우렌티우스 교회", en: "St Laurentii Church" },
+        description: { ko: "13세기 벽돌 교회로, 옆에 나무 종탑이 따로 서 있습니다.", en: "A 13th-century brick church with a separate wooden bell tower beside it." },
+        image: "/highlights/soderkoping-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=S%3At%20Laurentii%20kyrka%20S%C3%B6derk%C3%B6ping",
+      }
+    ],
+  },
+  {
+    id: "motala",
+    countryId: "se",
+    lat: 58.5371,
+    lng: 15.0365,
+    signatureImage: "/cities/motala.jpg",
+    name: { ko: "모탈라", en: "Motala" },
+    nativeName: "Motala",
+    blurb: {
+      ko: "베테른 호숫가의 운하 도시로, 예타 운하를 설계한 발차르 폰 플라텐이 운하 옆에 잠들어 있습니다. 옛 장거리 라디오 송신소 박물관과 자동차 박물관이 있습니다.",
+      en: "A canal town on Lake Vättern, where Göta Canal’s creator Baltzar von Platen lies buried beside his canal, with a radio museum in the old long-wave station and a motor museum.",
+    },
+    highlights: [
+      {
+        id: "motala-h1",
+        name: { ko: "예타 운하와 폰 플라텐의 무덤", en: "Göta Canal & von Platen’s grave" },
+        description: { ko: "운하가 베테른 호수로 들어가는 항구 옆에 운하를 만든 폰 플라텐의 무덤이 있습니다.", en: "Where the canal meets Lake Vättern, beside the harbour, lies the grave of Baltzar von Platen, who built it." },
+        image: "/highlights/motala-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Baltzar%20von%20Platens%20grav%20Motala",
+      },
+      {
+        id: "motala-h2",
+        name: { ko: "모탈라 자동차 박물관", en: "Motala Motor Museum" },
+        description: { ko: "옛 자동차와 오토바이, 라디오와 생활용품을 시대별로 꾸며 놓은 박물관입니다.", en: "Vintage cars, motorcycles, radios and household things arranged by decade." },
+        image: "/highlights/motala-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Motala%20Motormuseum",
+      },
+      {
+        id: "motala-h3",
+        name: { ko: "스웨덴 라디오 박물관", en: "Swedish Radio Museum" },
+        description: { ko: "1927년 세운 장거리 라디오 송신소에 있는 라디오 박물관입니다.", en: "A radio museum at the long-wave transmitter station built in 1927." },
+        image: "/highlights/motala-3.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sveriges%20Radiomuseum%20Motala",
       }
     ],
   },
@@ -10587,7 +10875,7 @@ export const cities: City[] = [
         name: { ko: "헬레비크 어촌", en: "Hällevik" },
         description: { ko: "리스테를란데트 반도의 작은 어촌으로, 훈제 생선과 항구 산책을 즐깁니다.", en: "A small fishing village on the Listerlandet peninsula, for smoked fish and harbour walks." },
         image: "/highlights/solvesborg-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=H%C3%A4llevik%20hamn",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=H%C3%A4lleviks%20Hamn",
       }
     ],
   },
@@ -10739,7 +11027,7 @@ export const cities: City[] = [
         name: { ko: "뉘셰핑 성", en: "Nyköpingshus" },
         description: { ko: "13세기에 지은 성으로, 1317년 비르예르 왕이 두 형제를 연회에 불러 지하 감옥에 가둔 ‘뉘셰핑 연회’로 유명합니다. 지금은 박물관입니다.", en: "A 13th-century castle, notorious for the Nyköping Banquet of 1317, when King Birger had his two brothers seized and thrown into the dungeon; now a museum." },
         image: "/highlights/nykoping-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Nyk%C3%B6pingshus",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Nyk%C3%B6pingshus%20castle",
       },
       {
         id: "nykoping-h2",
@@ -10790,6 +11078,35 @@ export const cities: City[] = [
         description: { ko: "마리에프레드와 레게스타 사이를 달리는 협궤 증기 기관차로, 여름에만 운행합니다.", en: "A narrow-gauge steam railway between Mariefred and Läggesta, running in summer only." },
         image: "/highlights/mariefred-3.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C3%96stra%20S%C3%B6dermanlands%20J%C3%A4rnv%C3%A4g%20Mariefred",
+      }
+    ],
+  },
+  {
+    id: "trosa",
+    countryId: "se",
+    lat: 58.8963,
+    lng: 17.5497,
+    signatureImage: "/cities/trosa.jpg",
+    name: { ko: "트로사", en: "Trosa" },
+    nativeName: "Trosa",
+    blurb: {
+      ko: "강을 따라 빨갛고 노란 목조 가옥이 늘어선 바닷가 작은 도시로, ‘세상의 끝’이라는 별명이 있습니다. 근처에 왕실 여름 궁전 툴가른이 있습니다.",
+      en: "A small seaside town of red and yellow wooden houses along its river, nicknamed “the end of the world”, near the royal summer palace of Tullgarn.",
+    },
+    highlights: [
+      {
+        id: "trosa-h1",
+        name: { ko: "트로사 강변 옛 마을", en: "Trosa riverside old town" },
+        description: { ko: "트로사강 양쪽으로 목조 가옥과 작은 다리, 광장이 이어지고 강 끝에 항구가 있습니다.", en: "Wooden houses, little bridges and the square along both banks of the Trosa river, ending at the harbour." },
+        image: "/highlights/trosa-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Trosa%20kyrka",
+      },
+      {
+        id: "trosa-h2",
+        name: { ko: "툴가른 궁전", en: "Tullgarn Palace" },
+        description: { ko: "바닷가 공원 속 18세기 궁전으로, 구스타브 5세 왕의 여름 별장이었습니다. 실내는 여름에만 엽니다.", en: "An 18th-century palace in a seaside park, once King Gustaf V’s summer retreat; the interiors open in summer only." },
+        image: "/highlights/trosa-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tullgarns%20slott",
       }
     ],
   },
@@ -10882,6 +11199,35 @@ export const cities: City[] = [
     ],
   },
   {
+    id: "hudiksvall",
+    countryId: "se",
+    lat: 61.729,
+    lng: 17.1036,
+    signatureImage: "/cities/hudiksvall.jpg",
+    name: { ko: "후딕스발", en: "Hudiksvall" },
+    nativeName: "Hudiksvall",
+    blurb: {
+      ko: "보트니아만 가의 옛 항구 도시로, 빨간 어부 창고가 물가에 늘어서 있습니다. 근처 델스보엔 유네스코 세계유산 ‘헬싱란드 장식 농가’가 있습니다.",
+      en: "An old port on the Gulf of Bothnia with red fishermen’s sheds along the water, near Delsbo and the UNESCO-listed Decorated Farmhouses of Hälsingland.",
+    },
+    highlights: [
+      {
+        id: "hudiksvall-h1",
+        name: { ko: "피스카르스탄 어부 마을", en: "Fiskarstan" },
+        description: { ko: "물가를 따라 빨간 어부 창고와 목조 가옥이 이어지는 옛 어부 동네입니다.", en: "The old fishermen’s quarter, a row of red sheds and wooden houses along the water." },
+        image: "/highlights/hudiksvall-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=M%C3%B6ljens%20Caf%C3%A9%20%26%20Grill%20Hudiksvall",
+      },
+      {
+        id: "hudiksvall-h2",
+        name: { ko: "헬싱란드 박물관", en: "Hälsingland Museum" },
+        description: { ko: "헬싱란드 지방의 역사와 장식 농가의 벽화를 보여 주는 지방 박물관입니다.", en: "The regional museum of Hälsingland, with the painted interiors of its decorated farmhouses." },
+        image: "/highlights/hudiksvall-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=H%C3%A4lsinglands%20Museum",
+      }
+    ],
+  },
+  {
     id: "mora",
     countryId: "se",
     lat: 61.0049,
@@ -10921,7 +11267,7 @@ export const cities: City[] = [
         name: { ko: "레트비크 나무 부두", en: "Rättvik long pier" },
         description: { ko: "실얀 호수로 뻗은 600m 넘는 나무 부두입니다.", en: "A wooden pier reaching more than 600 m into Lake Siljan." },
         image: "/highlights/mora-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=L%C3%A5ngbryggan%20R%C3%A4ttvik",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Holmen%20%28L%C3%A5ngbryggan%29",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -10975,6 +11321,35 @@ export const cities: City[] = [
         image: "/highlights/vasteras-4.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Anundsh%C3%B6g&query_place_id=ChIJPwtleEZnXkYR0Ya2DUeVBIk",
         group: { ko: "근교", en: "Nearby" },
+      }
+    ],
+  },
+  {
+    id: "sala",
+    countryId: "se",
+    lat: 59.9203,
+    lng: 16.6061,
+    signatureImage: "/cities/sala.jpg",
+    name: { ko: "살라", en: "Sala" },
+    nativeName: "Sala",
+    blurb: {
+      ko: "16~17세기 스웨덴의 부를 만든 은광 도시. 지하 155m 갱도의 호텔 방까지 있는 살라 은광을 걸어서 내려가 봅니다.",
+      en: "The silver-mining town that made 16th- and 17th-century Sweden rich; walk down into the Sala Silver Mine, which even has a hotel room 155 m underground.",
+    },
+    highlights: [
+      {
+        id: "sala-h1",
+        name: { ko: "살라 은광", en: "Sala Silver Mine" },
+        description: { ko: "15세기부터 은을 캔 광산으로, 안내를 따라 지하 갱도와 거대한 동굴을 걸어서 봅니다.", en: "A silver mine worked from the 15th century; guided tours lead down through the shafts and great underground halls." },
+        image: "/highlights/sala-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sala%20Silvergruva",
+      },
+      {
+        id: "sala-h2",
+        name: { ko: "아구엘리 미술관", en: "Aguéli Museum" },
+        description: { ko: "살라 출신 화가 이반 아구엘리의 작품을 모은 미술관입니다.", en: "An art museum devoted to the Sala-born painter Ivan Aguéli." },
+        image: "/highlights/sala-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Agu%C3%A9limuseet%20Sala",
       }
     ],
   },
@@ -11194,7 +11569,7 @@ export const cities: City[] = [
         name: { ko: "석조 도시와 대광장", en: "Stone town & Stora torget" },
         description: { ko: "1888년 화재 뒤 다시 지은 화려한 석조 건물이 대광장 주변에 모여 있습니다.", en: "The ornate stone buildings put up after the 1888 fire, gathered around the main square." },
         image: "/highlights/sundsvall-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Stora%20torget%20Sundsvall",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sundsvalls%20r%C3%A5dhus%20Stora%20torget",
       },
       {
         id: "sundsvall-h2",
@@ -11208,7 +11583,36 @@ export const cities: City[] = [
         name: { ko: "노라 스타드스베리에트", en: "Norra Stadsberget" },
         description: { ko: "도시 북쪽 언덕으로, 야외 박물관과 전망대에서 시내와 바다가 내려다보입니다.", en: "The hill north of town, with an open-air museum and a lookout over the town and sea." },
         image: "/highlights/sundsvall-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Norra%20Stadsberget",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Norra%20Berget%20utsiktstorn%20Sundsvall",
+      }
+    ],
+  },
+  {
+    id: "ornskoldsvik",
+    countryId: "se",
+    lat: 63.2909,
+    lng: 18.7153,
+    signatureImage: "/cities/ornskoldsvik.jpg",
+    name: { ko: "외른셸스비크", en: "Örnsköldsvik" },
+    nativeName: "Örnsköldsvik",
+    blurb: {
+      ko: "회가쿠스텐 북쪽 끝의 항구 도시로, 스키 점프대가 선 언덕과 바다 위 작은 어촌 섬 트뤼순다로 가는 배가 있습니다.",
+      en: "A harbour town at the northern end of the High Coast, with a ski-jump hill above the town and boats to the little fishing island of Trysunda.",
+    },
+    highlights: [
+      {
+        id: "ornskoldsvik-h1",
+        name: { ko: "바르브스베리에트 전망대", en: "Varvsberget" },
+        description: { ko: "시내 바로 위 언덕으로, 꼭대기에서 항구와 군도가 내려다보입니다.", en: "The hill right above the town, with a view over the harbour and archipelago from the top." },
+        image: "/highlights/ornskoldsvik-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Varvsberget%20%C3%96rnsk%C3%B6ldsvik",
+      },
+      {
+        id: "ornskoldsvik-h2",
+        name: { ko: "트뤼순다", en: "Trysunda" },
+        description: { ko: "회가쿠스텐의 작은 섬 어촌으로, 빨간 집과 작은 예배당이 만을 둘러쌉니다. 여름에만 배가 다닙니다.", en: "A tiny High Coast fishing island whose red houses and chapel ring a sheltered bay; boats run in summer only." },
+        image: "/highlights/ornskoldsvik-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Trysunda",
       }
     ],
   },
@@ -11354,7 +11758,7 @@ export const cities: City[] = [
         name: { ko: "얌틀리", en: "Jamtli" },
         description: { ko: "옛 농가와 거리를 옮겨 놓은 야외 박물관으로, 바이킹 시대 직물 외베르호그달 태피스트리를 전시합니다.", en: "An open-air museum of old farms and streets, showing the Viking-age Överhogdal tapestries." },
         image: "/highlights/ostersund-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Jamtli",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Jamtli%20%C3%96stersund%20museum",
       },
       {
         id: "ostersund-h2",
@@ -11414,6 +11818,35 @@ export const cities: City[] = [
         image: "/highlights/lulea-4.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Treehotel%20Harads",
         group: { ko: "근교 당일치기", en: "Day trip" },
+      }
+    ],
+  },
+  {
+    id: "haparanda",
+    countryId: "se",
+    lat: 65.8355,
+    lng: 24.1368,
+    signatureImage: "/cities/haparanda.jpg",
+    name: { ko: "하파란다", en: "Haparanda" },
+    nativeName: "Haparanda",
+    blurb: {
+      ko: "토르네강을 사이에 두고 핀란드 토르니오와 맞붙은 국경 도시로, 걸어서 국경을 넘으면 시간이 한 시간 바뀝니다. 강 상류엔 흰송어를 그물로 뜨는 쿠콜라 급류가 있습니다.",
+      en: "A border town facing Tornio in Finland across the Torne river — walk across and the clocks jump an hour. Upstream, fishermen net whitefish in the Kukkola rapids.",
+    },
+    highlights: [
+      {
+        id: "haparanda-h1",
+        name: { ko: "하파란다·토르니오 국경", en: "Haparanda–Tornio border" },
+        description: { ko: "두 도시가 한 광장을 함께 쓰는 국경으로, 걸어서 핀란드로 넘어가면 시간대가 바뀝니다.", en: "Twin towns sharing one square at the border; step over into Finland and you change time zone." },
+        image: "/highlights/haparanda-1.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Haparanda%20Tornio%20gr%C3%A4nsen",
+      },
+      {
+        id: "haparanda-h2",
+        name: { ko: "쿠콜라 급류", en: "Kukkolaforsen" },
+        description: { ko: "토르네강의 급류로, 여름엔 긴 그물채로 흰송어를 뜨는 옛 어업을 볼 수 있습니다.", en: "Rapids on the Torne river where, in summer, fishermen still scoop whitefish with long-handled nets." },
+        image: "/highlights/haparanda-2.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kukkolaforsen",
       }
     ],
   },

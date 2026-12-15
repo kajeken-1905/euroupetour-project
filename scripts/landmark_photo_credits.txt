@@ -3711,7 +3711,6 @@ cities/kalmar.jpg | https://commons.wikimedia.org/wiki/File:Slottskyrkan_i_Kalma
 highlights/kalmar-1.jpg | https://commons.wikimedia.org/wiki/File:Kalmar_castle_(by_Pudelek).JPG | CC BY-SA 4.0 | Pudelek
 highlights/kalmar-2.jpg | https://commons.wikimedia.org/wiki/File:Kalmar_Domkyrka_fr%C3%A5n_luften.jpg | CC BY-SA 4.0 | L.G.foto
 highlights/kalmar-3.jpg | https://commons.wikimedia.org/wiki/File:Kalmar_l%C3%A4ns_Museum_2015_02.JPG | CC BY-SA 4.0 | Jopparn
-highlights/kalmar-4.jpg | https://commons.wikimedia.org/wiki/File:Borgholm_castle_ruin.jpg | CC BY 2.0 | Håkan Dahlström
 highlights/kalmar-5.jpg | https://commons.wikimedia.org/wiki/File:003Kosta_glasbruk.jpg | CC BY-SA 3.0 | Bernt Fransson,Lindås
 cities/karlskrona.jpg | https://commons.wikimedia.org/wiki/File:Karlskrona_kamienica_Stortorget_3.jpg | CC BY-SA 4.0 | Andrzej Otrębski
 highlights/karlskrona-1.jpg | https://commons.wikimedia.org/wiki/File:Royal_Swedish_Navy_Band_outside_Naval_Museum_in_Karlskrona_in_2008.jpg | CC BY 2.0 | Marinmuseum Karlskrona from Karlskrona, Sweden
@@ -8974,3 +8973,50 @@ cities/skelleftea.jpg | https://commons.wikimedia.org/wiki/File:Skellefte%C3%A5_
 highlights/skelleftea-1.jpg | https://commons.wikimedia.org/wiki/File:Sara_Kulturhus_juli_2021.jpg | CC BY-SA 4.0 | Spisen
 highlights/skelleftea-2.jpg | https://commons.wikimedia.org/wiki/File:Bonnstan_Skellefte%C3%A5_09.jpg | CC BY-SA 3.0 | Henrik Sendelbach
 highlights/skelleftea-3.jpg | https://commons.wikimedia.org/wiki/File:Skellefte%C3%A5_04.JPG | CC BY-SA 3.0 | Elgaard
+cities/trosa.jpg | https://commons.wikimedia.org/wiki/File:Trosa_2012b.jpg | CC BY-SA 3.0 | Holger.Ellgaard
+highlights/trosa-1.jpg | https://commons.wikimedia.org/wiki/File:Trosa,_2019_-01.jpg | CC BY-SA 4.0 | I99pema
+highlights/trosa-2.jpg | https://commons.wikimedia.org/wiki/File:Tullgarns_slott,_entr%C3%A9sida,_juni_2019b.jpg | CC BY-SA 4.0 | Bysmon
+cities/soderkoping.jpg | https://commons.wikimedia.org/wiki/File:S%C3%B6derk%C3%B6ping_20250705_-_30.jpg | CC BY-SA 4.0 | AleWi
+highlights/soderkoping-1.jpg | https://commons.wikimedia.org/wiki/File:S%C3%B6derk%C3%B6pings_sluss,_G%C3%B6ta_kanal,_juli_2005.jpg | CC BY-SA 2.5 | 
+highlights/soderkoping-2.jpg | https://commons.wikimedia.org/wiki/File:S%C3%B6derk%C3%B6ping_2023-08-14_image10.jpg | CC BY-SA 4.0 | Håkan Skogsjö
+highlights/soderkoping-3.jpg | https://commons.wikimedia.org/wiki/File:St._Laurentius_Kirche_S%C3%B6derk%C3%B6ping.JPG | CC BY-SA 3.0 de | Meleagros
+cities/motala.jpg | https://commons.wikimedia.org/wiki/File:Motala_str%C3%B6m_October_2024_01.jpg | CC BY-SA 4.0 | ArildV
+highlights/motala-1.jpg | https://commons.wikimedia.org/wiki/File:G%C3%B6ta_kanals_huvudkontor_i_Motala.jpg | CC BY-SA 4.0 | Göta kanal
+highlights/motala-2.jpg | https://commons.wikimedia.org/wiki/File:Motala_motormuseum,_Motala_04.jpg | CC BY-SA 4.0 | Filipsdotter
+highlights/motala-3.jpg | https://commons.wikimedia.org/wiki/File:Long_wave_radio_station_001_Motala_Sweden.JPG | CC BY-SA 3.0 | Riggwelter
+cities/eksjo.jpg | https://commons.wikimedia.org/wiki/File:Eksj%C3%B6_Stora_Torget_med_Stadshotellet.jpg | CC BY-SA 3.0 | Boberger
+highlights/eksjo-1.jpg | https://commons.wikimedia.org/wiki/File:Eksj%C3%B6_Museum_01.jpg | CC BY-SA 3.0 | Bengt Oberger
+highlights/eksjo-2.jpg | https://commons.wikimedia.org/wiki/File:Skurugata_2026_4.jpg | CC0 | Gotogo
+cities/borgholm.jpg | https://commons.wikimedia.org/wiki/File:Borgholm_castle_ruin.jpg | CC BY 2.0 | Håkan Dahlström
+highlights/borgholm-1.jpg | https://commons.wikimedia.org/wiki/File:Borgholm_castle_ruin.jpg | CC BY 2.0 | Håkan Dahlström
+highlights/borgholm-2.jpg | https://commons.wikimedia.org/wiki/File:Solliden_slott,_Borgholm_-_20250714_-_15.jpg | CC BY-SA 4.0 | AleWi
+highlights/borgholm-3.jpg | https://commons.wikimedia.org/wiki/File:Stora_Alvaret,_%C3%96land_01.jpg | CC BY-SA 4.0 | Bernt Fransson
+cities/bastad.jpg | https://commons.wikimedia.org/wiki/File:View_from_a_pier_in_B%C3%A5stad,_Sweden.jpg | CC BY 1.0 | No machine-readable author provided. Fred J assumed (based o
+highlights/bastad-1.jpg | https://commons.wikimedia.org/wiki/File:Norrvikens_tr%C3%A4dg%C3%A5rdar,_Barocktr%C3%A4dg%C3%A5rden.jpg | CC BY 4.0 | André Jernung
+highlights/bastad-2.jpg | https://commons.wikimedia.org/wiki/File:Hovs_hallar_17_april_2022_(03).jpg | CC0 | This image was produced by me, David Castor (user:dcastor). 
+highlights/bastad-3.jpg | https://commons.wikimedia.org/wiki/File:B%C3%A5stad_Hamn_-_panoramio.jpg | CC BY 3.0 | Helle Krog
+cities/lidkoping.jpg | https://commons.wikimedia.org/wiki/File:Lidk%C3%B6ping_as_seen_from_R%C3%A5da,_Lidk%C3%B6pings_kommun.jpg | CC BY 3.0 | Sertion
+highlights/lidkoping-1.jpg | https://commons.wikimedia.org/wiki/File:L%C3%A4ck%C3%B6_slott_-_IMG_0720.jpg | CC BY-SA 4.0 | Bjoertvedt
+highlights/lidkoping-2.jpg | https://commons.wikimedia.org/wiki/File:R%C3%B6rstrands_museum,_Lidk%C3%B6ping_1.JPG | CC BY-SA 3.0 | Majjaw
+highlights/lidkoping-3.jpg | https://commons.wikimedia.org/wiki/File:Kinnekulle_haystack.jpg | CC BY-SA 2.0 | Götene kommun
+cities/kungalv.jpg | https://commons.wikimedia.org/wiki/File:Kung%C3%A4lv,_sedd_fr%C3%A5n_Fars_hatt,_den_4_juli_2006.JPG | CC BY-SA 3.0 | Harri Blomberg
+highlights/kungalv-1.jpg | https://commons.wikimedia.org/wiki/File:Bohus_Fortress_in_Kung%C3%A4lv.jpg | CC0 | BohusFortressNumber1FanAlt
+highlights/kungalv-2.jpg | https://commons.wikimedia.org/wiki/File:Kung%C3%A4lvs_kyrka_(2024-05-05).jpg | CC0 | DKjellby
+cities/stromstad.jpg | https://commons.wikimedia.org/wiki/File:S%C3%B6dra_Hamnen,_Str%C3%B6mstad.jpg | CC BY-SA 3.0 | jorchr
+highlights/stromstad-1.jpg | https://commons.wikimedia.org/wiki/File:Koster_9470_(7768473534).jpg | CC BY 2.0 | Bengt Nyman from Vaxholm, Sweden
+highlights/stromstad-2.jpg | https://commons.wikimedia.org/wiki/File:Str%C3%B6mstads_hamn_%26_marina.jpg | CC BY 2.0 | Signature, Elin B.
+cities/sunne.jpg | https://commons.wikimedia.org/wiki/File:Sunnesundet.jpg | Public domain | Gräsmark
+highlights/sunne-1.jpg | https://commons.wikimedia.org/wiki/File:Selma_Lagerlofs_Marbacka_at_Sunne.jpg | CC BY-SA 3.0 | Joel Torsson (Leojth)
+highlights/sunne-2.jpg | https://commons.wikimedia.org/wiki/File:Rottneros_Jean_Goujon_Den_vilande_Diana.JPG | CC BY 3.0 | Boberger. Photo: Bengt Oberger
+cities/sala.jpg | https://commons.wikimedia.org/wiki/File:Sala_train_station_February_2025_01.jpg | CC BY-SA 4.0 | ArildV
+highlights/sala-1.jpg | https://www.flickr.com/photos/96611469@N04/27044642561 | CC BY 2.0 | greger.ravik
+highlights/sala-2.jpg | https://commons.wikimedia.org/wiki/File:Agu%C3%A9limuseet,_Sala_02.jpg | CC BY-SA 3.0 | Calle Eklund/V-wolf
+cities/hudiksvall.jpg | https://commons.wikimedia.org/wiki/File:Hudiksvall_July_2014_05.jpg | CC BY-SA 4.0 | Arild Vågen
+highlights/hudiksvall-1.jpg | https://commons.wikimedia.org/wiki/File:Hudiksvall_July_2014_05.jpg | CC BY-SA 4.0 | Arild Vågen
+highlights/hudiksvall-2.jpg | https://commons.wikimedia.org/wiki/File:H%C3%A4lsinglandsmuseum6.JPG | CC BY-SA 3.0 | Ankara
+cities/ornskoldsvik.jpg | https://commons.wikimedia.org/wiki/File:View_of_%C3%96rnsk%C3%B6ldsvik.jpg | CC BY-SA 4.0 | Moralist
+highlights/ornskoldsvik-1.jpg | https://commons.wikimedia.org/wiki/File:Varvsberget_fr%C3%A5n_centrum_150311.jpg | CC BY-SA 4.0 | Deryni
+highlights/ornskoldsvik-2.jpg | https://commons.wikimedia.org/wiki/File:Trysunda.jpg | CC BY-SA 4.0 | Moralist
+cities/haparanda.jpg | https://commons.wikimedia.org/wiki/File:Haparanda_aerial_view_in_winter.jpg | CC BY-SA 4.0 | YosemiteYamper
+highlights/haparanda-1.jpg | https://commons.wikimedia.org/wiki/File:Sittb%C3%A4nk_Victoriatorget_Haparanda-Tornio_20260716.jpg | CC BY-SA 4.0 | Dalruwa
+highlights/haparanda-2.jpg | https://commons.wikimedia.org/wiki/File:Kukkolaforsen_2016_1.jpg | CC BY-SA 4.0 | Jan Ainali

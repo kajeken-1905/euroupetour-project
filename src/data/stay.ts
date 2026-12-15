@@ -832,6 +832,51 @@ export const STAY: Record<string, StayArea[]> = {
   skelleftea: [
     a('셸레프테오 시내', 'Skellefteå centre', 'Skellefteå', '처음 가는 여행에 추천|Best for a first visit', '사라 문화 센터와 강변이 가깝습니다.|Near the Sara Cultural Centre and the river.'),
   ],
+  trosa: [
+    a('트로사에서 묵기', 'In Trosa', 'Trosa', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('스톡홀름에서 다녀오기', 'Base in Stockholm', 'Stockholm', '거점에서 다녀오기|Day trip from a base', '기차와 버스로 약 1시간 15분입니다.|About 1 hr 15 min by train and bus.'),
+  ],
+  soderkoping: [
+    a('운하 주변 옛 마을', 'Old town by the canal', 'Söderköping', '처음 가는 여행에 추천|Best for a first visit', '갑문과 광장, 언덕이 걸어서 닿습니다.|The locks, square and hill on foot.'),
+  ],
+  motala: [
+    a('모탈라 시내', 'Motala centre', 'Motala', '처음 가는 여행에 추천|Best for a first visit', '역과 항구, 운하가 걸어서 닿습니다.|The station, harbour and canal on foot.'),
+  ],
+  eksjo: [
+    a('목조 옛 마을 주변', 'Around the wooden old town', 'Eksjö', '처음 가는 여행에 추천|Best for a first visit', '역과 광장, 옛 마을이 걸어서 닿습니다.|The station, square and old town on foot.'),
+  ],
+  borgholm: [
+    a('보리홀름 시내', 'Borgholm centre', 'Borgholm', '처음 가는 여행에 추천|Best for a first visit', '항구와 식당, 성터가 가깝습니다.|Near the harbour, restaurants and castle ruin.'),
+  ],
+  bastad: [
+    a('보스타드 항구 주변', 'Around Båstad harbour', 'Båstad', '처음 가는 여행에 추천|Best for a first visit', '항구와 해변, 식당이 가깝습니다.|Near the harbour, beach and restaurants.'),
+  ],
+  lidkoping: [
+    a('리드셰핑 시내', 'Lidköping centre', 'Lidköping', '처음 가는 여행에 추천|Best for a first visit', '역과 광장이 가깝고, 레쾨 성까지는 버스로 약 30분입니다.|Near the station and square; Läckö is about 30 min by bus.'),
+  ],
+  kungalv: [
+    a('쿵엘브에서 묵기', 'In Kungälv', 'Kungälv', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('예테보리에서 다녀오기', 'Base in Gothenburg', 'Gothenburg', '거점에서 다녀오기|Day trip from a base', '버스로 약 25분입니다.|About 25 min by bus.'),
+  ],
+  stromstad: [
+    a('항구 주변', 'Around the harbour', 'Strömstad', '처음 가는 여행에 추천|Best for a first visit', '역과 항구, 섬으로 가는 배가 가깝습니다.|Near the station, harbour and island boats.'),
+  ],
+  sunne: [
+    a('순네 마을', 'Sunne village', 'Sunne', '처음 가는 여행에 추천|Best for a first visit', '역과 호숫가가 가깝습니다.|Near the station and the lake.'),
+  ],
+  sala: [
+    a('살라에서 묵기', 'In Sala', 'Sala', '마을에서 묵기|Stay in the village', '당일 손님이 떠난 저녁과 이른 아침에 조용한 골목을 볼 수 있습니다.|See the lanes at their quietest in the evening and early morning, once the day-trippers have gone.'),
+    a('웁살라에서 다녀오기', 'Base in Uppsala', 'Uppsala', '거점에서 다녀오기|Day trip from a base', '기차로 약 35분입니다.|About 35 min by train.'),
+  ],
+  hudiksvall: [
+    a('후딕스발 시내', 'Hudiksvall centre', 'Hudiksvall', '처음 가는 여행에 추천|Best for a first visit', '역과 물가, 박물관이 걸어서 닿습니다.|The station, waterfront and museum on foot.'),
+  ],
+  ornskoldsvik: [
+    a('외른셸스비크 시내', 'Örnsköldsvik centre', 'Örnsköldsvik', '처음 가는 여행에 추천|Best for a first visit', '역과 항구가 걸어서 닿습니다.|The station and harbour on foot.'),
+  ],
+  haparanda: [
+    a('하파란다 시내', 'Haparanda centre', 'Haparanda', '처음 가는 여행에 추천|Best for a first visit', '국경 광장과 버스 정류장이 가깝습니다.|Near the border square and buses.'),
+  ],
   stockholm: [
     a('감라스탄', 'Gamla Stan', 'Gamla Stan, Stockholm', '옛 시가지 분위기|Old-town atmosphere', '왕궁과 노벨 박물관을 걸어서 갑니다. 숙소가 비싸고 관광객이 많습니다.|The Royal Palace and Nobel Museum on foot; rooms are pricey and it gets crowded.'),
     a('노르말름', 'Norrmalm', 'Norrmalm, Stockholm', '교통과 편리함|Transport and convenience', '중앙역이 있어 공항 열차와 모든 지하철 노선이 편합니다.|Around Central Station, with the airport train and every metro line.'),

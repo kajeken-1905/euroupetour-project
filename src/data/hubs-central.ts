@@ -2106,6 +2106,73 @@ export const hubsCentral: Record<string, RawCityHubs> = {
     air: [['Skellefteå (SFT)', '셸레프테오 공항 (SFT)']],
     bus: [['Skellefteå busstation', '셸레프테오 버스터미널', '우메오·룰레오행|to Umeå and Luleå']],
   },
+  trosa: {
+    air: [['Stockholm Skavsta (NYO)', '스톡홀름 스카브스타 공항 (NYO)', '저비용 항공|low-cost carriers'], ['Stockholm Arlanda (ARN)', '스톡홀름 알란다 공항 (ARN)']],
+    bus: [['Trosa busstation', '트로사 버스 정류장', '베스테르얀네역·스톡홀름행|to Vagnhärad station and Stockholm']],
+  },
+  soderkoping: {
+    air: [['Norrköping Kungsängen (NRK)', '노르셰핑 공항 (NRK)'], ['Linköping City (LPI)', '린셰핑 공항 (LPI)']],
+    bus: [['Söderköping busstation', '쇠데르셰핑 버스 정류장', '노르셰핑행|to Norrköping']],
+  },
+  motala: {
+    air: [['Linköping City (LPI)', '린셰핑 공항 (LPI)']],
+    rail: [['Motala C', '모탈라 중앙역', '미엘뷔·외레브로행|trains to Mjölby and Örebro']],
+    bus: [['Motala resecentrum', '모탈라 버스터미널']],
+  },
+  eksjo: {
+    air: [['Jönköping (JKG)', '옌셰핑 공항 (JKG)']],
+    rail: [['Eksjö', '엑셰역', '네셰·옌셰핑행|trains to Nässjö and Jönköping']],
+    bus: [['Eksjö resecentrum', '엑셰 버스터미널']],
+  },
+  borgholm: {
+    air: [['Kalmar Öland (KLR)', '칼마르·욀란드 공항 (KLR)']],
+    bus: [['Borgholm busstation', '보리홀름 버스 정류장', '칼마르행 버스(욀란드 다리 경유)|buses to Kalmar over the Öland Bridge']],
+  },
+  bastad: {
+    air: [['Ängelholm-Helsingborg (AGH)', '엥엘홀름·헬싱보리 공항 (AGH)'], ['Copenhagen (CPH)', '코펜하겐 공항 (CPH)', '외레순 다리 건너 기차로 연결|by train across the Øresund Bridge']],
+    rail: [['Båstad', '보스타드역', '말뫼·예테보리행|trains to Malmö and Gothenburg']],
+    bus: [['Båstad busstation', '보스타드 버스 정류장']],
+  },
+  lidkoping: {
+    air: [['Göteborg Landvetter (GOT)', '예테보리 란드베테르 공항 (GOT)']],
+    rail: [['Lidköping', '리드셰핑역', '헤레루비·예테보리행|trains to Herrljunga and Gothenburg']],
+    bus: [['Lidköping resecentrum', '리드셰핑 버스터미널']],
+  },
+  kungalv: {
+    air: [['Göteborg Landvetter (GOT)', '예테보리 란드베테르 공항 (GOT)']],
+    bus: [['Kungälvs resecentrum', '쿵엘브 버스터미널', '예테보리행 급행버스|express buses to Gothenburg']],
+  },
+  stromstad: {
+    air: [['Göteborg Landvetter (GOT)', '예테보리 란드베테르 공항 (GOT)']],
+    rail: [['Strömstad', '스트룀스타드역', '예테보리행|trains to Gothenburg']],
+    bus: [['Strömstad busstation', '스트룀스타드 버스 정류장', '오슬로·예테보리행|to Oslo and Gothenburg']],
+    port: [['Strömstad hamn', '스트룀스타드 항구', '코스테르행 배 · 노르웨이 산데피오르행 페리|boats to Koster; ferries to Sandefjord, Norway']],
+  },
+  sunne: {
+    air: [['Karlstad (KSD)', '칼스타드 공항 (KSD)']],
+    rail: [['Sunne', '순네역', '칼스타드행|trains to Karlstad']],
+    bus: [['Sunne busstation', '순네 버스 정류장']],
+  },
+  sala: {
+    air: [['Stockholm Västerås (VST)', '스톡홀름 베스테로스 공항 (VST)'], ['Stockholm Arlanda (ARN)', '스톡홀름 알란다 공항 (ARN)']],
+    rail: [['Sala', '살라역', '웁살라·베스테로스·스톡홀름행|trains to Uppsala, Västerås and Stockholm']],
+    bus: [['Sala resecentrum', '살라 버스터미널']],
+  },
+  hudiksvall: {
+    air: [['Sundsvall-Timrå (SDL)', '순스발·티므로 공항 (SDL)'], ['Stockholm Arlanda (ARN)', '스톡홀름 알란다 공항 (ARN)']],
+    rail: [['Hudiksvall', '후딕스발역', '스톡홀름·순스발행|trains to Stockholm and Sundsvall']],
+    bus: [['Hudiksvall busstation', '후딕스발 버스터미널']],
+  },
+  ornskoldsvik: {
+    air: [['Örnsköldsvik Gideå (OER)', '외른셸스비크 공항 (OER)']],
+    rail: [['Örnsköldsvik C', '외른셸스비크 중앙역', '스톡홀름·우메오행|trains to Stockholm and Umeå']],
+    bus: [['Örnsköldsvik resecentrum', '외른셸스비크 버스터미널']],
+  },
+  haparanda: {
+    air: [['Luleå (LLA)', '룰레오 공항 (LLA)']],
+    rail: [['Haparanda', '하파란다역', '룰레오행|trains to Luleå']],
+    bus: [['Haparanda busstation', '하파란다 버스 정류장', '룰레오·토르니오행|to Luleå and Tornio']],
+  },
   // —— fi ——
   helsinki: {
     air: [['Helsinki-Vantaa (HEL)', '헬싱키 반타 공항 (HEL)']],

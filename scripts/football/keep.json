@@ -15920,5 +15920,275 @@
   ],
   "homepage": "https://www.udinese.it",
   "tour": null
+ },
+ {
+  "league": "se-allsv",
+  "qid": "Q644157",
+  "title": "Kalmar FF",
+  "en": "Kalmar FF",
+  "ko": "칼마르 FF",
+  "kowiki": "칼마르 FF",
+  "inception": "1910",
+  "site": "https://kalmarff.se/",
+  "wdVenues": [
+   "Q1421187"
+  ],
+  "wpVenues": [
+   "Guldfågeln Arena"
+  ],
+  "loc": "",
+  "cap": "12500",
+  "venueQ": "Q1421187",
+  "venueAgree": true,
+  "venue": {
+   "en": "Guldfågeln Arena",
+   "ko": "",
+   "kowiki": "",
+   "cap": 12500,
+   "coord": [
+    56.6907,
+    16.31523
+   ],
+   "site": ""
+  },
+  "near": [
+   [
+    4.0,
+    "kalmar"
+   ]
+  ],
+  "city": "kalmar",
+  "dist": 4.0,
+  "suburb": false,
+  "infoboxGround": [
+   "Guldfågeln Arena"
+  ],
+  "homepage": "https://kalmarff.se/",
+  "tour": null
+ },
+ {
+  "league": "se-allsv",
+  "qid": "Q1680249",
+  "title": "Västerås SK Fotboll",
+  "en": "Västerås SK Fotboll",
+  "ko": "베스테로스 SK",
+  "kowiki": "베스테로스 SK",
+  "inception": "1904",
+  "site": "https://www.vskfotboll.nu/",
+  "wdVenues": [
+   "Q1165409"
+  ],
+  "wpVenues": [
+   "Hitachi Energy Arena"
+  ],
+  "loc": "",
+  "cap": "7044",
+  "venueQ": "Q1165409",
+  "venueAgree": true,
+  "venue": {
+   "en": "Hitachi Energy Arena",
+   "ko": "",
+   "kowiki": "",
+   "cap": 7044,
+   "coord": [
+    59.6275,
+    16.53056
+   ],
+   "site": ""
+  },
+  "near": [
+   [
+    2.1,
+    "vasteras"
+   ]
+  ],
+  "city": "vasteras",
+  "dist": 2.1,
+  "suburb": false,
+  "infoboxGround": [
+   "Hitachi Energy Arena"
+  ],
+  "homepage": "https://www.vskfotboll.nu/",
+  "tour": null
+ },
+ {
+  "league": "se-allsv",
+  "qid": "Q211753",
+  "title": "IF Elfsborg",
+  "en": "IF Elfsborg",
+  "ko": "IF 엘프스보리",
+  "kowiki": "IF 엘프스보리",
+  "inception": "1904",
+  "site": "https://elfsborg.se/",
+  "wdVenues": [
+   "Q627087"
+  ],
+  "wpVenues": [
+   "Borås Arena"
+  ],
+  "loc": "",
+  "cap": "16200",
+  "venueQ": "Q627087",
+  "venueAgree": true,
+  "venue": {
+   "en": "Borås Arena",
+   "ko": "보로스 아레나",
+   "kowiki": "",
+   "cap": 16200,
+   "coord": [
+    57.73457,
+    12.93433
+   ],
+   "site": ""
+  },
+  "near": [
+   [
+    1.5,
+    "boras"
+   ]
+  ],
+  "city": "boras",
+  "dist": 1.5,
+  "suburb": false,
+  "infoboxGround": [
+   "Borås Arena"
+  ],
+  "homepage": "https://elfsborg.se/",
+  "tour": null
+ },
+ {
+  "league": "se-allsv",
+  "qid": "Q329607",
+  "title": "IFK Norrköping",
+  "en": "IFK Norrköping",
+  "ko": "IFK 노르셰핑",
+  "kowiki": "IFK 노르셰핑",
+  "inception": "1897",
+  "site": "https://ifknorrkoping.se/",
+  "wdVenues": [
+   "Q571624"
+  ],
+  "wpVenues": [
+   "Idrottsparken"
+  ],
+  "loc": "",
+  "cap": "17234",
+  "venueQ": "Q571624",
+  "venueAgree": true,
+  "venue": {
+   "en": "Idrottsparken",
+   "ko": "",
+   "kowiki": "",
+   "cap": 17234,
+   "coord": [
+    58.58417,
+    16.17306
+   ],
+   "site": ""
+  },
+  "near": [
+   [
+    1.2,
+    "norrkoping"
+   ]
+  ],
+  "city": "norrkoping",
+  "dist": 1.2,
+  "suburb": false,
+  "infoboxGround": [
+   "Idrottsparken"
+  ],
+  "homepage": "https://ifknorrkoping.se/",
+  "tour": null
+ },
+ {
+  "league": "se-allsv",
+  "qid": "Q1394197",
+  "title": "Falkenbergs FF",
+  "en": "Falkenbergs FF",
+  "ko": "팔켄베리 FF",
+  "kowiki": "팔켄베리 FF",
+  "inception": "1928",
+  "site": "https://falkenbergsff.se/",
+  "wdVenues": [
+   "Q23807273"
+  ],
+  "wpVenues": [
+   "Falcon Alkoholfri Arena"
+  ],
+  "loc": "",
+  "cap": "5500",
+  "venueQ": "Q23807273",
+  "venueAgree": true,
+  "venue": {
+   "en": "Falcon Alkoholfri Arena",
+   "ko": "",
+   "kowiki": "",
+   "cap": 5500,
+   "coord": [
+    56.89397,
+    12.51156
+   ],
+   "site": ""
+  },
+  "near": [
+   [
+    1.8,
+    "falkenberg"
+   ]
+  ],
+  "city": "falkenberg",
+  "dist": 1.8,
+  "suburb": false,
+  "infoboxGround": [
+   "Falcon Alkoholfri Arena"
+  ],
+  "homepage": "https://falkenbergsff.se/",
+  "tour": null
+ },
+ {
+  "league": "se-allsv",
+  "qid": "Q749138",
+  "title": "Mjällby AIF",
+  "en": "Mjällby AIF",
+  "ko": "미엘뷔 AIF",
+  "kowiki": "미엘뷔 AIF",
+  "inception": "1939",
+  "site": "https://maif.se/",
+  "wdVenues": [
+   "Q1848079"
+  ],
+  "wpVenues": [
+   "Strandvallen"
+  ],
+  "loc": "",
+  "cap": "7500",
+  "venueQ": "Q1848079",
+  "venueAgree": true,
+  "venue": {
+   "en": "Strandvallen",
+   "ko": "",
+   "kowiki": "",
+   "cap": 7500,
+   "coord": [
+    56.0125,
+    14.71667
+   ],
+   "site": ""
+  },
+  "near": [
+   [
+    9.2,
+    "solvesborg"
+   ]
+  ],
+  "city": "solvesborg",
+  "dist": 9.2,
+  "suburb": true,
+  "infoboxGround": [
+   "Strandvallen"
+  ],
+  "homepage": "https://maif.se/",
+  "tour": null
  }
 ]

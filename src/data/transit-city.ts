@@ -11448,6 +11448,132 @@ export const cityTransitById: Record<string, CityTransit> = {
     apps: [
     ],
   },
+  trosa: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서 다닙니다.',
+      en: 'Walk the town.',
+    },
+    apps: [
+    ],
+  },
+  soderkoping: {
+    modes: ['walk', 'bus', 'bike'],
+    howTo: {
+      ko: '마을과 운하는 걸어서 다닙니다.',
+      en: 'Walk the town and the canal.',
+    },
+    apps: [
+    ],
+  },
+  motala: {
+    modes: ['walk', 'bus', 'bike'],
+    howTo: {
+      ko: '시내와 운하는 걸어서나 자전거로 다닙니다.',
+      en: 'Walk or cycle the town and canal.',
+    },
+    apps: [
+    ],
+  },
+  eksjo: {
+    modes: ['walk', 'bike', 'taxi'],
+    howTo: {
+      ko: '옛 마을은 걸어서 다니고, 협곡까진 차나 자전거로 갑니다.',
+      en: 'Walk the old town; drive or cycle to the ravine.',
+    },
+    apps: [
+    ],
+  },
+  borgholm: {
+    modes: ['walk', 'bus', 'bike'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 섬은 버스나 자전거로 돕니다.',
+      en: 'Walk the town; tour the island by bus or bike.',
+    },
+    apps: [
+    ],
+  },
+  bastad: {
+    modes: ['walk', 'bus', 'bike'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 호브스 할라르는 차나 자전거로 갑니다.',
+      en: 'Walk the village; drive or cycle to Hovs hallar.',
+    },
+    apps: [
+    ],
+  },
+  lidkoping: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 레쾨 성은 여름 버스로 갑니다.',
+      en: 'Walk the centre; summer buses run to Läckö.',
+    },
+    apps: [
+    ],
+  },
+  kungalv: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '요새와 옛 거리는 걸어서 다닙니다.',
+      en: 'Walk to the fortress and old street.',
+    },
+    apps: [
+    ],
+  },
+  stromstad: {
+    modes: ['walk', 'ferry', 'bike'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 섬엔 배로 갑니다.',
+      en: 'Walk the town; take the boat to the islands.',
+    },
+    apps: [
+    ],
+  },
+  sunne: {
+    modes: ['walk', 'bike', 'taxi'],
+    howTo: {
+      ko: '마을은 걸어서 다니고, 모르바카와 정원은 차나 자전거로 갑니다.',
+      en: 'Walk the village; drive or cycle to Mårbacka and the gardens.',
+    },
+    apps: [
+    ],
+  },
+  sala: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 은광은 시내에서 걸어서 약 30분입니다.',
+      en: 'Walk the town; the mine is about 30 min on foot from the centre.',
+    },
+    apps: [
+    ],
+  },
+  hudiksvall: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 델스보는 차나 버스로 약 30분입니다.',
+      en: 'Walk the town; Delsbo is about 30 min by car or bus.',
+    },
+    apps: [
+    ],
+  },
+  ornskoldsvik: {
+    modes: ['walk', 'bus', 'ferry'],
+    howTo: {
+      ko: '시내는 걸어서 다니고, 섬엔 여름 배로 갑니다.',
+      en: 'Walk the town; summer boats go to the island.',
+    },
+    apps: [
+    ],
+  },
+  haparanda: {
+    modes: ['walk', 'bus', 'taxi'],
+    howTo: {
+      ko: '시내와 국경은 걸어서 다니고, 쿠콜라는 차로 약 15분입니다.',
+      en: 'Walk the town and the border; Kukkola is about 15 min by car.',
+    },
+    apps: [
+    ],
+  },
   stockholm: {
     modes: ['metro', 'tram', 'bus', 'train', 'ferry', 'rideshare', 'taxi', 'walk'],
     airportToCity: {

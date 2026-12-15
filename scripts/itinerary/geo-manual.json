@@ -9891,11 +9891,6 @@
     16.37053,
     "OSM Nominatim: Kalmar läns museum, 51, Skeppsbrogatan, Kvarnholmen, Kalmar,"
   ],
-  "kalmar-h4": [
-    56.87072,
-    16.64387,
-    "OSM Nominatim: Borgholm slott, Bergdalavägen, Borgholm, Borgholms kommun, K"
-  ],
   "kalmar-h5": [
     56.85127,
     15.39495,
@@ -23597,5 +23592,49 @@
     64.75172,
     20.91883,
     "OSM Nominatim: Landskyrkan, Parkvägen, Prästbordet, Skellefteå, Skellefteå  (Wikipedia 2m)"
+  ],
+  "borgholm-h1": [
+    56.87072,
+    16.64387
+  ],
+  "eksjo-h2": [
+    57.69804,
+    15.08218,
+    "OSM Nominatim: Skurugata, Eksjö kommun, Jönköpings län, Sverige (Wikipedia 206m)"
+  ],
+  "borgholm-h2": [
+    56.8654,
+    16.63457,
+    "OSM Nominatim: Sollidens slott, Kapellvägen, Borgholm, Borgholms kommun, Ka (Wikipedia 32m)"
+  ],
+  "bastad-h2": [
+    56.46786,
+    12.70811,
+    "OSM Nominatim: Hovs Hallar, Hovshallavägen, Segeltorp, Båstads kommun, Skån (Wikipedia 240m)"
+  ],
+  "lidkoping-h1": [
+    58.67522,
+    13.21937,
+    "OSM Nominatim: Läckö slott, Castle Tour, Lilla Nolängen, Otterstad distrikt (Wikipedia 44m)"
+  ],
+  "kungalv-h1": [
+    57.86182,
+    12.00001,
+    "OSM Nominatim: Bohus fästning, Holmgången, Gamla Staden, Kungälv, Kungälvs  (Wikipedia 38m)"
+  ],
+  "kungalv-h2": [
+    57.86509,
+    11.99513,
+    "OSM Nominatim: Kungälvs kyrka, 2, Kyrkogatan, Gamla Staden, Kungälv, Kungäl (Wikipedia 14m)"
+  ],
+  "sunne-h1": [
+    59.78092,
+    13.23314,
+    "OSM Nominatim: Mårbacka, S 802, Östanås, Sunne, Sunne kommun, Värmlands län (Wikipedia 34m)"
+  ],
+  "sala-h2": [
+    59.92261,
+    16.61032,
+    "OSM Nominatim: Aguélimuseet, Vasagatan, Klampenborg, Tallbacken, Sala, Sala (Wikipedia 12m)"
   ]
 }

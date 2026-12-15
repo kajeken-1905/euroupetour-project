@@ -3447,11 +3447,51 @@ export const DAY_TRIPS: Record<string, RawDayTrip[]> = {
       to: 'marstrand',
       tip: '버스와 페리로 약 1시간. 자동차 없는 섬 마을과 카를스텐 요새를 봅니다.|About 1 hr by bus and ferry: the car-free island village and Carlsten Fortress.',
     },
+    {
+      to: 'kungalv',
+      tip: '버스로 약 25분. 강 위의 보후스 요새와 목조 교회를 봅니다.|About 25 min by bus: Bohus Fortress above the river and the timber church.',
+    },
   ],
   are: [
     {
       to: 'ostersund',
       tip: '기차로 약 1시간 15분. 야외 박물관 얌틀리와 호숫가 도시를 봅니다.|About 1 hr 15 min by train: the Jamtli open-air museum and the lakeside town.',
+    },
+  ],
+  norrkoping: [
+    {
+      to: 'soderkoping',
+      tip: '버스로 약 25분. 예타 운하 갑문과 중세 목조 마을을 봅니다.|About 25 min by bus: the Göta Canal locks and the medieval wooden town.',
+    },
+  ],
+  jonkoping: [
+    {
+      to: 'eksjo',
+      tip: '기차로 약 50분. 17세기 목조 가옥이 남은 나무 도시를 봅니다.|About 50 min by train: a town of 17th-century timber houses.',
+    },
+  ],
+  kalmar: [
+    {
+      to: 'borgholm',
+      tip: '버스로 약 50분. 욀란드 다리를 건너 보리홀름 성터를 봅니다.|About 50 min by bus over the Öland Bridge: the Borgholm Castle ruin.',
+    },
+  ],
+  helsingborg: [
+    {
+      to: 'bastad',
+      tip: '기차로 약 35분. 바다 정원과 붉은 바위 절벽 해안을 봅니다.|About 35 min by train: seaside gardens and red rock cliffs.',
+    },
+  ],
+  karlstad: [
+    {
+      to: 'sunne',
+      tip: '기차로 약 1시간 15분. 셀마 라겔뢰프의 집 모르바카를 봅니다.|About 1 hr 15 min by train: Mårbacka, Selma Lagerlöf’s home.',
+    },
+  ],
+  uppsala: [
+    {
+      to: 'sala',
+      tip: '기차로 약 35분. 지하 갱도를 걸어 내려가는 살라 은광을 봅니다.|About 35 min by train: walk down into the Sala Silver Mine.',
     },
   ],
 }
