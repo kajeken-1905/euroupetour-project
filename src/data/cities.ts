@@ -8612,13 +8612,6 @@ export const cities: City[] = [
         description: { ko: "1700년에 지은 목조 교회로, 배 모형이 천장에 걸린 소박한 내부가 남아 있습니다.", en: "A wooden church of 1700, its simple interior hung with votive ship models." },
         image: "/highlights/kristinestad-2.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ulrika%20Eleonora%20kyrka%20Kristinestad",
-      },
-      {
-        id: "kristinestad-h3",
-        name: { ko: "레벨 상인 저택", en: "Lebell Merchant House" },
-        description: { ko: "18~19세기 상인 가족의 집을 그대로 보존한 박물관입니다.", en: "A museum keeping an 18th- and 19th-century merchant family’s home as it was." },
-        image: "/highlights/kristinestad-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lebellska%20k%C3%B6pmansg%C3%A5rden",
       }
     ],
   },

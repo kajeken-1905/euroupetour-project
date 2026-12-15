@@ -9076,3 +9076,58 @@ cities/tornio.jpg | https://commons.wikimedia.org/wiki/File:Tornio_Church_202502
 highlights/tornio-1.jpg | https://commons.wikimedia.org/wiki/File:Sittb%C3%A4nk_Victoriatorget_Haparanda-Tornio_20260716.jpg | CC BY-SA 4.0 | Dalruwa
 highlights/tornio-2.jpg | https://commons.wikimedia.org/wiki/File:Tornio_Church_20250208_01.jpg | CC0 | Estormiz
 highlights/tornio-3.jpg | https://commons.wikimedia.org/wiki/File:The_Museum_of_Torne_Valley_in_Tornio_20220605_001.jpg | CC BY 4.0 | Methem (Mikko J. Putkonen)
+cities/punkaharju.jpg | https://commons.wikimedia.org/wiki/File:Punkaharju_at_Kuikonniemi_and_Pentinniemi_in_Savonlinna,_Southern_Savonia,_Finland,_2022_June.jpg | CC BY-SA 4.0 | Ximonic (Simo Räsänen)
+highlights/punkaharju-1.jpg | https://commons.wikimedia.org/wiki/File:Punkaharju_esker_between_Syv%C3%A4lahti_and_Laukanlahti_in_Savonlinna,_Southern_Savonia,_Finland,_2022_June.jpg | CC BY-SA 4.0 | Ximonic (Simo Räsänen)
+highlights/punkaharju-2.jpg | https://commons.wikimedia.org/wiki/File:Lusto_1_AB.jpg | CC BY-SA 3.0 | Antti Bilund
+highlights/punkaharju-3.jpg | https://commons.wikimedia.org/wiki/File:Hotel_Punkaharju_20200627_04.jpg | CC BY-SA 4.0 | Sino Yu
+cities/iisalmi.jpg | https://www.flickr.com/photos/13035092@N00/27711395734 | CC BY-SA 2.0 | philstephenrichards
+highlights/iisalmi-1.jpg | https://commons.wikimedia.org/wiki/File:Juhani_Ahon_museo_-_Ouluntie_37_-_Iisalmi_-_2.jpg | CC BY-SA 3.0 | Paju~commonswiki
+highlights/iisalmi-2.jpg | https://commons.wikimedia.org/wiki/File:Ravintola_Kuappi_-_Veikonkatu_1_-_Iisalmi_-_2.jpg | CC BY-SA 3.0 | Paju~commonswiki
+highlights/iisalmi-3.jpg | https://commons.wikimedia.org/wiki/File:Iisalmen_uusikirkko.jpg | CC BY-SA 4.0 | Mikkoau
+cities/nurmes.jpg | https://commons.wikimedia.org/wiki/File:Nurmes_railway_station_with_train_Aug_2020.jpg | CC BY-SA 4.0 | Havu Pellikka
+highlights/nurmes-1.jpg | https://commons.wikimedia.org/wiki/File:Bomban_talo_Nurmes_in_winter.jpg | CC BY-SA 4.0 | Petritap
+highlights/nurmes-2.jpg | https://commons.wikimedia.org/wiki/File:Nurmes_railway_station.jpg | CC BY-SA 3.0 | Esa
+highlights/nurmes-3.jpg | https://commons.wikimedia.org/wiki/File:Suomi_Nurmeksen_kirkko.JPG | CC BY-SA 3.0 | Grigur
+cities/lieksa.jpg | https://www.flickr.com/photos/39049383@N00/4907657759 | CC BY 2.0 | hsivonen
+highlights/lieksa-1.jpg | https://commons.wikimedia.org/wiki/File:PielisenMuseo4.jpg | CC BY-SA 3.0 | Hedi Witter
+highlights/lieksa-2.jpg | https://commons.wikimedia.org/wiki/File:Lieksa,_Neitikoski_-_panoramio_(1).jpg | CC BY 3.0 | Silver
+highlights/lieksa-3.jpg | https://www.flickr.com/photos/125605950@N02/14821753598 | CC BY-SA 2.0 | anni.vartola
+cities/ilomantsi.jpg | https://commons.wikimedia.org/wiki/File:Ilomantsi_Orthodox_Church,_January_2015_(2).JPG | CC BY-SA 4.0 | Niera
+highlights/ilomantsi-1.jpg | https://www.flickr.com/photos/37583176@N00/51648549960 | CC BY 2.0 | Ninara
+highlights/ilomantsi-2.jpg | https://commons.wikimedia.org/wiki/File:Ilomantsi_Orthodox_Church,_January_2015_(2).JPG | CC BY-SA 4.0 | Niera
+highlights/ilomantsi-3.jpg | https://commons.wikimedia.org/wiki/File:Hattuvaaran_tsasouna_kes%C3%A4ll%C3%A4_2021.jpg | CC BY-SA 4.0 | IdzSJL2 Sakari Lintunen
+cities/kristinestad.jpg | https://www.flickr.com/photos/36307913@N00/39312285731 | CC BY-SA 2.0 | freddie boy
+highlights/kristinestad-1.jpg | https://www.flickr.com/photos/46799485@N00/7286783106 | CC BY 2.0 | Brilhasti1
+highlights/kristinestad-2.jpg | https://commons.wikimedia.org/wiki/File:Ulrika_Eleonora_kyrka_i_Kristinestad_20170615i.jpg | CC BY-SA 4.0 | Västgöten
+cities/heinola.jpg | https://commons.wikimedia.org/wiki/File:Heinola_2.jpg | CC BY-SA 3.0 | Tiia Monto
+highlights/heinola-1.jpg | https://commons.wikimedia.org/wiki/File:Heinolanlintutarha.jpg | CC BY-SA 3.0 | Teme
+highlights/heinola-2.jpg | https://commons.wikimedia.org/wiki/File:Heinolan_kirkko_2021.jpg | CC BY-SA 4.0 | Erkki Grenman
+highlights/heinola-3.jpg | https://commons.wikimedia.org/wiki/File:Heinolan_Harjupaviljonki.jpg | CC BY-SA 4.0 | Mikkoau
+cities/kalajoki.jpg | https://commons.wikimedia.org/wiki/File:Kalajoki,_Finland_in_2026_2.jpg | CC BY 4.0 | Safa Hovinen
+highlights/kalajoki-1.jpg | https://www.flickr.com/photos/65608474@N03/52235077141 | CC BY 2.0 | irio.jyske
+highlights/kalajoki-2.jpg | https://commons.wikimedia.org/wiki/File:Kalajoki_Church_20171226.jpg | CC BY-SA 4.0 | Jan Ainali
+highlights/kalajoki-3.jpg | https://commons.wikimedia.org/wiki/File:Maakalla_1999_M012_RHO125016_22022.jpg | CC BY 4.0 | Harri Nyman
+cities/kuhmo.jpg | https://commons.wikimedia.org/wiki/File:Elimyssalo_nature_reserve_Lev%C3%A4vaara_farm_Kuhmo_Finland.jpg | CC BY-SA 4.0 | Xanara
+highlights/kuhmo-1.jpg | https://www.flickr.com/photos/125605950@N02/14985868786 | CC BY-SA 2.0 | anni.vartola
+highlights/kuhmo-2.jpg | https://commons.wikimedia.org/wiki/File:Kuhmo-talo.jpg | CC BY 3.0 | Urpo Lankinen (Commons user wwwwolf)
+highlights/kuhmo-3.jpg | https://commons.wikimedia.org/wiki/File:Mother_bear_and_3_cubs_of_a_few_months_old_(14316604273).jpg | CC BY 2.0 | Arend from Oosterhout, Netherlands
+cities/sodankyla.jpg | https://commons.wikimedia.org/wiki/File:J%C3%A4%C3%A4merentie_Sodankyl%C3%A4_2022-09-14_03.jpg | CC0 | Leonhard Lenz
+highlights/sodankyla-1.jpg | https://commons.wikimedia.org/wiki/File:Sodankyl%C3%A4_vanha_kirkko.JPG | CC BY-SA 3.0 | 
+highlights/sodankyla-2.jpg | https://commons.wikimedia.org/wiki/File:Museo-Galleria_Alariesto.jpg | CC BY-SA 4.0 | HeiPe
+highlights/sodankyla-3.jpg | https://kantapuu.finna.fi/Record/lusto.knp-166032?lng=en-gb | CC BY 4.0 | S. TOLONEN
+cities/hetta.jpg | https://commons.wikimedia.org/wiki/File:Hetta-Pallas_1.jpg | CC BY-SA 4.0 | kallerna
+highlights/hetta-1.jpg | https://commons.wikimedia.org/wiki/File:Pallas_luontokeskus_hotelli_poropirtti.jpg | CC BY-SA 3.0 | Htm
+highlights/hetta-2.jpg | https://commons.wikimedia.org/wiki/File:Hetta-Pallas_4.jpg | CC BY-SA 4.0 | kallerna
+highlights/hetta-3.jpg | https://commons.wikimedia.org/wiki/File:Hetta_church.jpg | CC BY-SA 4.0 | Mikkoau
+cities/utsjoki.jpg | https://www.flickr.com/photos/33377695@N07/14007140786 | CC BY 2.0 | kelvinlls
+highlights/utsjoki-1.jpg | https://commons.wikimedia.org/wiki/File:Utsjoki_kirkko_ja_kirkkotuvat.JPG | CC BY-SA 3.0 | BishkekRocks
+highlights/utsjoki-2.jpg | https://commons.wikimedia.org/wiki/File:Kevo_canyon_3472.jpg | CC BY 2.0 | Hanna Sobczuk from Minsk Mazowiecki, Poland
+highlights/utsjoki-3.jpg | https://commons.wikimedia.org/wiki/File:Utsjoki,_Finland_-_50186274947.jpg | CC BY 2.0 | Ninara
+cities/salla.jpg | https://commons.wikimedia.org/wiki/File:Oulankajoki_and_Savilampi_in_Oulanka_National_Park,_Salla,_Lapland,_Finland,_2021_June.jpg | CC BY-SA 3.0 | Ximonic (Simo Räsänen)
+highlights/salla-1.jpg | https://commons.wikimedia.org/wiki/File:Oulanka_Canyon_in_Oulanka_National_Park,_Salla,_Lapland,_Finland,_2021_June.jpg | CC BY-SA 3.0 | Ximonic (Simo Räsänen)
+highlights/salla-2.jpg | https://commons.wikimedia.org/wiki/File:Salla_8221-3.jpg | CC BY-SA 4.0 | Arto häkkilä
+highlights/salla-3.jpg | https://commons.wikimedia.org/wiki/File:Museokevat.jpg | CC BY 3.0 | Kaisa Isojärvi
+cities/eckero.jpg | https://commons.wikimedia.org/wiki/File:Ecker%C3%B6_Hafen_20180720_1.jpg | CC BY-SA 4.0 | Helmut Seger
+highlights/eckero-1.jpg | https://commons.wikimedia.org/wiki/File:Eckero_post_och_tullhus.jpg | CC BY-SA 4.0 | Vhnk
+highlights/eckero-2.jpg | https://www.flickr.com/photos/97702840@N00/52303541888 | CC BY 2.0 | Jukk_a
+highlights/eckero-3.jpg | https://commons.wikimedia.org/wiki/File:Eckeroe-StLarsKyrka_03.jpg | CC BY-SA 2.0 de | Jürgen Howaldt

@@ -520,7 +520,6 @@ export const visitNordic: Record<string, HighlightVisit> = {
   'heinola-h3': v(30, 45, { b: 'no', n: '무료입니다.|Free.' }),
   'kristinestad-h1': v(45, 60, { b: 'no', n: '무료입니다.|Free.' }),
   'kristinestad-h2': v(15, 30, { b: 'no', n: '여름철 위주로 엽니다. 운영 기간을 미리 확인하세요.|Mainly open in summer; check the season before you go.' }),
-  'kristinestad-h3': v(30, 45, { n: '여름철 위주로 엽니다. 운영 기간을 미리 확인하세요.|Mainly open in summer; check the season before you go.' }),
   'ilomantsi-h1': v(60, 90, { n: '여름철 위주로 엽니다. 운영 기간을 미리 확인하세요.|Mainly open in summer; check the season before you go.' }),
   'ilomantsi-h2': v(15, 30, { b: 'no', n: '운영 시간은 계절마다 달라 현지에서 확인하세요.|Hours change with the season; check locally.' }),
   'ilomantsi-h3': v(60, 90, { b: 'no', n: '여름철 위주로 엽니다. 운영 기간을 미리 확인하세요.|Mainly open in summer; check the season before you go.' }),

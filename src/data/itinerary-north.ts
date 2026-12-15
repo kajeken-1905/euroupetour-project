@@ -189,7 +189,7 @@ export const itineraryNorth: Record<string, RawItinerary> = {
   nurmes: {"days": [["", 1, 2, 3]]},
   lieksa: {"days": [["", 1, 3]], "trips": [["루나아 급류|Ruunaa rapids", 2]]},
   ilomantsi: {"days": [["", 1, 2]], "trips": [["하투바라|Hattuvaara", 3]]},
-  kristinestad: {"days": [["", 1, 2, 3]]},
+  kristinestad: {"days": [["", 1, 2]]},
   heinola: {"days": [["", 1, 2, 3]]},
   kalajoki: {"days": [["", 1, 2]], "trips": [["마칼라섬|Maakalla", 3]]},
   kuhmo: {"days": [["", 1, 2]], "trips": [["곰 관찰|Bear watching", 3]]},
