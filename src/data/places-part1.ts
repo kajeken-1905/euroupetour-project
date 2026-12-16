@@ -302,6 +302,30 @@ export const places: Place[] = [
     image: '/places/ams-bk-2.jpg',
   },
   {
+    id: 'ams-bk-3',
+    cityId: 'amsterdam',
+    category: 'bakery',
+    name: 'Winkel 43',
+    description: {
+      ko: '요르단 지구 노르데르마르크트 광장의 카페로, 생크림을 곁들인 두툼한 사과 파이(아펠타르트)로 유명합니다. 토요일 유기농 시장 날엔 특히 붐빕니다.',
+      en: 'Café on the Noordermarkt in the Jordaan, famous for its deep apple pie (appeltaart) with whipped cream; busiest on Saturdays, when the organic market is on.',
+    },
+    address: 'Noordermarkt 43, 1015 NA Amsterdam',
+    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Winkel%2043%20Noordermarkt%2043%20Amsterdam',
+  },
+  {
+    id: 'ams-bk-4',
+    cityId: 'amsterdam',
+    category: 'bakery',
+    name: 'Saint-Jean',
+    description: {
+      ko: '요르단 지구 린덴흐라흐트의 비건 빵집. 크루아상과 시나몬 롤 등 모든 빵을 식물성 재료로 굽고, 길 건너에 짭짤한 메뉴를 파는 델리가 있습니다. 줄이 길어 일찍 가는 편이 좋습니다.',
+      en: 'Plant-based bakery on the Lindengracht in the Jordaan: croissants, cinnamon rolls and more, all vegan, with a savoury deli across the street. Queues are long, so go early.',
+    },
+    address: 'Lindengracht 158H, 1015 KK Amsterdam',
+    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=SAINT-JEAN%20Bakery%20Lindengracht%20158H%20Amsterdam&query_place_id=ChIJN7y6C78JxkcRIKsx9uAn4g4',
+  },
+  {
     id: 'ams-bk-5',
     cityId: 'amsterdam',
     category: 'bakery',
@@ -393,5 +417,17 @@ export const places: Place[] = [
     },
     address: 'Albert Cuypstraat 66-70, Amsterdam',
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Miss%20Korea%20BBQ%20Albert%20Cuypstraat%2066-70%2C%20Amsterdam',
+  },
+  {
+    id: 'ams-kr-2',
+    cityId: 'amsterdam',
+    category: 'korean',
+    name: 'Chun Café',
+    description: {
+      ko: '나인 스트리트(베렌스트라트)의 한국풍 카페. 한국식 샌드위치와 말차 음료로 인기를 끌었고, 스파위스트라트에도 지점이 있습니다.',
+      en: 'Korean-inspired café in the Nine Streets (Berenstraat), popular for its Korean sandwiches and matcha drinks; a second branch is on the Spuistraat.',
+    },
+    address: 'Berenstraat 8, 1016 GH Amsterdam',
+    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Chun%20Caf%C3%A9%20Berenstraat%208%20Amsterdam',
   },
 ]
