@@ -240,7 +240,7 @@ export const placesFIExtra: Place[] = [
   place('vaasa-fine_dining-1', 'vaasa', 'fine_dining', 'Fröj', 'Hovioikeudenpuistikko 19, Vaasa, Finland', '스칸디나비아 요리 레스토랑. 구글 지도 평점 4.7(리뷰 211개).', 'Scandinavian restaurant. Rated 4.7 on Google Maps (211 reviews).'),
   place('vaasa-fine_dining-2', 'vaasa', 'fine_dining', 'Restaurant Hejm', 'Sininen tie 1 B, Vaasa, Finland', '스칸디나비아 요리 레스토랑. 구글 지도 평점 4.7(리뷰 1629개).', 'Scandinavian restaurant. Rated 4.7 on Google Maps (1629 reviews).'),
   place('vaasa-fine_dining-3', 'vaasa', 'fine_dining', 'Ravintola 1h+k', 'Hovioikeudenpuistikko 13A, Vaasa, Finland', '레스토랑. 구글 지도 평점 4.6(리뷰 471개).', 'Restaurant. Rated 4.6 on Google Maps (471 reviews).'),
-  place('vaasa-fine_dining-4', 'vaasa', 'fine_dining', 'Illyrian\'s', 'Rauhankatu 16, Vaasa, Finland', '지중해 요리 레스토랑. 구글 지도 평점 4.6(리뷰 741개).', 'Mediterranean restaurant. Rated 4.6 on Google Maps (741 reviews).'),
+  place('vaasa-fine_dining-4', 'vaasa', 'fine_dining', 'Illyrian\'s', 'Rauhankatu 16, Vaasa, Finland', '지중해 요리 레스토랑. 구글 지도 평점 4.6(리뷰 741개).', 'Mediterranean restaurant. Rated 4.6 on Google Maps (741 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Illyrians%20Vaasa' }),
   place('vaasa-fine_dining-5', 'vaasa', 'fine_dining', 'Strampen', 'Rantakatu 7, Vaasa, Finland', '레스토랑. 구글 지도 평점 4.4(리뷰 1756개).', 'Restaurant. Rated 4.4 on Google Maps (1756 reviews).'),
   place('vaasa-bakery-1', 'vaasa', 'bakery', 'Aroma Bageri & Konditori Vasa', 'Hovioikeudenpuistikko 11, Vaasa, Finland', '빵집. 구글 지도 평점 4.7(리뷰 175개).', 'Bakery. Rated 4.7 on Google Maps (175 reviews).'),
   place('vaasa-bakery-2', 'vaasa', 'bakery', 'OTHELLO Vaasa', 'Palosaarentie 18, Vaasa, Finland', '빵집. 구글 지도 평점 4.4(리뷰 360개).', 'Bakery. Rated 4.4 on Google Maps (360 reviews).'),
@@ -254,10 +254,10 @@ export const placesFIExtra: Place[] = [
   // —— mikkeli: restaurants, bakeries and cafés (2026-11-28) ——
   place('mikkeli-fine_dining-1', 'mikkeli', 'fine_dining', 'Herkun Kievari', 'Hietasentie 2, Mikkeli, Finland', '핀란드 요리 레스토랑. 구글 지도 평점 4.9(리뷰 95개).', 'Finnish restaurant. Rated 4.9 on Google Maps (95 reviews).'),
   place('mikkeli-fine_dining-2', 'mikkeli', 'fine_dining', 'Bistro Holvi', 'Savilahdenkatu 11, Mikkeli, Finland', '비스트로. 구글 지도 평점 4.6(리뷰 786개).', 'Bistro. Rated 4.6 on Google Maps (786 reviews).'),
-  place('mikkeli-fine_dining-3', 'mikkeli', 'fine_dining', 'Restaurant August', 'Jääkärinkatu 6-8, Mikkeli, Finland', '레스토랑. 구글 지도 평점 4.5(리뷰 210개).', 'Restaurant. Rated 4.5 on Google Maps (210 reviews).'),
+  place('mikkeli-fine_dining-3', 'mikkeli', 'fine_dining', 'Restaurant August', 'Jääkärinkatu 6-8, Mikkeli, Finland', '레스토랑. 구글 지도 평점 4.5(리뷰 210개).', 'Restaurant. Rated 4.5 on Google Maps (210 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Restaurant%20August%20Mikkeli' }),
   place('mikkeli-fine_dining-4', 'mikkeli', 'fine_dining', 'Fernando\'s Restaurant', 'Maaherrankatu 17, Mikkeli, Finland', '레스토랑. 구글 지도 평점 4.4(리뷰 1034개).', 'Restaurant. Rated 4.4 on Google Maps (1034 reviews).'),
   place('mikkeli-bakery-1', 'mikkeli', 'bakery', 'Rami Visulahti (Ramin Konditoria)', 'Metsurinraitti 1, Mikkeli, Finland', '과자점. 구글 지도 평점 4.6(리뷰 2573개).', 'Pastry shop. Rated 4.6 on Google Maps (2573 reviews).'),
-  place('mikkeli-bakery-2', 'mikkeli', 'bakery', 'Ramin Konditoria', 'Hallituskatu 7, Mikkeli, Finland', '과자점. 구글 지도 평점 4.5(리뷰 290개).', 'Pastry shop. Rated 4.5 on Google Maps (290 reviews).'),
+  place('mikkeli-bakery-2', 'mikkeli', 'bakery', 'Ramin Konditoria', 'Hallituskatu 7, Mikkeli, Finland', '과자점. 구글 지도 평점 4.5(리뷰 290개).', 'Pastry shop. Rated 4.5 on Google Maps (290 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Ramin%20Konditoria%20Hallituskatu%207&query_place_id=ChIJaVAV1nWhmkYRZ4BCoRZC5ss' }),
   place('mikkeli-cafe-1', 'mikkeli', 'cafe', 'Kirjala Coffee Roastery', 'Nuijamiestenkatu 21, Mikkeli, Finland', '직접 원두를 볶는 커피숍. 구글 지도 평점 4.7(리뷰 263개).', 'Coffee roastery café. Rated 4.7 on Google Maps (263 reviews).'),
   place('mikkeli-cafe-2', 'mikkeli', 'cafe', 'Kahvila-konditoria Sitruunapisara', 'Hallituskatu 9, Mikkeli, Finland', '카페. 구글 지도 평점 4.4(리뷰 176개).', 'Café. Rated 4.4 on Google Maps (176 reviews).'),
 

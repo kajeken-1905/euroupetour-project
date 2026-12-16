@@ -194,7 +194,7 @@ export const itineraryNorth: Record<string, RawItinerary> = {
   kalajoki: {"days": [["", 1, 2]], "trips": [["마칼라섬|Maakalla", 3]]},
   kuhmo: {"days": [["", 1, 2]], "trips": [["곰 관찰|Bear watching", 3]]},
   sodankyla: {"days": [["", 1, 2]], "trips": [["루오스토 자수정 광산|Lampivaara Amethyst Mine", 3]]},
-  hetta: {"days": [["", 1, 3]], "trips": [["헤타–팔라스 트레일|Hetta–Pallas trail", 2]]},
+  hetta: {"days": [["", 3]], "trips": [["헤타–팔라스 트레일|Hetta–Pallas trail", 2]]},
   utsjoki: {"days": [["", 1, 3]], "trips": [["케보 협곡|Kevo canyon", 2]]},
   salla: {"days": [["", 2, 3]], "trips": [["살라 국립공원|Salla National Park", 1]]},
   eckero: {"days": [["", 1, 2, 3]]},

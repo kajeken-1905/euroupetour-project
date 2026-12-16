@@ -503,7 +503,6 @@ export const visitNordic: Record<string, HighlightVisit> = {
   'utsjoki-h1': v(20, 30, { b: 'no', n: '운영 시간은 계절마다 달라 현지에서 확인하세요.|Hours change with the season; check locally.' }),
   'utsjoki-h2': v(240, 480, { b: 'no', n: '여름(6월 말~9월)에만 걷습니다.|Walked only in summer (late June–September).' }),
   'utsjoki-h3': v(30, 60, { b: 'no', n: '무료입니다.|Free.' }),
-  'hetta-h1': v(45, 60, { b: 'no', n: '운영 시간은 계절마다 달라 현지에서 확인하세요.|Hours change with the season; check locally.' }),
   'hetta-h2': v(240, 480, { b: 'no', n: '여름(6월 말~9월)에 걷습니다. 오두막은 무료입니다.|Walked in summer (late June–September); the huts are free.' }),
   'hetta-h3': v(15, 20, { b: 'no', n: '여름철 위주로 엽니다. 운영 기간을 미리 확인하세요.|Mainly open in summer; check the season before you go.' }),
   'sodankyla-h1': v(15, 30, { b: 'no', n: '여름철 위주로 엽니다. 운영 기간을 미리 확인하세요.|Mainly open in summer; check the season before you go.' }),

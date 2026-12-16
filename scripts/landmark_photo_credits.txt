@@ -9116,7 +9116,6 @@ highlights/sodankyla-1.jpg | https://commons.wikimedia.org/wiki/File:Sodankyl%C3
 highlights/sodankyla-2.jpg | https://commons.wikimedia.org/wiki/File:Museo-Galleria_Alariesto.jpg | CC BY-SA 4.0 | HeiPe
 highlights/sodankyla-3.jpg | https://kantapuu.finna.fi/Record/lusto.knp-166032?lng=en-gb | CC BY 4.0 | S. TOLONEN
 cities/hetta.jpg | https://commons.wikimedia.org/wiki/File:Hetta-Pallas_1.jpg | CC BY-SA 4.0 | kallerna
-highlights/hetta-1.jpg | https://commons.wikimedia.org/wiki/File:Pallas_luontokeskus_hotelli_poropirtti.jpg | CC BY-SA 3.0 | Htm
 highlights/hetta-2.jpg | https://commons.wikimedia.org/wiki/File:Hetta-Pallas_4.jpg | CC BY-SA 4.0 | kallerna
 highlights/hetta-3.jpg | https://commons.wikimedia.org/wiki/File:Hetta_church.jpg | CC BY-SA 4.0 | Mikkoau
 cities/utsjoki.jpg | https://www.flickr.com/photos/33377695@N07/14007140786 | CC BY 2.0 | kelvinlls

@@ -7862,7 +7862,7 @@ export const cities: City[] = [
         name: { ko: "비트레스크", en: "Hvitträsk" },
         description: { ko: "엘리엘 사리넨 등 세 건축가가 1903년 호숫가에 지은 집 겸 작업실로, 지금은 박물관입니다.", en: "The lakeside home and studio built in 1903 by Eliel Saarinen and two partners, now a museum." },
         image: "/highlights/espoo-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hvittr%C3%A4sk",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hvittr%C3%A4sk&query_place_id=ChIJRb4opbfyjUYR5ByAED0BHZ4",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -7955,18 +7955,11 @@ export const cities: City[] = [
     },
     highlights: [
       {
-        id: "hetta-h1",
-        name: { ko: "툰투리 라플란드 자연 센터", en: "Fell Lapland Nature Centre" },
-        description: { ko: "팔라스–윌래스툰투리 국립공원의 북쪽 안내 센터로, 전시와 트레일 정보가 있습니다.", en: "The northern visitor centre of Pallas-Yllästunturi National Park, with exhibitions and trail advice." },
-        image: "/highlights/hetta-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tunturi-Lapin%20luontokeskus",
-      },
-      {
         id: "hetta-h2",
         name: { ko: "헤타–팔라스 트레일", en: "Hetta–Pallas trail" },
         description: { ko: "툰투리 능선을 따라 팔라스까지 55km 이어지는 핀란드의 대표 트레일로, 보통 3~4일 걷습니다.", en: "Finland’s classic 55 km trail along the fells to Pallas, usually walked in three or four days." },
         image: "/highlights/hetta-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hetta-Pallas%20trail",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pallas-Yll%C3%A4stunturi%20National%20Park%20Hetta-Pallas%20trail",
       },
       {
         id: "hetta-h3",
@@ -8201,7 +8194,7 @@ export const cities: City[] = [
         name: { ko: "카야니 교회", en: "Kajaani Church" },
         description: { ko: "1896년 지은 네오고딕 목조 교회로, 높은 첨탑이 시내에서 보입니다.", en: "A Neo-Gothic wooden church of 1896 whose tall spire stands over the town." },
         image: "/highlights/kajaani-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kajaanin%20kirkko",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kajaani%20Church&query_place_id=ChIJdZgG_wFbgkYRKh_SciQyq4E",
       },
       {
         id: "kajaani-h3",
@@ -8230,7 +8223,7 @@ export const cities: City[] = [
         name: { ko: "유민케코", en: "Juminkeko" },
         description: { ko: "칼레발라와 카렐리아 문화를 소개하는 문화 센터로, 큰 통나무 건물에 있습니다.", en: "A centre for the Kalevala and Karelian culture, in a large log building." },
         image: "/highlights/kuhmo-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Juminkeko",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Juminkeko%20Kuhmo",
       },
       {
         id: "kuhmo-h2",
@@ -8426,7 +8419,7 @@ export const cities: City[] = [
         name: { ko: "푸누르메스 목조 마을", en: "Puu-Nurmes" },
         description: { ko: "자작나무 가로수 길에 19~20세기 초 목조 가옥이 이어지는 옛 동네입니다.", en: "The old quarter of 19th- and early-20th-century wooden houses on birch-lined streets." },
         image: "/highlights/nurmes-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Puu-Nurmes",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Puu-Nurmes%20Kirkkokatu&query_place_id=ChIJF5NIve3TnEYRs440N0vrIlU",
       },
       {
         id: "nurmes-h3",
@@ -8462,7 +8455,7 @@ export const cities: City[] = [
         name: { ko: "루나아 급류", en: "Ruunaa rapids" },
         description: { ko: "숲속 강의 급류 여섯 곳을 따라 걷는 길과 래프팅이 있는 자연 지역입니다.", en: "A nature area of six forest rapids, with trails along them and rafting trips." },
         image: "/highlights/lieksa-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ruunaan%20luontokeskus",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ruunaa%20Outdoor%20Center&query_place_id=ChIJM9VrXDYAnUYRGS6DjwJeeLM",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -8492,7 +8485,7 @@ export const cities: City[] = [
         name: { ko: "파르페인바라 룬 가수 마을", en: "Parppeinvaara" },
         description: { ko: "칼레발라 시가를 전한 룬 가수들을 기리는 언덕 마을로, 카렐리아 집과 칸텔레 연주, 전통 음식이 있습니다.", en: "A hilltop village honouring the rune singers who passed on the Kalevala poems, with Karelian houses, kantele music and local food." },
         image: "/highlights/ilomantsi-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Parppeinvaara",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Parppeinvaara%20Bardic%20Village&query_place_id=ChIJcb9es_wanEYRPl7f_W7XGm8",
       },
       {
         id: "ilomantsi-h2",
@@ -8575,7 +8568,7 @@ export const cities: City[] = [
         name: { ko: "스카타 목조 마을", en: "Skata" },
         description: { ko: "선원과 노동자가 살던 18~19세기 목조 가옥 수백 채가 남은 동네로, 핀란드에서 손꼽히는 목조 지구입니다.", en: "Hundreds of 18th- and 19th-century wooden houses of sailors and workers, one of Finland’s finest wooden districts." },
         image: "/highlights/jakobstad-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Skata%20Jakobstad",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Skata%20Pietarsaari",
       },
       {
         id: "jakobstad-h3",
@@ -8640,14 +8633,14 @@ export const cities: City[] = [
         name: { ko: "영국 공원", en: "English Park" },
         description: { ko: "1854년 영국 해군의 상륙을 막아내고 빼앗은 보트가 정자 안에 보관된 공원입니다.", en: "A park whose pavilion holds a boat seized when a British naval landing was beaten off in 1854." },
         image: "/highlights/kokkola-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Englantilainen%20puisto%20Kokkola",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Englandsparken&query_place_id=ChIJ71do9OxIh0YRIbvElnS3olw",
       },
       {
         id: "kokkola-h3",
         name: { ko: "K.H. 렌룬드 박물관", en: "K.H. Renlund Museum" },
         description: { ko: "지역 역사와 미술을 보여 주는 박물관으로, 네리스탄 근처 옛 건물들에 나뉘어 있습니다.", en: "The museum of local history and art, spread over old buildings near Neristan." },
         image: "/highlights/kokkola-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=K.H.%20Renlundin%20museo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=K.H.%20Renlund%20Museum&query_place_id=ChIJF3BM4JJIh0YRt8wpmw9Ugxs",
       }
     ],
   },
@@ -8924,7 +8917,7 @@ export const cities: City[] = [
         name: { ko: "하미나 요새", en: "Hamina Fortress" },
         description: { ko: "18세기에 쌓은 별 모양 요새로, 성벽 안 보루에서 여름마다 군악 축제가 열립니다.", en: "An 18th-century star-shaped fortress whose bastions host a military music festival in summer." },
         image: "/highlights/hamina-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Haminan%20linnoitus",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hamina%20Fortress&query_place_id=ChIJ28KIKZwPkUYRa4BxLWmTd3M",
       },
       {
         id: "hamina-h2",
@@ -8938,7 +8931,7 @@ export const cities: City[] = [
         name: { ko: "하미나 교회와 정교회", en: "Hamina Church & Orthodox Church" },
         description: { ko: "광장을 사이에 둔 신고전 양식 루터교회와 정교회로, 요새 도시의 두 얼굴을 보여 줍니다.", en: "A Neoclassical Lutheran church and an Orthodox church facing each other across the square." },
         image: "/highlights/hamina-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Haminan%20kirkko",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=St.%20John%20Church%20Hamina&query_place_id=ChIJk-cZTc4PkUYRasAFm8qVQa0",
       }
     ],
   },
@@ -8960,7 +8953,7 @@ export const cities: City[] = [
         name: { ko: "베를라 제지 공장", en: "Verla Groundwood and Board Mill" },
         description: { ko: "1882년 세운 목재 펄프·판지 공장으로, 옛 모습 그대로 남아 1996년 유네스코 세계유산이 되었습니다.", en: "A groundwood and board mill founded in 1882, preserved intact and listed as a UNESCO World Heritage Site in 1996." },
         image: "/highlights/kouvola-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Verla%20Groundwood%20and%20Board%20Mill",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Verla%20Groundwood%20and%20Board%20Mill&query_place_id=ChIJddypVdxJkEYRSiX2DmicJeg",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -8968,7 +8961,7 @@ export const cities: City[] = [
         name: { ko: "레포베시 국립공원", en: "Repovesi National Park" },
         description: { ko: "바위 절벽과 호수 사이를 걷는 국립공원으로, 출렁다리 라핀살미가 명소입니다.", en: "A national park of cliffs and lakes, best known for the Lapinsalmi suspension bridge." },
         image: "/highlights/kouvola-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lapinsalmen%20riippusilta",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lapinsalmi%20suspension%20bridge%20Repovesi",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -9055,7 +9048,7 @@ export const cities: City[] = [
         name: { ko: "헤이놀라 교회", en: "Heinola Church" },
         description: { ko: "1810년대에 지은 팔각형 목조 교회로, 따로 선 종탑이 있습니다.", en: "An octagonal wooden church of the 1810s with a free-standing bell tower." },
         image: "/highlights/heinola-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Heinolan%20kirkko",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Heinola%20Church&query_place_id=ChIJoSigz8kpkEYRYzaKo0PNTxI",
       },
       {
         id: "heinola-h3",
@@ -9418,7 +9411,7 @@ export const cities: City[] = [
         name: { ko: "케링순드 어촌", en: "Käringsund" },
         description: { ko: "빨간 보트 창고가 늘어선 작은 어촌 항구로, 여름엔 사냥·어업 박물관이 엽니다.", en: "A small fishing harbour lined with red boathouses, with a hunting and fishing museum in summer." },
         image: "/highlights/eckero-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=K%C3%A4ringsund",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=K%C3%A4ringsund&query_place_id=ChIJ-19frhS9ikYRIGUuDko4hFU",
       },
       {
         id: "eckero-h3",
@@ -9570,14 +9563,14 @@ export const cities: City[] = [
         name: { ko: "라케우덴 리스티 교회", en: "Lakeuden Risti Church" },
         description: { ko: "1960년 완성된 알토의 교회로, 65m 높이의 흰 종탑이 평원 어디서나 보여 ‘평원의 십자가’라 불립니다.", en: "Aalto’s church of 1960, whose 65 m white bell tower can be seen across the plains, hence its name, the “Cross of the Plains”." },
         image: "/highlights/seinajoki-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lakeuden%20Risti",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lakeuden%20Risti%20Church%20Sein%C3%A4joki",
       },
       {
         id: "seinajoki-h2",
         name: { ko: "알토 센터", en: "Aalto Centre" },
         description: { ko: "교회 앞 광장을 둘러싼 시청과 도서관, 극장으로, 알토가 설계한 공공건물이 이만큼 모인 곳은 드뭅니다.", en: "The town hall, library and theatre around the square by the church, a rare complete group of Aalto’s civic buildings." },
         image: "/highlights/seinajoki-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sein%C3%A4joen%20kaupungintalo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sein%C3%A4joki%20Town%20Hall%20Kirkkokatu%206",
       },
       {
         id: "seinajoki-h3",
@@ -9663,7 +9656,7 @@ export const cities: City[] = [
         name: { ko: "이이살미 교회", en: "Iisalmi Church" },
         description: { ko: "시내 호숫가 반도에 선 이이살미의 주 교회로, 시내 산책길에 있습니다.", en: "Iisalmi’s main church, on a lakeside headland in the centre, on the town walk." },
         image: "/highlights/iisalmi-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Iisalmen%20kirkko",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Iisalmi%20New%20Church&query_place_id=ChIJjdMiBfydg0YRYGx3Fs9tAgU",
       }
     ],
   },
@@ -9730,7 +9723,7 @@ export const cities: City[] = [
         name: { ko: "푼카하르유 능선", en: "Punkaharju Ridge" },
         description: { ko: "빙하기에 쌓인 모래 능선이 양쪽 호수 사이로 이어지는 길로, 소나무 숲 사이를 걷거나 자전거로 달립니다.", en: "An esker left by the Ice Age running between lakes on both sides; walk or cycle through the pine forest along its crest." },
         image: "/highlights/punkaharju-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Punkaharjun%20harju",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Punkaharju%20Ridge%20esker",
       },
       {
         id: "punkaharju-h2",
@@ -9744,7 +9737,7 @@ export const cities: City[] = [
         name: { ko: "푼카하르유 호텔", en: "Hotel Punkaharju" },
         description: { ko: "1845년 문을 연 핀란드에서 가장 오래된 호텔로, 능선 위 숲속에 목조 건물이 서 있습니다.", en: "Finland’s oldest hotel, opened in 1845, a wooden building in the forest on the ridge." },
         image: "/highlights/punkaharju-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hotelli%20Punkaharju",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hotel%20Punkaharju&query_place_id=ChIJtxv159M2mkYRrFrsAINv4bc",
       }
     ],
   },
@@ -9847,7 +9840,7 @@ export const cities: City[] = [
         name: { ko: "토르니오 교회", en: "Tornio Church" },
         description: { ko: "1686년 지은 목조 교회로, 높은 종탑과 화려한 내부가 핀란드에서 손꼽힙니다.", en: "A wooden church of 1686, with a tall bell tower and one of Finland’s finest interiors." },
         image: "/highlights/tornio-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tornion%20kirkko",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tornio%20Church%20Tornio",
       },
       {
         id: "tornio-h3",
@@ -9944,21 +9937,21 @@ export const cities: City[] = [
         name: { ko: "살라 국립공원", en: "Salla National Park" },
         description: { ko: "2022년 지정된 국립공원으로, 툰투리 언덕과 오래된 숲 사이로 트레일이 이어집니다. 겨울엔 스키장이 엽니다.", en: "A national park created in 2022, with trails among fells and old forest; in winter there is a ski resort." },
         image: "/highlights/salla-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sallan%20kansallispuisto",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Salla%20National%20Park&query_place_id=ChIJJVqrlO9HLEQRPUcorvFrcUg",
       },
       {
         id: "salla-h2",
         name: { ko: "살라 순록 공원", en: "Salla Reindeer Park" },
         description: { ko: "순록에게 먹이를 주고 썰매를 타 보는 체험 농장입니다.", en: "A farm where you can feed reindeer and try a sleigh ride." },
         image: "/highlights/salla-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sallan%20Poropuisto",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Salla%20Reindeer%20Park&query_place_id=ChIJNW8EQV8_LEQR_W5nN20kwgA",
       },
       {
         id: "salla-h3",
         name: { ko: "살라 전쟁·재건 박물관", en: "Salla Museum of War and Reconstruction" },
         description: { ko: "겨울 전쟁으로 영토를 잃고 다시 일어선 살라의 역사를 보여 주는 박물관입니다.", en: "A museum of how Salla lost land in the Winter War and rebuilt afterwards." },
         image: "/highlights/salla-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sallan%20museo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Salla%20Museum%20of%20War%20and%20Reconstruction",
       }
     ],
   },
@@ -10216,7 +10209,7 @@ export const cities: City[] = [
         name: { ko: "스트룀포르스 제철소 마을", en: "Strömfors Ironworks" },
         description: { ko: "강가에 붉은 목조 건물이 모인 옛 제철소 마을로, 공방과 카페가 있습니다.", en: "An old ironworks village of red wooden buildings by the river, with craft shops and a café." },
         image: "/highlights/loviisa-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Str%C3%B6mforsin%20ruukki",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Str%C3%B6mfors%20Iron%20Works&query_place_id=ChIJD2r_r1aYkUYR6KpRAykMRtU",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
