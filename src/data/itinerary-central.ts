@@ -21,7 +21,7 @@ export const itineraryCentral: Record<string, RawItinerary> = {
   haarlem: [3, 1, 4, 5, 6, 2],
   delft: [3, 1, 5, 4, 6, 2],
   maastricht: [6, 1, 4, 3, 5, 2],
-  zaandam: { days: [['', 3, 2, 1]] },
+  zaandam: { days: [['잔담 시내|Zaandam centre', 4, 5, 3, 6, 7], ['잔세스칸스|Zaanse Schans', 1, 2]] },
   volendam: { days: [['', 1, 2]], trips: [['마르컨|Marken', 3], ['에담|Edam', 4]] },
   alkmaar: { days: [['', 1, 2, 3, 4]] },
   hoorn: { days: [['', 1, 2]], trips: [['증기 기관차|Steam tram', 3]] },

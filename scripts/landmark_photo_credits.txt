@@ -9130,3 +9130,7 @@ cities/eckero.jpg | https://commons.wikimedia.org/wiki/File:Ecker%C3%B6_Hafen_20
 highlights/eckero-1.jpg | https://commons.wikimedia.org/wiki/File:Eckero_post_och_tullhus.jpg | CC BY-SA 4.0 | Vhnk
 highlights/eckero-2.jpg | https://www.flickr.com/photos/97702840@N00/52303541888 | CC BY 2.0 | Jukk_a
 highlights/eckero-3.jpg | https://commons.wikimedia.org/wiki/File:Eckeroe-StLarsKyrka_03.jpg | CC BY-SA 2.0 de | Jürgen Howaldt
+highlights/zaandam-4.jpg | https://commons.wikimedia.org/wiki/File:Inntel_Hotels_Amsterdam_Zaandam.jpg | CC BY 4.0 | Francesco Pollasto
+highlights/zaandam-5.jpg | https://commons.wikimedia.org/wiki/File:Zaandam_Stadhuis_2017.jpg | CC BY-SA 4.0 | Smiley.toerist
+highlights/zaandam-6.jpg | https://commons.wikimedia.org/wiki/File:Edouard_Manet.-_Monet_peignant_sur_son_atelier-b%C3%A2teau.jpg | Public domain | Pierre André Leclercq
+highlights/zaandam-7.jpg | https://commons.wikimedia.org/wiki/File:Hembrugterrein_Middenweg.jpg | CC BY-SA 4.0 | Rosemoon

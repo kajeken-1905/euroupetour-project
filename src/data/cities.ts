@@ -2147,7 +2147,35 @@ export const cities: City[] = [
         description: { ko: "1632년에 지은 목조 오두막으로, 러시아 표트르 대제가 8일 동안 묵었습니다. 1823년부터 돌로 된 건물이 감싸 보호하고 있습니다.", en: "A wooden cottage of 1632 where Tsar Peter the Great stayed for eight days, sheltered since 1823 inside a stone hall." },
         image: "/highlights/zaandam-3.jpg",
         mapsUrl: "https://www.google.com/maps/search/?api=1&query=Czaar%20Peterhuisje",
-      }
+      },
+      {
+        id: "zaandam-h4",
+        name: { ko: "인텔 호텔 암스테르담 잔담", en: "Inntel Hotel Amsterdam Zaandam" },
+        description: { ko: "잔 지방의 초록 목조 주택 약 70채를 층층이 쌓아 올린 모양의 호텔로, 2010년 문을 연 뒤 잔담역 앞의 사진 명소가 됐습니다. 초록 집들 사이 꼭대기의 파란 집 한 채는 모네가 1871년 잔담에서 그린 ‘파란 집’을 따온 것입니다.", en: "A hotel built to look like about 70 green Zaan wooden houses stacked on top of each other; since opening in 2010 it has been the photo spot by Zaandam station. The one blue house near the top is a nod to Monet’s painting The Blue House, made in Zaandam in 1871." },
+        image: "/highlights/zaandam-4.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Inntel%20Hotels%20Amsterdam%20Zaandam%20Provincialeweg%20102",
+      },
+      {
+        id: "zaandam-h5",
+        name: { ko: "잔스타드 시청", en: "Zaanstad City Hall" },
+        description: { ko: "잔 지방 전통 가옥 여덟 채를 크게 키워 이어 붙인 듯한 시청 건물로, 건축가 쇠르트 수테르스가 잔담 도심을 새로 짠 ‘인베르단’ 계획의 중심입니다. 인텔 호텔과 같은 거리에 있어 함께 둘러보기 좋습니다.", en: "A city hall that looks like eight giant Zaan houses joined together, the centrepiece of architect Sjoerd Soeters’s Inverdan plan that rebuilt central Zaandam. It stands on the same street as the Inntel hotel." },
+        image: "/highlights/zaandam-5.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Stadhuis%20Zaanstad%20Stadhuisplein%20100%20Zaandam",
+      },
+      {
+        id: "zaandam-h6",
+        name: { ko: "모네 아틀리에", en: "MonetAtelier" },
+        description: { ko: "1871년 여름 잔담에 머문 모네가 그린 그림 25점의 복제화를 모아 보여 주는 작은 전시관입니다. 모네가 이젤을 세웠던 잔강 서쪽 둑에 있습니다.", en: "A small gallery with replicas of all 25 paintings Monet made during his summer in Zaandam in 1871, on the west bank of the Zaan where he set up his easel." },
+        image: "/highlights/zaandam-6.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=MonetAtelier%20Westzijde%2014g%20Zaandam",
+      },
+      {
+        id: "zaandam-h7",
+        name: { ko: "헴브뤼흐 지구", en: "Hembrug site" },
+        description: { ko: "19세기 말부터 2003년까지 국가 무기·탄약 공장이 있던 숲속의 공장 지대로, 지금은 공방과 전시, 1918년 실험실 건물의 레스토랑이 들어선 창작 공간입니다. 옛 변전소 두 채에 공장 역사를 보여 주는 헴브뤼흐 박물관이 있습니다.", en: "The wooded grounds of the state arms and munitions works, in use from the late 19th century until 2003, now a creative quarter of workshops, exhibitions and a restaurant in a 1918 laboratory. The Hembrug Museum tells the factory’s story in two former transformer houses." },
+        image: "/highlights/zaandam-7.jpg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hembrug%20Museum%20Kanonnenloods%2014%20Zaandam",
+      },
     ],
   },
   {

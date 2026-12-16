@@ -23794,5 +23794,25 @@
     60.20778,
     19.61242,
     "OSM Nominatim: Eckerö kyrka, 43, Kyrkgatan, Överby, Eckerö, Ålands landsbyg (Wikipedia 5m)"
+  ],
+  "zaandam-h4": [
+    52.4381,
+    4.81594,
+    "OSM Nominatim + Google Maps (2m)"
+  ],
+  "zaandam-h5": [
+    52.43832,
+    4.81471,
+    "OSM Nominatim + Google Maps (10m)"
+  ],
+  "zaandam-h6": [
+    52.44037,
+    4.82376,
+    "OSM Nominatim + Google Maps (4m)"
+  ],
+  "zaandam-h7": [
+    52.42269,
+    4.83182,
+    "OSM Nominatim (Hembrug Museum) + Google Maps (1m)"
   ]
 }

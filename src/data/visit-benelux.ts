@@ -848,6 +848,10 @@ export const visitBenelux: Record<string, HighlightVisit> = {
   'zaandam-h1': v(120, 180, { n: '마을은 무료이고 풍차와 박물관은 따로 표를 삽니다. 코흐잔데이크역에서 걸어서 약 15분입니다.|The village is free; windmills and museums charge separately. About a 15-minute walk from Koog-Zaandijk station.' }),
   'zaandam-h2': v(60, 90, { s: 'https://zaansmuseum.nl/en/plan-your-visit/', n: '매일 10~17시에 엽니다. 12월 24·26·31일은 16시까지, 12월 25일과 1월 1일엔 쉽니다.|Open daily 10:00–17:00; until 16:00 on 24, 26 and 31 December; closed on 25 December and 1 January.', k: '2026-12' }),
   'zaandam-h3': v(20, 30),
+  'zaandam-h4': v(15, 30, { b: 'no', n: '건물 밖은 언제든 무료로 볼 수 있습니다. 1층 레스토랑 Puur Saen의 바는 11:00~23:00에 엽니다.|Free to see from outside at any time; the bar of Restaurant Puur Saen on the ground floor opens 11:00–23:00.' }),
+  'zaandam-h5': v(10, 20, { b: 'no', n: '건물 밖은 무료로 언제든 볼 수 있습니다. 역에서 걸어서 몇 분입니다.|Free to see from outside at any time; a few minutes’ walk from the station.' }),
+  'zaandam-h6': v(30, 45, { c: 'mon,tue,wed', s: 'https://monetinzaandam.nl/', t: 'https://www.monetinzaandam.nl/tickets', k: '2026-12', n: '목~일 12:00~16:30에 열고 입장료는 6유로입니다. 12월 25·26·31일과 1월 1일은 쉽니다.|Open Thursday–Sunday 12:00–16:30; €6. Closed 25, 26 and 31 December and 1 January.' }),
+  'zaandam-h7': v(45, 90, { b: 'no', s: 'https://zaansmuseum.nl/hembrug-museum/', n: '박물관은 야외 전시라 매일 무료로 볼 수 있습니다. 4~11월 첫째 일요일에 유료 가이드 투어가 있고, 지금 지구 안에 공사가 있어 길이 바뀔 수 있습니다.|The museum is an open-air display, free to see daily. Paid guided tours run on the first Sunday of April–November; works on the site may change the paths.' }),
 
   // Luxembourg City
   'luxembourg-city-h1': v(15, 20, { s: LUX, n: '내부 가이드 투어는 매년 한여름에만 있습니다(2026년은 7월 18일~8월 30일). 관광 안내소에서 미리 예매하는 것이 좋습니다.|Interior tours run only in midsummer (18 July–30 August in 2026); book ahead through the tourist office.', k: '2026-10' }),
