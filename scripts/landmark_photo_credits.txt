@@ -6889,7 +6889,6 @@ highlights/neuchatel-2.jpg | https://www.flickr.com/photos/83105686@N00/21430072
 highlights/neuchatel-3.jpg | https://commons.wikimedia.org/wiki/File:Musee_d%27Art_et_d%27Histoire_Fribourg.jpg | CC BY-SA 4.0 | JoachimKohler-HB
 highlights/neuchatel-4.jpg | https://commons.wikimedia.org/wiki/File:Latenium_mg_2215.jpg | CC BY-SA 2.0 fr | Rama
 cities/vevey.jpg | https://www.flickr.com/photos/14771153@N04/1590667157 | BY 2.0 | slgckgc
-highlights/vevey-1.jpg | https://commons.wikimedia.org/wiki/File:Chaplin_Public_Library,_Chaplin_CT.jpg | CC BY 4.0 | John Phelan
 highlights/vevey-2.jpg | https://commons.wikimedia.org/wiki/File:Fork_of_Vevey.jpg | CC BY-SA 4.0 | D.Novosibirsk
 highlights/vevey-4.jpg | https://commons.wikimedia.org/wiki/File:Vevey%E2%80%93Chardonne%E2%80%93Mont_P%C3%A8lerin_funicular_railway_-_Upper_terminus_02.jpg | CC BY-SA 3.0 | Llez
 cities/sion.jpg | https://commons.wikimedia.org/wiki/File:Panorama_of_Sion,_Switzerland_from_the_north-west,_with_Tourbillon_Castle_and_Val%C3%A8re_Basilica_(2022)_edited.jpg | CC BY-SA 4.0 | Original:  Chensiyuan
@@ -9134,3 +9133,4 @@ highlights/zaandam-4.jpg | https://commons.wikimedia.org/wiki/File:Inntel_Hotels
 highlights/zaandam-5.jpg | https://commons.wikimedia.org/wiki/File:Zaandam_Stadhuis_2017.jpg | CC BY-SA 4.0 | Smiley.toerist
 highlights/zaandam-6.jpg | https://commons.wikimedia.org/wiki/File:Edouard_Manet.-_Monet_peignant_sur_son_atelier-b%C3%A2teau.jpg | Public domain | Pierre André Leclercq
 highlights/zaandam-7.jpg | https://commons.wikimedia.org/wiki/File:Hembrugterrein_Middenweg.jpg | CC BY-SA 4.0 | Rosemoon
+highlights/vevey-1.jpg | https://commons.wikimedia.org/wiki/File:Statue_of_Charlie_Chaplin_in_Vevey-aaa.jpg | CC BY-SA 4.0 | Yair Haklai
