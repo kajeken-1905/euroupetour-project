@@ -111,11 +111,11 @@ export const placesFRExtra: Place[] = [
   place('antibes-fine_dining-2', 'antibes', 'fine_dining', 'Louroc - Hôtel du Cap-Eden-Roc', 'Hôtel du Cap-Eden-Roc, Boulevard J.F. Kennedy, 06160 Antibes', '캅 당티브 끝 호텔 뒤 캅에덴록의 미쉐린 1스타 레스토랑입니다.', 'Michelin one-star restaurant at the Hôtel du Cap-Eden-Roc on the tip of the cape.', { michelin: 'star1' }),
   place('antibes-fine_dining-3', 'antibes', 'fine_dining', 'La Passagère - Hôtel Belles Rives', 'Hôtel Belles Rives, 33 Boulevard Édouard Baudoin, 06160 Juan-les-Pins', '쥐앙레팽 해변 호텔 벨 리브의 미쉐린 1스타 창작 요리 레스토랑입니다.', 'Michelin one-star restaurant of creative cooking at the seafront Hôtel Belles Rives in Juan-les-Pins.', { michelin: 'star1' }),
   // —— grasse ——
-  place('grasse-fine_dining-1', 'grasse', 'fine_dining', 'La Bastide Saint-Antoine', '48 Avenue Henri Dunant, 06130 Grasse', '올리브 숲 속 호텔의 프로방스 요리 레스토랑으로 미쉐린 가이드에 실려 있습니다.', 'Provençal restaurant in a hotel set among olive trees, listed in the MICHELIN Guide.'),
+  place('grasse-fine_dining-1', 'grasse', 'fine_dining', 'La Bastide Saint-Antoine', '48 Avenue Henri Dunant, 06130 Grasse', '올리브 숲 속 호텔의 프로방스 요리 레스토랑으로 미쉐린 가이드에 실려 있습니다.', 'Provençal restaurant in a hotel set among olive trees, listed in the MICHELIN Guide.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=La%20Bastide%20Saint-Antoine%20-%20Jacques%20Chibois&query_place_id=ChIJQ79G36UozBIRLiPsWYikag8' }),
   // —— saint-paul-de-vence ——
-  place('saint-paul-de-vence-fine_dining-1', 'saint-paul-de-vence', 'fine_dining', 'La Table de Pierre', 'Domaine du Mas de Pierre, 2320 Route des Serres, 06570 Saint-Paul-de-Vence', '도멘 뒤 마 드 피에르 안 미쉐린 1스타 지중해 요리 레스토랑입니다.', 'Michelin one-star Mediterranean restaurant at the Domaine du Mas de Pierre.', { michelin: 'star1' }),
+  place('saint-paul-de-vence-fine_dining-1', 'saint-paul-de-vence', 'fine_dining', 'La Table de Pierre', 'Domaine du Mas de Pierre, 2320 Route des Serres, 06570 Saint-Paul-de-Vence', '도멘 뒤 마 드 피에르 안 미쉐린 1스타 지중해 요리 레스토랑입니다.', 'Michelin one-star Mediterranean restaurant at the Domaine du Mas de Pierre.', { michelin: 'star1', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=La%20Table%20de%20Pierre&query_place_id=ChIJ_cJ8ShvTzRIRRZ5958j3itQ' }),
   // —— eze ——
-  place('eze-fine_dining-1', 'eze', 'fine_dining', 'La Chèvre d\'Or', 'Rue du Barri, 06360 Èze', '절벽 위 호텔 샤토 드 라 셰브르 도르의 미쉐린 2스타 레스토랑. 지중해가 내려다보입니다.', 'Michelin two-star restaurant of the clifftop Château de la Chèvre d’Or, overlooking the Mediterranean.', { michelin: 'star2' }),
+  place('eze-fine_dining-1', 'eze', 'fine_dining', 'La Chèvre d\'Or', 'Rue du Barri, 06360 Èze', '절벽 위 호텔 샤토 드 라 셰브르 도르의 미쉐린 2스타 레스토랑. 지중해가 내려다보입니다.', 'Michelin two-star restaurant of the clifftop Château de la Chèvre d’Or, overlooking the Mediterranean.', { michelin: 'star2', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Restaurant%20La%20Ch%C3%A8vre%20d%27Or&query_place_id=ChIJvz5LoCnDzRIR7Kp0maxYW7Y' }),
   // —— menton ——
   place('menton-fine_dining-1', 'menton', 'fine_dining', 'Mirazur', '30 Avenue Aristide Briand, 06500 Menton', '셰프 마우로 콜라그레코의 미쉐린 3스타 레스토랑. 텃밭 채소와 바다 전망으로 유명합니다.', 'Chef Mauro Colagreco’s Michelin three-star restaurant, known for its kitchen gardens and sea views.', { michelin: 'star3' }),
   place('menton-fine_dining-2', 'menton', 'fine_dining', 'L\'Orangerie', '3 Rue de la Marne, 06500 Menton', '현대 요리를 합리적인 값에 내는 비스트로로 2026년 미쉐린 빕 구르망을 받았습니다.', 'Bistro serving modern cooking at fair prices, awarded a Michelin Bib Gourmand in 2026.', { michelin: 'bib' }),
@@ -123,7 +123,7 @@ export const placesFRExtra: Place[] = [
   place('arles-fine_dining-1', 'arles', 'fine_dining', 'La Chassagnette', 'Route du Sambuc, 13200 Arles', '카마르그 들판에 있는 미쉐린 1스타 레스토랑. 텃밭 채소 중심의 창작 요리를 냅니다(시내에서 차로 약 20분).', 'Michelin one-star restaurant in the Camargue fields, with creative cooking built on its kitchen garden (about 20 min by car from town).', { michelin: 'star1' }),
   place('arles-fine_dining-2', 'arles', 'fine_dining', 'Le Gibolin', '13 Rue des Porcelets, 13200 Arles', '미쉐린 빕 구르망에 오른 동네 비스트로. 시장 재료 요리와 내추럴 와인이 좋습니다.', 'Michelin Bib Gourmand neighbourhood bistro with market cooking and natural wines.', { michelin: 'bib' }),
   // —— les-baux-de-provence ——
-  place('les-baux-de-provence-fine_dining-1', 'les-baux-de-provence', 'fine_dining', 'L\'Oustau de Baumanière', 'Mas de Baumanière, 13520 Les Baux-de-Provence', '마을 아래 계곡의 미쉐린 3스타 레스토랑. 셰프 글렌 비엘이 텃밭 채소로 프로방스 요리를 냅니다.', 'Michelin three-star restaurant in the valley below the village, where chef Glenn Viel cooks Provençal food from its gardens.', { michelin: 'star3' }),
+  place('les-baux-de-provence-fine_dining-1', 'les-baux-de-provence', 'fine_dining', 'L\'Oustau de Baumanière', 'Mas de Baumanière, 13520 Les Baux-de-Provence', '마을 아래 계곡의 미쉐린 3스타 레스토랑. 셰프 글렌 비엘이 텃밭 채소로 프로방스 요리를 냅니다.', 'Michelin three-star restaurant in the valley below the village, where chef Glenn Viel cooks Provençal food from its gardens.', { michelin: 'star3', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Restaurant%20L%27Oustau%20de%20Baumani%C3%A8re&query_place_id=ChIJH_doE0LhtRIROj436AJRQ-k' }),
   place('les-baux-de-provence-fine_dining-2', 'les-baux-de-provence', 'fine_dining', 'L\'Aupiho - Domaine de Manville', 'Domaine de Manville, 13520 Les Baux-de-Provence', '골프장 리조트 도멘 드 망빌의 미쉐린 1스타 레스토랑입니다.', 'Michelin one-star restaurant at the Domaine de Manville resort.', { michelin: 'star1' }),
   // —— isle-sur-la-sorgue ——
   place('isle-sur-la-sorgue-fine_dining-1', 'isle-sur-la-sorgue', 'fine_dining', 'Le Vivier', '800 Cours Fernande Peyre, 84800 L\'Isle-sur-la-Sorgue', '소르그강 물가 테라스가 있는 미쉐린 1스타 레스토랑입니다.', 'Michelin one-star restaurant with a terrace over the Sorgue.', { michelin: 'star1' }),
@@ -146,9 +146,9 @@ export const placesFRExtra: Place[] = [
   // —— nimes ——
   place('nimes-fine_dining-1', 'nimes', 'fine_dining', 'Duende', 'Maison Albar Hotels L\'Imperator, Quai de la Fontaine, 30900 Nîmes', '호텔 로페라토르 안의 미쉐린 2스타 레스토랑. 피에르 가니에르와 함께해 온 셰프 니콜라 퐁텐의 요리입니다.', 'Michelin two-star restaurant in the Imperator hotel, with cooking by chef Nicolas Fontaine, long Pierre Gagnaire’s right hand.', { michelin: 'star2' }),
   place('nimes-fine_dining-2', 'nimes', 'fine_dining', 'Skab', '7 Rue de la République, 30000 Nîmes', '셰프 다미앵 산체스의 미쉐린 1스타 레스토랑입니다.', 'Michelin one-star restaurant of chef Damien Sanchez.', { michelin: 'star1' }),
-  place('nimes-fine_dining-3', 'nimes', 'fine_dining', 'Jérôme Nutile', '351 Chemin Bas du Mas de Boudan, 30000 Nîmes', '프랑스 명장(MOF) 셰프 제롬 뉘틸의 미쉐린 1스타 레스토랑입니다.', 'Michelin one-star restaurant of chef Jérôme Nutile, a Meilleur Ouvrier de France.', { michelin: 'star1' }),
+  place('nimes-fine_dining-3', 'nimes', 'fine_dining', 'Jérôme Nutile', '351 Chemin Bas du Mas de Boudan, 30000 Nîmes', '프랑스 명장(MOF) 셰프 제롬 뉘틸의 미쉐린 1스타 레스토랑입니다.', 'Michelin one-star restaurant of chef Jérôme Nutile, a Meilleur Ouvrier de France.', { michelin: 'star1', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Restaurant%20Gastronomique%20J%C3%A9r%C3%B4me%20Nutile&query_place_id=ChIJowKfy40ttBIRVgUsoQW3OGg' }),
   // —— avignon ——
-  place('avignon-fine_dining-1', 'avignon', 'fine_dining', 'La Mirande', '4 Place de l’Amirande, 84000 Avignon', '교황청 뒤편 호텔 라 미랑드의 레스토랑. 미쉐린 가이드에 실려 있고 목~일요일에 엽니다.', 'Restaurant of the Hôtel La Mirande behind the Papal Palace, listed in the MICHELIN Guide; open Thursday to Sunday.', { image: '/places/avignon-fine_dining-1.jpg' }),
+  place('avignon-fine_dining-1', 'avignon', 'fine_dining', 'La Mirande', '4 Place de l’Amirande, 84000 Avignon', '교황청 뒤편 호텔 라 미랑드의 레스토랑. 미쉐린 가이드에 실려 있고 목~일요일에 엽니다.', 'Restaurant of the Hôtel La Mirande behind the Papal Palace, listed in the MICHELIN Guide; open Thursday to Sunday.', { image: '/places/avignon-fine_dining-1.jpg', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Le%20Restaurant%20-%20La%20Mirande&query_place_id=ChIJFZP-dXHrtRIRbAZt3oNLyg8' }),
   place('avignon-fine_dining-2', 'avignon', 'fine_dining', 'Pollen', '18 Rue Joseph Vernet, 84000 Avignon', '미쉐린 1스타 레스토랑. 제철 지역 재료로 만드는 서프라이즈 코스를 내고 주말은 쉽니다.', 'Michelin one-star restaurant serving a surprise menu built on seasonal local produce; closed weekends.', { michelin: 'star1' }),
   place('avignon-fine_dining-3', 'avignon', 'fine_dining', "L'Agapé", '21 Place des Corps Saints, 84000 Avignon', '코르생 광장 테라스가 있는 현대 요리 식당. 미쉐린 가이드에 실려 있습니다.', 'Modern-cuisine restaurant with a terrace on Place des Corps-Saints, listed in the MICHELIN Guide.'),
   place('avignon-bakery-1', 'avignon', 'bakery', 'Maison Violette', '30 Place des Corps Saints, 84000 Avignon, France', '코르생 광장의 빵집. 옥수수·해초·스펠트 등 여러 곡물빵과 비에누아즈리가 있습니다.', 'Bakery on Place des Corps-Saints with many speciality breads (corn, seaweed, spelt) and viennoiserie.'),
@@ -188,12 +188,11 @@ export const placesFRExtra: Place[] = [
   place('chamonix-fine_dining-1', 'chamonix', 'fine_dining', 'Restaurant Albert 1er', '38 Route du Bouchet, 74400 Chamonix-Mont-Blanc', '호텔 아모 알베르 1세의 미쉐린 1스타 레스토랑. 저녁에만 열고 수·목요일은 쉽니다.', 'Michelin one-star restaurant of the Hameau Albert 1er hotel; dinner only, closed Wednesdays and Thursdays.', { michelin: 'star1' }),
   place('chamonix-fine_dining-2', 'chamonix', 'fine_dining', 'Le Monchu', '1 Rue Lyret, 74400 Chamonix-Mont-Blanc', '카지노 근처, 옛 사부아 농가 자재로 지은 식당. 장작불 사부아 요리와 퐁뒤·라클렛이 있고 매일 엽니다.', 'Restaurant near the Casino built with parts of an old Savoyard farm, serving open-fire Savoyard dishes, fondue and raclette; open daily.'),
   place('chamonix-fine_dining-3', 'chamonix', 'fine_dining', 'La Calèche', '18 Rue du Docteur Paccard, 74400 Chamonix-Mont-Blanc', '1946년부터 한 가족이 운영하는 사부아 요리 식당. 옛 산악 장비와 스키로 꾸몄고 퐁뒤·라클렛·타르티플레트가 있습니다.', 'Savoyard restaurant run by the same family since 1946, decorated with old mountain gear and skis, serving fondue, raclette and tartiflette.', { image: '/places/chamonix-fine_dining-3.jpg' }),
-  place('chamonix-bakery-1', 'chamonix', 'bakery', 'Le Fournil Chamoniard', '204 Avenue de l’Aiguille du Midi, 74400 Chamonix-Mont-Blanc, France', '에귀 뒤 미디 케이블카 역 근처의 빵집. 매일 아침 일찍 열어 아침 줄이 깁니다.', 'Bakery near the Aiguille du Midi cable car, open daily from early morning, with long queues at breakfast.'),
+  place('chamonix-bakery-1', 'chamonix', 'bakery', 'Le Fournil Chamoniard', '204 Avenue de l’Aiguille du Midi, 74400 Chamonix-Mont-Blanc, France', '에귀 뒤 미디 케이블카 역 근처의 빵집. 매일 아침 일찍 열어 아침 줄이 깁니다.', 'Bakery near the Aiguille du Midi cable car, open daily from early morning, with long queues at breakfast.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Le%20Fournil%20Chamoniard%20-%20Aiguille&query_place_id=ChIJOeNECnFOiUcRJ7pDoQcrBq8' }),
   place('chamonix-bakery-2', 'chamonix', 'bakery', "Boulangerie L'Al'Pain", '620 Route du Plagnolet, 74400 Chamonix-Mont-Blanc', '아르장티에르 쪽 플라뇰레 길의 빵집. 페이스트리·케이크와 커피가 있고 좌석이 넉넉합니다. 월요일은 쉽니다.', 'Bakery on Route du Plagnolet towards Argentière with pastries, cakes, coffee and plenty of seating; closed Mondays.'),
   place('chamonix-cafe-2', 'chamonix', 'cafe', 'Moody Coffee Roasters', "195 Avenue de l'Aiguille du Midi, 74400 Chamonix-Mont-Blanc", '직접 원두를 볶는 스페셜티 커피 카페. 매주 볶은 원두에 따라 메뉴가 바뀝니다.', 'Specialty coffee café roasting its own beans weekly; the coffee on offer depends on the latest roast.'),
 
   // —— giverny ——
-  place('giverny-fine_dining-1', 'giverny', 'fine_dining', 'Les Nymphéas', '109 Rue Claude Monet, 27620 Giverny', '모네의 집과 정원 바로 맞은편의 노르망디 비스트로 겸 찻집. 꽃이 가득한 테라스가 있습니다.', 'Norman bistro and tearoom directly opposite Monet’s house and gardens, with a flower-filled terrace.'),
   place('giverny-fine_dining-2', 'giverny', 'fine_dining', 'Ancien Hôtel Baudy', '81 Rue Claude Monet, 27620 Giverny', '인상파 화가들이 묵던 1890년대 여관 건물의 비스트로. 바우디 오믈렛이 대표 메뉴이고 정원 테라스가 있습니다.', 'Bistro in the 1890s inn where Impressionist painters stayed, known for its omelette Baudy, with a garden terrace.', { image: '/places/giverny-fine_dining-2.jpg' }),
 
   // —— fontainebleau ——
@@ -220,7 +219,6 @@ export const placesFRExtra: Place[] = [
   // —— honfleur ——
   place('honfleur-fine_dining-1', 'honfleur', 'fine_dining', 'SaQuaNa', '22 Place Hamelin, 14600 Honfleur, France', '셰프 알렉상드르 부르다의 식당 겸 빵집·제과점. 미쉐린 가이드에 실려 있고 시간대에 따라 찻집으로도 운영하며 일본식 메뉴도 있습니다. 월·화요일은 쉽니다.', 'Chef Alexandre Bourdas’s restaurant, bakery and pâtisserie, listed in the MICHELIN Guide, doubling as a tearoom and with a Japanese section on the menu; closed Mondays and Tuesdays.'),
   place('honfleur-fine_dining-2', 'honfleur', 'fine_dining', 'La Fleur de Sel', '17 Rue Haute, 14600 Honfleur', '구시가의 현대 요리 식당. 미쉐린 가이드에 실려 있고 월·화요일은 쉽니다.', 'Modern-cuisine restaurant in the historic quarter, listed in the MICHELIN Guide; closed Mondays and Tuesdays.'),
-  place('honfleur-fine_dining-3', 'honfleur', 'fine_dining', 'Le Bréard', '7 Rue du Puits, 14600 Honfleur', '비외 바생 근처의 작은 식당. 미쉐린 가이드에 실려 있고 노르망디 재료로 세 가지 코스를 냅니다.', 'Small restaurant near the Vieux Bassin, listed in the MICHELIN Guide, offering three set menus of Norman produce.'),
 
   // —— etretat ——
   place('etretat-fine_dining-1', 'etretat', 'fine_dining', 'Le Clos Lupin', '37 Rue Alphonse Karr, 76790 Étretat, France', '모리스 르블랑이 아르센 뤼팽을 쓴 1900년 저택의 가족 비스트로. 매주 바뀌는 제철 코스를 내고 예약은 받지 않으니 일찍 가세요. 일·월요일은 쉽니다.', 'Family bistro in the 1900 mansion where Maurice Leblanc wrote Arsène Lupin, with a weekly seasonal set menu; no bookings, so arrive early; closed Sundays and Mondays.'),
@@ -254,14 +252,14 @@ export const placesFRExtra: Place[] = [
   // —— bonifacio ——
   place('bonifacio-fine_dining-1', 'bonifacio', 'fine_dining', 'Da Passano', '53 Quai Jérôme Comparetti, 20169 Bonifacio, France', '항구 석회암 절벽을 파낸 아치형 공간의 타파스식 코르시카 식당 겸 와인 바. 미쉐린 가이드에 실려 있고 5~10월에 엽니다.', 'Tapas-style Corsican restaurant and wine bar in a vaulted room cut into the harbour cliff, listed in the MICHELIN Guide; open May to October.'),
   place('bonifacio-fine_dining-2', 'bonifacio', 'fine_dining', 'Kissing Pigs', '15 Quai Banda del Ferro, 20169 Bonifacio, France', '항구 끝의 코르시카 식당 겸 와인 바. 토종 돼지(누스트랄레) 샤퀴테리와 잔으로 파는 코르시카 와인 40여 종이 있습니다.', 'Corsican restaurant and wine bar at the end of the quay, with Nustrale pork charcuterie and over 40 Corsican wines by the glass.', { image: '/places/bonifacio-fine_dining-2.jpg' }),
-  place('bonifacio-fine_dining-3', 'bonifacio', 'fine_dining', 'L\'A Cheda', 'Cavallo Morto, 20169 Bonifacio', '정원 텃밭 재료를 쓰는 호텔 레스토랑.', 'Hotel restaurant cooking from its own garden.'),
+  place('bonifacio-fine_dining-3', 'bonifacio', 'fine_dining', 'L\'A Cheda', 'Cavallo Morto, 20169 Bonifacio', '정원 텃밭 재료를 쓰는 호텔 레스토랑.', 'Hotel restaurant cooking from its own garden.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Restaurant%20Au%20Jardin%20d%27A%20Cheda&query_place_id=ChIJbxiTeu3X2xIRhNhkwcopm-o' }),
 
   // —— calvi ——
   place('calvi-fine_dining-1', 'calvi', 'fine_dining', 'Umami', 'Quai Adolphe Landry, 20260 Calvi, France', '칼비 항구 앞 코르시카 요리 식당. 정어리 구이·생선 수프 등 생선 요리가 중심이고 관광철에만 엽니다.', 'Corsican restaurant on the Calvi harbour focusing on fish such as grilled sardines and fish soup; open in season only.'),
   place('calvi-fine_dining-3', 'calvi', 'fine_dining', 'A Mandria di Pigna', 'Strada di a Croce, 20220 Pigna, France', '피냐 마을 입구 옛 양 우리 건물의 가족 식당. 미쉐린 가이드에 실려 있고 텃밭 채소와 장작불에 구운 새끼돼지·양고기를 냅니다. 4~10월 초에 엽니다(칼비에서 차로 20분).', 'Family restaurant in a former sheepfold at the entrance to Pigna, listed in the MICHELIN Guide, with garden vegetables and wood-fired suckling pig and lamb; open April to early October (20 min drive from Calvi).'),
 
   // —— gordes ——
-  place('gordes-fine_dining-1', 'gordes', 'fine_dining', 'Les Bories', 'Route de l\'Abbaye de Sénanque, 84220 Gordes', '세낭크 수도원 가는 길 호텔의 모던 요리 레스토랑. 미쉐린 가이드 선정.', 'Modern cooking at a hotel on the road to Sénanque Abbey. In the MICHELIN Guide.'),
+  place('gordes-fine_dining-1', 'gordes', 'fine_dining', 'Les Bories', 'Route de l\'Abbaye de Sénanque, 84220 Gordes', '세낭크 수도원 가는 길 호텔의 모던 요리 레스토랑. 미쉐린 가이드 선정.', 'Modern cooking at a hotel on the road to Sénanque Abbey. In the MICHELIN Guide.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Les%20Bories%20restaurant%20Gordes' }),
   place('gordes-fine_dining-2', 'gordes', 'fine_dining', 'Le Teston', '19 impasse de la Tour Sarrazine, 84220 Gordes', '마을 안의 모던 프렌치 레스토랑.', 'Modern French restaurant in the village.'),
   place('gordes-bakery-1', 'gordes', 'bakery', 'Le Fournil de Mamie Jeanne', 'Route Neuve, 84220 Gordes', '마을의 빵집.', 'Village bakery.'),
 
@@ -302,7 +300,7 @@ export const placesFRExtra: Place[] = [
   // —— arles: bakeries and cafés (2026-11-04) ——
   place('arles-bakery-1', 'arles', 'bakery', 'Pâtisserie Chocolaterie Masaki Yamamoto', '37 rue du 4 Septembre, 13200 Arles', '일본인 파티시에의 제과·초콜릿 가게.', 'Pâtisserie and chocolate shop run by a Japanese pastry chef.'),
   place('arles-bakery-2', 'arles', 'bakery', 'Peach', '2 rue de la République, 13200 Arles', '레퓌블리크 거리의 파티스리.', 'Pâtisserie on the Rue de la République.'),
-  place('arles-cafe-1', 'arles', 'cafe', 'Le Petit Arles Coffee Shop', '29 rue de l\'Hôtel de Ville, 13200 Arles', '시청 거리의 커피숍.', 'Coffee shop on the Rue de l\'Hôtel de Ville.'),
+  place('arles-cafe-1', 'arles', 'cafe', 'Le Petit Arles Coffee Shop', '29 rue de l\'Hôtel de Ville, 13200 Arles', '시청 거리의 커피숍.', 'Coffee shop on the Rue de l\'Hôtel de Ville.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Le%20Petit%20Arles%20Coffee%20Shop%20Arles' }),
 
   // —— isle-sur-la-sorgue: bakeries and cafés (2026-11-04) ——
   place('isle-sur-la-sorgue-bakery-1', 'isle-sur-la-sorgue', 'bakery', 'La Maison Jouvaud', '5 avenue des Quatre Otages, 84800 L\'Isle-sur-la-Sorgue', '프로방스 제과점 주보의 가게.', 'Shop of the Provençal pâtissier Jouvaud.'),
@@ -317,7 +315,7 @@ export const placesFRExtra: Place[] = [
 
   // —— honfleur: bakeries and cafés (2026-11-04) ——
   place('honfleur-bakery-1', 'honfleur', 'bakery', 'Pollen', '12 rue Haute, 14600 Honfleur', '오트 거리의 파티스리.', 'Pâtisserie on the Rue Haute.'),
-  place('honfleur-cafe-1', 'honfleur', 'cafe', 'Le Brunch Café', '4 rue des Logettes, 14600 Honfleur', '계단 위쪽의 브런치 찻집.', 'Brunch tea room at the top of the steps.'),
+  place('honfleur-cafe-1', 'honfleur', 'cafe', 'Le Brunch Café', '4 rue des Logettes, 14600 Honfleur', '계단 위쪽의 브런치 찻집.', 'Brunch tea room at the top of the steps.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Le%20Brunch%20Caf%C3%A9&query_place_id=ChIJN2qv9Mcz4EcRZigcEUwAiL0' }),
 
   // —— etretat: bakeries and cafés (2026-11-04) ——
   place('etretat-bakery-1', 'etretat', 'bakery', 'Le Petit Accent', '38 rue Notre-Dame, 76790 Étretat', '마을 중심의 빵집.', 'Bakery in the village centre.'),
@@ -335,12 +333,12 @@ export const placesFRExtra: Place[] = [
 
   // —— la-rochelle: bakeries and cafés (2026-11-04) ——
   place('la-rochelle-bakery-1', 'la-rochelle', 'bakery', 'Théo Chereau Pâtisserie', '7 rue du Minage, 17000 La Rochelle', '구시가 아케이드 거리의 파티스리.', 'Pâtisserie on an arcaded old-town street.'),
-  place('la-rochelle-bakery-2', 'la-rochelle', 'bakery', 'Pâton Boulangerie', '57 quai Valin, 17000 La Rochelle', '옛 항구 부두의 빵집.', 'Bakery on the quay of the old port.'),
+  place('la-rochelle-bakery-2', 'la-rochelle', 'bakery', 'Pâton Boulangerie', '57 quai Valin, 17000 La Rochelle', '옛 항구 부두의 빵집.', 'Bakery on the quay of the old port.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=P%C3%82TON%20Boulangerie&query_place_id=ChIJ9btigTBTAUgRVenCtYnUimE' }),
   place('la-rochelle-cafe-1', 'la-rochelle', 'cafe', 'Brother\'s Coffee Shop', '8 rue du Port, 17000 La Rochelle', '옛 항구 근처의 커피숍.', 'Coffee shop near the old port.'),
   place('la-rochelle-cafe-2', 'la-rochelle', 'cafe', 'Chez Albert', '3 rue Gargoulleau, 17000 La Rochelle', '구시가의 커피숍.', 'Coffee shop in the old town.'),
 
   // —— arcachon: bakeries and cafés (2026-11-04) ——
-  place('arcachon-bakery-1', 'arcachon', 'bakery', 'Dunes Blanches Chez Pascal', '21 avenue Gambetta, 33120 Arcachon', '아르카숑 슈케트 과자 \'뒨 블랑슈\' 가게.', 'Shop for the Dunes Blanches, Arcachon’s cream-filled choux puffs.'),
+  place('arcachon-bakery-1', 'arcachon', 'bakery', 'Dunes Blanches Chez Pascal', '21 avenue Gambetta, 33120 Arcachon', '아르카숑 슈케트 과자 \'뒨 블랑슈\' 가게.', 'Shop for the Dunes Blanches, Arcachon’s cream-filled choux puffs.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Dunes%20Blanches%20Chez%20Pascal%20Arcachon&query_place_id=ChIJfwhw4wOfVA0R92WrX3S-r9E' }),
   place('arcachon-cafe-1', 'arcachon', 'cafe', 'Maison & Tartine', '6 place Lucien de Gracia, 33120 Arcachon', '시내의 브런치 카페.', 'Brunch café in the town.'),
   place('arcachon-cafe-2', 'arcachon', 'cafe', 'Blooming Café', '5 rue du Maréchal de Lattre de Tassigny, 33120 Arcachon', '시내의 브런치 카페.', 'Brunch café in the town.'),
 
@@ -358,7 +356,7 @@ export const placesFRExtra: Place[] = [
   // —— carcassonne: bakeries and cafés (2026-11-04) ——
   place('carcassonne-bakery-1', 'carcassonne', 'bakery', 'La Boulangerie de la Cité', '3 rue Saint-Louis, 11000 Carcassonne', '성채(라 시테) 안의 빵집.', 'Bakery inside La Cité.'),
   place('carcassonne-bakery-2', 'carcassonne', 'bakery', 'Boulangerie-Pâtisserie Papineau', '57 rue de Verdun, 11000 Carcassonne', '아랫마을(바스티드)의 빵집.', 'Bakery in the lower town (Bastide).'),
-  place('carcassonne-cafe-1', 'carcassonne', 'cafe', 'Bay\'Cake', '37 boulevard Joseph Gay-Lussac, 11000 Carcassonne', '아랫마을의 브런치 카페.', 'Brunch café in the lower town.'),
+  place('carcassonne-cafe-1', 'carcassonne', 'cafe', 'Bay\'Cake', '37 boulevard Joseph Gay-Lussac, 11000 Carcassonne', '아랫마을의 브런치 카페.', 'Brunch café in the lower town.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Bay%27Cake%20Carcassonne' }),
 
   // —— narbonne: bakeries and cafés (2026-11-04) ——
   place('narbonne-bakery-1', 'narbonne', 'bakery', 'Chabana Pâtisserie Fine', '30 rue de l\'Ancien Courrier, 11100 Narbonne', '시내의 파티스리.', 'Pâtisserie in the town.'),
@@ -381,7 +379,7 @@ export const placesFRExtra: Place[] = [
   place('nimes-cafe-2', 'nimes', 'cafe', 'Cafés Nadal', '7 rue Saint-Castor, 30000 Nîmes', '대성당 근처의 커피 로스터리 가게.', 'Coffee roaster’s shop near the cathedral.'),
 
   // —— antibes: bakeries and cafés (2026-11-04) ——
-  place('antibes-bakery-1', 'antibes', 'bakery', 'Lilian Bonnefoi', '2 place du Safranier, 06600 Antibes', '구시가 사프라니에 지구의 파티스리.', 'Pâtisserie in the Safranier quarter of the old town.'),
+  place('antibes-bakery-1', 'antibes', 'bakery', 'Lilian Bonnefoi', '2 place du Safranier, 06600 Antibes', '구시가 사프라니에 지구의 파티스리.', 'Pâtisserie in the Safranier quarter of the old town.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Lilian%20Bonnefoi&query_place_id=ChIJv50utOrVzRIRzYFqQTPhFrE' }),
   place('antibes-bakery-2', 'antibes', 'bakery', 'Boulangerie Veziano', '2 rue de la Pompe, 06600 Antibes', '구시가의 빵집.', 'Bakery in the old town.'),
   place('antibes-cafe-1', 'antibes', 'cafe', 'NOMADS coffee', '3 rue Sade, 06600 Antibes', '구시가의 커피숍.', 'Coffee shop in the old town.'),
   place('antibes-cafe-2', 'antibes', 'cafe', 'La Torref de Fersen', '10 rue Lacan, 06600 Antibes', '구시가의 커피 로스터리.', 'Coffee roaster in the old town.'),
