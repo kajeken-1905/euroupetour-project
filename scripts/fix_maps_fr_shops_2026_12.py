@@ -28,6 +28,13 @@ PL = {
     'arcachon-bakery-1': ('Dunes Blanches Chez Pascal Arcachon', '0xd549f03e370087f:0xd1afbe745fab65f7'),
     'carcassonne-cafe-1': "Bay'Cake Carcassonne",
     'antibes-bakery-1': ('Lilian Bonnefoi', '0x12cdd5eab42e9dbf:0xb116e133416a81cd'),
+    # part 3 (2026-12-18): nantes-fine_dining-3 to tours-cafe-4
+    'blois-fine_dining-3': ('Le Médicis Restaurant', '0x47e3579a923055bb:0xa775833de99e82f3'),
+    'rocamadour-fine_dining-3': ('Hôtel Restaurant Le Bellevue', '0x12acc5b29d499015:0x14f4c56d8a56debb'),
+    'rocamadour-fine_dining-4': ('Beau Site - Jehan de Valon', '0x12acc5209503008f:0xc12ebce675c268f1'),
+    'saint-jean-pied-de-port-bakery-1': ('Pâtisserie Artizarra', '0xd50d563bc371a41:0xb4e1614b9fd31626'),
+    'bastia-bakery-2': ('Pâtisserie Chocolaterie Leoncini', '0x12d72403faf9a01b:0x989de7da36e299e1'),
+    'tours-fine_dining-2': ("Le Pavillon d'Olivier Arlot", '0x47fcd5006c6d3b83:0xd05c878c4d195dd1'),
 }
 GONE = ['nice-korean-1', 'giverny-fine_dining-1', 'honfleur-fine_dining-3']
 

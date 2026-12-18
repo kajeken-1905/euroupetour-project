@@ -423,7 +423,7 @@ export const placesFRExtra: Place[] = [
   // —— blois: restaurants, bakeries and cafés (2026-11-08) ——
   place('blois-fine_dining-1', 'blois', 'fine_dining', 'Christophe Hay - Fleur de Loire', '26 quai Villebois-Mareuil, 41000 Blois, France', '루아르강 가 호텔의 현대·창의 요리. 미쉐린 2스타.', 'Modern, creative cuisine at a hotel on the Loire. Two MICHELIN stars.', { michelin: 'star2' }),
   place('blois-fine_dining-2', 'blois', 'fine_dining', 'Assa', '26 avenue du Maréchal-Maunoury, 41000 Blois, France', '루아르강이 보이는 창의 요리 레스토랑. 미쉐린 1스타.', 'Creative cuisine with Loire views. One MICHELIN star.', { michelin: 'star1' }),
-  place('blois-fine_dining-3', 'blois', 'fine_dining', 'Le Médicis', '2 allée François-1er, 41000 Blois, France', '현대 요리 레스토랑. 미쉐린 가이드 선정.', 'Modern cuisine. In the MICHELIN Guide.'),
+  place('blois-fine_dining-3', 'blois', 'fine_dining', 'Le Médicis', '2 allée François-1er, 41000 Blois, France', '현대 요리 레스토랑. 미쉐린 가이드 선정.', 'Modern cuisine. In the MICHELIN Guide.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Le%20M%C3%A9dicis%20Restaurant&query_place_id=ChIJu1UwkppX40cR84Ke6T2Ddac' }),
   place('blois-bakery-1', 'blois', 'bakery', 'Boulangerie Chouquette', '2 rue Jean-de-La-Fontaine, 41000 Blois, France', '동네 빵집.', 'A neighbourhood bakery.'),
   place('blois-bakery-2', 'blois', 'bakery', 'Boulangerie Anaïs et Renan Picart', '7 rue du Commerce, 41000 Blois, France', '구시가의 빵집 겸 과자점.', 'A bakery and pâtisserie in the old town.'),
   place('blois-cafe-1', 'blois', 'cafe', 'Lauren\'s Coffee Shop', '10 rue Émile-Laurens, 41000 Blois, France', '커피 전문점.', 'A coffee shop.'),
@@ -468,8 +468,8 @@ export const placesFRExtra: Place[] = [
   // —— rocamadour: restaurants, bakeries and cafés (2026-11-08) ——
   place('rocamadour-fine_dining-1', 'rocamadour', 'fine_dining', 'Château de la Treyne', '3135 route des Deux-Châteaux, 46200 Lacave, France', '도르도뉴강 위 성 호텔의 현대 요리. 미쉐린 1스타.', 'Modern cuisine at a castle hotel above the Dordogne. One MICHELIN star.', { michelin: 'star1' }),
   place('rocamadour-fine_dining-2', 'rocamadour', 'fine_dining', 'Le Voyage d\'Ernestine', '182 Grand-Rue, 46500 Alvignac, France', '이웃 마을의 현대 요리 비스트로. 미쉐린 빕 구르망.', 'A modern bistro in a neighbouring village. MICHELIN Bib Gourmand.', { michelin: 'bib' }),
-  place('rocamadour-fine_dining-3', 'rocamadour', 'fine_dining', 'Hôtel Restaurant Le Bellevue', 'L\'Hospitalet, 46500 Rocamadour, France', '절벽 마을 전망의 프랑스 요리 식당.', 'French cooking with a view of the cliff village.'),
-  place('rocamadour-fine_dining-4', 'rocamadour', 'fine_dining', 'Beau Site', 'Rue Roland-le-Preux, 46500 Rocamadour, France', '중세 마을 안 호텔 식당.', 'The hotel restaurant inside the medieval village.'),
+  place('rocamadour-fine_dining-3', 'rocamadour', 'fine_dining', 'Hôtel Restaurant Le Bellevue', 'L\'Hospitalet, 46500 Rocamadour, France', '절벽 마을 전망의 프랑스 요리 식당.', 'French cooking with a view of the cliff village.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=H%C3%B4tel%20Restaurant%20Le%20Bellevue&query_place_id=ChIJFZBJnbLFrBIRu95Wim3F9BQ' }),
+  place('rocamadour-fine_dining-4', 'rocamadour', 'fine_dining', 'Beau Site', 'Rue Roland-le-Preux, 46500 Rocamadour, France', '중세 마을 안 호텔 식당.', 'The hotel restaurant inside the medieval village.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Beau%20Site%20-%20Jehan%20de%20Valon&query_place_id=ChIJjwADlSDFrBIR8WjCdea8LsE' }),
 
   // —— albi: restaurants, bakeries and cafés (2026-11-08) ——
   place('albi-fine_dining-1', 'albi', 'fine_dining', 'L\'Épicurien', '42 place Jean-Jaurès, 81000 Albi, France', '현대 요리 레스토랑. 미쉐린 빕 구르망.', 'Modern cuisine. MICHELIN Bib Gourmand.', { michelin: 'bib' }),
@@ -481,7 +481,7 @@ export const placesFRExtra: Place[] = [
   place('saint-jean-pied-de-port-fine_dining-1', 'saint-jean-pied-de-port', 'fine_dining', 'Jarapea', '94 rue du Fronton, 64220 Irouléguy, France', '포도밭 마을의 현대 요리 식당. 미쉐린 빕 구르망.', 'Modern cooking in the wine village. MICHELIN Bib Gourmand.', { michelin: 'bib' }),
   place('saint-jean-pied-de-port-fine_dining-2', 'saint-jean-pied-de-port', 'fine_dining', 'Café de la Paix', '4 place Floquet, 64220 Saint-Jean-Pied-de-Port, France', '광장의 바스크 요리 식당 겸 카페.', 'Basque food and café on the main square.'),
   place('saint-jean-pied-de-port-fine_dining-3', 'saint-jean-pied-de-port', 'fine_dining', 'Restaurant Oillarburu', '8 rue de l\'Église, 64220 Saint-Jean-Pied-de-Port, France', '바스크 요리 식당.', 'Basque cooking.'),
-  place('saint-jean-pied-de-port-bakery-1', 'saint-jean-pied-de-port', 'bakery', 'Pâtisserie Artizarra', '12 avenue Renaud, 64220 Saint-Jean-Pied-de-Port, France', '바스크 케이크를 굽는 과자점.', 'A pâtisserie baking gâteau basque.'),
+  place('saint-jean-pied-de-port-bakery-1', 'saint-jean-pied-de-port', 'bakery', 'Pâtisserie Artizarra', '12 avenue Renaud, 64220 Saint-Jean-Pied-de-Port, France', '바스크 케이크를 굽는 과자점.', 'A pâtisserie baking gâteau basque.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=P%C3%A2tisserie%20Artizarra&query_place_id=ChIJQRo3vGPVUA0RJhbTn0th4bQ' }),
 
   // —— pau: restaurants, bakeries and cafés (2026-11-08) ——
   place('pau-fine_dining-1', 'pau', 'fine_dining', 'L\'Interprète', '8 rue des Orphelines, 64000 Pau, France', '현대 프랑스 요리 레스토랑.', 'Modern French cuisine.'),
@@ -501,7 +501,7 @@ export const placesFRExtra: Place[] = [
   place('bastia-fine_dining-2', 'bastia', 'fine_dining', 'Radiche', '4 place de l\'Hôtel-de-Ville, 20200 Bastia, France', '구시가 광장의 현대 요리 식당. 미쉐린 가이드 선정.', 'Modern cooking on the old-town square. In the MICHELIN Guide.'),
   place('bastia-fine_dining-3', 'bastia', 'fine_dining', 'Le Pirate', 'Port, 20222 Erbalunga, France', '카프 코르스 어촌 항구의 현대 요리 레스토랑. 미쉐린 가이드 선정.', 'Modern cuisine at the harbour of a Cap Corse fishing village. In the MICHELIN Guide.'),
   place('bastia-bakery-1', 'bastia', 'bakery', 'A Biscutteria', '14 rue Napoléon, 20200 Bastia, France', '코르시카 전통 과자 비스킷 가게.', 'A shop of traditional Corsican biscuits.'),
-  place('bastia-bakery-2', 'bastia', 'bakery', 'Pâtisserie Chocolaterie Leoncini', '3 rue du Commandant-Luce-de-Casabianca, 20200 Bastia, France', '과자점 겸 초콜릿 가게.', 'A pâtisserie and chocolatier.'),
+  place('bastia-bakery-2', 'bastia', 'bakery', 'Pâtisserie Chocolaterie Leoncini', '3 rue du Commandant-Luce-de-Casabianca, 20200 Bastia, France', '과자점 겸 초콜릿 가게.', 'A pâtisserie and chocolatier.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=P%C3%A2tisserie%20Chocolaterie%20Leoncini&query_place_id=ChIJG6D5-gMk1xIR4ZniNtrnnZg' }),
 
   // —— corte: restaurants, bakeries and cafés (2026-11-08) ——
   place('corte-fine_dining-1', 'corte', 'fine_dining', 'A Funtana', '1 ruelle de la Fontaine, 20250 Corte, France', '윗마을의 코르시카 요리 식당.', 'Corsican cooking in the upper town.'),
@@ -511,7 +511,7 @@ export const placesFRExtra: Place[] = [
 
   // —— tours: restaurants, bakeries and cafés (2026-11-22) ——
   place('tours-fine_dining-1', 'tours', 'fine_dining', 'Les Bartavelles', '33 rue Colbert, 37000 Tours', '콜베르 거리의 모던 프렌치 레스토랑으로 미쉐린 가이드에 실려 있습니다.', 'Modern French restaurant on Rue Colbert, listed in the MICHELIN Guide.'),
-  place('tours-fine_dining-2', 'tours', 'fine_dining', 'Le Pavillon', '39 place Gaston-Paillhou, 37000 Tours', '가스통 파이유 광장의 프렌치 레스토랑으로 미쉐린 가이드에 실려 있습니다.', 'French restaurant on Place Gaston-Paillhou, listed in the MICHELIN Guide.'),
+  place('tours-fine_dining-2', 'tours', 'fine_dining', 'Le Pavillon', '39 place Gaston-Paillhou, 37000 Tours', '가스통 파이유 광장의 프렌치 레스토랑으로 미쉐린 가이드에 실려 있습니다.', 'French restaurant on Place Gaston-Paillhou, listed in the MICHELIN Guide.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Le%20Pavillon%20d%27Olivier%20Arlot&query_place_id=ChIJgzttbADV_EcR0V0ZTYyHXNA' }),
   place('tours-fine_dining-3', 'tours', 'fine_dining', 'Casse-Cailloux', '26 rue Jehan-Fouquet, 37000 Tours', '시내의 모던 프렌치 비스트로로 미쉐린 가이드에 실려 있습니다.', 'Modern French bistro in the city centre, listed in the MICHELIN Guide.'),
   place('tours-fine_dining-4', 'tours', 'fine_dining', 'La Rissole', '51 place du Grand-Marché, 37000 Tours', '옛 시가지 그랑 마르셰 광장의 모던 프렌치 식당으로 미쉐린 가이드에 실려 있습니다.', 'Modern French restaurant on Place du Grand-Marché in the old town, listed in the MICHELIN Guide.'),
   place('tours-fine_dining-5', 'tours', 'fine_dining', 'Nobuki', '3 rue Buffon, 37000 Tours', '시내의 일식당으로 미쉐린 가이드에 실려 있습니다.', 'Japanese restaurant in the city centre, listed in the MICHELIN Guide.'),
