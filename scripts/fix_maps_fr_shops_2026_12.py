@@ -1,5 +1,5 @@
 """France shops Google Maps check (2026-12-16~). Links that opened a list now open the one place, each re-opened to
-confirm name and address. Closed for good on Google: Sixsa (Nice, korean), Les Nymphéas (Giverny), Le Bréard (Honfleur), removed. Winter '임시 휴업' kept.
+confirm name and address. Closed for good on Google: Sixsa (Nice, korean), Les Nymphéas (Giverny), Le Bréard (Honfleur), L'Ami du Pain (Metz), removed. Winter '임시 휴업' kept.
 Later parts add to PL and GONE; re-running is safe (links are overwritten, removed lines are skipped).
 Run from the repo root: PYTHONPATH=scripts python3 scripts/fix_maps_fr_shops_2026_12.py"""
 import re
@@ -35,8 +35,16 @@ PL = {
     'saint-jean-pied-de-port-bakery-1': ('Pâtisserie Artizarra', '0xd50d563bc371a41:0xb4e1614b9fd31626'),
     'bastia-bakery-2': ('Pâtisserie Chocolaterie Leoncini', '0x12d72403faf9a01b:0x989de7da36e299e1'),
     'tours-fine_dining-2': ("Le Pavillon d'Olivier Arlot", '0x47fcd5006c6d3b83:0xd05c878c4d195dd1'),
+    # part 4 (2026-12-19): tours-cafe-5 to vezelay-fine_dining-5. Le Jardin de Bellevue (Metz) shows closed on Google
+    # but Michelin and Gault&Millau 2026 list it under new owners (Fabuel), so it stays.
+    'riquewihr-fine_dining-4': ('La Table de Sandrine', '0x479161658d856dc7:0x210c2558c97dbdb8'),
+    'riquewihr-bakery-2': ('Maison Alsacienne de Biscuiterie', '0x479160aa1219e365:0x1d38dca544cbb319'),
+    'metz-bakery-2': ('Aux Merveilleux de Fred', '0x4794dc1d5a395b5f:0xc1ec0447bd63e6d0'),
+    'amiens-cafe-1': 'Créa Latte Amiens',
+    'carnac-fine_dining-3': ('Le Celtique Hôtel & Wellness - Carnac-Plage', '0x48106d65dd739831:0x735ae62f2c705277'),
+    'vezelay-fine_dining-3': "Restaurant L'Éternel - Hôtel de la Poste et du Lion d'Or Vézelay",
 }
-GONE = ['nice-korean-1', 'giverny-fine_dining-1', 'honfleur-fine_dining-3']
+GONE = ['nice-korean-1', 'giverny-fine_dining-1', 'honfleur-fine_dining-3', 'metz-bakery-4']
 
 t = open(F, encoding='utf-8').read()
 for k, q in PL.items():
