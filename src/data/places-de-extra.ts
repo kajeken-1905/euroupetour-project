@@ -11,7 +11,7 @@ export const placesDEExtra: Place[] = [
   place('berlin-bakery-2', 'berlin', 'bakery', 'SoLuna Bäckerei', 'Gneisenaustraße 58, 10961 Berlin', '크로이츠베르크의 장작 화덕 빵집. 호밀·밀 시골빵 같은 사워도우 빵을 굽습니다.', 'Wood-fired bakery in Kreuzberg baking sourdough country loaves of rye and wheat.'),
   place('berlin-bakery-3', 'berlin', 'bakery', 'EINSTEIN Unter den Linden', 'Unter den Linden 42, 10117 Berlin', '빈 스타일 카페·페이스트리.', 'Viennese-style café and pastries.'),
   place('berlin-bakery-4', 'berlin', 'bakery', "Brammibal's Donuts (Maybachufer)", 'Maybachufer 8, 12047 Berlin', '마이바흐우퍼의 비건 도넛 가게. 매일 아침 도넛을 새로 만들고 비건 베이글·커피도 있습니다.', 'Vegan donut shop on the Maybachufer; donuts made fresh each morning, plus vegan bagels and coffee.'),
-  place('berlin-cafe-1', 'berlin', 'cafe', 'The Barn', 'Alte Potsdamer Straße 5, 10785 Berlin, Germany', '1912년 건물 바인하우스 후트 안의 스페셜티 커피 로스터리 카페.', 'Specialty coffee roaster café inside the 1912 Weinhaus Huth building.'),
+  place('berlin-cafe-1', 'berlin', 'cafe', 'The Barn', 'Alte Potsdamer Straße 5, 10785 Berlin, Germany', '1912년 건물 바인하우스 후트 안의 스페셜티 커피 로스터리 카페.', 'Specialty coffee roaster café inside the 1912 Weinhaus Huth building.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=The%20Barn%20Caf%C3%A9%20Potsdamer%20Platz&query_place_id=ChIJRVlWqMZRqEcRP89CgyOjajk' }),
   place('berlin-cafe-2', 'berlin', 'cafe', 'Bonanza Coffee', 'Jägerstraße 58-60, 10117 Berlin', '잔다르멘마르크트 옆의 스페셜티 커피 카페. 원두를 직접 볶는 보난자의 매장입니다.', 'Specialty coffee café beside Gendarmenmarkt, run by the Bonanza roastery.', { image: '/places/berlin-cafe-2.jpg' }),
   place('berlin-cafe-4', 'berlin', 'cafe', 'Five Elephant', 'Kollwitzstraße 98, 10435 Berlin, Germany', '프렌츠라우어베르크의 스페셜티 커피 카페. 자체 제과에서 만든 케이크·페이스트리를 냅니다.', 'Specialty coffee café in Prenzlauer Berg with cakes and pastries from its own bakery.', { image: '/places/berlin-cafe-4.jpg' }),
   place('berlin-korean-1', 'berlin', 'korean', 'Feel Seoul Good', 'Husemannstraße 2, 10435 Berlin', '프렌츠라우어베르크의 비건 한식·아시아 식당. 비빔밥·라멘 등을 냅니다.', 'Vegan Korean and pan-Asian restaurant in Prenzlauer Berg serving bibimbap and noodle bowls.'),
@@ -90,7 +90,7 @@ export const placesDEExtra: Place[] = [
   place('dresden-korean-1', 'dresden', 'korean', 'Somen Korean BBQ Fusion', 'Webergasse 1, 01067 Dresden', '구시가지의 한국식 바비큐 식당. 테이블마다 그릴이 있고 전골도 있습니다.', 'Korean barbecue in the old town with a grill at every table; hot pot too.'),
 
   // —— heidelberg ——
-  place('heidelberg-fine_dining-1', 'heidelberg', 'fine_dining', 'Scharff\'s Schlossweinstube', 'Schlosshof 1, 69117 Heidelberg', '하이델베르크 성 안의 바로크풍 레스토랑. 쿠어팔츠 지역 요리를 현대적으로 내고 금·토 저녁에 엽니다.', 'Baroque-style restaurant inside Heidelberg Castle serving modern Palatinate cooking; Friday and Saturday evenings.'),
+  place('heidelberg-fine_dining-1', 'heidelberg', 'fine_dining', 'Scharff\'s Schlossweinstube', 'Schlosshof 1, 69117 Heidelberg', '하이델베르크 성 안의 바로크풍 레스토랑. 쿠어팔츠 지역 요리를 현대적으로 내고 금·토 저녁에 엽니다.', 'Baroque-style restaurant inside Heidelberg Castle serving modern Palatinate cooking; Friday and Saturday evenings.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Scharff%27s%20Schlossweinstube%20Heidelberg' }),
   place('heidelberg-fine_dining-2', 'heidelberg', 'fine_dining', 'Weinstube Schnitzelbank', 'Bauamtsgasse 7, 69117 Heidelberg', '옛 통 제작소 건물의 작은 와인 선술집. 슈니첼·케제슈패츨레로 알려져 있고 자주 붐빕니다.', 'Small wine tavern in a former cooperage, known for schnitzel and Käsespätzle; often full.'),
   place('heidelberg-fine_dining-3', 'heidelberg', 'fine_dining', 'Vetter’s Alt Heidelberger Brauhaus', 'Steingasse 9, 69117 Heidelberg', '성령교회와 옛 다리 사이의 하우스 맥주 양조 식당. 직접 만든 밀맥주와 독일 요리를 냅니다.', 'Brewpub between the Church of the Holy Spirit and the Old Bridge, with house-brewed wheat beer and German food.'),
   place('heidelberg-bakery-1', 'heidelberg', 'bakery', 'Cafe Frisch', 'Jahnstraße 34, 69120 Heidelberg, Germany', '노이엔하임의 3대째 운영하는 빵집 겸 카페. 작은 호텔도 함께 합니다.', 'Third-generation bakery café in Neuenheim with a small hotel attached.'),
@@ -102,10 +102,10 @@ export const placesDEExtra: Place[] = [
   // —— nuremberg ——
   place('nuremberg-fine_dining-2', 'nuremberg', 'fine_dining', 'Albrecht-Dürer-Stube', 'Albrecht-Dürer-Straße 6, 90403 Nürnberg', '뒤러의 집 근처, 오래된 목조 건물의 프랑켄 식당. 1951년부터 한 가족이 운영하고 쇼이펠레(돼지 어깨 구이)로 알려져 있습니다.', 'Franconian restaurant in an old half-timbered house near Dürer’s House, family-run since 1951 and known for Schäufele.', { image: '/places/nuremberg-fine_dining-2.jpg' }),
   place('nuremberg-fine_dining-3', 'nuremberg', 'fine_dining', 'Zum Flößla', 'Unterer Bergauerplatz 12, 90402 Nürnberg', '구시가지 가장자리의 독일 가정식 식당. 슈니첼·자우어브라텐이 있고 저녁(화~토)에만 엽니다.', 'German home-cooking restaurant on the edge of the old town with schnitzel and sauerbraten; Tuesday to Saturday evenings.'),
-  place('nuremberg-fine_dining-4', 'nuremberg', 'fine_dining', 'Wirtshaus Hütt\'n', 'Bergstraße 20, 90403 Nürnberg', '카이저부르크 아래 구시가지의 프랑켄 선술집. 쇼이펠레와 뉘른베르크 소시지를 냅니다.', 'Franconian tavern in the old town below the Kaiserburg, serving Schäufele and Nuremberg bratwurst.'),
+  place('nuremberg-fine_dining-4', 'nuremberg', 'fine_dining', 'Wirtshaus Hütt\'n', 'Bergstraße 20, 90403 Nürnberg', '카이저부르크 아래 구시가지의 프랑켄 선술집. 쇼이펠레와 뉘른베르크 소시지를 냅니다.', 'Franconian tavern in the old town below the Kaiserburg, serving Schäufele and Nuremberg bratwurst.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Wirtshaus%20H%C3%BCtt%27n%20N%C3%BCrnberg' }),
   place('nuremberg-fine_dining-5', 'nuremberg', 'fine_dining', 'Trödelstuben', 'Trödelmarkt 30, 90403 Nürnberg', '트뢰델마르크트의 프랑켄 맥주·와인 주점. 오래된 타일 난로가 있고 뉘른베르크 소시지·쇼이펠레를 냅니다.', 'Franconian beer and wine tavern on the Trödelmarkt with old tiled stoves, serving Nuremberg sausages and Schäufele.'),
   place('nuremberg-bakery-4', 'nuremberg', 'bakery', 'Konditorei Café Beer', 'Breite Gasse 79, 90402 Nürnberg', '구시가지 쇼핑 거리의 제과 카페. 케이크·프랄린·직접 만든 아이스크림과 아침 식사가 있습니다.', 'Pâtisserie café on an old-town shopping street with cakes, pralines, homemade ice cream and breakfast.'),
-  place('nuremberg-cafe-2', 'nuremberg', 'cafe', 'Machhörndl Coffee', 'Brunnengasse 7-9, 90402 Nürnberg', '2008년 시작한 뉘른베르크 로스터리의 시내 카페. 에스프레소와 치즈케이크가 있습니다.', 'City-centre café of a Nuremberg roastery founded in 2008, serving espresso and cheesecake.'),
+  place('nuremberg-cafe-2', 'nuremberg', 'cafe', 'Machhörndl Coffee', 'Brunnengasse 7-9, 90402 Nürnberg', '2008년 시작한 뉘른베르크 로스터리의 시내 카페. 에스프레소와 치즈케이크가 있습니다.', 'City-centre café of a Nuremberg roastery founded in 2008, serving espresso and cheesecake.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Machh%C3%B6rndl%20Coffee%3A%20Espresso%20Brew%20Bar&query_place_id=ChIJwQ5gF6ZXn0cROhsM2ELBjFs' }),
   place('nuremberg-cafe-3', 'nuremberg', 'cafe', 'Auckland Coffee', 'Königstraße 2, 90402 Nürnberg', '쾨니히슈트라세의 카페 레스토랑. 아침·브런치와 비건·채식 볼 요리가 있습니다.', 'Café-restaurant on the Königstraße with breakfast, brunch and vegan and vegetarian bowls.'),
   place('nuremberg-korean-1', 'nuremberg', 'korean', 'Seoul Kitchen Restaurant', 'Pirckheimerstraße 75, 90409 Nürnberg', '구시가지 북쪽의 한식당. 잡채·비빔밥·만두가 있고 저녁에 열며 월요일은 쉽니다.', 'Korean restaurant north of the old town with japchae, bibimbap and dumplings; evenings, closed Mondays.'),
 
@@ -137,7 +137,7 @@ export const placesDEExtra: Place[] = [
 
   // —— rothenburg ——
   place('rothenburg-fine_dining-1', 'rothenburg', 'fine_dining', 'Hotel & Restaurant Reichsküchenmeister', 'Kirchplatz 8, 91541 Rothenburg ob der Tauber', '성 야고보 교회 옆 호텔의 프랑켄 요리 레스토랑. 큰 테라스가 있습니다.', 'Franconian restaurant in a hotel beside St James’s Church, with a large terrace.'),
-  place('rothenburg-fine_dining-2', 'rothenburg', 'fine_dining', 'Zur Hölle', 'Burggasse 8, Rothenburg ob der Tauber', '오래된 돌벽 건물의 프랑켄 와인 주점. 저녁에만 열고 일요일은 쉬며 예약하는 편이 좋습니다.', 'Franconian wine tavern in an old stone-walled house; evenings only, closed Sundays, booking advised.'),
+  place('rothenburg-fine_dining-2', 'rothenburg', 'fine_dining', 'Zur Hölle', 'Burggasse 8, Rothenburg ob der Tauber', '오래된 돌벽 건물의 프랑켄 와인 주점. 저녁에만 열고 일요일은 쉬며 예약하는 편이 좋습니다.', 'Franconian wine tavern in an old stone-walled house; evenings only, closed Sundays, booking advised.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Zur%20H%C3%B6ll%20Rothenburg%20ob%20der%20Tauber' }),
   place('rothenburg-cafe-1', 'rothenburg', 'cafe', 'Bäckerei Café Friedrich Schöbel', 'Galgengasse 6, 91541 Rothenburg ob der Tauber', '구시가지 갈겐가세의 빵집 겸 카페. 비넨슈티히·슈네발렌이 있습니다.', 'Bakery café on the Galgengasse in the old town with Bienenstich and Schneeballen.'),
   place('rothenburg-cafe-2', 'rothenburg', 'cafe', 'Cafe Einzigartig', 'Galgengasse 33, 91541 Rothenburg ob der Tauber', '빈티지 소품으로 꾸민 카페. 파니니·케이크와 비건·채식 메뉴가 있고 소품도 팝니다. 월요일은 쉽니다.', 'Vintage-styled café with paninis, cakes and vegan and vegetarian options, where the décor is for sale; closed Mondays.'),
 
@@ -159,7 +159,7 @@ export const placesDEExtra: Place[] = [
   // —— garmisch-partenkirchen ——
   place('garmisch-partenkirchen-fine_dining-1', 'garmisch-partenkirchen', 'fine_dining', 'Gasthaus zur Schranne', 'Griesstraße 4, 82467 Garmisch-Partenkirchen', '바이에른 요리를 내는 식당.', 'Bavarian restaurant.'),
   place('garmisch-partenkirchen-fine_dining-2', 'garmisch-partenkirchen', 'fine_dining', 'Zum Wildschütz', 'Bankgasse 9, 82467 Garmisch-Partenkirchen', '가르미슈 중심의 바이에른 요리 식당.', 'Bavarian restaurant in central Garmisch.'),
-  place('garmisch-partenkirchen-fine_dining-3', 'garmisch-partenkirchen', 'fine_dining', 'Husar', 'Fürstenstraße 25, 82467 Garmisch-Partenkirchen', '벽화가 그려진 집의 클래식 요리 레스토랑. 미쉐린 가이드 선정.', 'Classic cooking in a house with a painted façade. In the MICHELIN Guide.'),
+  place('garmisch-partenkirchen-fine_dining-3', 'garmisch-partenkirchen', 'fine_dining', 'Husar', 'Fürstenstraße 25, 82467 Garmisch-Partenkirchen', '벽화가 그려진 집의 클래식 요리 레스토랑. 미쉐린 가이드 선정.', 'Classic cooking in a house with a painted façade. In the MICHELIN Guide.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Restaurant%20Husar&query_place_id=ChIJPQx4o9MGnUcRB78tuZoyFjs' }),
   place('garmisch-partenkirchen-bakery-1', 'garmisch-partenkirchen', 'bakery', 'Bäckerei Benedict Sieß', 'Ludwigstraße 7, 82467 Garmisch-Partenkirchen', '파르텐키르헨 루트비히 거리의 빵집.', 'Bakery on the Ludwigstraße in Partenkirchen.'),
   place('garmisch-partenkirchen-cafe-1', 'garmisch-partenkirchen', 'cafe', 'Café Max', 'Griesstraße 10A, 82467 Garmisch-Partenkirchen', '가르미슈 중심의 카페.', 'Café in central Garmisch.'),
   place('garmisch-partenkirchen-cafe-2', 'garmisch-partenkirchen', 'cafe', 'Wildkaffee Café', 'Bahnhofstraße 40+42, 82467 Garmisch-Partenkirchen', '커피 로스터리의 카페.', 'Café of a local coffee roaster.'),
@@ -201,7 +201,6 @@ export const placesDEExtra: Place[] = [
 
   // —— lubeck: restaurants, bakeries and cafés (2026-11-07) ——
   place('lubeck-fine_dining-1', 'lubeck', 'fine_dining', 'Wullenwever', 'Beckergrube 71, 23552 Lübeck, Germany', '구시가 귀족 저택의 클래식·지중해 요리 레스토랑. 미쉐린 1스타.', 'Classic and Mediterranean cooking in a patrician townhouse in the old town. One MICHELIN star.', { michelin: 'star1' }),
-  place('lubeck-fine_dining-2', 'lubeck', 'fine_dining', 'Meilenstein', 'Königstraße 5, 23552 Lübeck, Germany', '구시가의 현대 요리 레스토랑. 미쉐린 가이드 선정.', 'Contemporary restaurant in the old town. In the MICHELIN Guide.'),
   place('lubeck-fine_dining-3', 'lubeck', 'fine_dining', 'Fangfrisch', 'An der Untertrave 51, 23552 Lübeck, Germany', '트라베강 가의 생선·해산물 식당. 미쉐린 가이드 선정.', 'Fish and seafood restaurant on the Trave. In the MICHELIN Guide.'),
   place('lubeck-cafe-1', 'lubeck', 'cafe', 'Café Niederegger', 'Breite Straße 89, 23552 Lübeck, Germany', '마르치판 본점 위층의 카페로, 마르치판 케이크가 명물입니다.', 'The café above the original marzipan shop, famous for its marzipan cake.'),
   place('lubeck-cafe-2', 'lubeck', 'cafe', 'Café Camino', 'Jakobikirchhof 1, 23552 Lübeck, Germany', '성 야고보 교회 옆의 카페.', 'Café beside St. James’s Church.'),
@@ -211,15 +210,14 @@ export const placesDEExtra: Place[] = [
   // —— bremen: restaurants, bakeries and cafés (2026-11-07) ——
   place('bremen-fine_dining-1', 'bremen', 'fine_dining', 'alto', 'Bredenstraße 2, 28195 Bremen, Germany', '지역 농산물을 쓰는 현대 요리 레스토랑. 미쉐린 가이드 선정.', 'Contemporary farm-to-table restaurant. In the MICHELIN Guide.'),
   place('bremen-fine_dining-2', 'bremen', 'fine_dining', 'Chapeau La Vache', 'Hollerallee 77, 28209 Bremen, Germany', '클래식 요리 레스토랑. 미쉐린 가이드 선정.', 'Classic restaurant. In the MICHELIN Guide.'),
-  place('bremen-fine_dining-3', 'bremen', 'fine_dining', 'Park Restaurant', 'Im Bürgerpark 1, 28209 Bremen, Germany', '뷔르거파크 호텔 안의 레스토랑. 미쉐린 가이드 선정.', 'Restaurant in the Bürgerpark hotel. In the MICHELIN Guide.'),
+  place('bremen-fine_dining-3', 'bremen', 'fine_dining', 'Park Restaurant', 'Im Bürgerpark 1, 28209 Bremen, Germany', '뷔르거파크 호텔 안의 레스토랑. 미쉐린 가이드 선정.', 'Restaurant in the Bürgerpark hotel. In the MICHELIN Guide.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Park%20Restaurant&query_place_id=ChIJ2QqxI7gpsUcRkbJv-43KHaQ' }),
   place('bremen-fine_dining-4', 'bremen', 'fine_dining', 'Al Pappagallo', 'Außer der Schleifmühle 73, 28203 Bremen, Germany', '이탈리아 요리 레스토랑. 미쉐린 가이드 선정.', 'Italian restaurant. In the MICHELIN Guide.'),
   place('bremen-cafe-1', 'bremen', 'cafe', 'Teestübchen im Schnoor', 'Wüstestätte 1, 28195 Bremen, Germany', '슈노어 골목의 찻집 겸 카페.', 'Tea room and café in the Schnoor.'),
   place('bremen-cafe-2', 'bremen', 'cafe', 'Café Bachmann', 'Obernstraße 16, 28195 Bremen, Germany', '구시가 중심 거리의 카페.', 'Café on the old town’s main street.'),
   place('bremen-bakery-1', 'bremen', 'bakery', 'Konditorei Café Stecker', 'Knochenhauerstraße 14, 28195 Bremen, Germany', '1908년부터 이어진 과자점 겸 카페.', 'Pastry shop and café since 1908.'),
 
   // —— weimar: restaurants, bakeries and cafés (2026-11-07) ——
-  place('weimar-fine_dining-1', 'weimar', 'fine_dining', 'AnnA', 'Markt 19, 99423 Weimar, Germany', '마르크트 광장의 현대·국제 요리 레스토랑. 미쉐린 가이드 선정.', 'Contemporary international restaurant on the market square. In the MICHELIN Guide.'),
-  place('weimar-fine_dining-2', 'weimar', 'fine_dining', 'Clara – Restaurant im Kaisersaal', 'Futterstraße 15, 99084 Erfurt, Germany', '에르푸르트 카이저잘 안의 레스토랑. 미쉐린 1스타.', 'Restaurant in the Kaisersaal in Erfurt. One MICHELIN star.', { michelin: 'star1' }),
+  place('weimar-fine_dining-1', 'weimar', 'fine_dining', 'AnnA', 'Markt 19, 99423 Weimar, Germany', '마르크트 광장의 현대·국제 요리 레스토랑. 미쉐린 가이드 선정.', 'Contemporary international restaurant on the market square. In the MICHELIN Guide.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=AnnA&query_place_id=ChIJSb7QysQapEcRPbFRaQzmlh4' }),
   place('weimar-cafe-1', 'weimar', 'cafe', 'Café Lieblingsgarten', 'Jakobstraße 10, 99423 Weimar, Germany', '키름스-크라코 하우스 정원의 카페.', 'Café in the garden of the Kirms-Krackow House.'),
   place('weimar-cafe-2', 'weimar', 'cafe', 'Gretchens', 'Seifengasse 8, 99423 Weimar, Germany', '유기농 식당 겸 카페.', 'Organic restaurant and café.'),
 
@@ -240,14 +238,14 @@ export const placesDEExtra: Place[] = [
 
   // —— trier: restaurants, bakeries and cafés (2026-11-07) ——
   place('trier-fine_dining-1', 'trier', 'fine_dining', 'Bagatelle', 'Zurlaubener Ufer 78, 54292 Trier, Germany', '모젤 강변의 창의적 프랑스 요리 레스토랑. 미쉐린 1스타.', 'Creative French cooking on the Moselle bank. One MICHELIN star.', { michelin: 'star1' }),
-  place('trier-fine_dining-2', 'trier', 'fine_dining', 'Gastraum', 'Bernhardstraße 14, 54295 Trier, Germany', '모던 요리 레스토랑. 미쉐린 가이드 선정.', 'Modern restaurant. In the MICHELIN Guide.'),
+  place('trier-fine_dining-2', 'trier', 'fine_dining', 'Gastraum', 'Bernhardstraße 14, 54295 Trier, Germany', '모던 요리 레스토랑. 미쉐린 가이드 선정.', 'Modern restaurant. In the MICHELIN Guide.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Hotel%20Villa%20H%C3%BCgel%20Trier&query_place_id=ChIJSa-gSH17lUcRr-Ju9rqbcss' }),
   place('trier-fine_dining-3', 'trier', 'fine_dining', 'BECKER\'S Weinhaus', 'Olewiger Straße 206, 54295 Trier, Germany', '와이너리 가문의 와인하우스 레스토랑. 미쉐린 가이드 선정.', 'Wine-house restaurant of a winemaking family. In the MICHELIN Guide.'),
   place('trier-cafe-1', 'trier', 'cafe', 'Café Mohr', 'Fleischstraße 55, 54290 Trier, Germany', '구시가의 카페.', 'Café in the old town.'),
   place('trier-cafe-2', 'trier', 'cafe', 'Süß & Salzig', 'Neustraße 59, 54290 Trier, Germany', '구시가의 카페.', 'Café in the old town.'),
 
   // —— freiburg: restaurants, bakeries and cafés (2026-11-07) ——
   place('freiburg-fine_dining-1', 'freiburg', 'fine_dining', 'Jacobi', 'Herrenstraße 43, 79098 Freiburg im Breisgau, Germany', '혁신적인 모던 요리 레스토랑. 미쉐린 1스타.', 'Innovative modern cooking. One MICHELIN star.', { michelin: 'star1' }),
-  place('freiburg-fine_dining-2', 'freiburg', 'fine_dining', 'Zur Wolfshöhle', 'Konviktstraße 8, 79098 Freiburg im Breisgau, Germany', '구시가의 클래식 요리 레스토랑. 미쉐린 1스타.', 'Classic cooking in the old town. One MICHELIN star.', { michelin: 'star1' }),
+  place('freiburg-fine_dining-2', 'freiburg', 'fine_dining', 'Zur Wolfshöhle', 'Konviktstraße 8, 79098 Freiburg im Breisgau, Germany', '구시가의 클래식 요리 레스토랑. 미쉐린 1스타.', 'Classic cooking in the old town. One MICHELIN star.', { michelin: 'star1', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Restaurant%20Wolfsh%C3%B6hle%20Konviktstra%C3%9Fe%208%20Freiburg' }),
   place('freiburg-fine_dining-3', 'freiburg', 'fine_dining', 'Colombi Zirbelstube', 'Rotteckring 16, 79098 Freiburg im Breisgau, Germany', '콜롬비 호텔의 클래식 프랑스·지중해 요리 레스토랑. 미쉐린 1스타.', 'Classic French and Mediterranean cooking in the Colombi hotel. One MICHELIN star.', { michelin: 'star1' }),
   place('freiburg-fine_dining-4', 'freiburg', 'fine_dining', 'Hawara', 'Dreikönigstraße 8, 79102 Freiburg im Breisgau, Germany', '지역 재료의 모던 요리 레스토랑. 미쉐린 1스타.', 'Modern regional cooking. One MICHELIN star.', { michelin: 'star1' }),
   place('freiburg-fine_dining-5', 'freiburg', 'fine_dining', 'Drexlers', 'Rosastraße 9, 79098 Freiburg im Breisgau, Germany', '제철 재료를 쓰는 레스토랑. 미쉐린 가이드 선정.', 'Seasonal farm-to-table restaurant. In the MICHELIN Guide.'),
@@ -257,13 +255,13 @@ export const placesDEExtra: Place[] = [
 
   // —— lindau: restaurants, bakeries and cafés (2026-11-07) ——
   place('lindau-fine_dining-1', 'lindau', 'fine_dining', 'KARRisma', 'Alter Schulplatz 1, 88131 Lindau, Germany', '섬 구시가의 창의적 요리 레스토랑. 미쉐린 1스타.', 'Creative farm-to-table cooking on the island. One MICHELIN star.', { michelin: 'star1' }),
-  place('lindau-fine_dining-2', 'lindau', 'fine_dining', 'Valentin', 'In der Grub 28A, 88131 Lindau, Germany', '섬 구시가의 현대·국제 요리 레스토랑. 미쉐린 가이드 선정.', 'Contemporary international restaurant on the island. In the MICHELIN Guide.'),
+  place('lindau-fine_dining-2', 'lindau', 'fine_dining', 'Valentin', 'In der Grub 28A, 88131 Lindau, Germany', '섬 구시가의 현대·국제 요리 레스토랑. 미쉐린 가이드 선정.', 'Contemporary international restaurant on the island. In the MICHELIN Guide.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Valentin%20Lindau' }),
   place('lindau-cafe-1', 'lindau', 'cafe', 'Café Augustin', 'Fischergasse 33, 88131 Lindau, Germany', '섬 구시가의 카페.', 'Café on the island old town.'),
   place('lindau-cafe-2', 'lindau', 'cafe', 'MOKKA Café', 'Maximilianstraße 26, 88131 Lindau, Germany', '막시밀리안 거리의 카페.', 'Café on Maximilianstrasse.'),
 
   // —— quedlinburg: restaurants, bakeries and cafés (2026-11-22) ——
-  place('quedlinburg-fine_dining-1', 'quedlinburg', 'fine_dining', 'KIKU by Jan Fribus', 'Pölle 8, 06484 Quedlinburg', '아시아 풍미의 모던 요리 레스토랑으로 미쉐린 가이드에 실려 있습니다.', 'Modern cooking with Asian touches, listed in the MICHELIN Guide.'),
-  place('quedlinburg-fine_dining-2', 'quedlinburg', 'fine_dining', 'Weinstube am Brühl', 'Billungstraße 11, 06484 Quedlinburg', '성 언덕 아래의 와인 레스토랑으로 미쉐린 가이드에 실려 있습니다.', 'Wine restaurant below Castle Hill, listed in the MICHELIN Guide.'),
+  place('quedlinburg-fine_dining-1', 'quedlinburg', 'fine_dining', 'KIKU by Jan Fribus', 'Pölle 8, 06484 Quedlinburg', '아시아 풍미의 모던 요리 레스토랑으로 미쉐린 가이드에 실려 있습니다.', 'Modern cooking with Asian touches, listed in the MICHELIN Guide.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=KIKU&query_place_id=ChIJF-TzPI2jpUcR09XyVGdc-aQ' }),
+  place('quedlinburg-fine_dining-2', 'quedlinburg', 'fine_dining', 'Weinstube am Brühl', 'Billungstraße 11, 06484 Quedlinburg', '성 언덕 아래의 와인 레스토랑으로 미쉐린 가이드에 실려 있습니다.', 'Wine restaurant below Castle Hill, listed in the MICHELIN Guide.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Weinstube%20am%20Br%C3%BChl&query_place_id=ChIJ4Xn2wCWjpUcRn3Bkv5hYH8Q' }),
   place('quedlinburg-fine_dining-3', 'quedlinburg', 'fine_dining', 'Restaurant Benedikt', 'Marktkirchhof 18, 06484 Quedlinburg', '구시가 마르크트 교회 옆의 레스토랑. 구글 지도 평점 4.8.', 'Restaurant by the Market Church in the old town. Rated 4.8 on Google Maps.'),
   place('quedlinburg-fine_dining-4', 'quedlinburg', 'fine_dining', 'Münzenberger Klause', 'Pölle 22, 06484 Quedlinburg', '독일 가정식 식당. 구글 지도 평점 4.7.', 'German home-style restaurant. Rated 4.7 on Google Maps.'),
   place('quedlinburg-fine_dining-5', 'quedlinburg', 'fine_dining', 'Quedlin-BURGER', 'Marktstraße 15, 06484 Quedlinburg', '구시가의 수제 버거집. 구글 지도 평점 4.7.', 'Burger restaurant in the old town. Rated 4.7 on Google Maps.'),
@@ -280,7 +278,7 @@ export const placesDEExtra: Place[] = [
   // —— schwerin: restaurants, bakeries and cafés (2026-11-22) ——
   place('schwerin-fine_dining-1', 'schwerin', 'fine_dining', 'Gourmetrestaurant „1751“', 'Schusterstraße 15, 19055 Schwerin', '대성당 근처의 계절 요리 레스토랑. 미쉐린 1스타.', 'Seasonal fine dining near the cathedral; one MICHELIN star.', { michelin: 'star1' }),
   place('schwerin-fine_dining-2', 'schwerin', 'fine_dining', 'Cube by Mika', 'Domhof 6, 19055 Schwerin', '대성당 옆의 이자카야식 나눠 먹는 식당. 미쉐린 빕 구르망.', 'Izakaya-style sharing plates beside the cathedral. MICHELIN Bib Gourmand.', { michelin: 'bib' }),
-  place('schwerin-fine_dining-3', 'schwerin', 'fine_dining', 'Weinbistro „George“', 'Schusterstraße 13, 19053 Schwerin', '지역 요리를 내는 와인 비스트로로 미쉐린 가이드에 실려 있습니다.', 'Wine bistro serving regional cooking, listed in the MICHELIN Guide.'),
+  place('schwerin-fine_dining-3', 'schwerin', 'fine_dining', 'Weinbistro „George“', 'Schusterstraße 13, 19053 Schwerin', '지역 요리를 내는 와인 비스트로로 미쉐린 가이드에 실려 있습니다.', 'Wine bistro serving regional cooking, listed in the MICHELIN Guide.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Weinbistro%20George&query_place_id=ChIJe9oMEgDbrUcRFT0SJz3fqno' }),
   place('schwerin-fine_dining-4', 'schwerin', 'fine_dining', 'La Bouche et El Pato', 'Buschstraße 9, 19053 Schwerin', '지중해식 레스토랑으로 미쉐린 가이드에 실려 있습니다.', 'Mediterranean restaurant, listed in the MICHELIN Guide.'),
   place('schwerin-fine_dining-5', 'schwerin', 'fine_dining', 'Gourmetfabrik', 'Werderstraße 74B, 19055 Schwerin', '계절 요리 레스토랑으로 미쉐린 가이드에 실려 있습니다.', 'Seasonal cooking, listed in the MICHELIN Guide.'),
   place('schwerin-bakery-1', 'schwerin', 'bakery', 'Rothe Konditorei & Café', 'Puschkinstraße 14, 19055 Schwerin', '셸프슈타트 근처의 제과점 겸 카페. 구글 지도 평점 4.5.', 'Konditorei and café near the Schelfstadt. Rated 4.5 on Google Maps.'),
@@ -314,7 +312,7 @@ export const placesDEExtra: Place[] = [
   place('eisenach-bakery-1', 'eisenach', 'bakery', 'Die Teigmacher – Café Brotzeit', 'Querstraße 11A, 99817 Eisenach', '카페를 겸한 빵집. 구글 지도 평점 4.9.', 'Bakery with a café. Rated 4.9 on Google Maps.'),
   place('eisenach-bakery-2', 'eisenach', 'bakery', 'Bäckerei Eichholz', 'Johannisstraße 2-4, 99817 Eisenach', '구시가의 빵집. 구글 지도 평점 4.6.', 'Bakery in the old town. Rated 4.6 on Google Maps.'),
   place('eisenach-bakery-3', 'eisenach', 'bakery', 'Bäckerei Liebetrau', 'Lutherstraße 7, 99817 Eisenach', '루터 거리의 빵집. 구글 지도 평점 4.6.', 'Bakery on Lutherstraße. Rated 4.6 on Google Maps.'),
-  place('eisenach-cafe-1', 'eisenach', 'cafe', 'Zucker & Zimt', 'Markt 2, 99817 Eisenach', '마르크트 광장의 카페 레스토랑. 구글 지도 평점 4.3.', 'Café-restaurant on the Market Square. Rated 4.3 on Google Maps.'),
+  place('eisenach-cafe-1', 'eisenach', 'cafe', 'Zucker & Zimt', 'Markt 2, 99817 Eisenach', '마르크트 광장의 카페 레스토랑. 구글 지도 평점 4.3.', 'Café-restaurant on the Market Square. Rated 4.3 on Google Maps.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Zucker%20%26%20Zimt%20Caf%C3%A9-Restaurant&query_place_id=ChIJx50RgoCbpEcRIZMwS-SwG3I' }),
 
   // —— hannover: restaurants, bakeries and cafés (2026-11-25) ——
   place('hannover-fine_dining-1', 'hannover', 'fine_dining', 'Jante', 'Marienstraße 116, 30171 Hannover, Germany', '창작 요리 레스토랑. 미쉐린 2스타.', 'Creative restaurant. Two MICHELIN stars.', { michelin: 'star2' }),
@@ -361,13 +359,13 @@ export const placesDEExtra: Place[] = [
   place('luneburg-fine_dining-1', 'luneburg', 'fine_dining', 'Röhms Deli', 'Heiligengeiststraße 30, 21335 Lüneburg, Germany', '레스토랑. 미쉐린 빕 구르망.', 'Restaurant. MICHELIN Bib Gourmand.', { michelin: 'bib' }),
   place('luneburg-fine_dining-2', 'luneburg', 'fine_dining', 'Mälzer Brau- und Tafelhaus', 'Heiligengeiststraße 43, Lüneburg, Germany', '직접 맥주를 빚는 양조장 식당. 구글 지도 평점 4.8(리뷰 3909개).', 'Brewpub restaurant. Rated 4.8 on Google Maps (3909 reviews).'),
   place('luneburg-fine_dining-3', 'luneburg', 'fine_dining', 'Auszeit', 'An der Münze 14, Lüneburg, Germany', '레스토랑. 구글 지도 평점 4.8(리뷰 618개).', 'Restaurant. Rated 4.8 on Google Maps (618 reviews).'),
-  place('luneburg-fine_dining-4', 'luneburg', 'fine_dining', 'einzigartig', 'Lünertorstraße 2, Lüneburg, Germany', '레스토랑. 구글 지도 평점 4.7(리뷰 604개).', 'Restaurant. Rated 4.7 on Google Maps (604 reviews).'),
+  place('luneburg-fine_dining-4', 'luneburg', 'fine_dining', 'einzigartig', 'Lünertorstraße 2, Lüneburg, Germany', '레스토랑. 구글 지도 평점 4.7(리뷰 604개).', 'Restaurant. Rated 4.7 on Google Maps (604 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=einzigartig%20-%20Das%20Restaurant%20zum%20Verweilen%20und%20Genie%C3%9Fen&query_place_id=ChIJCT4jLsXdsUcRt9quKPSEFZo' }),
   place('luneburg-fine_dining-5', 'luneburg', 'fine_dining', 'La Taverna', 'Am Stintmarkt 12, Lüneburg, Germany', '레스토랑. 구글 지도 평점 4.6(리뷰 1892개).', 'Restaurant. Rated 4.6 on Google Maps (1892 reviews).'),
   place('luneburg-bakery-1', 'luneburg', 'bakery', 'Baklava am Sande', 'Am Sande 4, Lüneburg, Germany', '과자점. 구글 지도 평점 4.7(리뷰 637개).', 'Pastry shop. Rated 4.7 on Google Maps (637 reviews).'),
   place('luneburg-bakery-2', 'luneburg', 'bakery', 'Junge Die Bäckerei', 'An den Brodbänken 8, Lüneburg, Germany', '빵집. 구글 지도 평점 4.5(리뷰 1146개).', 'Bakery. Rated 4.5 on Google Maps (1146 reviews).'),
   place('luneburg-cafe-1', 'luneburg', 'cafe', 'holy coffee', 'Heiligengeiststraße 33, Lüneburg, Germany', '카페. 구글 지도 평점 4.9(리뷰 260개).', 'Café. Rated 4.9 on Google Maps (260 reviews).'),
   place('luneburg-cafe-2', 'luneburg', 'cafe', 'wånd coffee', 'Am Stintmarkt 14, Lüneburg, Germany', '카페. 구글 지도 평점 4.8(리뷰 463개).', 'Café. Rated 4.8 on Google Maps (463 reviews).'),
-  place('luneburg-cafe-3', 'luneburg', 'cafe', 'Avenir Café', 'Katzenstraße 1a, Lüneburg, Germany', '카페. 구글 지도 평점 4.8(리뷰 250개).', 'Café. Rated 4.8 on Google Maps (250 reviews).'),
+  place('luneburg-cafe-3', 'luneburg', 'cafe', 'Avenir Café', 'Katzenstraße 1a, Lüneburg, Germany', '카페. 구글 지도 평점 4.8(리뷰 250개).', 'Café. Rated 4.8 on Google Maps (250 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Avenir%20Caf%C3%A9%20in%20der%20Innenstadt&query_place_id=ChIJkV13s8jdsUcRKTgmwo7hFMc' }),
   place('luneburg-cafe-4', 'luneburg', 'cafe', 'Café Bell & Beans', 'Glockenstraße 1a, Lüneburg, Germany', '카페. 구글 지도 평점 4.7(리뷰 795개).', 'Café. Rated 4.7 on Google Maps (795 reviews).'),
 
   // —— wismar: restaurants, bakeries and cafés (2026-11-25) ——
@@ -377,7 +375,7 @@ export const placesDEExtra: Place[] = [
   place('wismar-fine_dining-4', 'wismar', 'fine_dining', 'Restaurant PFAU', 'Scheuerstraße 11, Wismar, Germany', '레스토랑. 구글 지도 평점 4.8(리뷰 313개).', 'Restaurant. Rated 4.8 on Google Maps (313 reviews).'),
   place('wismar-fine_dining-5', 'wismar', 'fine_dining', 'Alter Schwede', 'Am Markt 22, Wismar, Germany', '레스토랑. 구글 지도 평점 4.5(리뷰 2559개).', 'Restaurant. Rated 4.5 on Google Maps (2559 reviews).'),
   place('wismar-bakery-1', 'wismar', 'bakery', 'Bäckerei Tilsen', 'Krämerstraße 3, Wismar, Germany', '빵집. 구글 지도 평점 4.5(리뷰 143개).', 'Bakery. Rated 4.5 on Google Maps (143 reviews).'),
-  place('wismar-bakery-2', 'wismar', 'bakery', 'Conditorei & Café Senf', 'Krämerstraße 19, Wismar, Germany', '과자점. 구글 지도 평점 4.3(리뷰 535개).', 'Pastry shop. Rated 4.3 on Google Maps (535 reviews).'),
+  place('wismar-bakery-2', 'wismar', 'bakery', 'Conditorei & Café Senf', 'Krämerstraße 19, Wismar, Germany', '과자점. 구글 지도 평점 4.3(리뷰 535개).', 'Pastry shop. Rated 4.3 on Google Maps (535 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Conditorei%20%26%20Caf%C3%A9%20Senf&query_place_id=ChIJhZ1s6Ju4rUcRyyYOskogoZw' }),
   place('wismar-cafe-1', 'wismar', 'cafe', 'Café SOULH', 'Altwismarstraße 22, Wismar, Germany', '카페. 구글 지도 평점 4.8(리뷰 211개).', 'Café. Rated 4.8 on Google Maps (211 reviews).'),
   place('wismar-cafe-2', 'wismar', 'cafe', 'fika. kaffeebar', 'Neustadt 9, Wismar, Germany', '카페. 구글 지도 평점 4.8(리뷰 362개).', 'Café. Rated 4.8 on Google Maps (362 reviews).'),
   place('wismar-cafe-3', 'wismar', 'cafe', 'ÖXL Café', 'Mecklenburger Straße 1A, Wismar, Germany', '카페. 구글 지도 평점 4.8(리뷰 494개).', 'Café. Rated 4.8 on Google Maps (494 reviews).'),
@@ -398,7 +396,7 @@ export const placesDEExtra: Place[] = [
   place('rostock-cafe-4', 'rostock', 'cafe', 'Cafe Marientreff', 'Bei der Marienkirche 1b, Rostock, Germany', '카페. 구글 지도 평점 4.8(리뷰 170개).', 'Café. Rated 4.8 on Google Maps (170 reviews).'),
 
   // —— stralsund: restaurants, bakeries and cafés (2026-11-25) ——
-  place('binz-fine_dining-1', 'binz', 'fine_dining', 'freustil', 'Zeppelinstraße 8, 18609 Binz, Germany', '빈츠에 있는 창작 요리 레스토랑. 미쉐린 1스타.', 'Creative restaurant in Binz. One MICHELIN star.', { michelin: 'star1' }),
+  place('binz-fine_dining-1', 'binz', 'fine_dining', 'freustil', 'Zeppelinstraße 8, 18609 Binz, Germany', '빈츠에 있는 창작 요리 레스토랑. 미쉐린 1스타.', 'Creative restaurant in Binz. One MICHELIN star.', { michelin: 'star1', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=freustil&query_place_id=ChIJ911kByE_q0cRzjl0NbJhAl0' }),
   place('stralsund-fine_dining-2', 'stralsund', 'fine_dining', 'La mia Lilli', 'Mühlenstraße 1, Stralsund, Germany', '레스토랑. 구글 지도 평점 4.9(리뷰 2615개).', 'Restaurant. Rated 4.9 on Google Maps (2615 reviews).'),
   place('stralsund-fine_dining-3', 'stralsund', 'fine_dining', 'Don Camillo & Peppone', 'Seestraße 14, Stralsund, Germany', '레스토랑. 구글 지도 평점 4.8(리뷰 661개).', 'Restaurant. Rated 4.8 on Google Maps (661 reviews).'),
   place('stralsund-fine_dining-4', 'stralsund', 'fine_dining', 'Tines Nudelküche', 'Heilgeiststraße 74, Stralsund, Germany', '레스토랑. 구글 지도 평점 4.8(리뷰 774개).', 'Restaurant. Rated 4.8 on Google Maps (774 reviews).'),
