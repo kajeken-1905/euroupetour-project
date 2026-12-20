@@ -612,3 +612,4 @@ highlights/limassol-2.jpg | https://commons.wikimedia.org/wiki/File:Castillo_de_
 highlights/sighnaghi-4.jpg | https://commons.wikimedia.org/wiki/File:Sighnaghi,_Georgia_-_panoramio_(36).jpg | CC BY 3.0 | Daibo Taku
 highlights/sheki-3.jpg | https://commons.wikimedia.org/wiki/File:Sheki_Upper_Caravanserai_-_photo_3.jpg | CC BY 4.0 | Rüfət Həsənli
 highlights/soroca-2.jpg | https://commons.wikimedia.org/wiki/File:Soroca.jpg | CC BY 2.0 | akk_rus
+highlights/reykjavik-15.jpg | https://commons.wikimedia.org/wiki/File:Gullfoss,_Suðurland,_Islandia,_2014-08-16,_DD_119.JPG | CC BY-SA 4.0 | Diego Delso

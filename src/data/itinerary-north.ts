@@ -508,6 +508,7 @@ export const itineraryNorth: Record<string, RawItinerary> = {
       ['박물관과 온천|Museums & lagoon', 7, 6, 9],
     ],
     trips: [
+      ['골든 서클|Golden Circle', 15],
       ['블루라군|Blue Lagoon', 5],
       ['비데이섬|Viðey', 10],
       ['고래 관찰|Whale watching', 11],

@@ -965,6 +965,7 @@ export const visitNordic: Record<string, HighlightVisit> = {
   'reykjavik-h9': v(120, 180, { n: '시간대별 예약제이니 미리 예약하세요.|Entry is by time slot; book ahead.' }),
   'reykjavik-h10': v(120, 180, { n: '배는 스카르파바키 선착장에서 떠나며 겨울엔 주말에만 다닙니다. 평화의 탑은 매년 10월 9일~12월 8일 밤에 불을 켭니다.|Ferries leave from Skarfabakki and run only at weekends in winter; the Peace Tower is lit each year from 9 October to 8 December.' }),
   'reykjavik-h11': v(180, 210, { n: '1년 내내 다니지만 날씨로 자주 취소됩니다.|Runs year-round but is often cancelled for weather.' }),
+  'reykjavik-h15': v(420, 540, { n: '투어는 보통 6~8시간입니다. 세 곳 모두 입장은 무료이고 싱벨리르 주차만 유료입니다. 겨울엔 해가 짧고 길이 얼 수 있어 투어가 편합니다.|Tours usually take 6–8 hours. All three stops are free; only Þingvellir parking is charged. Short days and icy roads in winter make a tour the easier choice.' }),
   'reykjavik-h12': v(180, 240, { n: '날씨에 따라 못 볼 수도 있으며, 못 보면 다음 날 다시 태워 주는 투어가 많습니다.|Sightings depend on the weather; many tours offer a free retry if you see nothing.' }),
   'reykjavik-h13': v(15, 20, { b: 'no', n: '안은 공개하지 않아 바깥에서만 봅니다.|Not open inside; view it from outside.' }),
   'reykjavik-h14': v(20, 40, { b: 'no', n: '무료입니다.|Free.' }),

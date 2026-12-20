@@ -66325,6 +66325,14 @@ export const cities: City[] = [
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
+        id: "reykjavik-h15",
+        name: { ko: "골든 서클 투어", en: "Golden Circle tour" },
+        description: { ko: "레이캬비크 동쪽 내륙의 싱벨리르 국립공원, 5~10분마다 솟는 게이시르 지열 지대의 스트로퀴르 간헐천, 두 단으로 떨어지는 굴포스 폭포를 하루에 잇는 코스로, 레이캬비크에서 굴포스까지 편도 약 120km입니다. 버스 투어가 매일 출발하고 렌터카로도 많이 돕니다.", en: "A day loop east of Reykjavík linking Þingvellir National Park, the Strokkur geyser in the Geysir geothermal area (erupting every 5–10 minutes) and the two-step Gullfoss waterfall; Gullfoss is about 120 km from Reykjavík one way. Bus tours leave daily, and many visitors drive it themselves." },
+        image: "/highlights/reykjavik-15.jpg",
+        mapsUrl: "https://www.google.com/maps/dir/?api=1&origin=Reykjav%C3%ADk&destination=Gullfoss&waypoints=%C3%9Eingvellir%20National%20Park%7CGeysir&travelmode=driving",
+        group: { ko: "투어로 다녀오기", en: "On a tour" },
+      },
+      {
         id: "reykjavik-h11",
         name: { ko: "고래 관찰 투어", en: "Whale watching" },
         description: { ko: "옛 항구에서 배를 타고 팍사플로이만으로 나가 밍크고래와 돌고래를 찾고, 여름엔 퍼핀 섬도 지납니다.", en: "Boats from the Old Harbour head into Faxaflói Bay to look for minke whales and dolphins, passing puffin islands in summer." },
