@@ -14,10 +14,9 @@ export const placesNLExtra: Place[] = [
   place('rotterdam-bakery-3', 'rotterdam', 'bakery', 'The Cakery Rotterdam', 'Karel Doormanstraat 376, 3012 GP Rotterdam', '치즈케이크·브라우니·바클라바를 내는 디저트 가게. 밤 10시까지 엽니다.', 'Dessert shop with cheesecakes, brownies and baklava, open until 10pm.'),
   place('rotterdam-bakery-5', 'rotterdam', 'bakery', 'Crave Coffee & Bakery', 'Vogelenzang 6, 3011 KR Rotterdam', '마르크트할 근처의 비건 베이커리 카페. 피스타치오 크러핀이 인기입니다.', 'Vegan bakery-café near the Markthal; the pistachio cruffin is a favourite.'),
 
-  place('rotterdam-cafe-1', 'rotterdam', 'cafe', 'Man Met Bril Koffie', 'Vijverhofstraat 70, Rotterdam', '호프보겐 철도 아치 아래의 로스터리 카페. 로스팅 기계가 보이고 주말 브런치가 있습니다.', 'Roastery café under the Hofbogen railway arches, with the roaster on view and weekend brunch.'),
   place('rotterdam-cafe-2', 'rotterdam', 'cafe', 'Amada Coffee', 'Hoogstraat 36a, 3011 PE Rotterdam', '2019년 문을 연 호흐스트라트의 브런치 카페. 팬케이크와 샥슈카, 모카가 인기입니다.', 'Hoogstraat brunch café opened in 2019; pancakes, shakshuka and mocha are favourites.'),
   place('rotterdam-cafe-3', 'rotterdam', 'cafe', "Sherlock's place", 'Grotekerkplein 103, 3011 GC Rotterdam', '모냉 시럽이 다양한 커피숍. 작은 공예품 가게를 겸합니다.', 'Coffee shop with a huge range of Monin syrups, doubling as a small crafts shop.'),
-  place('rotterdam-cafe-4', 'rotterdam', 'cafe', 'âme cafe and concept store', 'Eendrachtsweg 19, 3012 LB Rotterdam', '부티크 호텔 아메 1층의 카페 겸 콘셉트 스토어. 일본·북유럽풍 공간에서 쇼쿠닌 커피를 냅니다.', 'Café and concept store on the ground floor of the boutique Hotel âme, serving Shokunin coffee in a Japanese-Scandinavian space.'),
+  place('rotterdam-cafe-4', 'rotterdam', 'cafe', 'âme cafe and concept store', 'Eendrachtsweg 19, 3012 LB Rotterdam', '부티크 호텔 아메 1층의 카페 겸 콘셉트 스토어. 일본·북유럽풍 공간에서 쇼쿠닌 커피를 냅니다.', 'Café and concept store on the ground floor of the boutique Hotel âme, serving Shokunin coffee in a Japanese-Scandinavian space.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Hotel%20%C3%A2me%20Eendrachtsweg%2019%20Rotterdam' }),
   place('rotterdam-cafe-5', 'rotterdam', 'cafe', 'Nice', 'Hoogstraat 42, 3011 PE Rotterdam', '유리로 된 작은 모퉁이 커피 바. 샌드위치와 페이스트리를 내고 카드 결제만 받습니다.', 'Small glass-walled corner coffee bar with sandwiches and pastries; card only.'),
 
   place('rotterdam-korean-1', 'rotterdam', 'korean', 'Seoul Sista', 'Hartmansstraat 31, 3012 VA Rotterdam', '테이블에 그릴이 있는 한국식 바비큐 식당. 한국식 치킨과 탕도 냅니다.', 'Korean barbecue with grills built into the tables, plus Korean fried chicken and soups.'),
@@ -34,12 +33,11 @@ export const placesNLExtra: Place[] = [
   place('the-hague-bakery-3', 'the-hague', 'bakery', 'Boulangerie Michel', 'Oude Molstraat 17, Den Haag', '프랑스식 빵집 체인의 헤이그 지점. 아몬드 크루아상과 키슈를 냅니다.', 'The Hague branch of a French bakery chain, with almond croissants and quiche.'),
 
   place('the-hague-cafe-1', 'the-hague', 'cafe', 'Kaafi Specialty Coffee & Brunch Bar', 'Prinsestraat 25, 2513 CA Den Haag', '런던 커피 문화에서 영감을 받은 스페셜티 커피·브런치 카페. 주말엔 예약을 권합니다.', 'Specialty coffee and brunch café inspired by London coffee culture; book at weekends.'),
-  place('the-hague-cafe-3', 'the-hague', 'cafe', 'The Coffee Company', 'Korte Poten 21, Den Haag', '네덜란드 커피 체인의 시내 지점.', 'City-centre branch of a Dutch coffee chain.'),
 
   place('the-hague-korean-1', 'the-hague', 'korean', 'Seoul Garden', 'Bagijnestraat 8, 2511 CK Den Haag', '한국인 가족이 운영하는 작은 골목의 한식당. 바비큐 세트와 직접 담근 김치를 냅니다.', 'Korean family-run restaurant in a small alley, with barbecue sets and homemade kimchi.', { image: '/places/the-hague-korean-1.jpg' }),
 
   // —— utrecht ——
-  place('utrecht-fine_dining-1', 'utrecht', 'fine_dining', 'Karel 5', 'Geertebolwerk 1, 3511 XA Utrecht', '옛 수도원을 고친 그랜드 호텔 카럴 V 안의 미쉐린 1스타 레스토랑. 수~토 저녁에 엽니다.', 'One-Michelin-star restaurant in the Grand Hotel Karel V, a converted monastery; Wednesday to Saturday evenings.', { michelin: 'star1', image: '/places/utrecht-fine_dining-1.jpg' }),
+  place('utrecht-fine_dining-1', 'utrecht', 'fine_dining', 'Karel 5', 'Geertebolwerk 1, 3511 XA Utrecht', '옛 수도원을 고친 그랜드 호텔 카럴 V 안의 미쉐린 1스타 레스토랑. 수~토 저녁에 엽니다.', 'One-Michelin-star restaurant in the Grand Hotel Karel V, a converted monastery; Wednesday to Saturday evenings.', { michelin: 'star1', image: '/places/utrecht-fine_dining-1.jpg', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Restaurant%20Karel%205&query_place_id=ChIJn6n3nP1vxkcRBncAg9WLYXs' }),
   place('utrecht-fine_dining-2', 'utrecht', 'fine_dining', 'Restaurant Blauw Utrecht', 'Springweg 64, 3511 VT Utrecht', '라이스타펠(인도네시아식 여러 접시 정찬)로 알려진 인도네시아 레스토랑. 비건 라이스타펠도 있습니다.', 'Indonesian restaurant known for its rijsttafel, also offered in a vegan version.'),
   place('utrecht-fine_dining-3', 'utrecht', 'fine_dining', 'De Rechtbank', 'Korte Nieuwstraat 14, 3512 NM Utrecht', '옛 법원 건물 코트 호텔의 레스토랑. 아침부터 저녁까지 지역·국제 요리를 냅니다.', 'Restaurant in the former courthouse of the Court Hotel, serving local and international food from breakfast to dinner.', { image: '/places/utrecht-fine_dining-3.jpg' }),
   place('utrecht-fine_dining-4', 'utrecht', 'fine_dining', 'Broei', 'Oosterkade 24, 3582 AV Utrecht', '운하변 테라스가 있는 완전 채식 레스토랑. 빵집도 겸하고 현금은 받지 않습니다.', 'Fully plant-based restaurant with a canal-side terrace and its own bakery; no cash.'),
@@ -48,7 +46,7 @@ export const placesNLExtra: Place[] = [
   place('utrecht-bakery-2', 'utrecht', 'bakery', 'Bakkerswinkel Utrecht', 'Wittevrouwenstraat 2, 3512 CT Utrecht', '1730년부터 빵을 구워 온 자리의 빵집 겸 런치룸. 운하 옆 아치형 지하실이 있습니다.', 'Bakery-lunchroom on a site baking bread since 1730, with an arched canal-side cellar.'),
 
   place('utrecht-cafe-1', 'utrecht', 'cafe', 'The Village Coffee & Music', 'Voorstraat 44-46, 3512 AP Utrecht', '2010년 문을 연 커피 바. 록 음악과 라이브 공연이 있고 바나나 브레드가 인기입니다.', 'Coffee bar opened in 2010 with rock music and live gigs; the banana bread is popular.'),
-  place('utrecht-cafe-2', 'utrecht', 'cafe', 'Koffie Leute', 'Westerkade 30, 3511 HC Utrecht', '필터 커피를 앞세운 운하변 커피 공간. 보드게임과 거실 같은 분위기가 있습니다.', 'Canal-side coffee spot focused on filter coffee, with board games and a living-room feel.'),
+  place('utrecht-cafe-2', 'utrecht', 'cafe', 'Koffie Leute', 'Westerkade 30, 3511 HC Utrecht', '필터 커피를 앞세운 운하변 커피 공간. 보드게임과 거실 같은 분위기가 있습니다.', 'Canal-side coffee spot focused on filter coffee, with board games and a living-room feel.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Koffie%20Leute%20Record%20Store&query_place_id=ChIJPUpRUSNlxkcRTDUeCIyg0Sw' }),
   place('utrecht-cafe-3', 'utrecht', 'cafe', 'Café Ledig Erf', 'Tolsteegbrug 3, 3511 ZN Utrecht', '1978년부터 이 이름을 쓴 운하변 펍. 나무 그늘 아래 넓은 테라스와 벨기에 맥주가 있습니다.', 'Canal-side pub under this name since 1978, with a big tree-shaded terrace and Belgian beers.'),
 
 
@@ -73,7 +71,7 @@ export const placesNLExtra: Place[] = [
   place('delft-bakery-2', 'delft', 'bakery', 'City Bakery Diamond Ring', 'Choorstraat 9, 2611 JE Delft', '1584년 오라녜 공 암살범이 묵었던 여관 자리의 빵집. 시나몬롤과 마지판이 인기이고 포장 전문입니다.', 'Takeaway bakery in the former inn where the Prince of Orange\'s assassin stayed in 1584; cinnamon rolls and marzipan are popular.'),
   place('delft-bakery-3', 'delft', 'bakery', 'Boulangerie Michel Delft', 'Oude Kerkstraat 4d, 2611 EZ Delft', '프랑스인 주인이 운영하는 빵집. 프랑스 빵과 타르트, 키슈를 냅니다.', 'French-run bakery with French bread, tartlets and quiche.'),
   place('delft-bakery-4', 'delft', 'bakery', 'Bombina Bakehouse', 'Hippolytusbuurt 29A, 2611 HP Delft', '델프트 중심의 베이크하우스. 매일 아침 페이스트리를 굽습니다.', 'Bakehouse in central Delft, baking pastries every morning.'),
-  place('delft-bakery-5', 'delft', 'bakery', 'The English Bakery', 'Molstraat 19-A, 2611 EN Delft', '숨은 골목의 영국식 빵집. 스콘과 파이를 내고 목~토요일만 엽니다.', 'English-style bakery on a hidden lane with scones and pies; open Thursday to Saturday only.'),
+  place('delft-bakery-5', 'delft', 'bakery', 'The English Bakery', 'Molstraat 19-A, 2611 EN Delft', '숨은 골목의 영국식 빵집. 스콘과 파이를 내고 목~토요일만 엽니다.', 'English-style bakery on a hidden lane with scones and pies; open Thursday to Saturday only.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=The%20English%20Bakery%20Delft' }),
 
   place('delft-cafe-1', 'delft', 'cafe', 'Kek - De koffiebar van Delft', 'Voldersgracht 27, 2611 EV Delft', '스페셜티 커피와 아침 식사로 인기인 커피 바. 주말 브런치는 붐빕니다.', 'Coffee bar popular for specialty coffee and breakfast; busy at weekend brunch.'),
   place('delft-cafe-2', 'delft', 'cafe', 'De Waag', 'Markt 11, 2611 GP Delft', '마르크트 광장의 옛 계량소 건물 카페 겸 레스토랑. 네덜란드 요리와 테라스가 있습니다.', 'Café-restaurant in the old weigh house on the Markt, with Dutch classics and a terrace.', { image: '/places/delft-cafe-2.jpg' }),

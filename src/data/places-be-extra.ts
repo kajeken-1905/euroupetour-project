@@ -12,7 +12,6 @@ export const placesBEExtra: Place[] = [
   place('bruges-bakery-3', 'bruges', 'bakery', 'The Chocolate Line', 'Simon Stevinplein 19, 8000 Brugge', '유명 초콜릿 전문점.', 'Renowned chocolate shop.', { image: '/places/bruges-bakery-3.jpg' }),
   place('bruges-bakery-4', 'bruges', 'bakery', 'Carpe Diem Bakery & Tea-room', 'Wijngaardstraat 8, 8000 Brugge', '베긴회·사랑의 호수 근처의 빵집 겸 티룸. 나무 장식 실내에서 와플과 케이크.', 'Bakery and wood-panelled tearoom near the Beguinage and Minnewater, known for waffles and cakes.'),
   place('bruges-bakery-5', 'bruges', 'bakery', 'Otto Waffle Atelier', 'Katelijnestraat 1, 8000 Brugge', '글루텐 없는 와플 전문점. 앉을 자리는 거의 없고 포장 위주.', 'Gluten-free waffle shop; mostly takeaway, with little seating.', { image: '/places/bruges-bakery-5.jpg' }),
-  place('bruges-cafe-1', 'bruges', 'cafe', 'Vero Caffè', 'Sint-Jansplein 9, 8000 Brugge', '조용한 광장의 커피·브런치 카페. 테라스와 직접 구운 케이크.', 'Coffee and brunch cafe on a quiet square, with a terrace and home-baked cakes.'),
   place('bruges-cafe-2', 'bruges', 'cafe', 'Café Vlissinghe', 'Blekersstraat 2, 8000 Brugge', '1515년 기록이 남은 브뤼허의 가장 오래된 카페.', 'Bruges’ oldest cafe, first recorded in 1515.', { image: '/places/bruges-cafe-2.jpg' }),
   place('bruges-cafe-3', 'bruges', 'cafe', 'Coffeebar Adriaan', 'Adriaan Willaertstraat 7, 8000 Brugge', '시립극장 근처 옛 은행 건물의 스페셜티 커피 바. 아침·점심.', 'Specialty coffee bar in a former bank near the City Theatre; breakfast and lunch.'),
   place('bruges-cafe-4', 'bruges', 'cafe', 'Kottee Kaffee', 'Ezelstraat 68, 8000 Brugge', '브런치 카페.', 'Brunch café.'),
@@ -24,15 +23,14 @@ export const placesBEExtra: Place[] = [
   place('ghent-fine_dining-4', 'ghent', 'fine_dining', 'Mosquito Coast', 'Hoogpoort 28, 9000 Gent', '시청 근처의 여행 테마 카페. 세계 요리·칵테일과 뒤뜰 테라스.', 'Travel-themed cafe near the town hall with world dishes, cocktails and a back garden.'),
   place('ghent-fine_dining-5', 'ghent', 'fine_dining', 'Pakhuis', 'Schuurkenstraat 4, 9000 Gent', '19세기 창고를 고친 대형 브라스리. 굴·해산물 플래터와 플랑드르 요리.', 'Large brasserie in a restored 19th-century warehouse: oysters, seafood platters and Flemish dishes.', { image: '/places/ghent-fine_dining-5.jpg' }),
   place('ghent-bakery-1', 'ghent', 'bakery', 'Himschoot', 'Groentenmarkt 1, 9000 Gent', '1880년부터 이어진 헨트에서 가장 오래된 빵집. 17세기 지하 작업장에서 굽는 설탕빵.', 'Ghent’s oldest bakery (since 1880), baking sugar bread in a 17th-century cellar.'),
-  place('ghent-bakery-2', 'ghent', 'bakery', 'Joost Arijs Patisserie & Chocolaterie', 'Vlaanderenstraat 24, 9000 Gent', '골미요가 벨기에 최고 파티스리로 꼽은 요스트 아레이스의 파티스리 겸 쇼콜라트리.', 'Joost Arijs’ patisserie and chocolaterie, named Belgium’s best patisserie by Gault&Millau.'),
+  place('ghent-bakery-2', 'ghent', 'bakery', 'Joost Arijs Patisserie & Chocolaterie', 'Vlaanderenstraat 24, 9000 Gent', '골미요가 벨기에 최고 파티스리로 꼽은 요스트 아레이스의 파티스리 겸 쇼콜라트리.', 'Joost Arijs’ patisserie and chocolaterie, named Belgium’s best patisserie by Gault&Millau.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Joost%20Arijs&query_place_id=ChIJfbcmI09xw0cR0GFhRYZ5vTU' }),
   place('ghent-bakery-3', 'ghent', 'cafe', 'Mokabon', 'Donkersteeg 35, 9000 Gent', '헨트 최초의 커피바로 불리는 오래된 커피집.', 'Long-standing coffee house, often called Ghent’s first coffee bar.', { image: '/places/ghent-bakery-3.jpg' }),
   place('ghent-bakery-4', 'ghent', 'bakery', 'Madam Bakster', 'Brabantdam 142, 9000 Gent', '정제 설탕·동물성 재료 없이 만드는 비건 빵집 겸 카페.', 'Vegan bakery-cafe making pastries without refined sugar or animal products.'),
   place('ghent-cafe-1', 'ghent', 'cafe', 'WAY Specialty Coffee Roasters', 'Dok Noord 4E/001, 9000 Gent', '옛 세탁기 공장을 고친 도크 노르트의 로스터리 카페.', 'Roastery cafe in a former washing-machine factory at Dok Noord.'),
   place('ghent-cafe-2', 'ghent', 'cafe', 'OR Coffee Lab', 'Sint-Pietersnieuwstraat 126A, 9000 Gent', '직접 볶은 커피와 아침·점심을 내는 OR 커피의 커피랩.', 'OR Coffee’s coffee lab with in-house roasted coffee, breakfast and lunch.'),
   place('ghent-cafe-3', 'ghent', 'cafe', 'Vandekerckhove & Bar', 'Brabantdam 55, 9000 Gent', '1854년부터 이어진 가족 커피 로스터리와 커피 바.', 'Family coffee roastery since 1854, with a coffee bar.'),
-  place('ghent-cafe-4', 'ghent', 'cafe', 'Café Vooruit', 'Sint-Pietersnieuwstraat 23, 9000 Gent', '아르데코 건물 문화센터 부르위트의 대형 카페 겸 레스토랑.', 'Large cafe-restaurant in the Art Deco Vooruit arts centre.', { image: '/places/ghent-cafe-4.jpg' }),
+  place('ghent-cafe-4', 'ghent', 'cafe', 'Viernulvier Café', 'Sint-Pietersnieuwstraat 23, 9000 Gent', '아르데코 건물 문화센터 비르뉠비르(옛 부르위트)의 대형 카페 겸 레스토랑.', 'Large cafe-restaurant in the Art Deco Viernulvier arts centre (formerly Vooruit).', { image: '/places/ghent-cafe-4.jpg', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Viernulvier%20Caf%C3%A9&query_place_id=ChIJJah95U9xw0cR9YElmC9hKSI' }),
   place('ghent-cafe-5', 'ghent', 'cafe', 'Café Theatre', 'Schouwburgstraat 7, 9000 Gent', '오페라 하우스 옆 브라스리 겸 카페. 프랑스·벨기에 요리와 칵테일 바.', 'Brasserie-cafe beside the opera house with French-Belgian cooking and a cocktail bar.'),
-  place('ghent-korean-1', 'ghent', 'korean', "Kim's Kitchen", 'Oudburg 23, 9000 Gent', '한국식 바비큐·김치볶음밥·치킨을 내는 한식당.', 'Korean restaurant with barbecue, kimchi fried rice and fried chicken.'),
 
   // —— antwerp ——
   place('antwerp-fine_dining-2', 'antwerp', 'fine_dining', 'The Jane', 'Paradeplein 1, 2018 Antwerpen', '옛 군 병원 예배당을 고친 닉 브릴의 레스토랑.', 'Nick Bril’s restaurant in a converted former military hospital chapel.', { michelin: 'star2', image: '/places/antwerp-fine_dining-2.jpg' }),
@@ -45,7 +43,6 @@ export const placesBEExtra: Place[] = [
   place('antwerp-bakery-4', 'antwerp', 'bakery', 'Bakery Dellafaille', 'Museumstraat 2, 2000 Antwerpen', '사워도우와 무화과 바게트, 쿠키·크루아상을 내는 빵집.', 'Bakery known for sourdough, fig baguette and Belgian koffiekoeken.'),
   place('antwerp-cafe-1', 'antwerp', 'cafe', 'Normo Coffee Roasters', 'Minderbroedersrui 30, 2000 Antwerpen', '자가 로스팅 스페셜티 커피.', 'Specialty coffee with in-house roasting.'),
   place('antwerp-cafe-2', 'antwerp', 'cafe', 'Caffènation', 'Mechelsesteenweg 16, 2018 Antwerpen', '안트베르펜 스페셜티 커피를 연 로스터리 카페. 원두도 판매.', 'Pioneering Antwerp roastery cafe; also sells whole beans.'),
-  place('antwerp-cafe-3', 'antwerp', 'cafe', 'Buchbar', 'Scheldestraat 79, 2000 Antwerpen', '주인이 직접 읽은 책을 파는 서점 겸 카페. 브런치·점심.', 'Bookshop-cafe whose owners stock books they have read; brunch and lunch.'),
   place('antwerp-cafe-4', 'antwerp', 'cafe', 'Vitrin', 'Marnixplaats 14, 2000 Antwerpen', '넵튠 조각상이 보이는 마르닉스 광장 테라스의 카페 겸 칵테일 바.', 'Cafe and cocktail bar with a terrace on Marnixplaats, overlooking the Neptune statue.'),
   place('antwerp-korean-1', 'antwerp', 'korean', 'Chingu Antwerp', 'Oude Beurs 52, 2000 Antwerpen', '불고기·떡볶이·김치찌개를 반찬과 함께 내는 한식당.', 'Korean restaurant serving bulgogi, tteokbokki and kimchi stew with side dishes.'),
 
@@ -72,7 +69,7 @@ export const placesBEExtra: Place[] = [
 
   // —— mechelen ——
   place('mechelen-fine_dining-1', 'mechelen', 'fine_dining', 'Tinèlle', 'Goswin de Stassartstraat 90, 2800 Mechelen', '카제르너 도신 근처의 컨템퍼러리 프렌치 레스토랑. 미쉐린 1스타.', 'Contemporary French restaurant near Kazerne Dossin. One Michelin star.', { michelin: 'star1' }),
-  place('mechelen-fine_dining-2', 'mechelen', 'fine_dining', 'Graspoort', 'Begijnenstraat 28, 2800 Mechelen', '베긴회 수녀원 근처의 창의 프렌치 레스토랑. 미쉐린 가이드 선정.', 'Creative French restaurant near the beguinage. In the MICHELIN Guide.'),
+  place('mechelen-fine_dining-2', 'mechelen', 'fine_dining', 'Graspoort', 'Begijnenstraat 28, 2800 Mechelen', '베긴회 수녀원 근처의 창의 프렌치 레스토랑. 미쉐린 가이드 선정.', 'Creative French restaurant near the beguinage. In the MICHELIN Guide.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Graspoort%20Mechelen' }),
   place('mechelen-fine_dining-3', 'mechelen', 'fine_dining', 'The Chick', 'Sint-Romboutskerkhof 2, 2800 Mechelen', '대성당 바로 옆의 모던 요리 레스토랑. 미쉐린 가이드 선정.', 'Modern restaurant right beside the cathedral. In the MICHELIN Guide.'),
   place('mechelen-fine_dining-4', 'mechelen', 'fine_dining', 'Cosma', 'Befferstraat 24, 2800 Mechelen', '여럿이 나눠 먹는 요리를 내는 레스토랑. 미쉐린 가이드 선정.', 'Sharing-plates restaurant. In the MICHELIN Guide.'),
   place('mechelen-fine_dining-5', 'mechelen', 'fine_dining', 'Ember', 'Guldenstraat 9, 2800 Mechelen', '제철 요리를 내는 레스토랑. 미쉐린 가이드 선정.', 'Seasonal cooking. In the MICHELIN Guide.'),

@@ -175,7 +175,7 @@ export const placesPart2: Place[] = [
       en: 'Brussels icon for speculoos and waffles.',
     },
     address: 'Rue au Beurre 31, 1000 Bruxelles',
-    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Maison+Dandoy+Brussels',
+    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Maison%20Dandoy%20-%20Grand%20Place&query_place_id=ChIJQ6MvzXjEw0cR2oCud6o0Ybs',
     priceLevel: '€€',
     image: '/places/bru-bk-1.jpg',
   },

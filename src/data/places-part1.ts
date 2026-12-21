@@ -366,20 +366,6 @@ export const places: Place[] = [
     image: '/places/ams-cf-2.jpg',
   },
   {
-    id: 'ams-cf-3',
-    cityId: 'amsterdam',
-    category: 'cafe',
-    name: 'Coffee & Coconuts',
-    description: {
-      ko: '1920년대 아르데코 영화관을 고친 대형 카페. 브런치와 분위기가 강점.',
-      en: 'Huge café in a converted 1920s Art Deco cinema—great for brunch.',
-    },
-    address: 'Ceintuurbaan 282-284, 1072 GK Amsterdam',
-    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Coffee%20%26%20Coconuts%20Ceintuurbaan%20282-284%2C%201072%20GK%20Amsterdam',
-    priceLevel: '€€',
-    image: '/places/ams-cf-3.jpg',
-  },
-  {
     id: 'ams-cf-4',
     cityId: 'amsterdam',
     category: 'cafe',
