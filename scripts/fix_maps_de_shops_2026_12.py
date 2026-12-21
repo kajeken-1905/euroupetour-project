@@ -2,6 +2,7 @@
 each re-opened to confirm name and address. Removed: Meilenstein (Lübeck, '폐업함' on Google, no recent sign of it open)
 and weimar-fine_dining-2 (Clara is in Erfurt and is already listed there as erfurt-fine_dining-1).
 Later parts add to PL and GONE; re-running is safe (links are overwritten, removed lines are skipped).
+LOUIS (saarbrucken-fine_dining-3) is in Saarlouis, 20 km away, as its description says; kept. Winter '임시 휴업' kept.
 Run from the repo root: PYTHONPATH=scripts python3 scripts/fix_maps_de_shops_2026_12.py"""
 import re
 
@@ -30,6 +31,21 @@ PL = {
     'luneburg-cafe-3': ('Avenir Café in der Innenstadt', '0x47b1ddc8b3775d91:0xc714e18ec2263829'),
     'wismar-bakery-2': ('Conditorei & Café Senf', '0x47adb89be86c9d85:0x9ca1204ab20e26cb'),
     'binz-fine_dining-1': ('freustil', '0x47ab3f2107645df7:0x5d0261b2357439ce'),
+    # part 2 (2026-12-21): bonn-fine_dining-4 to erfurt-cafe-4 (274)
+    'bonn-cafe-3': ('Café Nova Bonn', '0x47bee182054612d1:0xf83af36527c10f45'),
+    'wuppertal-cafe-3': ('Xafé Wuppertal', '0x47b8d7d0c537df93:0xe50ab5356316fa3e'),
+    'essen-fine_dining-3': 'Chefs Atelier Essen',
+    'marburg-bakery-3': ('Klingelhöfer Wettergasse', '0x47bc6286dfc24a07:0x62a60cc6837cedf6'),
+    'kassel-bakery-1': ('Bread Garden Vollkornbäckerei', '0x47bb3f69ee159941:0xa4a87faa058c49b6'),
+    'saarbrucken-fine_dining-1': ('ESPLANADE Saarbrücken', '0x4795b6a76183929d:0x683ba6bf2a43aaf'),
+    'karlsruhe-fine_dining-1': 'sein Restaurant Karlsruhe',
+    'karlsruhe-bakery-1': ('Pâtisserie Ludwig', '0x4797065a13a7cbdb:0xfa46b93d959fe6c9'),
+    'augsburg-bakery-1': 'CUMPANUM Mittlerer Lech Augsburg',
+    'landshut-bakery-3': ('Mareis Bäckerei Café', '0x479e271da6f8a253:0x452ca4cd86b3ef71'),
+    'chiemsee-fine_dining-4': ('Maa Indische Spezialitäten Restaurant', '0x477613f550ce5e15:0xd9fd3ce13009392a'),
+    'chiemsee-bakery-1': ('Bäckerei Konditorei A. Müller', '0x477612e30f2433a9:0xe1130d7cc76af5af'),
+    'bayreuth-bakery-1': 'Rettberg Backwaren Bayreuth',
+    'passau-cafe-2': ('Café & Tagesbar Minoo 1 Passau', '0x4774f750454a455d:0xacc2ae1252e36d9c'),
 }
 GONE = ['lubeck-fine_dining-2', 'weimar-fine_dining-2']
 
