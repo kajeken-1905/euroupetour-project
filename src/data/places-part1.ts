@@ -29,7 +29,7 @@ export const places: Place[] = [
     },
     michelin: 'star3',
     address: '68 Royal Hospital Rd, London SW3 4HP',
-    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Restaurant+Gordon+Ramsay+London',
+    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Restaurant%20Gordon%20Ramsay&query_place_id=ChIJkUBQqPAFdkgRtPhH7EIvzJU',
     priceLevel: '£££',
   },
   {
@@ -58,7 +58,7 @@ export const places: Place[] = [
     },
     michelin: 'star3',
     address: '9 Conduit St, London W1S 2XG',
-    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Sketch+Lecture+Room+London',
+    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=The%20Lecture%20Room%20%26%20Library%20at%20sketch&query_place_id=ChIJk4chQY4FdkgRDxmXasfbHlc',
     priceLevel: '£££',
   },
   {
@@ -112,7 +112,7 @@ export const places: Place[] = [
       en: 'Borough Market bakery famous for doughnuts and loaves.',
     },
     address: 'Borough Market, London SE1 9AH',
-    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Bread+Ahead+Borough+Market',
+    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Bread%20Ahead%20Bakery%20Borough%20Market&query_place_id=ChIJBwCND1cDdkgR0uUFSNBwcvU',
     priceLevel: '££',
   },
   {
@@ -125,7 +125,7 @@ export const places: Place[] = [
       en: 'Piccadilly icon—scones and pastries perfect for gifting.',
     },
     address: '181 Piccadilly, London W1A 1ER',
-    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Fortnum+and+Mason+London',
+    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Fortnum%20%26%20Mason%20Piccadilly&query_place_id=ChIJ__8_XtYEdkgRtTLtWfASNFg',
     priceLevel: '£££',
   },
   {

@@ -107,7 +107,7 @@ export const cities: City[] = [
         name: { ko: "세인트 폴 대성당", en: "St Paul's Cathedral" },
         description: { ko: "돔이 인상적인 바로크 성당으로 런던 스카이라인을 대표합니다.", en: "A landmark Baroque cathedral whose dome defines the London skyline." },
         image: "/highlights/london-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=St%20Paul%27s%20Cathedral%20London",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=St%20Paul%27s%20Cathedral&query_place_id=ChIJh7wHoqwEdkgR3l-vqQE1HTo",
         group: { ko: "시티", en: "The City" },
       },
       {
@@ -386,7 +386,7 @@ export const cities: City[] = [
         name: { ko: "딘 빌리지", en: "Dean Village" },
         description: { ko: "리스강 계곡에 숨은 옛 방앗간 마을로, 시내 한가운데서 걸어서 15분 거리입니다.", en: "The old mill village hidden in the Water of Leith valley, 15 minutes’ walk from the centre." },
         image: "/highlights/edinburgh-11.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dean%20Village",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dean%20Village%20Edinburgh&query_place_id=ChIJ8cRFHADHh0gR7amR_LVj6fs",
         group: { ko: "뉴타운과 딘 빌리지", en: "New Town & Dean Village" },
       },
       {
@@ -394,7 +394,7 @@ export const cities: City[] = [
         name: { ko: "스코틀랜드 국립 미술관", en: "Scottish National Gallery" },
         description: { ko: "마운드 언덕의 미술관으로, 르네상스부터 인상파까지 유럽 회화와 스코틀랜드 회화를 전시합니다. 입장은 무료입니다.", en: "The gallery on the Mound, with European painting from the Renaissance to the Impressionists and Scottish art; entry is free." },
         image: "/highlights/edinburgh-15.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Scottish%20National%20Gallery",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Scottish%20National%20Gallery&query_place_id=ChIJ68bm6kjGh0gRkyF0XlT5Rww",
         group: { ko: "뉴타운과 딘 빌리지", en: "New Town & Dean Village" },
       },
       {
@@ -410,7 +410,7 @@ export const cities: City[] = [
         name: { ko: "로열 요트 브리타니아", en: "Royal Yacht Britannia" },
         description: { ko: "엘리자베스 2세가 40여 년 타던 왕실 요트로, 리스 항에 정박해 있습니다.", en: "The royal yacht used by Queen Elizabeth II for over 40 years, moored at Leith." },
         image: "/highlights/edinburgh-14.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Royal%20Yacht%20Britannia",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=The%20Royal%20Yacht%20Britannia&query_place_id=ChIJ7xHasgG4h0gRdMGn6H6V9e8",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -454,7 +454,7 @@ export const cities: City[] = [
         name: { ko: "존 라일랜즈 도서관", en: "John Rylands Library" },
         description: { ko: "빅토리아 고딕 양식의 아름다운 도서관입니다.", en: "A stunning Victorian Gothic library interior." },
         image: "/highlights/manchester-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=John%20Rylands%20Library%20manchester",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=John%20Rylands%20Library&query_place_id=ChIJ0VwSAsOxe0gRXLIEYZx4zY4",
       },
       {
         id: "manchester-h2",
@@ -482,7 +482,7 @@ export const cities: City[] = [
         name: { ko: "미디어시티", en: "MediaCityUK" },
         description: { ko: "솔퍼드 키의 방송·문화 복합 단지와 수변 산책로입니다.", en: "A waterfront media and culture hub at Salford Quays." },
         image: "/highlights/manchester-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=MediaCityUK%20Salford",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=MediaCityUK&query_place_id=ChIJ-7fGa2que0gRNbwkc7UPNRs",
       },
       {
         id: "manchester-h3",
@@ -567,7 +567,7 @@ export const cities: City[] = [
         name: { ko: "로열 크레센트", en: "Royal Crescent" },
         description: { ko: "조지안 건축의 상징인 초승달형 저택 거리입니다.", en: "The iconic crescent of Georgian townhouses." },
         image: "/highlights/bath-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Royal%20Crescent%20bath",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=The%20Royal%20Crescent&query_place_id=ChIJHdToumqBcUgRUhU3IKCYF1k",
       },
       {
         id: "bath-h5",
@@ -697,7 +697,7 @@ export const cities: City[] = [
         name: { ko: "크라이스트 처치", en: "Christ Church" },
         description: { ko: "해리포터 촬영지로도 알려진 대표 칼리지입니다.", en: "A famous college, also known from Harry Potter filming." },
         image: "/highlights/oxford-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Christ%20Church%20oxford",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Christ%20Church%20Oxford&query_place_id=ChIJz1DOI7DGdkgRQJspGCpbfU4",
       },
       {
         id: "oxford-h9",
@@ -855,7 +855,7 @@ export const cities: City[] = [
         name: { ko: "노퍽 브로즈", en: "Norfolk Broads" },
         description: { ko: "강과 호수가 이어진 습지로, 로샘에서 배를 빌리거나 유람선을 탑니다.", en: "A waterland of rivers and lakes; hire a boat or take a cruise from Wroxham." },
         image: "/highlights/norwich-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Wroxham%20Broads",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Wroxham%20Broad&query_place_id=ChIJ4a8X3t1X10cRd-cqHj7bbOQ",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -885,7 +885,7 @@ export const cities: City[] = [
         name: { ko: "로열 리버풀 필하모닉", en: "Royal Liverpool Philharmonic" },
         description: { ko: "클래식 공연으로 유명한 콘서트홀입니다.", en: "A renowned concert hall for classical performances." },
         image: "/highlights/liverpool-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Liverpool%20Philharmonic%20Hall",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Royal%20Liverpool%20Philharmonic&query_place_id=ChIJK4MTMRMhe0gR626EXnUP4Do",
       },
       {
         id: "liverpool-h5",
@@ -899,14 +899,14 @@ export const cities: City[] = [
         name: { ko: "세인트 조지 홀", en: "St George’s Hall" },
         description: { ko: "라임 스트리트역 맞은편의 1854년 신고전주의 건물로, 화려한 대홀과 옛 법정을 둘러봅니다.", en: "The Neoclassical hall of 1854 opposite Lime Street station, with a magnificent Great Hall and old courtrooms." },
         image: "/highlights/liverpool-10.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=St%20George%E2%80%99s%20Hall%20Liverpool",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=St%20George%27s%20Hall&query_place_id=ChIJXYxwICkhe0gRqx3wdY7T2jw",
       },
       {
         id: "liverpool-h8",
         name: { ko: "캐번 클럽", en: "The Cavern Club" },
         description: { ko: "비틀스가 300번 가까이 공연한 매슈 스트리트의 클럽으로, 지금도 라이브 공연이 열립니다.", en: "The Mathew Street club where the Beatles played nearly 300 times, still hosting live music." },
         image: "/highlights/liverpool-8.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=The%20Cavern%20Club%20Liverpool",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=The%20Cavern%20Club&query_place_id=ChIJydGcNC4he0gROPWMqQwzUDs",
       },
       {
         id: "liverpool-h7",
@@ -920,7 +920,7 @@ export const cities: City[] = [
         name: { ko: "알버트 도크", en: "Albert Dock" },
         description: { ko: "창고를 개조한 수변 문화·박물관 단지입니다.", en: "A waterfront dock of museums and converted warehouses." },
         image: "/highlights/liverpool-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Albert%20Dock%20liverpool",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Royal%20Albert%20Dock&query_place_id=ChIJH4s0zCshe0gRqU0Vv9fzUPs",
       },
       {
         id: "liverpool-h2",
@@ -934,7 +934,7 @@ export const cities: City[] = [
         name: { ko: "안필드 스타디움 투어", en: "Anfield Stadium Tour" },
         description: { ko: "리버풀 FC 홈구장 투어와 클럽 박물관입니다.", en: "Tour and museum at Liverpool FC’s home ground." },
         image: "/highlights/liverpool-9.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Anfield%20Stadium%20Tour",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=LFC%20Stadium%20Tours&query_place_id=ChIJhb85eLEhe0gRdHOQl6bdmYA",
       },
       {
         id: "liverpool-h4",
@@ -970,7 +970,7 @@ export const cities: City[] = [
         name: { ko: "로우스", en: "The Rows" },
         description: { ko: "목조 건물 1층과 2층에 각각 상점이 있고 2층은 지붕 덮인 회랑으로 이어지는 중세 상점가입니다.", en: "Medieval shopping streets with shops at street level and a covered gallery of shops above." },
         image: "/highlights/chester-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=The%20Rows%20Chester",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=The%20Rows%20Chester&query_place_id=ChIJJ1NmeUndekgRVNMuNWU1Poo",
       },
       {
         id: "chester-h3",
@@ -1020,7 +1020,7 @@ export const cities: City[] = [
         name: { ko: "로열 파빌리온", en: "Royal Pavilion" },
         description: { ko: "이국적 양식의 왕실 별궁으로 브라이턴의 상징입니다.", en: "An exotic former royal palace and Brighton's emblem." },
         image: "/highlights/brighton-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Royal%20Pavilion%20brighton",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Royal%20Pavilion&query_place_id=ChIJV_NqeaCFdUgRIRGsq71iyNI",
       },
       {
         id: "brighton-h6",
@@ -1163,7 +1163,7 @@ export const cities: City[] = [
         name: { ko: "세인트 크로스 병원", en: "Hospital of St Cross" },
         description: { ko: "12세기에 세운 구호소로, 지금도 형제들이 살며 순례자에게 빵과 맥주를 나눠 주는 전통이 있습니다.", en: "A 12th-century almshouse where brothers still live, keeping the tradition of the wayfarer’s dole of bread and ale." },
         image: "/highlights/winchester-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hospital%20of%20St%20Cross",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=The%20Hospital%20of%20St%20Cross&query_place_id=ChIJl-oaMIMNdEgRw8ERekCiZbs",
       }
     ],
   },
@@ -1291,7 +1291,7 @@ export const cities: City[] = [
         name: { ko: "어셔 갤러리", en: "Usher Gallery" },
         description: { ko: "1927년 문을 연 미술관으로, 터너와 로리의 작품을 전시합니다.", en: "An art gallery opened in 1927, showing works by painters including J. M. W. Turner and L. S. Lowry." },
         image: "/highlights/lincoln-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Usher%20Gallery%20Lincoln",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=The%20Usher%20Gallery&query_place_id=ChIJrWN5M2FbeEgRMV6CFkIs9LQ",
       },
       {
         id: "lincoln-h6",
@@ -1320,7 +1320,7 @@ export const cities: City[] = [
         name: { ko: "채스워스 하우스", en: "Chatsworth House" },
         description: { ko: "데번셔 공작 가문의 대저택으로, 미술품과 넓은 정원, 폭포 계단이 있습니다.", en: "The stately home of the Dukes of Devonshire, with art collections, vast gardens and the Cascade." },
         image: "/highlights/peak-district-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Chatsworth%20House",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Chatsworth%20House&query_place_id=ChIJC53fxfKHeUgRD4B5MD3TcCA",
       },
       {
         id: "peak-district-h2",
@@ -1341,7 +1341,7 @@ export const cities: City[] = [
         name: { ko: "몬설 트레일과 헤드스톤 고가교", en: "Monsal Trail & Headstone Viaduct" },
         description: { ko: "옛 철길을 따라 터널과 고가교를 지나는 산책·자전거 길입니다.", en: "A walking and cycling path on the old railway line through tunnels and over the viaduct." },
         image: "/highlights/peak-district-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Monsal%20Head",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Monsal%20Head&query_place_id=ChIJU-6BmSsvekgRKVNwYeUElmo",
       },
       {
         id: "peak-district-h5",
@@ -1545,7 +1545,7 @@ export const cities: City[] = [
         name: { ko: "린디스판(성스러운 섬)", en: "Lindisfarne (Holy Island)" },
         description: { ko: "물이 빠질 때만 둑길로 건너는 섬으로, 수도원 터와 작은 성이 있습니다.", en: "The island reached by a causeway only at low tide, with priory ruins and a small castle." },
         image: "/highlights/alnwick-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lindisfarne%20Priory",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lindisfarne%20Priory&query_place_id=ChIJITorBUJNh0gRcFVjOqiUZrk",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -1575,7 +1575,7 @@ export const cities: City[] = [
         name: { ko: "199 계단과 성 메리 교회", en: "199 Steps and St Mary’s Church" },
         description: { ko: "항구에서 수도원까지 오르는 199개 계단과 절벽 위 교회 묘지입니다.", en: "The 199 steps from the harbour up to the abbey, and the clifftop churchyard." },
         image: "/highlights/whitby-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=199%20Steps%20Whitby",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=199%20Steps&query_place_id=ChIJSaE7dW4Xf0gR0HTkL30VRCs",
       },
       {
         id: "whitby-h3",
@@ -33771,7 +33771,7 @@ export const cities: City[] = [
         name: { ko: "웨스트게이트 타워", en: "Westgate Towers" },
         description: { ko: "영국에 남은 가장 큰 중세 성문입니다.", en: "England's largest surviving medieval gatehouse." },
         image: "/highlights/canterbury-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Westgate%20Towers%20Canterbury",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Westgate%20Towers%20Museum%20%26%20Viewpoint&query_place_id=ChIJaSJBebbL3kcRA3J7ckgsW2Y",
       },
       {
         id: "canterbury-h4",
@@ -33842,7 +33842,7 @@ export const cities: City[] = [
         name: { ko: "월머 성", en: "Walmer Castle" },
         description: { ko: "헨리 8세가 지은 해안 포대 성으로, 오친 항구 장관의 관저로 쓰였고 정원이 아름답습니다.", en: "Henry VIII’s coastal artillery fort, later the residence of the Lord Warden of the Cinque Ports, with lovely gardens." },
         image: "/highlights/dover-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Walmer%20Castle",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Walmer%20Castle%20and%20Gardens&query_place_id=ChIJx2dsRTCv3kcRoJjIxIEn-ho",
         group: { ko: "근교", en: "Nearby" },
       },
     ],
@@ -33992,7 +33992,7 @@ export const cities: City[] = [
         name: { ko: "에이브버리", en: "Avebury" },
         description: { ko: "마을을 둘러싼 세계 최대의 환상열석입니다.", en: "The world's largest stone circle, around a village." },
         image: "/highlights/salisbury-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Avebury%20stone%20circle",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Avebury%20Henge%20and%20Stone%20Circles&query_place_id=ChIJJ3genrxbcUgRlL_zoz737hA",
       },
       {
         id: "salisbury-h5",
@@ -34078,7 +34078,7 @@ export const cities: City[] = [
         name: { ko: "바이버리", en: "Bibury" },
         description: { ko: "알링턴 로우의 오래된 오두막 줄이 유명한 마을입니다.", en: "Village famed for the cottages of Arlington Row." },
         image: "/highlights/cotswolds-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Arlington%20Row%20Bibury",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Arlington%20Row&query_place_id=ChIJ6QqRTNk9cUgRNLQYHCRB_vQ",
       },
       {
         id: "cotswolds-h3",
@@ -34127,7 +34127,7 @@ export const cities: City[] = [
         name: { ko: "셰익스피어 생가", en: "Shakespeare's Birthplace" },
         description: { ko: "셰익스피어가 태어난 16세기 목조 가옥입니다.", en: "The 16th-century house where Shakespeare was born." },
         image: "/highlights/stratford-upon-avon-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Shakespeare%27s%20Birthplace",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Shakespeare%27s%20Birthplace&query_place_id=ChIJowf5nDPOcEgRaP8-uYVnEvg",
       },
       {
         id: "stratford-upon-avon-h5",
@@ -34141,7 +34141,7 @@ export const cities: City[] = [
         name: { ko: "로열 셰익스피어 극장", en: "Royal Shakespeare Theatre" },
         description: { ko: "에이번강변의 셰익스피어 전용 극장입니다.", en: "Riverside home of the Royal Shakespeare Company." },
         image: "/highlights/stratford-upon-avon-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Royal%20Shakespeare%20Theatre",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Royal%20Shakespeare%20Theatre&query_place_id=ChIJU2KMP_u4cEgRMsEHq6pkdS0",
       },
       {
         id: "stratford-upon-avon-h4",
@@ -34335,7 +34335,7 @@ export const cities: City[] = [
         name: { ko: "세인트아이브스 항구", en: "St Ives Harbour" },
         description: { ko: "모래사장이 있는 작은 어항입니다.", en: "Sandy-bottomed little fishing harbor." },
         image: "/highlights/st-ives-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=St%20Ives%20Harbour",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=St%20Ives%20Harbour&query_place_id=ChIJ3VUx933dakgRS3awPp3MEl4",
       },
       {
         id: "st-ives-h2",
@@ -34477,7 +34477,7 @@ export const cities: City[] = [
         name: { ko: "헌터리안 박물관", en: "Hunterian Museum" },
         description: { ko: "글래스고 대학의 고딕 건물 안 박물관으로, 매킨토시 하우스 재현 공간이 있습니다.", en: "The museum in the University of Glasgow’s Gothic buildings, with the reassembled Mackintosh House." },
         image: "/highlights/glasgow-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hunterian%20Museum%20Glasgow",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hunterian%20Museum&query_place_id=ChIJ-TPET55FiEgR2pWRz4zRxgs",
       },
       {
         id: "glasgow-h4",
@@ -34676,7 +34676,7 @@ export const cities: City[] = [
         name: { ko: "RRS 디스커버리호", en: "RRS Discovery" },
         description: { ko: "스콧이 1901년 남극 탐험에 타고 간 배로, 배 안과 전시관을 봅니다.", en: "The ship that carried Scott to Antarctica in 1901, with the vessel and an exhibition to explore." },
         image: "/highlights/dundee-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=RRS%20Discovery%20Dundee",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Discovery%20Point%20and%20RRS%20Discovery&query_place_id=ChIJV7d7m5VchkgRGWGGLeFIKow",
       },
       {
         id: "dundee-h3",
@@ -34734,7 +34734,7 @@ export const cities: City[] = [
         name: { ko: "퀸스 뷰", en: "Queen’s View" },
         description: { ko: "터멜 호수와 산봉우리가 펼쳐지는 전망대입니다.", en: "A viewpoint over Loch Tummel and the peaks beyond." },
         image: "/highlights/pitlochry-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Queen%E2%80%99s%20View%20Loch%20Tummel",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Queen%27s%20View%20Visitor%20Centre&query_place_id=ChIJ1Y7CNNMChkgR3zt4c8yv_AA",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -34823,7 +34823,7 @@ export const cities: City[] = [
         name: { ko: "스페이사이드 쿠퍼리지", en: "Speyside Cooperage" },
         description: { ko: "위스키 통을 만들고 고치는 모습을 보는 통 공방입니다.", en: "A cooperage where you watch whisky casks being made and repaired." },
         image: "/highlights/speyside-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Speyside%20Cooperage",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Speyside%20Cooperage%20Visitor%20Centre&query_place_id=ChIJRVrI1melhUgRWl5QFlQLOGY",
       },
       {
         id: "speyside-h3",
@@ -34859,7 +34859,7 @@ export const cities: City[] = [
         name: { ko: "케언곰 산 푸니쿨라", en: "CairnGorm Mountain funicular" },
         description: { ko: "산 중턱까지 오르는 푸니쿨라로, 2023년에 다시 운행을 시작했습니다.", en: "The funicular up the mountainside, back in service since 2023." },
         image: "/highlights/cairngorms-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=CairnGorm%20Mountain",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=CairnGorm%20Mountain%20ski%20centre%20Aviemore",
       },
       {
         id: "cairngorms-h2",
@@ -34960,7 +34960,7 @@ export const cities: City[] = [
         name: { ko: "토버모리 항구", en: "Tobermory harbour" },
         description: { ko: "파스텔색 집들이 항구를 따라 늘어선 섬의 중심 마을입니다.", en: "The island’s main village, with pastel houses along the harbour." },
         image: "/highlights/mull-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tobermory%20harbour",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tobermory%20Harbour&query_place_id=ChIJz4lCzYvxi0gRyftj82KbiiI",
       },
       {
         id: "mull-h2",
@@ -35031,14 +35031,14 @@ export const cities: City[] = [
         name: { ko: "컬로든 전장", en: "Culloden Battlefield" },
         description: { ko: "1746년 자코바이트 최후의 전투지입니다.", en: "Site of the last Jacobite battle, 1746." },
         image: "/highlights/inverness-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Culloden%20Battlefield",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Culloden%20Battlefield%20and%20Visitor%20Centre&query_place_id=ChIJbUo0L6R7j0gR5Rg28ZMG9is",
       },
       {
         id: "inverness-h6",
         name: { ko: "글렌피딕 증류소(더프타운)", en: "Glenfiddich Distillery (Dufftown)" },
         description: { ko: "스페이사이드 싱글몰트의 대표 증류소로, 가족 경영 시절부터의 설비를 둘러보고 시음합니다.", en: "A flagship Speyside single-malt distillery, toured with a tasting." },
         image: "/highlights/inverness-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Glenfiddich%20Distillery",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Glenfiddich%20Distillery&query_place_id=ChIJq6bjCV2lhUgRHHvJMbdzII4",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -35139,14 +35139,14 @@ export const cities: City[] = [
         name: { ko: "탈리스커 증류소", en: "Talisker Distillery" },
         description: { ko: "카보스트 바닷가의 스카이섬 대표 증류소로, 바다 내음 나는 싱글몰트로 유명합니다.", en: "Skye’s distillery on the shore at Carbost, known for its maritime single malt." },
         image: "/highlights/isle-of-skye-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Talisker%20Distillery",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Talisker%20Distillery&query_place_id=ChIJE9KVQQI4jEgRiTTmjkiThc0",
       },
       {
         id: "isle-of-skye-h5",
         name: { ko: "니스트 포인트 등대", en: "Neist Point Lighthouse" },
         description: { ko: "섬 서쪽 끝 절벽 위 등대입니다.", en: "Lighthouse on the island's western cliffs." },
         image: "/highlights/isle-of-skye-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Neist%20Point%20Lighthouse",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Neist%20Point%20Lighthouse&query_place_id=ChIJuQIXvINUjEgRI7wn4Qk-9Xg",
       },
     ],
   },
@@ -35254,7 +35254,7 @@ export const cities: City[] = [
         name: { ko: "스카라 브레", en: "Skara Brae" },
         description: { ko: "모래 폭풍에 묻혔다 드러난 5,000년 전 신석기 마을로, 돌 가구가 그대로 남았습니다.", en: "A 5,000-year-old Neolithic village uncovered by a storm, its stone furniture still in place." },
         image: "/highlights/orkney-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Skara%20Brae",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Skara%20Brae%20Prehistoric%20Village&query_place_id=ChIJIUeczcP3mkgR7U25WoVtYso",
       },
       {
         id: "orkney-h2",
@@ -35268,7 +35268,7 @@ export const cities: City[] = [
         name: { ko: "메이스하우", en: "Maeshowe" },
         description: { ko: "동짓날 해가 안까지 비추는 신석기 고분으로, 바이킹이 남긴 룬 문자 낙서가 있습니다.", en: "A Neolithic chambered tomb lit by the midwinter sun, with Viking runic graffiti inside." },
         image: "/highlights/orkney-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Maeshowe",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Maeshowe%20Chambered%20Cairn&query_place_id=ChIJ_zyIIqP5mkgRXY0AwPsub2g",
       },
       {
         id: "orkney-h4",
@@ -35324,7 +35324,7 @@ export const cities: City[] = [
         name: { ko: "프린시펄리티 스타디움", en: "Principality Stadium" },
         description: { ko: "도심 한가운데의 럭비 경기장입니다.", en: "Rugby stadium in the heart of the city." },
         image: "/highlights/cardiff-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Principality%20Stadium",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Principality%20Stadium&query_place_id=ChIJE28mJCQdbkgRtSZf9-bpq30",
       },
       {
         id: "cardiff-h4",
@@ -35382,7 +35382,7 @@ export const cities: City[] = [
         name: { ko: "스리 클리프스 베이", en: "Three Cliffs Bay" },
         description: { ko: "세 개의 뾰족한 바위 절벽이 선 고워 반도의 해변입니다.", en: "A Gower beach framed by three pointed limestone cliffs." },
         image: "/highlights/swansea-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Three%20Cliffs%20Bay",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Three%20Cliffs%20Bay&query_place_id=ChIJq9HzYoKNbkgRhQCdY7B514M",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -35390,14 +35390,14 @@ export const cities: City[] = [
         name: { ko: "딜런 토머스 센터", en: "Dylan Thomas Centre" },
         description: { ko: "스완지 출신 시인 딜런 토머스의 삶과 작품을 보여 주는 무료 전시관입니다.", en: "A free exhibition on the life and work of Swansea-born poet Dylan Thomas." },
         image: "/highlights/swansea-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dylan%20Thomas%20Centre",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dylan%20Thomas%20Centre&query_place_id=ChIJ-zKVlEz1bkgRqXShPtkqNXY",
       },
       {
         id: "swansea-h5",
         name: { ko: "국립 해안 박물관", en: "National Waterfront Museum" },
         description: { ko: "웨일스 산업 혁명의 역사를 보여 주는 무료 박물관입니다.", en: "A free museum on the story of industry in Wales." },
         image: "/highlights/swansea-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=National%20Waterfront%20Museum",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=National%20Waterfront%20Museum&query_place_id=ChIJb8RqIQiLbkgR8HOnBrFyOUY",
       }
     ],
   },
@@ -35464,7 +35464,7 @@ export const cities: City[] = [
         name: { ko: "헌책방 거리", en: "Bookshops" },
         description: { ko: "골목마다 헌책방이 이어지는 마을 중심으로, 성 앞엔 무인 ‘정직 서점’도 있습니다.", en: "Lanes of second-hand bookshops, including the unstaffed “honesty bookshop” below the castle." },
         image: "/highlights/hay-on-wye-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Richard%20Booth%E2%80%99s%20Bookshop",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Richard%20Booth%27s%20Bookshop&query_place_id=ChIJi_nNno8pcEgR4GCFanK7_lg",
       },
       {
         id: "hay-on-wye-h2",
@@ -35606,7 +35606,7 @@ export const cities: City[] = [
         name: { ko: "처크 성", en: "Chirk Castle" },
         description: { ko: "랭골렌 남동쪽 처크 마을의 성으로, 내셔널 트러스트가 운영합니다. 처크역에서 약 2.4km입니다.", en: "A castle in the village of Chirk south-east of Llangollen, run by the National Trust, about 2.4 km from Chirk station." },
         image: "/highlights/llangollen-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Chirk%20Castle",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Chirk%20Castle&query_place_id=ChIJVVVFTzu3ekgRePUG1rUaAks",
       }
     ],
   },
@@ -35634,7 +35634,7 @@ export const cities: City[] = [
         name: { ko: "스노든 등산열차", en: "Snowdon Mountain Railway" },
         description: { ko: "란베리스에서 정상까지 가는 톱니바퀴 열차입니다.", en: "Rack railway from Llanberis to the summit." },
         image: "/highlights/snowdonia-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Snowdon%20Mountain%20Railway",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Snowdon%20Mountain%20Railway&query_place_id=ChIJmw4xcm0JZUgRznjF9sNNzd0",
       },
       {
         id: "snowdonia-h3",
@@ -35648,7 +35648,7 @@ export const cities: City[] = [
         name: { ko: "스왈로 폭포", en: "Swallow Falls" },
         description: { ko: "베투시코이드 근처의 계단식 폭포입니다.", en: "Tiered waterfall near Betws-y-Coed." },
         image: "/highlights/snowdonia-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Swallow%20Falls",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Swallow%20Falls%20Betws-y-Coed&query_place_id=ChIJH-y8xaQXZUgRdys-nhT5PSc",
       },
       {
         id: "snowdonia-h5",
@@ -35691,7 +35691,7 @@ export const cities: City[] = [
         name: { ko: "웰시 하이랜드 철도", en: "Welsh Highland Railway" },
         description: { ko: "카나번에서 스노든산 기슭을 지나 포스마독까지 가는 협궤 증기 철도입니다.", en: "A narrow-gauge steam railway from Caernarfon past Snowdon to Porthmadog." },
         image: "/highlights/caernarfon-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Welsh%20Highland%20Railway%20Caernarfon",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Welsh%20Highland%20Railway%20Caernarfon&query_place_id=ChIJXXrdcmOlZUgRed2E2wnhU20",
       },
       {
         id: "caernarfon-h4",
@@ -35892,7 +35892,7 @@ export const cities: City[] = [
         name: { ko: "벨파스트 시청", en: "Belfast City Hall" },
         description: { ko: "도시 중심의 에드워드 시대 시청입니다.", en: "Edwardian city hall at the center." },
         image: "/highlights/belfast-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Belfast%20City%20Hall",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Belfast%20City%20Hall&query_place_id=ChIJoUKCLFYIYUgRCKStoJs_kgo",
       },
       {
         id: "belfast-h4",
@@ -35949,7 +35949,7 @@ export const cities: City[] = [
         name: { ko: "마운트 스튜어트", en: "Mount Stewart" },
         description: { ko: "호숫가 저택과 이국적인 정원으로, 내셔널 트러스트가 관리합니다.", en: "A lakeside house with exotic gardens, cared for by the National Trust." },
         image: "/highlights/strangford-lough-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mount%20Stewart",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mount%20Stewart&query_place_id=ChIJz9KBgURxYUgRS9tXnr0hhE0",
       },
       {
         id: "strangford-lough-h2",
@@ -36000,7 +36000,7 @@ export const cities: City[] = [
         name: { ko: "슬리브 도너드", en: "Slieve Donard" },
         description: { ko: "해발 850m로 북아일랜드에서 가장 높은 산으로, 마을에서 바로 오릅니다.", en: "Northern Ireland’s highest mountain at 850 m, climbed straight from town." },
         image: "/highlights/newcastle-mourne-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Slieve%20Donard",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Slieve%20Donard&query_place_id=ChIJu2dwp5QkYUgRrju9yrjIrUo",
       },
       {
         id: "newcastle-mourne-h3",
@@ -36036,7 +36036,7 @@ export const cities: City[] = [
         name: { ko: "성 패트릭 성공회 대성당", en: "St Patrick’s Cathedral (Church of Ireland)" },
         description: { ko: "성 패트릭이 교회를 세운 언덕 위 대성당입니다.", en: "The cathedral on the hill where St Patrick founded his church." },
         image: "/highlights/armagh-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=St%20Patrick%E2%80%99s%20Cathedral%20Church%20of%20Ireland%20Armagh",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=St%20Patrick%27s%20Church%20of%20Ireland%20Cathedral%20Armagh&query_place_id=ChIJhSmUcmaTYEgRdZzAN-Nuhvs",
       },
       {
         id: "armagh-h2",
@@ -36057,7 +36057,7 @@ export const cities: City[] = [
         name: { ko: "나반 요새", en: "Navan Fort" },
         description: { ko: "고대 얼스터 왕들의 자리로 전해지는 언덕 위 고대 유적입니다.", en: "The hilltop ancient site said to be the seat of the kings of Ulster." },
         image: "/highlights/armagh-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Navan%20Fort",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Navan%20Centre%20and%20Fort&query_place_id=ChIJhU7_dYWTYEgREmuOLNHg698",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -36079,7 +36079,7 @@ export const cities: City[] = [
         name: { ko: "자이언츠 코즈웨이", en: "Giant's Causeway" },
         description: { ko: "화산이 만든 육각 기둥 해안입니다.", en: "Volcanic hexagonal basalt columns." },
         image: "/highlights/giants-causeway-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Giant%27s%20Causeway",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Giant%27s%20Causeway&query_place_id=ChIJD48V9EQpYEgR0h_eGaCMIvM",
       },
       {
         id: "giants-causeway-h2",
