@@ -9,7 +9,6 @@ export const placesUKExtra: Place[] = [
   place('edinburgh-fine_dining-4', 'edinburgh', 'fine_dining', 'Timberyard', '10 Lady Lawson Street, EH3 9DS City of Edinburgh, United Kingdom', '옛 창고 건물의 미쉐린 1스타 레스토랑. 월·화요일은 쉽니다.', 'One-Michelin-star restaurant in a former warehouse; closed Mondays and Tuesdays.', { michelin: 'star1' }),
   place('edinburgh-bakery-1', 'edinburgh', 'bakery', 'Twelve Triangles', '90 Brunswick Street, EH7 5HU City of Edinburgh, United Kingdom', '2014년 문을 연 사워도우·도넛 빵집.', 'Sourdough and doughnut bakery, open since 2014.'),
   place('edinburgh-bakery-2', 'edinburgh', 'bakery', 'The Pastry Section', '143 Great Junction Street, EH6 5JB City of Edinburgh, United Kingdom', '리스의 케이크·페이스트리 가게. 당근 케이크와 시나몬 번이 있습니다.', 'Leith cake and pastry shop, with carrot cake and cinnamon buns.'),
-  place('edinburgh-bakery-4', 'edinburgh', 'bakery', 'Lovecrumbs', '155 West Port, EH3 9DP City of Edinburgh, United Kingdom', '2010년 문을 연 웨스트 포트의 케이크 카페. 매일 굽는 조각 케이크를 냅니다.', 'Cake café on West Port, open since 2010, with a daily-changing slice counter.'),
   place('edinburgh-cafe-1', 'edinburgh', 'cafe', 'Union Brew Lab', '6-8 South College Street, Edinburgh EH8 9AA, United Kingdom', '2012년 문을 연 스페셜티 커피숍. 지금은 로스터 유니언이 운영합니다.', 'Specialty coffee shop opened in 2012, now run by the roaster Union.'),
   place('edinburgh-cafe-2', 'edinburgh', 'cafe', 'Williams & Johnson Coffee Co.', 'Custom Lane, 1 Customs Wharf, Leith, Edinburgh EH6 6AL, United Kingdom', '리스 커스텀 레인 건물 안의 로스터리 카페.', 'Roastery café inside the Custom Lane building in Leith.'),
   place('edinburgh-cafe-3', 'edinburgh', 'cafe', 'The Milkman', '52 Cockburn Street, EH1 1PB City of Edinburgh, United Kingdom', '콕번 거리의 작은 커피숍.', 'Small coffee shop on Cockburn Street.', { image: '/places/edinburgh-cafe-3.jpg' }),
@@ -36,11 +35,10 @@ export const placesUKExtra: Place[] = [
   place('bath-bakery-4', 'bath', 'bakery', 'The Bath Bun', '2A Abbey Green, Bath BA1 1NW, United Kingdom', '애비 그린 광장의 전통 티룸. 이름처럼 배스 번과 애프터눈 티를 냅니다.', 'Traditional tearoom on Abbey Green, serving Bath buns and afternoon tea.'),
   place('bath-cafe-1', 'bath', 'cafe', 'Society Café', '4-5 Kingsmead Square, BA1 2AB Bath, United Kingdom', '킹스미드 광장 모퉁이의 커피숍. 광장 쪽 야외 좌석이 넓습니다.', 'Coffee shop on a corner of Kingsmead Square, with plenty of outdoor seating on the square.', { image: '/places/bath-cafe-1.jpg' }),
   place('bath-cafe-2', 'bath', 'cafe', 'Colonna & Small’s', '6 Chapel Row, Bath BA1 1HT, United Kingdom', '퀸 스퀘어 옆 채플 로의 스페셜티 커피숍.', 'Specialty coffee shop on Chapel Row by Queen Square.'),
-  place('bath-cafe-3', 'bath', 'cafe', 'Café Retro', '18 York Street, Bath BA1 1NG, United Kingdom', '배스 사원이 보이는 2층짜리 카페. 아침 메뉴를 종일 냅니다.', 'Two-floor café overlooking Bath Abbey, with a breakfast menu.', { image: '/places/bath-cafe-3.jpg' }),
   place('bath-cafe-5', 'bath', 'cafe', 'Boston Tea Party', '19 Kingsmead Square, Bath BA1 2AE, United Kingdom', '킹스미드 광장의 카페 체인 지점. 브런치와 커피를 냅니다.', 'Kingsmead Square branch of the café chain, serving brunch and coffee.'),
 
   // —— oxford ——
-  place('oxford-fine_dining-2', 'oxford', 'fine_dining', 'Cherwell Boathouse', '50 Bardwell Road, OX2 6ST Oxford, United Kingdom', '1904년부터 이어진 처웰강 변 보트하우스의 레스토랑. 펀트 대여도 합니다.', 'Restaurant at a riverside boathouse on the Cherwell dating from 1904, which also rents punts.', { image: '/places/oxford-fine_dining-2.jpg' }),
+  place('oxford-fine_dining-2', 'oxford', 'fine_dining', 'Cherwell Boathouse', '50 Bardwell Road, OX2 6ST Oxford, United Kingdom', '1904년부터 이어진 처웰강 변 보트하우스의 레스토랑. 펀트 대여도 합니다.', 'Restaurant at a riverside boathouse on the Cherwell dating from 1904, which also rents punts.', { image: '/places/oxford-fine_dining-2.jpg', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Cherwell%20Boathouse%20Restaurant&query_place_id=ChIJrxGPyAXEdkgRgHIByWGH0T8' }),
   place('oxford-fine_dining-3', 'oxford', 'fine_dining', 'Gees Restaurant', '61-63 Banbury Road, Oxford OX2 6PE, United Kingdom', '빅토리아 시대 온실 건물의 지중해식 레스토랑.', 'Mediterranean-style restaurant in a Victorian conservatory.'),
   place('oxford-fine_dining-4', 'oxford', 'fine_dining', 'The Perch', 'Binsey Lane, OX2 0NG Oxford, United Kingdom', '포트 메도 근처 빈시 마을의 펍. 정원과 식당이 있습니다.', 'Pub in Binsey near Port Meadow, with a garden and dining room.', { image: '/places/oxford-fine_dining-4.jpg' }),
   place('oxford-fine_dining-5', 'oxford', 'fine_dining', 'Quod Restaurant & Bar', '92-94 High Street, OX1 4BJ Oxford, United Kingdom', '올드 뱅크 호텔의 레스토랑 겸 바. 하이 스트리트에서 래드클리프 카메라가 보입니다.', 'Restaurant and bar of the Old Bank Hotel on the High Street, looking out to the Radcliffe Camera.'),
@@ -55,7 +53,7 @@ export const placesUKExtra: Place[] = [
   place('cambridge-fine_dining-3', 'cambridge', 'fine_dining', 'The Oak Bistro', '6 Lensfield Road, CB2 1EG Cambridge, United Kingdom', '옛 여관 건물의 비스트로. 영국·유럽 요리와 안뜰 좌석이 있습니다.', 'Bistro in a former inn, serving British and European dishes with courtyard seating.', { image: '/places/cambridge-fine_dining-3.jpg' }),
   place('cambridge-bakery-1', 'cambridge', 'bakery', 'Fitzbillies', '51-52 Trumpington Street, Cambridge CB2 1RG, United Kingdom', '첼시 번으로 알려진 트럼핑턴 거리의 베이커리 카페.', 'Bakery café on Trumpington Street, known for its Chelsea buns.', { image: '/places/cambridge-bakery-1.jpg' }),
   place('cambridge-cafe-1', 'cambridge', 'cafe', 'Hot Numbers Coffee', '4 Trumpington Street, CB2 1QA Cambridge, United Kingdom', '트럼핑턴 거리의 로스터리 카페 지점.', 'Trumpington Street branch of a local roaster\'s café.'),
-  place('cambridge-cafe-2', 'cambridge', 'cafe', 'Bould Brothers Coffee', '16 Round Church St, Cambridge CB5 8AD, UK', '라운드 처치 맞은편의 아주 작은 스페셜티 커피숍.', 'Tiny specialty coffee shop opposite the Round Church.'),
+  place('cambridge-cafe-2', 'cambridge', 'cafe', 'Bould Brothers Coffee', '16 Round Church St, Cambridge CB5 8AD, UK', '라운드 처치 맞은편의 아주 작은 스페셜티 커피숍.', 'Tiny specialty coffee shop opposite the Round Church.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Bould%20Brothers%20Coffee&query_place_id=ChIJdTpbP75w2EcRvlaXpLArhS4' }),
   place('cambridge-cafe-4', 'cambridge', 'cafe', 'Urban Larder', '9 The Broadway, Mill Road, Cambridge CB1 3NA, United Kingdom', '밀 로드의 카페 겸 델리. 매주 새 맛 도넛을 냅니다.', 'Mill Road café and deli, with a new doughnut flavour each week.'),
   place('cambridge-cafe-5', 'cambridge', 'cafe', 'Michaelhouse Café', 'Trinity Street, CB2 1SU Cambridge, United Kingdom', '트리니티 거리 성 미카엘 교회 안의 카페. 제철 점심과 케이크를 냅니다.', 'Café inside St Michael\'s Church on Trinity Street, serving seasonal lunches and cakes.', { image: '/places/cambridge-cafe-5.jpg' }),
 
@@ -66,17 +64,14 @@ export const placesUKExtra: Place[] = [
   place('liverpool-fine_dining-4', 'liverpool', 'fine_dining', 'Maray', '91 Bold Street, L1 4HF Liverpool, United Kingdom', '2014년 문을 연 볼드 스트리트의 지중해·중동식 스몰 플레이트 레스토랑.', 'Bold Street restaurant serving Mediterranean and Middle Eastern small plates, open since 2014.'),
   place('liverpool-fine_dining-5', 'liverpool', 'fine_dining', 'Belzan', '371 Smithdown Road, Liverpool L15 3JJ, United Kingdom', '스미스다운 로드의 동네 비스트로. 수~일요일 엽니다.', 'Neighbourhood bistro on Smithdown Road, open Wednesday to Sunday.', { image: '/places/liverpool-fine_dining-5.jpg' }),
   place('liverpool-bakery-1', 'liverpool', 'bakery', 'Rough Handmade', 'Unit 2A, Britannia Pavilion, Royal Albert Dock, Liverpool L3 4AD, United Kingdom', '로열 앨버트 독의 빵집 겸 카페. 오픈 키친이 있습니다.', 'Bakery café at the Royal Albert Dock, with an open kitchen.'),
-  place('liverpool-bakery-3', 'liverpool', 'bakery', 'The Baltic Bakehouse', '46 Bridgewater Street, L1 0AY Liverpool, United Kingdom', '발틱 트라이앵글의 빵집 겸 카페. 사워도우와 페이스트리를 냅니다.', 'Bakery café in the Baltic Triangle, serving sourdough and pastries.'),
-  place('liverpool-bakery-4', 'liverpool', 'bakery', 'Homebaked Anfield', '197-199 Oakfield Road, Anfield, Liverpool L4 0UF, United Kingdom', '안필드 경기장 콥 스탠드 맞은편의 협동조합 빵집. 파이로 알려져 있습니다.', 'Co-operative bakery opposite the Kop at Anfield, known for its pies.'),
+  place('liverpool-bakery-4', 'liverpool', 'bakery', 'Homebaked Anfield', '197-199 Oakfield Road, Anfield, Liverpool L4 0UF, United Kingdom', '안필드 경기장 콥 스탠드 맞은편의 협동조합 빵집. 파이로 알려져 있습니다.', 'Co-operative bakery opposite the Kop at Anfield, known for its pies.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Homebaked&query_place_id=ChIJh0tFAXAhe0gRPz-vlS8sruY' }),
   place('liverpool-cafe-1', 'liverpool', 'cafe', 'Bold Street Coffee', '89 Bold Street, L1 4HF Liverpool, United Kingdom', '2009년부터 볼드 스트리트에서 영업하는 스페셜티 커피숍.', 'Specialty coffee shop on Bold Street since 2009.'),
   place('liverpool-cafe-5', 'liverpool', 'cafe', 'Leaf', '364-368 Smithdown Road, L15 5AN Liverpool, United Kingdom', '2019년 문을 연 스미스다운 로드의 카페. 아침부터 저녁까지 식사를 냅니다.', 'Café on Smithdown Road, opened in 2019, serving food from breakfast to evening.'),
 
   // —— brighton ——
   place('brighton-fine_dining-1', 'brighton', 'fine_dining', 'The Salt Room', "106 King's Road, BN1 2FU Brighton, United Kingdom", '해변 도로의 해산물 레스토랑.', 'Seafood restaurant on the seafront road.'),
-  place('brighton-fine_dining-2', 'brighton', 'fine_dining', '64 Degrees', '53 Meeting House Lane, Brighton BN1 1HB, United Kingdom', '더 레인스 골목의 오픈 키친 레스토랑. 작은 접시 코스 요리를 냅니다.', 'Open-kitchen restaurant in The Lanes, serving small-plate tasting menus.'),
   place('brighton-fine_dining-4', 'brighton', 'fine_dining', 'The Coal Shed', '30-31 North Street, BN1 1EB Brighton, United Kingdom', '노스 스트리트의 숯불 스테이크·해산물 레스토랑.', 'Charcoal-grill steak and seafood restaurant on North Street.', { image: '/places/brighton-fine_dining-4.jpg' }),
   place('brighton-bakery-2', 'brighton', 'bakery', 'The Flour Pot Bakery', '124 Elm Grove, BN2 3DB Brighton, United Kingdom', '엘름 그로브의 동네 빵집. 빵을 매일 밤 굽습니다.', 'Neighbourhood bakery on Elm Grove, baking bread every night.', { image: '/places/brighton-bakery-2.jpg' }),
-  place('brighton-cafe-2', 'brighton', 'cafe', 'Joe’s Café', '24 Upper Hamilton Rd, Brighton BN1 5DF', '세븐 다이얼스 근처의 작은 동네 카페. 지역 농산물로 만든 아침·브런치.', 'Small neighbourhood café near Seven Dials, serving breakfast and brunch from local suppliers.'),
   place('brighton-cafe-3', 'brighton', 'cafe', 'Metrodeco', "38 Upper St James's Street, Brighton BN2 1JN, United Kingdom", '켐프타운의 빈티지 티룸. 애프터눈 티와 브런치를 냅니다.', 'Vintage tearoom in Kemptown serving afternoon tea and brunch.', { image: '/places/brighton-cafe-3.jpg' }),
 
   // —— york ——
@@ -85,7 +80,7 @@ export const placesUKExtra: Place[] = [
   place('york-fine_dining-3', 'york', 'fine_dining', 'Skosh', '98 Micklegate, YO1 6JX York, United Kingdom', '미클게이트의 스몰 플레이트 레스토랑. 일본·중동풍 요리를 오픈 키친에서 냅니다.', 'Small-plates restaurant on Micklegate with Japanese and Middle Eastern influences and an open kitchen.', { image: '/places/york-fine_dining-3.jpg' }),
   place('york-fine_dining-5', 'york', 'fine_dining', 'Melton’s', '7 Scarcroft Road, York YO23 1ND, United Kingdom', '1990년 문을 연 스카크로프트 로드의 레스토랑. 코스 요리를 냅니다.', 'Restaurant on Scarcroft Road, open since 1990, serving tasting menus.'),
   place('york-bakery-5', 'york', 'bakery', 'Bettys Café Tea Rooms', "6-8 St Helen's Square, YO1 8QP York, United Kingdom", '세인트 헬렌 광장의 3층짜리 티룸. 퀸 메리호를 본뜬 실내에서 애프터눈 티를 냅니다.', 'Three-storey tearoom on St Helen\'s Square, serving afternoon tea in rooms inspired by the Queen Mary liner.'),
-  place('york-cafe-1', 'york', 'cafe', 'Spring Espresso', '21 Lendal, YO1 8AQ York, United Kingdom', '스페셜티 커피.', 'Specialty coffee.', { image: '/places/york-cafe-1.jpg' }),
+  place('york-cafe-1', 'york', 'cafe', 'Spring Espresso', '21 Lendal, YO1 8AQ York, United Kingdom', '스페셜티 커피.', 'Specialty coffee.', { image: '/places/york-cafe-1.jpg', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Spring%20Espresso&query_place_id=ChIJD9TM16cxeUgRKw3X_kx3Czw' }),
   place('york-cafe-2', 'york', 'cafe', 'Brew & Brownie', '5 Museum Street, YO1 7DT York, United Kingdom', '뮤지엄 스트리트의 카페. 브라우니와 브런치를 냅니다.', 'Café on Museum Street serving brownies and brunch.', { image: '/places/york-cafe-2.jpg' }),
   place('york-cafe-4', 'york', 'cafe', 'Partisan', '112 Micklegate, YO1 6JX York, United Kingdom', '미클게이트의 가족 운영 카페. 제철 브런치를 냅니다.', 'Family-run café on Micklegate serving seasonal brunch.', { image: '/places/york-cafe-4.jpg' }),
   place('york-cafe-5', 'york', 'cafe', 'Perky Peacock', 'Barker Tower, North Street, York YO1 6BE, United Kingdom', '레덜 다리 옆 중세 탑 안의 작은 카페.', 'Tiny café inside a medieval tower beside Lendal Bridge.', { image: '/places/york-cafe-5.jpg' }),
@@ -101,7 +96,7 @@ export const placesUKExtra: Place[] = [
   place('bristol-cafe-5', 'bristol', 'cafe', 'Boston Tea Party Bristol', 'St Johns Court, Whiteladies Road, Clifton, Bristol BS8 2QY, United Kingdom', '클리프턴 화이트레이디스 로드의 카페 체인 지점.', 'Whiteladies Road branch of the café chain in Clifton.'),
 
   // —— canterbury ——
-  place('canterbury-fine_dining-1', 'canterbury', 'fine_dining', 'The Goods Shed', 'Station Road West, Canterbury CT2 8AN', '매일 열리는 농산물 시장 위의 제철 요리 레스토랑.', 'Seasonal restaurant above a daily farmers\' market.', { image: '/places/canterbury-fine_dining-1.jpg' }),
+  place('canterbury-fine_dining-1', 'canterbury', 'fine_dining', 'The Goods Shed', 'Station Road West, Canterbury CT2 8AN', '매일 열리는 농산물 시장 위의 제철 요리 레스토랑.', 'Seasonal restaurant above a daily farmers\' market.', { image: '/places/canterbury-fine_dining-1.jpg', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=The%20Goods%20Shed&query_place_id=ChIJO_2rrrbL3kcRW9Iq4uAANSM' }),
   place('canterbury-bakery-1', 'canterbury', 'bakery', 'The Goods Shed Bakery', 'Station Road West, Canterbury CT2 8AN', '굿즈 셰드 안에서 직접 굽는 빵과 페이스트리.', 'In-house breads and pastries at The Goods Shed.'),
   place('canterbury-cafe-1', 'canterbury', 'cafe', 'The Refectory Kitchen', "16 St Dunstan's Street, Canterbury CT2 8AF, United Kingdom", '2003년부터 영업한 세인트 던스턴 거리의 브런치 카페. 예약을 받지 않습니다.', 'Brunch café on St Dunstan\'s Street since 2003; no reservations.', { image: '/places/canterbury-cafe-1.jpg' }),
   place('canterbury-cafe-2', 'canterbury', 'cafe', 'Cafe Chambers', '59 Palace Street, CT1 2DY Canterbury, United Kingdom', '팰리스 거리의 브런치 카페. 위층에서 대성당이 보이고 비건 메뉴가 있습니다.', 'Brunch café on Palace Street with cathedral views upstairs and a vegan menu.'),
@@ -118,19 +113,18 @@ export const placesUKExtra: Place[] = [
   // —— cotswolds ——
   place('cotswolds-fine_dining-1', 'cotswolds', 'fine_dining', 'The Old New Inn', 'Rissington Road, Bourton-on-the-Water GL54 2AF, United Kingdom', '1712년부터 이어진 버턴온더워터의 여관 펍. 식사는 정해진 요일·시간에만 냅니다.', 'Inn and pub in Bourton-on-the-Water dating from 1712; food is served only on set days and times.', { image: '/places/cotswolds-fine_dining-1.jpg' }),
   place('cotswolds-fine_dining-2', 'cotswolds', 'fine_dining', 'The Porch House', '1 Digbeth Street, Stow-on-the-Wold GL54 1BN, United Kingdom', '영국에서 가장 오래된 여관이라고 알려진 스토온더월드의 여관. 레스토랑과 펍이 있습니다.', 'Stow-on-the-Wold inn said to be England\'s oldest, with a restaurant and a pub.', { image: '/places/cotswolds-fine_dining-2.jpg' }),
-  place('cotswolds-bakery-1', 'cotswolds', 'bakery', 'The Bakery on the Water', '1 Sherborne Street, Bourton-on-the-Water GL54 2BY, United Kingdom', '1978년 문을 연 버턴온더워터의 가족 운영 빵집 겸 카페. 강가 좌석이 있습니다.', 'Family-run bakery café in Bourton-on-the-Water, open since 1978, with riverside seating.', { image: '/places/cotswolds-bakery-1.jpg' }),
-  place('cotswolds-cafe-1', 'cotswolds', 'cafe', 'Bantam Tea Rooms', 'High Street, Chipping Campden GL55 6HB, United Kingdom', '치핑 캠든 하이 스트리트의 1693년 건물에 있는 티룸. 매일 스콘과 케이크를 굽습니다.', 'Tearoom in a 1693 building on Chipping Campden\'s High Street, baking scones and cakes daily.'),
+  place('cotswolds-bakery-1', 'cotswolds', 'bakery', 'The Bakery on the Water', '1 Sherborne Street, Bourton-on-the-Water GL54 2BY, United Kingdom', '1978년 문을 연 버턴온더워터의 가족 운영 빵집 겸 카페. 강가 좌석이 있습니다.', 'Family-run bakery café in Bourton-on-the-Water, open since 1978, with riverside seating.', { image: '/places/cotswolds-bakery-1.jpg', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Bakery%20on%20the%20Water&query_place_id=ChIJGZS3NZwlcUgRZF3cPB1OFGk' }),
+  place('cotswolds-cafe-1', 'cotswolds', 'cafe', 'Bantam Tea Rooms', 'High Street, Chipping Campden GL55 6HB, United Kingdom', '치핑 캠든 하이 스트리트의 1693년 건물에 있는 티룸. 매일 스콘과 케이크를 굽습니다.', 'Tearoom in a 1693 building on Chipping Campden\'s High Street, baking scones and cakes daily.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=The%20Bantam%20Tea%20Rooms&query_place_id=ChIJI6Ur07TZcEgRtWaRmigN4-U' }),
 
   // —— stratford-upon-avon ——
   place('stratford-upon-avon-fine_dining-1', 'stratford-upon-avon', 'fine_dining', 'The Opposition', '13 Sheep Street, Stratford-upon-Avon CV37 6EF', '로열 셰익스피어 극장 근처의 모던 유럽 비스트로. 공연 전후 식사로 알려져 있습니다.', 'Modern European bistro near the Royal Shakespeare Theatre, known for pre- and post-theatre meals.'),
   place('stratford-upon-avon-bakery-1', 'stratford-upon-avon', 'bakery', 'Hobsons Patisseries', '1 Henley Street, CV37 6PT Stratford-on-Avon, United Kingdom', '셰익스피어 생가 근처의 가족 운영 파티스리. 스콘과 크림 티를 냅니다.', 'Family-run patisserie near Shakespeare\'s Birthplace, serving scones and cream teas.'),
-  place('stratford-upon-avon-cafe-1', 'stratford-upon-avon', 'cafe', 'Fourteas Tea Room', '24 Sheep Street, Stratford-upon-Avon CV37 6EF, United Kingdom', '로열 셰익스피어 극장 근처의 1940년대 테마 티룸. 애프터눈 티를 냅니다.', '1940s-themed tearoom near the Royal Shakespeare Theatre, serving afternoon tea.'),
 
   // —— lake-district ——
   place('lake-district-fine_dining-1', 'lake-district', 'fine_dining', 'Forest Side', 'Keswick Road, Grasmere LA22 9RN, United Kingdom', '그래스미어의 미쉐린 1스타 레스토랑. 텃밭과 채집 재료로 요리합니다.', 'One-Michelin-star restaurant in Grasmere cooking with garden and foraged produce.', { michelin: 'star1', image: '/places/lake-district-fine_dining-1.jpg' }),
   place('lake-district-fine_dining-2', 'lake-district', 'fine_dining', 'The Old Stamp House', 'Church Street, Ambleside LA22 0BU, United Kingdom', '앰블사이드의 작은 미쉐린 1스타 레스토랑. 컴브리아 향토 재료를 씁니다.', 'Small one-Michelin-star restaurant in Ambleside cooking with Cumbrian produce.', { michelin: 'star1' }),
   place('lake-district-bakery-1', 'lake-district', 'bakery', 'Grasmere Gingerbread Shop', 'Church Cottage, Grasmere LA22 9SW, United Kingdom', '1854년 그래스미어 진저브레드가 처음 만들어진 오두막의 가게.', 'Shop in the cottage where Grasmere Gingerbread was first made in 1854.'),
-  place('lake-district-fine_dining-3', 'lake-district', 'fine_dining', 'Zeffirellis', '2 Compston Road, Ambleside LA22 9AD, United Kingdom', '1980년부터 앰블사이드 중심가에서 영업하는 레스토랑. 영화관·재즈 바와 함께 있습니다.', 'Restaurant in central Ambleside since 1980, sharing its site with a cinema and jazz bar.'),
+  place('lake-district-fine_dining-3', 'lake-district', 'fine_dining', 'Zeffirellis', '2 Compston Road, Ambleside LA22 9AD, United Kingdom', '1980년부터 앰블사이드 중심가에서 영업하는 레스토랑. 영화관·재즈 바와 함께 있습니다.', 'Restaurant in central Ambleside since 1980, sharing its site with a cinema and jazz bar.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Zeffirellis&query_place_id=ChIJ07782e_qfEgRW5_-tSuTNPI' }),
 
   // —— st-ives ——
   place('st-ives-fine_dining-1', 'st-ives', 'fine_dining', 'Porthminster Beach Café', 'Porthminster Beach, St Ives TR26 2EB', '포스민스터 해변 바로 앞의 해산물·지중해식 레스토랑.', 'Seafood and Mediterranean-leaning restaurant right on Porthminster Beach.'),
@@ -163,7 +157,7 @@ export const placesUKExtra: Place[] = [
 
   // —— cardiff ——
   place('cardiff-cafe-1', 'cardiff', 'cafe', 'Hard Lines', 'Cowbridge Road East, CF5 1GX Cardiff, United Kingdom', '캔턴의 카페 겸 로스터리. 브런치를 냅니다.', 'Café and roastery in Canton, serving brunch.'),
-  place('cardiff-bakery-1', 'cardiff', 'bakery', 'Cardiff Bakestones', 'Stall 161-165, Cardiff Central Market, Cardiff CF10 1AU, United Kingdom', '카디프 중앙시장의 웰시 케이크 노점. 철판에 굽는 모습을 볼 수 있습니다.', 'Welsh-cake stall in Cardiff Central Market, where you can watch them cooked on the griddle.'),
+  place('cardiff-bakery-1', 'cardiff', 'bakery', 'Cardiff Bakestones', 'Stall 161-165, Cardiff Central Market, Cardiff CF10 1AU, United Kingdom', '카디프 중앙시장의 웰시 케이크 노점. 철판에 굽는 모습을 볼 수 있습니다.', 'Welsh-cake stall in Cardiff Central Market, where you can watch them cooked on the griddle.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Cardiff%20Bakestones&query_place_id=ChIJ_ZLzVbAcbkgRlVsbdGtD5fw' }),
   place('cardiff-bakery-2', 'cardiff', 'bakery', 'Fabulous Welshcakes', 'Mermaid Quay, Bute Street, Cardiff CF10 5BZ, United Kingdom', '카디프 베이 머메이드 키의 웰시 케이크 가게. 이 집의 첫 매장입니다.', 'Welsh-cake shop at Mermaid Quay in Cardiff Bay, the business\'s first shop.'),
 
   // —— conwy ——
@@ -175,16 +169,14 @@ export const placesUKExtra: Place[] = [
   place('snowdonia-fine_dining-1', 'snowdonia', 'fine_dining', 'Hangin\' Pizzeria', 'Unit 1, Station Approach, Betws-y-Coed LL24 0AE', '베투시코이드의 캐주얼 피자 가게.', 'Laid-back pizza spot in Betws-y-Coed.'),
 
   // —— tenby ——
-  place('tenby-fine_dining-1', 'tenby', 'fine_dining', 'Plantagenet House', 'Quay Hill, Tenby SA70 7BX', '중세 플랑드르식 굴뚝이 남은 옛 건물의 레스토랑.', 'Restaurant in a historic building with a medieval Flemish chimney.'),
   place('tenby-fine_dining-2', 'tenby', 'fine_dining', 'D. Fecci and Sons', 'Lower Frog Street, Tenby SA70 7HS, United Kingdom', '1935년부터 이어온 피시앤칩스 가게 겸 식당. 지역 생선을 쓰고 글루텐프리도 있습니다.', 'Fish-and-chip restaurant and takeaway since 1935, using local fish, with gluten-free options.'),
-  place('tenby-bakery-1', 'tenby', 'bakery', 'The Original Fecci\'s Ice Cream Parlour', 'Lower Frog Street, Tenby SA70 7HS', '1919년부터 이어온 텐비의 아이스크림 가게.', 'Tenby\'s ice-cream institution since 1919.'),
 
   // —— belfast ——
   place('belfast-fine_dining-1', 'belfast', 'fine_dining', 'OX', '1 Oxford Street, Belfast BT1 3LA', '벨파스트 강변의 미쉐린 1스타 레스토랑.', 'One-Michelin-star riverside restaurant in Belfast.', { michelin: 'star1' }),
   place('belfast-cafe-1', 'belfast', 'cafe', 'Established Coffee', '54 Hill Street, Belfast BT1 2LB', '캐서드럴 쿼터의 미니멀한 커피숍. 종일 브런치를 냅니다.', 'Minimalist coffee shop in the Cathedral Quarter, serving all-day brunch.'),
 
   // —— giants-causeway ——
-  place('giants-causeway-fine_dining-1', 'giants-causeway', 'fine_dining', 'The Bushmills Inn', '9 Dunluce Road, Bushmills BT57 8QG', '17세기 마구간과 와인 저장고를 고친 부시밀스 인 호텔의 레스토랑. 연중 매일 엽니다.', 'Restaurant in the Bushmills Inn\'s 17th-century stables and wine cellar, open every day of the year.'),
+  place('giants-causeway-fine_dining-1', 'giants-causeway', 'fine_dining', 'The Bushmills Inn', '9 Dunluce Road, Bushmills BT57 8QG', '17세기 마구간과 와인 저장고를 고친 부시밀스 인 호텔의 레스토랑. 연중 매일 엽니다.', 'Restaurant in the Bushmills Inn\'s 17th-century stables and wine cellar, open every day of the year.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=The%20Bushmills%20Inn%20Hotel&query_place_id=ChIJGeL2Y-cuYEgREMqUC5taVNU' }),
   place('giants-causeway-fine_dining-3', 'giants-causeway', 'fine_dining', 'Tartine at the Distillers Arms', '140 Main Street, Bushmills BT57 8QE', '증류소 주인의 옛집을 고친 부시밀스의 모던 브라세리.', 'Modern brasserie in Bushmills, in a former home of the distillery owners.'),
 
   // —— derry ——
@@ -252,7 +244,7 @@ export const placesUKExtra: Place[] = [
   place('dover-bakery-1', 'dover', 'bakery', 'The Kent Bakery Co', '67 London Rd, Buckland, Dover CT17 0SP', '시내 북쪽 런던 로드의 빵집.', 'Bakery on London Road north of the centre.'),
 
   // —— fort-william: restaurants, bakeries and cafés (2026-11-06) ——
-  place('fort-william-fine_dining-1', 'fort-william', 'fine_dining', 'Seasgair by Michel Roux Jr', 'Inverlochy Castle, Torlundy, Fort William PH33 6SN', '시내 북쪽 인버로키 성 호텔의 모던 프렌치 레스토랑. 미쉐린 가이드 선정.', 'Modern French restaurant at the Inverlochy Castle hotel north of town. In the MICHELIN Guide.'),
+  place('fort-william-fine_dining-1', 'fort-william', 'fine_dining', 'Seasgair by Michel Roux Jr', 'Inverlochy Castle, Torlundy, Fort William PH33 6SN', '시내 북쪽 인버로키 성 호텔의 모던 프렌치 레스토랑. 미쉐린 가이드 선정.', 'Modern French restaurant at the Inverlochy Castle hotel north of town. In the MICHELIN Guide.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Restaurant%20at%20Inverlochy%20Castle&query_place_id=ChIJfdx-Kh_NjkgRXcMPHGjaSbQ' }),
   place('fort-william-fine_dining-2', 'fort-william', 'fine_dining', 'The Geographer', '88 High St, Fort William PH33 6AD', '하이 스트리트의 식당.', 'Restaurant on the High Street.'),
   place('fort-william-fine_dining-3', 'fort-william', 'fine_dining', 'Crannog at Garrison West', '4 Cameron Square, Fort William PH33 6AJ', '캐머런 광장의 스코틀랜드 해산물 레스토랑.', 'Scottish seafood restaurant on Cameron Square.'),
   place('fort-william-cafe-1', 'fort-william', 'cafe', 'The Fort Coffee Collective', 'Fassifern Rd, Fort William PH33 6QX', '파시펀 로드의 커피숍.', 'Coffee shop on Fassifern Road.'),
@@ -335,7 +327,7 @@ export const placesUKExtra: Place[] = [
   place('newcastle-fine_dining-4', 'newcastle', 'fine_dining', 'Rebel', '150 Heaton Park Road, Newcastle upon Tyne NE6 5NR, United Kingdom', '현대 영국 요리 레스토랑. 미쉐린 가이드 소개. 구글 지도 평점 4.8(리뷰 130개).', 'Modern British restaurant. Listed in the MICHELIN Guide. Rated 4.8 on Google Maps (130 reviews).'),
   place('newcastle-fine_dining-5', 'newcastle', 'fine_dining', 'The French Quarter', 'Arch 6 Westgate Road, Newcastle upon Tyne, United Kingdom', '프랑스 요리 레스토랑. 구글 지도 평점 4.7(리뷰 1141개).', 'French restaurant. Rated 4.7 on Google Maps (1141 reviews).'),
   place('newcastle-bakery-1', 'newcastle', 'bakery', 'Northern Rye', '4 Riverside Walk, Newcastle upon Tyne, United Kingdom', '빵집. 구글 지도 평점 4.9(리뷰 515개).', 'Bakery. Rated 4.9 on Google Maps (515 reviews).'),
-  place('newcastle-bakery-2', 'newcastle', 'bakery', 'Pink Lane Bakery', '40 Pink Lane, Newcastle upon Tyne, United Kingdom', '빵집. 구글 지도 평점 4.8(리뷰 524개).', 'Bakery. Rated 4.8 on Google Maps (524 reviews).'),
+  place('newcastle-bakery-2', 'newcastle', 'bakery', 'Pink Lane Bakery', '40 Pink Lane, Newcastle upon Tyne, United Kingdom', '빵집. 구글 지도 평점 4.8(리뷰 524개).', 'Bakery. Rated 4.8 on Google Maps (524 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Pink%20Lane%20Bakery&query_place_id=ChIJC18ALbVwfkgRBn53AGE5hPk' }),
   place('newcastle-bakery-3', 'newcastle', 'bakery', 'Big River Bakery', '42 Wretham Place, Newcastle upon Tyne, United Kingdom', '빵집. 구글 지도 평점 4.8(리뷰 350개).', 'Bakery. Rated 4.8 on Google Maps (350 reviews).'),
   place('newcastle-bakery-4', 'newcastle', 'bakery', 'Breadpoint', '13 Low Friar Street, Newcastle upon Tyne, United Kingdom', '빵집. 구글 지도 평점 4.7(리뷰 358개).', 'Bakery. Rated 4.7 on Google Maps (358 reviews).'),
   place('newcastle-cafe-1', 'newcastle', 'cafe', 'Lagom Coffee Bar', '8 Monk Street, Newcastle upon Tyne, United Kingdom', '카페. 구글 지도 평점 4.9(리뷰 559개).', 'Café. Rated 4.9 on Google Maps (559 reviews).'),
@@ -432,16 +424,16 @@ export const placesUKExtra: Place[] = [
   place('rye-fine_dining-3', 'rye', 'fine_dining', 'Landgate Bistro', '56 Landgate, Rye, United Kingdom', '레스토랑. 구글 지도 평점 4.7(리뷰 308개).', 'Restaurant. Rated 4.7 on Google Maps (308 reviews).'),
   place('rye-bakery-1', 'rye', 'bakery', 'Cornish Bakery', '86 High Street, Rye, United Kingdom', '빵집. 구글 지도 평점 4.5(리뷰 551개).', 'Bakery. Rated 4.5 on Google Maps (551 reviews).'),
   place('rye-cafe-1', 'rye', 'cafe', 'Ground Up Coffee Shop', '86 Fishmarket Road, Rye, United Kingdom', '카페. 구글 지도 평점 4.9(리뷰 294개).', 'Café. Rated 4.9 on Google Maps (294 reviews).'),
-  place('rye-cafe-2', 'rye', 'cafe', 'GROUNDED', '7 Lion Street, Rye, United Kingdom', '카페. 구글 지도 평점 4.8(리뷰 149개).', 'Café. Rated 4.8 on Google Maps (149 reviews).'),
+  place('rye-cafe-2', 'rye', 'cafe', 'GROUNDED', '7 Lion Street, Rye, United Kingdom', '카페. 구글 지도 평점 4.8(리뷰 149개).', 'Café. Rated 4.8 on Google Maps (149 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=GROUNDED&query_place_id=ChIJX8R1Jssf30cRBGNOSf_zEbI' }),
 
   // —— wells: restaurants, bakeries and cafés (2026-11-25) ——
   place('wells-fine_dining-1', 'wells', 'fine_dining', 'Root', '12 Sadler Street, Wells, United Kingdom', '채식 레스토랑. 미쉐린 빕 구르망.', 'Vegetarian restaurant. MICHELIN Bib Gourmand.', { michelin: 'bib' }),
   place('wells-fine_dining-2', 'wells', 'fine_dining', 'Queen of Cups', '10-12 Northload Street, Glastonbury BA6 9JJ, United Kingdom', '글래스턴베리에 있는 중동 요리 레스토랑. 미쉐린 빕 구르망.', 'Middle Eastern restaurant in Glastonbury. MICHELIN Bib Gourmand.', { michelin: 'bib' }),
   place('wells-fine_dining-3', 'wells', 'fine_dining', 'Rona Mezze Bar', '20 Union Street, Wells, United Kingdom', '레스토랑. 구글 지도 평점 4.8(리뷰 130개).', 'Restaurant. Rated 4.8 on Google Maps (130 reviews).'),
   place('wells-fine_dining-4', 'wells', 'fine_dining', 'The Olive Tree', '5 Sadler Street, Wells, United Kingdom', '레스토랑. 구글 지도 평점 4.7(리뷰 184개).', 'Restaurant. Rated 4.7 on Google Maps (184 reviews).'),
-  place('wells-fine_dining-5', 'wells', 'fine_dining', 'The Good Earth', '4 Priory Road, Wells, United Kingdom', '레스토랑. 구글 지도 평점 4.7(리뷰 484개).', 'Restaurant. Rated 4.7 on Google Maps (484 reviews).'),
+  place('wells-fine_dining-5', 'wells', 'fine_dining', 'The Good Earth', '4 Priory Road, Wells, United Kingdom', '레스토랑. 구글 지도 평점 4.7(리뷰 484개).', 'Restaurant. Rated 4.7 on Google Maps (484 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=The%20Good%20Earth&query_place_id=ChIJe-qwKWoickgR-4YiQE9Qi5w' }),
   place('wells-bakery-1', 'wells', 'bakery', 'Loaf', '38 Market Street, Wells, United Kingdom', '빵집. 구글 지도 평점 4.6(리뷰 468개).', 'Bakery. Rated 4.6 on Google Maps (468 reviews).'),
-  place('wells-cafe-1', 'wells', 'cafe', 'Cafe Nostra', '14 Broad Street, Wells, United Kingdom', '카페. 구글 지도 평점 4.8(리뷰 186개).', 'Café. Rated 4.8 on Google Maps (186 reviews).'),
+  place('wells-cafe-1', 'wells', 'cafe', 'Cafe Nostra', '14 Broad Street, Wells, United Kingdom', '카페. 구글 지도 평점 4.8(리뷰 186개).', 'Café. Rated 4.8 on Google Maps (186 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Cafe%20Nostra&query_place_id=ChIJdZjPOmoickgRb-ipTA8aJ9k' }),
   place('wells-cafe-2', 'wells', 'cafe', 'Blossom\'s of Wells', '25-27 Broad Street, Wells, United Kingdom', '카페. 구글 지도 평점 4.8(리뷰 93개).', 'Café. Rated 4.8 on Google Maps (93 reviews).'),
   place('wells-cafe-3', 'wells', 'cafe', 'Niche', '21 Market Place, Wells, United Kingdom', '카페. 구글 지도 평점 4.6(리뷰 105개).', 'Café. Rated 4.6 on Google Maps (105 reviews).'),
 
@@ -468,9 +460,9 @@ export const placesUKExtra: Place[] = [
 
   // —— pitlochry: restaurants, bakeries and cafés (2026-11-25) ——
   place('pitlochry-fine_dining-1', 'pitlochry', 'fine_dining', 'Killiecrankie House', 'Killiecrankie, Pitlochry PH16 5LG, United Kingdom', '킬리크랭키에 있는 현대 요리 레스토랑. 미쉐린 1스타.', 'Modern cuisine restaurant in Killiecrankie. One MICHELIN star.', { michelin: 'star1' }),
-  place('pitlochry-fine_dining-2', 'pitlochry', 'fine_dining', 'The Old Manse of Blair', 'Blair Atholl, Pitlochry PH18 5TN, United Kingdom', '블레어 애솔에 있는 현대 요리 레스토랑. 미쉐린 가이드 소개. 구글 지도 평점 4.6(리뷰 218개).', 'Modern cuisine restaurant in Blair Atholl. Listed in the MICHELIN Guide. Rated 4.6 on Google Maps (218 reviews).'),
+  place('pitlochry-fine_dining-2', 'pitlochry', 'fine_dining', 'The Old Manse of Blair', 'Blair Atholl, Pitlochry PH18 5TN, United Kingdom', '블레어 애솔에 있는 현대 요리 레스토랑. 미쉐린 가이드 소개. 구글 지도 평점 4.6(리뷰 218개).', 'Modern cuisine restaurant in Blair Atholl. Listed in the MICHELIN Guide. Rated 4.6 on Google Maps (218 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=The%20Old%20Manse%20of%20Blair&query_place_id=ChIJExNQwh-siEgRqzlQeGW-x4c' }),
   place('pitlochry-fine_dining-3', 'pitlochry', 'fine_dining', 'Victoria\'s Restaurant', '45 Atholl Road, Pitlochry, United Kingdom', '레스토랑. 구글 지도 평점 4.5(리뷰 2357개).', 'Restaurant. Rated 4.5 on Google Maps (2357 reviews).'),
-  place('pitlochry-cafe-1', 'pitlochry', 'cafe', 'Jessie\'s', '3A Atholl Road, Pitlochry, United Kingdom', '카페. 구글 지도 평점 4.8(리뷰 405개).', 'Café. Rated 4.8 on Google Maps (405 reviews).'),
+  place('pitlochry-cafe-1', 'pitlochry', 'cafe', 'Jessie\'s', '3A Atholl Road, Pitlochry, United Kingdom', '카페. 구글 지도 평점 4.8(리뷰 405개).', 'Café. Rated 4.8 on Google Maps (405 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Jessie%27s&query_place_id=ChIJef7svasDhkgR7WX2ppsNnkE' }),
   place('pitlochry-cafe-2', 'pitlochry', 'cafe', 'Garden Cafe', '43 Atholl Road, Pitlochry, United Kingdom', '카페. 구글 지도 평점 4.7(리뷰 430개).', 'Café. Rated 4.7 on Google Maps (430 reviews).'),
   place('pitlochry-cafe-3', 'pitlochry', 'cafe', 'Cafe Calluna', '90 Atholl Road, Pitlochry, United Kingdom', '카페. 구글 지도 평점 4.5(리뷰 763개).', 'Café. Rated 4.5 on Google Maps (763 reviews).'),
 
@@ -517,7 +509,7 @@ export const placesUKExtra: Place[] = [
   place('swansea-fine_dining-2', 'swansea', 'fine_dining', 'The Shed Restaurant', 'J Shed Arcade, Kings Road, Swansea, United Kingdom', '펍 레스토랑. 미쉐린 가이드 소개. 구글 지도 평점 4.5(리뷰 261개).', 'Pub restaurant. Listed in the MICHELIN Guide. Rated 4.5 on Google Maps (261 reviews).'),
   place('swansea-fine_dining-3', 'swansea', 'fine_dining', 'Antep Restaurant', '84 The Kingsway, Swansea, United Kingdom', '레스토랑. 구글 지도 평점 4.8(리뷰 124개).', 'Restaurant. Rated 4.8 on Google Maps (124 reviews).'),
   place('swansea-fine_dining-4', 'swansea', 'fine_dining', 'Belle Vue Bistro', '6-8 Bellevue Way, Swansea, United Kingdom', '레스토랑. 구글 지도 평점 4.7(리뷰 603개).', 'Restaurant. Rated 4.7 on Google Maps (603 reviews).'),
-  place('swansea-bakery-1', 'swansea', 'bakery', 'Saint Hugo Bakery & Café', '11 St Mary\'s Square, Swansea, United Kingdom', '빵집. 구글 지도 평점 4.7(리뷰 109개).', 'Bakery. Rated 4.7 on Google Maps (109 reviews).'),
+  place('swansea-bakery-1', 'swansea', 'bakery', 'Saint Hugo Bakery & Café', '11 St Mary\'s Square, Swansea, United Kingdom', '빵집. 구글 지도 평점 4.7(리뷰 109개).', 'Bakery. Rated 4.7 on Google Maps (109 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Saint%20Hugo%20Bakery%20%26%20Caf%C3%A9&query_place_id=ChIJH2jP2-L1bkgR2LgxbjR1ETE' }),
   place('swansea-bakery-2', 'swansea', 'bakery', 'Little Valley Bakery', '197 St Helen\'s Avenue, Swansea, United Kingdom', '빵집. 구글 지도 평점 4.6(리뷰 91개).', 'Bakery. Rated 4.6 on Google Maps (91 reviews).'),
   place('swansea-cafe-1', 'swansea', 'cafe', 'Crafty Smuggler Coffee Roastery', '82 Western Street, Swansea, United Kingdom', '직접 원두를 볶는 커피숍. 구글 지도 평점 4.9(리뷰 186개).', 'Coffee roastery café. Rated 4.9 on Google Maps (186 reviews).'),
   place('swansea-cafe-2', 'swansea', 'cafe', 'GlenAlly Marina Cafe', '5 Abernethy Quay, Swansea, United Kingdom', '카페. 구글 지도 평점 4.9(리뷰 91개).', 'Café. Rated 4.9 on Google Maps (91 reviews).'),
@@ -526,7 +518,7 @@ export const placesUKExtra: Place[] = [
   // —— brecon-beacons: restaurants, bakeries and cafés (2026-11-25) ——
   place('brecon-beacons-fine_dining-1', 'brecon-beacons', 'fine_dining', 'The Felin Fach Griffin', 'Felinfach, Brecon LD3 0UB, United Kingdom', '현대 영국 요리 레스토랑. 미쉐린 가이드 소개. 구글 지도 평점 4.5(리뷰 744개).', 'Modern British restaurant. Listed in the MICHELIN Guide. Rated 4.5 on Google Maps (744 reviews).'),
   place('brecon-beacons-fine_dining-2', 'brecon-beacons', 'fine_dining', 'Brecon Tap', '6 Bulwark, Brecon, United Kingdom', '펍 레스토랑. 구글 지도 평점 4.6(리뷰 1290개).', 'Pub restaurant. Rated 4.6 on Google Maps (1290 reviews).'),
-  place('brecon-beacons-bakery-1', 'brecon-beacons', 'bakery', 'The Cookhouse (St Mary\'s Bakery)', '4 St Mary Street, Brecon, United Kingdom', '빵집. 구글 지도 평점 4.8(리뷰 81개).', 'Bakery. Rated 4.8 on Google Maps (81 reviews).'),
+  place('brecon-beacons-bakery-1', 'brecon-beacons', 'bakery', 'The Cookhouse (St Mary\'s Bakery)', '4 St Mary Street, Brecon, United Kingdom', '빵집. 구글 지도 평점 4.8(리뷰 81개).', 'Bakery. Rated 4.8 on Google Maps (81 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=The%20Cookhouse&query_place_id=ChIJgw-LUgAzbkgRotv6Q8Oluys' }),
   place('brecon-beacons-cafe-1', 'brecon-beacons', 'cafe', 'Arabellas Artisan Eatery', '35 High Street, Brecon, United Kingdom', '카페. 구글 지도 평점 4.7(리뷰 97개).', 'Café. Rated 4.7 on Google Maps (97 reviews).'),
   place('brecon-beacons-cafe-2', 'brecon-beacons', 'cafe', 'Rich Way Cafe', '4-5 Rich Way, Brecon, United Kingdom', '카페. 구글 지도 평점 4.6(리뷰 156개).', 'Café. Rated 4.6 on Google Maps (156 reviews).'),
 
@@ -538,7 +530,7 @@ export const placesUKExtra: Place[] = [
   place('hay-on-wye-cafe-2', 'hay-on-wye', 'cafe', 'The Salad Project', '1 Lion Street, Hay-on-Wye, United Kingdom', '카페. 구글 지도 평점 4.9(리뷰 133개).', 'Café. Rated 4.9 on Google Maps (133 reviews).'),
 
   // —— st-davids: restaurants, bakeries and cafés (2026-11-25) ——
-  place('st-davids-fine_dining-1', 'st-davids', 'fine_dining', 'Blas', 'Twr y Felin Hotel, St Davids, United Kingdom', '현대 요리 레스토랑. 미쉐린 가이드 소개.', 'Modern cuisine restaurant. Listed in the MICHELIN Guide.'),
+  place('st-davids-fine_dining-1', 'st-davids', 'fine_dining', 'Blas', 'Twr y Felin Hotel, St Davids, United Kingdom', '현대 요리 레스토랑. 미쉐린 가이드 소개.', 'Modern cuisine restaurant. Listed in the MICHELIN Guide.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Blas%20Restaurant&query_place_id=ChIJozYI3r4faUgR-JteKmCpva8' }),
   place('st-davids-fine_dining-2', 'st-davids', 'fine_dining', 'MINNOW', 'Ty Eurvil, Maes Dyfed, St Davids, United Kingdom', '레스토랑. 구글 지도 평점 4.9(리뷰 137개).', 'Restaurant. Rated 4.9 on Google Maps (137 reviews).'),
   place('st-davids-fine_dining-3', 'st-davids', 'fine_dining', 'The Bishops', '22-23 Cross Square, St Davids, United Kingdom', '펍 레스토랑. 구글 지도 평점 4.4(리뷰 1682개).', 'Pub restaurant. Rated 4.4 on Google Maps (1682 reviews).'),
   place('st-davids-cafe-1', 'st-davids', 'cafe', 'GRAIN', '1 High Street, St Davids, United Kingdom', '카페. 구글 지도 평점 4.7(리뷰 698개).', 'Café. Rated 4.7 on Google Maps (698 reviews).'),
@@ -566,7 +558,7 @@ export const placesUKExtra: Place[] = [
   place('strangford-lough-fine_dining-2', 'strangford-lough', 'fine_dining', 'Haptik', '29 Frances Street, Newtownards, United Kingdom', '레스토랑. 구글 지도 평점 4.8(리뷰 731개).', 'Restaurant. Rated 4.8 on Google Maps (731 reviews).'),
   place('strangford-lough-fine_dining-3', 'strangford-lough', 'fine_dining', 'The Foxes Den', '17 Jubilee Road, Newtownards, United Kingdom', '레스토랑. 구글 지도 평점 4.7(리뷰 1143개).', 'Restaurant. Rated 4.7 on Google Maps (1143 reviews).'),
   place('strangford-lough-cafe-1', 'strangford-lough', 'cafe', '7th Heaven', '8 Court Street, Newtownards, United Kingdom', '카페. 구글 지도 평점 4.8(리뷰 282개).', 'Café. Rated 4.8 on Google Maps (282 reviews).'),
-  place('strangford-lough-cafe-2', 'strangford-lough', 'cafe', 'Cafollas at the Square', '15 Conway Square, Newtownards, United Kingdom', '카페. 구글 지도 평점 4.7(리뷰 784개).', 'Café. Rated 4.7 on Google Maps (784 reviews).'),
+  place('strangford-lough-cafe-2', 'strangford-lough', 'cafe', 'Cafollas at the Square', '15 Conway Square, Newtownards, United Kingdom', '카페. 구글 지도 평점 4.7(리뷰 784개).', 'Café. Rated 4.7 on Google Maps (784 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Cafollas%20at%20the%20Square&query_place_id=ChIJW-0yAvF0YUgRPJxa7bKCyDI' }),
 
   // —— newcastle-mourne: restaurants, bakeries and cafés (2026-11-25) ——
   place('newcastle-mourne-fine_dining-1', 'newcastle-mourne', 'fine_dining', 'Villa Vinci', '31 Main Street, Newcastle, County Down, United Kingdom', '이탈리아 요리 레스토랑. 구글 지도 평점 4.7(리뷰 1726개).', 'Italian restaurant. Rated 4.7 on Google Maps (1726 reviews).'),

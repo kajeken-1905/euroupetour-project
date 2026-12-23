@@ -195,19 +195,6 @@ export const places: Place[] = [
     mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Imone%20BBQ%20171%20High%20St%2C%20New%20Malden%2C%20London%20KT3%204BH',
   },
   {
-    id: 'lon-kr-3',
-    cityId: 'london',
-    category: 'korean',
-    name: 'Myung Ga',
-    description: {
-      ko: '소호 킹리 스트리트의 한식 바비큐 식당. 불고기·비빔밥도 냅니다.',
-      en: 'Korean barbecue in Soho, also serving bulgogi and bibimbap.',
-    },
-    address: '1 Kingly Street, Soho, London W1B 5PA',
-    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Myung+Ga+1+Kingly+Street%2C+Soho%2C+London+W1B+5PA',
-    image: '/places/lon-kr-3.jpg',
-  },
-  {
     id: 'lon-kr-4',
     cityId: 'london',
     category: 'korean',

@@ -92,3 +92,54 @@ for k, q in P.items():
     assert c == 1, k
 open(F, 'w', encoding='utf-8').write(t)
 print(len(S), 'sights,', len(P), 'shops')
+
+# Part 2 (2026-12-23): the other 443 shops. Lists now open the one place (branches matched by address: Spring
+# Espresso Lendal, Pink Lane Bakery Pink Lane, Saint Hugo St Mary's Square, Bould Brothers Round Church St).
+# Removed: Google '폐업함' and closure news or no recent sign of trading (64 Degrees closed 2025, Baltic Bakehouse in
+# liquidation, Fourteas up for sale, Myung Ga, Café Retro, Joe's Cafe, Plantagenet House, Fecci's ice-cream parlour);
+# Lovecrumbs West Port is now Greenhouse West Port. Kept: Legends at Cowane's (seasonal, winter hours on its site),
+# winter '임시 휴업', and Allium / TimeSpirit (open the hotel / the Macallan estate they are in).
+PL = {
+    'oxford-fine_dining-2': ('Cherwell Boathouse Restaurant', '0x4876c405c88f11af:0x3fd18761c9017280'),
+    'cambridge-cafe-2': ('Bould Brothers Coffee', '0x47d870be3f5b3a75:0x2e852bb0a49756be'),
+    'liverpool-bakery-4': ('Homebaked', '0x487b217001454b87:0xe6ae2c2f95af3f3f'),
+    'york-cafe-1': ('Spring Espresso', '0x487931a7d7ccd40f:0x3c0b774cfed70d2b'),
+    'canterbury-fine_dining-1': ('The Goods Shed', '0x47decbb6aeabfd3b:0x233500e0e22ad25b'),
+    'cotswolds-bakery-1': ('Bakery on the Water', '0x4871259c35b79419:0x69144e1d3cdc5d64'),
+    'cotswolds-cafe-1': ('The Bantam Tea Rooms', '0x4870d9b4d32ba523:0xe5e30d289a9166b5'),
+    'lake-district-fine_dining-3': ('Zeffirellis', '0x487ceaefd9fcbed3:0xf234932bb5fe9f5b'),
+    'cardiff-bakery-1': ('Cardiff Bakestones', '0x486e1cb055f392fd:0xfce5436b741b5b95'),
+    'giants-causeway-fine_dining-1': ('The Bushmills Inn Hotel', '0x48602ee763f6e219:0xd5545a9b0b94ca10'),
+    'fort-william-fine_dining-1': ('Restaurant at Inverlochy Castle', '0x488ecd1f2a7edc7d:0xb449da681c0fc35d'),
+    'newcastle-bakery-2': ('Pink Lane Bakery', '0x487e70b52d005f0b:0xf984396100777e06'),
+    'rye-cafe-2': ('GROUNDED', '0x47df1fcb2675c45f:0xb211f3ff494e6304'),
+    'wells-fine_dining-5': ('The Good Earth', '0x4872226a29b0ea7b:0x9c8b504f402286fb'),
+    'wells-cafe-1': ('Cafe Nostra', '0x4872226a3acf9875:0xd9271a0f4ca9e86f'),
+    'pitlochry-fine_dining-2': ('The Old Manse of Blair', '0x4888ac1fc2501313:0x87c7be65785039ab'),
+    'pitlochry-cafe-1': ("Jessie's", '0x488603abbdecfe79:0x419e0d9ba6f665ed'),
+    'swansea-bakery-1': ('Saint Hugo Bakery & Café', '0x486ef5e2dbcf681f:0x311175346e31b8d8'),
+    'brecon-beacons-bakery-1': ('The Cookhouse', '0x486e3300528b0f83:0x2bbba5c343fadba2'),
+    'st-davids-fine_dining-1': ('Blas Restaurant', '0x48691fbede0836a3:0xafbda9602a5e9bf8'),
+    'strangford-lough-cafe-2': ('Cafollas at the Square', '0x486174f10232ed5b:0x32c882b2ed5a9c3c'),
+}
+GONE = ['bath-cafe-3', 'liverpool-bakery-3', 'brighton-fine_dining-2', 'brighton-cafe-2', 'stratford-upon-avon-cafe-1',
+        'tenby-fine_dining-1', 'tenby-bakery-1', 'edinburgh-bakery-4']
+F = 'src/data/places-uk-extra.ts'
+t = open(F, encoding='utf-8').read()
+for k, q in PL.items():
+    line = re.search(r"  place\('%s',[^\n]*\n" % re.escape(k), t)[0].rstrip('\n')
+    if 'mapsUrl:' in line:
+        new = re.sub(r"mapsUrl: '[^']*'", "mapsUrl: '%s'" % u(q), line)
+    elif line.rstrip(',').endswith('})'):
+        new = line.rstrip(',')[:-2].rstrip() + ", mapsUrl: '%s' })" % u(q) + (',' if line.endswith(',') else '')
+    else:
+        new = line.rstrip(',')[:-1] + ", { mapsUrl: '%s' })" % u(q) + (',' if line.endswith(',') else '')
+    t = t.replace(line, new)
+for k in GONE:
+    t = re.sub(r"  place\('%s',[^\n]*\n" % re.escape(k), '', t)
+open(F, 'w', encoding='utf-8').write(t)
+F = 'src/data/places-part1.ts'
+t = open(F, encoding='utf-8').read()
+t = re.sub(r"  \{\n    id: 'lon-kr-3',\n.*?\n  \},\n", '', t, count=1, flags=re.S)
+open(F, 'w', encoding='utf-8').write(t)
+print(len(PL), 'shop links,', len(GONE) + 1, 'shops removed')
