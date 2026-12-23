@@ -22245,7 +22245,7 @@ export const cities: City[] = [
         name: { ko: "취리히 중앙역", en: "Zürich Hauptbahnhof" },
         description: { ko: "스위스에서 가장 분주한 중앙 기차역입니다.", en: "Switzerland's busiest central train station." },
         image: "/highlights/zurich-9.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Z%C3%BCrich%20Hauptbahnhof",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Z%C3%BCrich%20HB&query_place_id=ChIJQW4OzAgKkEcRp1KMX7aYxvU",
         group: { ko: "중앙역에서 호수까지 하루 코스", en: "From the main station to the lake" },
       },
       {
@@ -22253,7 +22253,7 @@ export const cities: City[] = [
         name: { ko: "반호프슈트라세", en: "Bahnhofstrasse" },
         description: { ko: "럭셔리 쇼핑 거리입니다.", en: "Luxury shopping avenue." },
         image: "/highlights/zurich-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bahnhofstrasse%2081%2C%208001%20Z%C3%BCrich",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Paradeplatz%20Z%C3%BCrich&query_place_id=ChIJu_FH-gAKkEcRyXf3DhuxrQw",
         group: { ko: "중앙역에서 호수까지 하루 코스", en: "From the main station to the lake" },
       },
       {
@@ -22293,7 +22293,7 @@ export const cities: City[] = [
         name: { ko: "리마트 강변", en: "Limmatquai" },
         description: { ko: "구시가와 이어지는 강변 산책로입니다.", en: "Old-town riverside promenade." },
         image: "/highlights/zurich-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Limmatquai%2098%2C%208001%20Z%C3%BCrich",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rathaus%20Z%C3%BCrich&query_place_id=ChIJmW2496mgmkcRmJJRc6-9Cck",
         group: { ko: "중앙역에서 호수까지 하루 코스", en: "From the main station to the lake" },
       },
       {
@@ -22317,7 +22317,7 @@ export const cities: City[] = [
         name: { ko: "취리히 호수", en: "Lake Zurich" },
         description: { ko: "유람선과 호숫가 산책로입니다.", en: "Boat rides and lakeside walks." },
         image: "/highlights/zurich-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lake%20Zurich",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Z%C3%BCrichsee&query_place_id=ChIJX3qIuJC6mkcR7zaFXoxCxmo",
         group: { ko: "중앙역에서 호수까지 하루 코스", en: "From the main station to the lake" },
       },
       {
@@ -22333,7 +22333,7 @@ export const cities: City[] = [
         name: { ko: "라인 폭포와 슈타인암라인", en: "Rhine Falls and Stein am Rhein" },
         description: { ko: "유럽에서 가장 수량이 많은 라인 폭포를 보고, 그림 벽화가 가득한 중세 마을 슈타인암라인을 걷습니다.", en: "Europe’s most powerful waterfall, then the medieval town of Stein am Rhein with its painted façades." },
         image: "/highlights/zurich-11.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rheinfall",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rheinfall&query_place_id=ChIJ1cnDekx_kEcRJ4mRcPw4XXo",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -22356,7 +22356,7 @@ export const cities: City[] = [
         name: { ko: "구시가", en: "Old town" },
         description: { ko: "차 없는 골목에 옛 상점과 카페가 이어지는 구시가로, 국가 중요 문화재로 지정돼 있습니다.", en: "Car-free lanes of old shops and cafés, protected as a cultural property of national importance." },
         image: "/highlights/winterthur-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Marktgasse%20Winterthur",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Reformierte%20Stadtkirche%20Winterthur&query_place_id=ChIJOe5vEp2ZmkcRQKoJqAYM9ek",
       },
       {
         id: "winterthur-h2",
@@ -22413,7 +22413,7 @@ export const cities: City[] = [
         name: { ko: "에글리자우 개혁교회", en: "Reformed Church of Eglisau" },
         description: { ko: "고딕 성가대석에 1716~17년 바로크 본당을 더한 교회로, 국가 중요 문화재입니다. 라인강 위 언덕에 서 있습니다.", en: "A church with a Gothic choir and a baroque nave of 1716–17, a cultural property of national importance above the Rhine." },
         image: "/highlights/eglisau-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Reformierte%20Kirche%20Eglisau",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=evang-ref.%20Kirche%20Eglisau&query_place_id=ChIJBfTgyjx3kEcRfai0xXBbHzE",
       }
     ],
   },
@@ -22443,7 +22443,7 @@ export const cities: City[] = [
         name: { ko: "구시가", en: "Old Town" },
         description: { ko: "대성당과 골목 카페입니다.", en: "Cathedral lanes and cafés." },
         image: "/highlights/geneva-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Geneva%20Old%20Town",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Place%20du%20Bourg-de-Four&query_place_id=ChIJT_suri1ljEcRmbXpzVYgU2s",
         group: { ko: "구시가와 플랭팔레", en: "Old Town & Plainpalais" },
       },
       {
@@ -22491,7 +22491,7 @@ export const cities: City[] = [
         name: { ko: "유엔 유럽본부", en: "Palais des Nations" },
         description: { ko: "국제기구 단지입니다.", en: "UN European headquarters." },
         image: "/highlights/geneva-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Palais%20des%20Nations",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Palais%20des%20Nations&query_place_id=ChIJPy7LqvxkjEcRc9ScYZfvq7o",
         group: { ko: "국제기구 지구", en: "International quarter" },
       },
       {
@@ -22507,7 +22507,7 @@ export const cities: City[] = [
         name: { ko: "국제 적십자·적신월 박물관", en: "International Red Cross and Red Crescent Museum" },
         description: { ko: "국제연합 유럽본부 맞은편, 국제적십자위원회 본부 옆에 1988년 문을 연 박물관으로, 인도주의 활동의 역사를 보여 줍니다.", en: "Opened in 1988 beside the ICRC headquarters, opposite the Palais des Nations, telling the story of humanitarian action." },
         image: "/highlights/geneva-11.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20international%20de%20la%20Croix-Rouge%20et%20du%20Croissant-Rouge",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mus%C3%A9e%20international%20de%20la%20Croix-Rouge&query_place_id=ChIJgcoLz_pkjEcRlE0r8mguJiA",
         group: { ko: "국제기구 지구", en: "International quarter" },
       },
       {
@@ -22567,7 +22567,7 @@ export const cities: City[] = [
         name: { ko: "구시가와 오버레 하우프트가세", en: "Old town & Obere Hauptgasse" },
         description: { ko: "아래층 가게 지붕 위로 또 한 줄의 보도와 가게가 이어지는 독특한 2층 거리와 아레강 다리가 있는 구시가입니다.", en: "The old town, with its unusual two-level main street where a second row of shops runs along the roofs of the first, and bridges over the Aare." },
         image: "/highlights/thun-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Obere%20Hauptgasse%20Thun",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rathausplatz%20Thun&query_place_id=ChIJ02tZOOeyj0cRDaoIBuGzl1w",
       },
       {
         id: "thun-h3",
@@ -22604,7 +22604,7 @@ export const cities: City[] = [
         name: { ko: "브리엔츠 로트호른 철도", en: "Brienz Rothorn Railway" },
         description: { ko: "1892년부터 달리는 증기 톱니바퀴 산악열차로, 로트호른 정상 근처까지 올라 호수와 알프스를 내려다봅니다.", en: "A steam rack railway running since 1892, climbing to just below the Rothorn summit for views over the lake and the Alps." },
         image: "/highlights/brienz-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Brienz%20Rothorn%20Bahn",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Brienz%20BRB&query_place_id=ChIJsd-3Ye2Wj0cR7l0zeBhlxJs",
       },
       {
         id: "brienz-h2",
@@ -22656,7 +22656,7 @@ export const cities: City[] = [
         name: { ko: "엥겔베르크 수도원", en: "Engelberg Abbey" },
         description: { ko: "1120년에 세운 베네딕도회 수도원으로, 지금도 수도사들이 살고 있으며 안에 치즈 공방이 있습니다.", en: "A Benedictine abbey founded in 1120 and still home to monks, with a show cheese dairy inside." },
         image: "/highlights/engelberg-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kloster%20Engelberg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kloster%20Engelberg&query_place_id=ChIJWcS7G3FghUcRuiN0ykyvqI0",
       },
       {
         id: "engelberg-h3",
@@ -22670,7 +22670,7 @@ export const cities: City[] = [
         name: { ko: "브루니", en: "Brunni" },
         description: { ko: "마을 맞은편 산으로, 케이블카와 리프트로 올라 해르츨리 호수와 가족 산책길을 걷습니다.", en: "The mountain across the valley, up by cable car and chairlift to the little Härzlisee lake and family trails." },
         image: "/highlights/engelberg-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Brunni%20Engelberg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Brunni-Bahnen&query_place_id=ChIJ3QR35XpghUcRGzAWBxhejrM",
       }
     ],
   },
@@ -22692,7 +22692,7 @@ export const cities: City[] = [
         name: { ko: "란덴베르크 언덕", en: "Landenberg" },
         description: { ko: "옛 성터가 남은 언덕으로, 주민이 모여 투표하던 주민 총회(란츠게마인데)가 열리던 곳입니다. 시내와 호수가 내려다보입니다.", en: "A hill with the remains of a castle, long the meeting place of the open-air cantonal assembly (Landsgemeinde), looking over the town and lake." },
         image: "/highlights/sarnen-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Landenberg%20Sarnen",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Burg%20Landenberg&query_place_id=ChIJ94k4Uk7zj0cRKAKGZRILTec",
       },
       {
         id: "sarnen-h2",
@@ -22831,7 +22831,7 @@ export const cities: City[] = [
         name: { ko: "라인 폭포", en: "Rhine Falls" },
         description: { ko: "폭 약 150m로 흘러내리는 유럽에서 가장 큰 폭포로, 배를 타고 폭포 가운데 바위까지 갈 수 있습니다.", en: "Europe’s largest waterfall, about 150 m wide; boats run out to the rock in the middle." },
         image: "/highlights/schaffhausen-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rheinfall",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rheinfall&query_place_id=ChIJ1cnDekx_kEcRJ4mRcPw4XXo",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -22839,7 +22839,7 @@ export const cities: City[] = [
         name: { ko: "무노트", en: "Munot" },
         description: { ko: "16세기에 지은 둥근 요새로, 꼭대기에서 구시가와 라인강이 보입니다. 저녁 9시엔 탑의 종을 칩니다.", en: "A round 16th-century fortress with views of the old town and the Rhine; its bell is rung every evening at 9." },
         image: "/highlights/schaffhausen-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Munot",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Munot&query_place_id=ChIJN1vbImB_kEcRXE5AY7cBi3A",
       },
       {
         id: "schaffhausen-h3",
@@ -22875,7 +22875,7 @@ export const cities: City[] = [
         name: { ko: "시청 광장", en: "Rathausplatz" },
         description: { ko: "정면 가득 벽화를 그린 목조 골조 집들이 둘러싼 광장으로, 스위스에서 손꼽히게 잘 보존된 중세 거리입니다.", en: "A square ringed by half-timbered houses with murals covering their fronts, among the best-preserved medieval streets in Switzerland." },
         image: "/highlights/stein-am-rhein-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rathausplatz%20Stein%20am%20Rhein",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rathausplatz%20Stein%20am%20Rhein&query_place_id=ChIJwzKAdACJmkcR2Mwy0Wq4SJY",
       },
       {
         id: "stein-am-rhein-h2",
@@ -22896,7 +22896,7 @@ export const cities: City[] = [
         name: { ko: "라인강 배", en: "Rhine boat trip" },
         description: { ko: "슈타인암라인과 샤프하우젠 사이 라인강을 따라 내려가는 배로, 강가 마을과 숲을 지납니다.", en: "A boat down the Rhine between Stein am Rhein and Schaffhausen, past riverside villages and woods." },
         image: "/highlights/stein-am-rhein-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Schiffl%C3%A4nde%20Stein%20am%20Rhein",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Untersee%20und%20Rhein%20URh&query_place_id=ChIJDf9b-9-BmkcR6Cz6tNO9O98",
       }
     ],
   },
@@ -22918,7 +22918,7 @@ export const cities: City[] = [
         name: { ko: "하우프트가세", en: "Hauptgasse" },
         description: { ko: "정면을 꽃과 무늬로 칠한 집들이 이어지는 마을 중심 거리입니다.", en: "The main street of houses painted with flowers and patterns." },
         image: "/highlights/appenzell-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hauptgasse%20Appenzell",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rathaus%20Appenzell&query_place_id=ChIJTQsXpX0hm0cRi_w4R1VtrJU",
       },
       {
         id: "appenzell-h2",
@@ -22970,7 +22970,7 @@ export const cities: City[] = [
         name: { ko: "샤츠알프", en: "Schatzalp" },
         description: { ko: "푸니쿨라로 오르는 옛 요양 호텔과 고산 식물원으로, 썰매와 산책을 즐깁니다.", en: "A former sanatorium hotel and alpine garden up by funicular, with sledging and walks." },
         image: "/highlights/davos-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Schatzalp%20Davos",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Schatzalp&query_place_id=ChIJ_3Qt5gSkhEcRcdZUuKJpmEo",
       },
       {
         id: "davos-h3",
@@ -23020,7 +23020,7 @@ export const cities: City[] = [
         name: { ko: "프리부르 푸니쿨라", en: "Fribourg funicular" },
         description: { ko: "1899년부터 오가는 푸니쿨라로, 윗마을 하수를 물탱크에 채워 그 무게로 움직입니다.", en: "A funicular running since 1899, powered by the weight of the upper town’s waste water in its tank." },
         image: "/highlights/fribourg-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Funiculaire%20de%20Fribourg",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Funiculaire%20de%20Fribourg&query_place_id=ChIJfzP2ly9pjkcRfTakNBxqCOY",
       },
       {
         id: "fribourg-h4",
@@ -23049,14 +23049,14 @@ export const cities: City[] = [
         name: { ko: "무르텐 성벽", en: "Murten town walls" },
         description: { ko: "마을을 감싼 중세 성벽으로, 지붕 덮인 성벽 길을 걸으며 마을과 호수를 봅니다.", en: "The medieval walls around the town, with a covered wall-walk overlooking the roofs and the lake." },
         image: "/highlights/murten-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ringmauer%20Murten",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ringmauern%20der%20Stadt%20Murten&query_place_id=ChIJ2QNr-MQSjkcRV_8_VCHbXtA",
       },
       {
         id: "murten-h2",
         name: { ko: "하우프트가세", en: "Hauptgasse" },
         description: { ko: "아케이드가 이어지는 중심 거리로, 시계탑 문과 옛 집들이 있습니다.", en: "The arcaded main street, with the clock-tower gate and old houses." },
         image: "/highlights/murten-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hauptgasse%20Murten",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Berntor%20Murten&query_place_id=ChIJLW6MiMQSjkcRclRSMsv7wzE",
       },
       {
         id: "murten-h3",
@@ -23100,7 +23100,7 @@ export const cities: City[] = [
         name: { ko: "구시가", en: "Old town" },
         description: { ko: "노란 돌로 지은 집과 분수가 있는 구시가로, 메종 데 알 주변 광장이 중심입니다.", en: "An old town of yellow stone and fountains, centred on the square around the Maison des Halles." },
         image: "/highlights/neuchatel-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Maison%20des%20Halles%20Neuch%C3%A2tel",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Place%20des%20Halles%20Neuch%C3%A2tel&query_place_id=ChIJ_6GoiREKjkcRvY_JZOo2cLw",
       },
       {
         id: "neuchatel-h3",
@@ -23114,7 +23114,7 @@ export const cities: City[] = [
         name: { ko: "라테니움", en: "Laténium" },
         description: { ko: "호숫가에 있는 스위스 최대 고고학 박물관으로, 켈트 라텐 문화 유물이 이곳 이름에서 왔습니다.", en: "Switzerland’s largest archaeology museum, on the lakeshore near the site that gave the Celtic La Tène culture its name." },
         image: "/highlights/neuchatel-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lat%C3%A9nium",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lat%C3%A9nium&query_place_id=ChIJ-RKdrH4JjkcR_Dn0uWg_VQw",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -23230,7 +23230,7 @@ export const cities: City[] = [
         name: { ko: "몽펠르랭 푸니쿨라", en: "Mont-Pèlerin funicular" },
         description: { ko: "포도밭 사이로 올라가는 푸니쿨라로, 꼭대기에서 레만 호수와 알프스가 펼쳐집니다.", en: "A funicular climbing through the vineyards to views over Lake Geneva and the Alps." },
         image: "/highlights/vevey-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Funiculaire%20Vevey%20Chardonne%20Mont-P%C3%A8lerin",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Funiculaire%20Vevey%20Mont-P%C3%A8lerin&query_place_id=ChIJzbaumiqDjkcR5yCIVY1cJNg",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -23311,14 +23311,14 @@ export const cities: City[] = [
         name: { ko: "예배당 길", en: "Chapel Path" },
         description: { ko: "사스그룬트에서 사스페까지 숲속 17~18세기 작은 예배당들을 지나 걷는 순례길입니다.", en: "A pilgrims’ path through the woods from Saas-Grund towards Saas-Fee, past small 17th–18th-century chapels." },
         image: "/highlights/saas-fee-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kapellenweg%20Saas-Fee",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kapelle%20Maria%20zur%20Hohen%20Stiege&query_place_id=ChIJt1pKfqFFj0cRQ-cReGhR7jg",
       },
       {
         id: "saas-fee-h4",
         name: { ko: "하니히", en: "Hannig" },
         description: { ko: "곤돌라로 오르는 마을 앞산으로, 빙하를 바라보며 걷는 쉬운 산책길과 겨울 썰매길이 있습니다.", en: "The village’s gentle mountain, up by gondola, with easy walks facing the glaciers and winter sledging." },
         image: "/highlights/saas-fee-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hannig%20Saas-Fee",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hannig%20Saas-Fee&query_place_id=ChIJ982HgMdFj0cRwAgoeBK4rmc",
       }
     ],
   },
@@ -23390,7 +23390,7 @@ export const cities: City[] = [
         name: { ko: "겜스슈토크", en: "Gemsstock" },
         description: { ko: "케이블카로 오르는 해발 약 2,960m 봉우리로, 알프스 봉우리 수백 개가 보이는 전망대가 있습니다.", en: "A peak of about 2,960 m up by cable car, with a viewing platform over hundreds of Alpine summits." },
         image: "/highlights/andermatt-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gemsstock",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gemsstock&query_place_id=ChIJFVt1bZFxhUcRgnrUzFuD0xg",
       },
       {
         id: "andermatt-h3",
@@ -23405,7 +23405,7 @@ export const cities: City[] = [
         name: { ko: "안데르마트 옛 마을", en: "Andermatt village" },
         description: { ko: "고타르 거리를 따라 옛 여관과 바로크 교회가 이어지는 마을 중심입니다.", en: "The village centre along the Gotthardstrasse, with old inns and a Baroque church." },
         image: "/highlights/andermatt-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gotthardstrasse%20Andermatt",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pfarrkirche%20St.%20Peter%20und%20Paul%20Andermatt&query_place_id=ChIJGYLLGJJxhUcRXYq4a3ss_io",
       }
     ],
   },
