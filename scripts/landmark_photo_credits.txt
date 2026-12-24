@@ -168,7 +168,6 @@ places/cambridge-cafe-3.jpg | https://www.flickr.com/photos/7831824@N04/33821301
 places/cambridge-cafe-5.jpg | https://commons.wikimedia.org/wiki/File:Michaelhouse_Caf%C3%A9_-_Cambridge.jpg | CC BY-SA 3.0 | Oxfordian Kissuth
 places/bath-fine_dining-2.jpg | https://www.flickr.com/photos/7831824@N04/50715726111 | BY 2.0 | Bex.Walton
 places/bath-cafe-1.jpg | https://www.flickr.com/photos/7831824@N04/24104120967 | BY 2.0 | Bex.Walton
-places/bath-cafe-3.jpg | https://commons.wikimedia.org/wiki/File:Cafe_Retro_on_York_Street_-_geograph.org.uk_-_2063603.jpg | CC BY-SA 2.0 | Steve Daniels
 places/bristol-fine_dining-1.jpg | https://www.flickr.com/photos/7831824@N04/52017191557 | BY 2.0 | Bex.Walton
 places/bristol-bakery-1.jpg | https://www.flickr.com/photos/59993138@N00/14194041884 | BY-SA 2.0 | samsaundersbristol
 places/bristol-cafe-1.jpg | https://www.flickr.com/photos/7831824@N04/52018746010 | BY 2.0 | Bex.Walton
@@ -353,12 +352,10 @@ places/lon-cf-2.jpg | https://commons.wikimedia.org/wiki/File:Brunch_at_Ozone_Co
 places/lon-cf-3.jpg | https://commons.wikimedia.org/wiki/File:Workshop_Coffee,_Fitzrovia,_London_(49635208653).jpg | CC BY 2.0 | Bex Walton from London, England
 places/lon-cf-4.jpg | https://commons.wikimedia.org/wiki/File:Notes_coffee_shop_-_panoramio.jpg | CC BY-SA 3.0 | steven.thurgood
 places/lon-cf-5.jpg | https://www.flickr.com/photos/7831824@N04/28396334230 | BY 2.0 | Bex.Walton
-places/lon-kr-3.jpg | https://commons.wikimedia.org/wiki/File:Myung_Ga,_Soho,_W1_(6967097093).jpg | CC BY-SA 2.0 | Ewan Munro from London, UK
 places/ams-fd-2.jpg | https://www.flickr.com/photos/27898757@N02/4464864081 | BY-SA 2.0 | myravery
 places/ams-fd-5.jpg | https://www.flickr.com/photos/149305431@N02/50258178472 | BY 2.0 | christophebayard1
 places/ams-bk-2.jpg | https://www.flickr.com/photos/93171945@N00/15470772859 | BY-SA 2.0 | currystrumpet
 places/ams-cf-2.jpg | https://www.flickr.com/photos/7831824@N04/46279090731 | BY 2.0 | Bex.Walton
-places/ams-cf-3.jpg | https://www.flickr.com/photos/7831824@N04/32407507068 | BY 2.0 | Bex.Walton
 places/ams-cf-4.jpg | https://www.flickr.com/photos/7831824@N04/45555795204 | BY 2.0 | Bex.Walton
 places/bru-fd-3.jpg | https://www.flickr.com/photos/27454212@N00/14394432325 | BY-SA 2.0 | Kent Wang
 places/bru-bk-1.jpg | https://commons.wikimedia.org/wiki/File:Maison_Dandoy,_31_Rue_du_Beurre.jpg | CC BY-SA 4.0 | Ion Tichy
