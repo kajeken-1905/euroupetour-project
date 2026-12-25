@@ -54869,7 +54869,7 @@ export const cities: City[] = [
         name: { ko: "비카 푸니쿨라", en: "Elevador da Bica" },
         description: { ko: "1892년부터 비카 골목의 가파른 언덕을 오르내리는 노란 푸니쿨라입니다.", en: "The yellow funicular running up and down the steep Bica lane since 1892." },
         image: "/highlights/lisbon-10.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Elevador%20da%20Bica",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ascensor%20da%20Bica&query_place_id=ChIJp6r3SQA1GQ0Ry7kZkGbIeyM",
         minor: true,
         group: { ko: "시아두·바이후 알투", en: "Chiado & Bairro Alto" },
       },
@@ -54942,7 +54942,7 @@ export const cities: City[] = [
         name: { ko: "상 비센트 드 포라 수도원과 도둑 시장", en: "São Vicente de Fora & Feira da Ladra" },
         description: { ko: "아줄레주 회랑과 왕실 묘소가 있는 수도원으로, 옆 광장에서 화요일과 토요일에 벼룩시장이 열립니다.", en: "The monastery of tiled cloisters and royal tombs; the flea market fills the square beside it on Tuesdays and Saturdays." },
         image: "/highlights/lisbon-38.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mosteiro%20de%20S%C3%A3o%20Vicente%20de%20Fora",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mosteiro%20de%20S%C3%A3o%20Vicente%20de%20Fora&query_place_id=ChIJSWB63MUzGQ0RSh0OEtMMtRg",
         group: { ko: "알파마·그라사", en: "Alfama & Graça" },
       },
       {
@@ -55141,7 +55141,7 @@ export const cities: City[] = [
         name: { ko: "여섯 다리 유람선", en: "Six bridges cruise" },
         description: { ko: "전통 화물선 하벨루 모양 배로 도루강의 다리 여섯 개 아래를 지나는 약 50분 유람선입니다.", en: "A roughly 50-minute cruise under the Douro’s six bridges in a boat styled like a rabelo cargo boat." },
         image: "/highlights/porto-25.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Cais%20da%20Ribeira%20Porto",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Cruzeiro%20das%206%20Pontes%20Porto&query_place_id=ChIJSdSZ9OBkJA0RfGTD1vH97KU",
         group: { ko: "히베이라와 대성당", en: "Ribeira & the cathedral" },
       },
       {
@@ -55230,7 +55230,7 @@ export const cities: City[] = [
         name: { ko: "클레리구스 탑", en: "Clérigos Tower" },
         description: { ko: "18세기 바로크 성당의 75m 종탑으로, 계단 240개를 올라 시내와 강을 내려다봅니다.", en: "The 75 m bell tower of an 18th-century Baroque church—climb some 240 steps for views over the city and river." },
         image: "/highlights/porto-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Cl%C3%A9rigos%20Tower",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Torre%20dos%20Cl%C3%A9rigos&query_place_id=ChIJSdbOUeJkJA0RIXwSJxPFXkI",
         group: { ko: "클레리구스와 크리스탈 궁전", en: "Clérigos & Crystal Palace" },
       },
       {
@@ -55278,7 +55278,7 @@ export const cities: City[] = [
         name: { ko: "빌라노바 와인 셀러", en: "Vila Nova de Gaia cellars" },
         description: { ko: "강 건너 가이아 쪽에 모인 포트와인 저장고들로, 오크통 사이를 둘러보고 시음합니다.", en: "The port-wine lodges across the river in Gaia—tour the barrel halls and taste." },
         image: "/highlights/porto-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Port%20wine%20cellars%20Gaia",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sandeman%20Porto&query_place_id=ChIJ31_QJpJlJA0RLxKoq2geMmw",
         group: { ko: "빌라노바드가이아", en: "Vila Nova de Gaia" },
       },
       {
@@ -55310,7 +55310,7 @@ export const cities: City[] = [
         name: { ko: "포즈 두 도루", en: "Foz do Douro" },
         description: { ko: "도루강이 대서양과 만나는 해안 동네로 등대와 바닷가 산책로가 이어집니다.", en: "The seaside district where the Douro meets the Atlantic, with lighthouses and an ocean promenade." },
         image: "/highlights/porto-22.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Foz%20do%20Douro%20Porto",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Farol%20de%20Felgueiras%20Porto&query_place_id=ChIJPe3wd5lvJA0Rbvo1l-s8RSQ",
         group: { ko: "포즈 두 도루", en: "Foz do Douro" },
       },
       {
@@ -55348,7 +55348,7 @@ export const cities: City[] = [
         name: { ko: "무어성", en: "Castle of the Moors" },
         description: { ko: "능선을 따라 이어진 9~10세기 이슬람 성벽으로, 성벽 위에서 페나 궁전과 바다가 보입니다.", en: "The 9th–10th-century Moorish walls along the ridge, with views to Pena Palace and the sea." },
         image: "/highlights/sintra-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Castelo%20dos%20Mouros",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Castelo%20dos%20Mouros&query_place_id=ChIJDQfLUsfaHg0R4CODIv779yQ",
       },
       {
         id: "sintra-h2",
@@ -55428,7 +55428,7 @@ export const cities: City[] = [
         name: { ko: "히베이라 드 일랴스", en: "Ribeira d’Ilhas" },
         description: { ko: "세계 서핑 대회가 열리는 바위 해변으로, 서핑 강습이 많습니다.", en: "The rocky surf beach that hosts world-tour contests, with plenty of surf schools." },
         image: "/highlights/ericeira-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Praia%20da%20Ribeira%20d%27Ilhas",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Praia%20de%20Ribeira%20d%27Ilhas&query_place_id=ChIJNfwJl_smHw0RAdNkoa-12L8",
       },
       {
         id: "ericeira-h4",
@@ -55472,7 +55472,7 @@ export const cities: City[] = [
         name: { ko: "시다드 벨랴", en: "Cidade Velha" },
         description: { ko: "성벽 안 옛 동네로, 자갈길과 대성당 광장이 있습니다.", en: "The walled old quarter, with cobbled lanes and the cathedral square." },
         image: "/highlights/faro-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Faro%20Old%20Town",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Cidade%20Velha%20Faro&query_place_id=ChIJWymHr8FSBQ0Rgus4k9w8n6Q",
       },
       {
         id: "faro-h2",
@@ -55605,7 +55605,7 @@ export const cities: City[] = [
         name: { ko: "옛 다리", en: "Ponte Romana" },
         description: { ko: "질라웅강을 건너는 7개 아치의 옛 다리로, 로마 다리로 불립니다.", en: "The seven-arched old bridge over the Gilão, known as the Roman Bridge." },
         image: "/highlights/tavira-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ponte%20Romana%20Tavira",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ponte%20Antiga%20Tavira&query_place_id=ChIJy9crNwADEA0Rzn1ndrSFGZM",
       },
       {
         id: "tavira-h2",
@@ -55678,7 +55678,7 @@ export const cities: City[] = [
         name: { ko: "새 대성당", en: "Sé Nova" },
         description: { ko: "옛 예수회 성당인 코임브라의 현 주교좌 성당입니다.", en: "Former Jesuit church, now Coimbra's active cathedral." },
         image: "/highlights/coimbra-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=S%C3%A9%20Nova%20de%20Coimbra",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=S%C3%A9%20Nova%20de%20Coimbra&query_place_id=ChIJO_7x3wv5Ig0R_jqMn_3Vr8g",
       },
       {
         id: "coimbra-h4",
@@ -55699,7 +55699,7 @@ export const cities: City[] = [
         name: { ko: "몬데고 강변", en: "Mondego riverfront" },
         description: { ko: "몬데구강 가의 공원과 산책로로, 강 건너에서 언덕 위 대학이 보입니다.", en: "Riverside parks and paths along the Mondego, with views back to the university on its hill." },
         image: "/highlights/coimbra-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mondego%20Coimbra",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Parque%20Verde%20do%20Mondego%20Coimbra&query_place_id=ChIJefeSsab5Ig0RYM_8UQyo8Sc",
       },
       {
         id: "coimbra-h8",
@@ -55713,7 +55713,7 @@ export const cities: City[] = [
         name: { ko: "코님브리가", en: "Conímbriga" },
         description: { ko: "모자이크 바닥과 성벽이 잘 남은 포르투갈 최대급 로마 도시 유적입니다.", en: "One of Portugal’s largest Roman towns, with well-preserved mosaic floors and walls." },
         image: "/highlights/coimbra-9.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Con%C3%ADmbriga",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ru%C3%ADnas%20de%20Con%C3%ADmbriga&query_place_id=ChIJ3faLqaJYIg0R9y9Ok9vNiD8",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -55750,7 +55750,7 @@ export const cities: City[] = [
         name: { ko: "포수 두 인페르누 폭포", en: "Poço do Inferno" },
         description: { ko: "숲속 절벽에서 떨어지는 폭포로, 겨울엔 얼어붙기도 합니다.", en: "A waterfall dropping from a forest cliff, sometimes frozen in winter." },
         image: "/highlights/manteigas-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Po%C3%A7o%20do%20Inferno%20Manteigas",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Po%C3%A7o%20do%20Inferno&query_place_id=ChIJk4kB7LYgPQ0RCICPNOioxRg",
       },
       {
         id: "manteigas-h4",
@@ -55825,7 +55825,7 @@ export const cities: City[] = [
         name: { ko: "알메이다 요새", en: "Almeida fortress" },
         description: { ko: "해자와 보루가 별 모양으로 둘러싼 요새 마을로, 성벽 위를 걸어 한 바퀴 돕니다.", en: "A fortress town ringed by star-shaped bastions and moats; walk round the ramparts." },
         image: "/highlights/almeida-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fortaleza%20de%20Almeida",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Castelo%20de%20Almeida&query_place_id=ChIJ-2_nSsRCPA0ROeJ60qomCvg",
       },
       {
         id: "almeida-h2",
@@ -55869,7 +55869,7 @@ export const cities: City[] = [
         name: { ko: "대성당", en: "Funchal Cathedral" },
         description: { ko: "15세기 말 지은 대성당으로, 나무에 상아를 박아 넣은 천장이 있습니다.", en: "The late-15th-century cathedral with a carved wooden ceiling inlaid with ivory." },
         image: "/highlights/funchal-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=S%C3%A9%20Funchal",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=S%C3%A9%20do%20Funchal&query_place_id=ChIJoXGhjghgYAwRKF4iqKnGyOM",
       },
       {
         id: "funchal-h7",
@@ -55890,7 +55890,7 @@ export const cities: City[] = [
         name: { ko: "몬테 썰매", en: "Monte toboggan" },
         description: { ko: "흰 옷의 운전사 두 명이 버들 바구니 썰매를 몰고 언덕길을 약 2km 미끄러져 내려갑니다.", en: "Two drivers in white steer a wicker basket sledge about 2 km down the hill road." },
         image: "/highlights/funchal-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Carreiros%20do%20Monte",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Carreiros%20do%20Monte&query_place_id=ChIJQ4WiYntgYAwR5kiBN0JN6Kk",
       },
       {
         id: "funchal-h2",
@@ -55912,7 +55912,7 @@ export const cities: City[] = [
         name: { ko: "레바다 걷기", en: "Levada walk" },
         description: { ko: "산비탈을 따라 놓은 옛 물길 레바다를 따라 숲과 폭포까지 걷습니다(25 폰테스 등).", en: "Walk beside the island’s old irrigation channels, the levadas, through forest to waterfalls (25 Fontes and others)." },
         image: "/highlights/funchal-8.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Levada%20das%2025%20Fontes",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Levada%20das%2025%20Fontes%20PR6&query_place_id=ChIJLQZ4V0ZQYAwRHhyy8Ui1oDI",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -55951,14 +55951,14 @@ export const cities: City[] = [
         name: { ko: "포르투 모니스 천연 수영장", en: "Porto Moniz natural pools" },
         description: { ko: "용암 바위 사이에 바닷물이 차오르는 천연 수영장입니다.", en: "Natural pools filled by the sea among the lava rocks." },
         image: "/highlights/porto-moniz-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Piscinas%20Naturais%20Porto%20Moniz",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Piscinas%20Naturais%20Porto%20Moniz&query_place_id=ChIJJw94bTZJYAwRfPk3g8xkNWU",
       },
       {
         id: "porto-moniz-h2",
         name: { ko: "세이샬 검은 모래 해변", en: "Seixal black-sand beach" },
         description: { ko: "절벽과 폭포를 배경으로 한 검은 모래 해변입니다.", en: "A black-sand beach backed by cliffs and waterfalls." },
         image: "/highlights/porto-moniz-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Praia%20do%20Seixal",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Praia%20do%20Porto%20do%20Seixal&query_place_id=ChIJZxrb9ZFPYAwRq57PcsYVe74",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -55966,7 +55966,7 @@ export const cities: City[] = [
         name: { ko: "판알 월계수 숲", en: "Fanal laurel forest" },
         description: { ko: "안개 낀 초원에 오래된 월계수가 서 있는 숲으로, 유네스코 세계유산 라우리실바의 일부입니다.", en: "Ancient laurels standing in misty meadows, part of the UNESCO-listed Laurisilva." },
         image: "/highlights/porto-moniz-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fanal%20Madeira",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fanal%20Madeira&query_place_id=ChIJCecqzXxPYAwR8GHuxUuHLN4",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -56065,7 +56065,7 @@ export const cities: City[] = [
         name: { ko: "몬테 브라질", en: "Monte Brasil" },
         description: { ko: "항구 옆 화산 반도로, 요새와 산책로를 따라 올라 시내를 내려다봅니다.", en: "The volcanic peninsula by the harbour—climb past the fortress for views over the town." },
         image: "/highlights/angra-do-heroismo-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Monte%20Brasil%20Angra%20do%20Hero%C3%ADsmo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Miradouro%20do%20Pico%20das%20Cruzinhas%20Monte%20Brasil&query_place_id=ChIJ882KGvx-RgsRrICt-FlqoE0",
       },
       {
         id: "angra-do-heroismo-h3",
@@ -56133,7 +56133,7 @@ export const cities: City[] = [
         name: { ko: "파이알 칼데라", en: "Faial caldera" },
         description: { ko: "섬 한가운데의 거대한 분화구로, 가장자리 길을 걷습니다.", en: "The huge crater at the island’s centre, with a path round the rim." },
         image: "/highlights/horta-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Caldeira%20do%20Faial",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Caldeira%20do%20Faial&query_place_id=ChIJ8zERbkoKOAsRAw0hoLxnxxk",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -56200,7 +56200,7 @@ export const cities: City[] = [
         name: { ko: "구시가 성벽", en: "Lagos old walls" },
         description: { ko: "구시가를 감싼 16세기 성벽과 바닷가 요새입니다.", en: "The 16th-century walls around the old town and the seaside fort." },
         image: "/highlights/lagos-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lagos%20city%20walls",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lagos%20City%20Walls%20and%20Towers&query_place_id=ChIJ3Zo6HA4xGw0RMMzTjOUrYok",
       },
       {
         id: "lagos-h4",
@@ -56267,7 +56267,7 @@ export const cities: City[] = [
         name: { ko: "카스카이스 해변", en: "Cascais Beach" },
         description: { ko: "어선이 올라온 작은 만의 시내 해변으로, 해변 산책로가 에스토릴까지 이어집니다.", en: "The town beach in a small fishing cove, with a seaside promenade to Estoril." },
         image: "/highlights/cascais-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Praia%20da%20Ribeira%20Cascais",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Praia%20da%20Ribeira%20Cascais&query_place_id=ChIJV3lg2y3EHg0Rirsi7pbKngY",
       },
       {
         id: "cascais-h5",
@@ -56338,7 +56338,7 @@ export const cities: City[] = [
         name: { ko: "사두강 돌고래 관찰", en: "Sado dolphin watching" },
         description: { ko: "사두강 어귀에 사는 큰돌고래 무리를 배를 타고 봅니다.", en: "Boat trips to see the resident bottlenose dolphins of the Sado estuary." },
         image: "/highlights/setubal-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Doca%20de%20Recreio%20Set%C3%BAbal",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Doca%20de%20Recreio%20das%20Fontainhas%20Set%C3%BAbal&query_place_id=ChIJ145HSAFDGQ0R30DbrK3cCic",
       },
       {
         id: "setubal-h3",
@@ -56359,7 +56359,7 @@ export const cities: City[] = [
         name: { ko: "아제이탕 모스카텔 와이너리", en: "Azeitão Moscatel winery" },
         description: { ko: "세투발 모스카텔 와인을 만드는 아제이탕의 오래된 와이너리(조제 마리아 다 폰세카 등)를 둘러봅니다.", en: "Tour an old Azeitão winery making Setúbal Moscatel, such as José Maria da Fonseca." },
         image: "/highlights/setubal-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Jos%C3%A9%20Maria%20da%20Fonseca%20Azeit%C3%A3o",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Casa%20Museu%20Jos%C3%A9%20Maria%20da%20Fonseca&query_place_id=ChIJOXVOWn5PGQ0Rg8YAdlnQkAI",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -56443,7 +56443,7 @@ export const cities: City[] = [
         name: { ko: "아베이루 기차역", en: "Aveiro Railway Station" },
         description: { ko: "아줄레주로 뒤덮인 파사드가 인상적인 기차역입니다.", en: "Train station with a striking azulejo-covered facade." },
         image: "/highlights/aveiro-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o%20de%20Aveiro",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o%20de%20Aveiro&query_place_id=ChIJe3t_pw2YIw0RtSnXAXG8ayI",
       },
       {
         id: "aveiro-h1",
@@ -56457,7 +56457,7 @@ export const cities: City[] = [
         name: { ko: "몰레이루 투어", en: "Moliceiro boat tour" },
         description: { ko: "해초를 나르던 몰리세이루 배를 타고 운하를 약 45분 돕니다.", en: "A roughly 45-minute canal ride in a moliceiro, the boat once used to carry seaweed." },
         image: "/highlights/aveiro-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Moliceiro%20Aveiro",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Moliceiros%20Pier%20Aveiro&query_place_id=ChIJk43dngOYIw0RXmUdpXBEvpc",
       },
       {
         id: "aveiro-h3",
@@ -56485,7 +56485,7 @@ export const cities: City[] = [
         name: { ko: "코스타노바", en: "Costa Nova" },
         description: { ko: "빨강·파랑 줄무늬 나무 집들이 늘어선 해변 마을입니다.", en: "The beach village of red- and blue-striped wooden houses." },
         image: "/highlights/aveiro-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Avenida%20Jos%C3%A9%20Estev%C3%A3o%20206%2C%203840-455%20%C3%8Dlhavo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Praia%20da%20Costa%20Nova&query_place_id=ChIJt9ZzCQa-Iw0RtpaBpaKNGKs",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -56538,14 +56538,14 @@ export const cities: City[] = [
         name: { ko: "호시우와 디레이타 거리", en: "Rossio & Rua Direita" },
         description: { ko: "아줄레주 벽화가 있는 광장과 옛 상점가입니다.", en: "The square with its azulejo panel and the old shopping street." },
         image: "/highlights/viseu-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rossio%20Viseu",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a%20da%20Rep%C3%BAblica%20Viseu&query_place_id=ChIJvQQIY002Iw0R6Co0dnBv_s0",
       },
       {
         id: "viseu-h4",
         name: { ko: "다웅 와인 시음", en: "Dão wine tasting" },
         description: { ko: "시내의 다웅 와인관이나 근교 와이너리에서 다웅 와인을 맛봅니다.", en: "Taste Dão wines at the Solar do Vinho do Dão in town or at nearby estates." },
         image: "/highlights/viseu-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Solar%20do%20Vinho%20do%20D%C3%A3o",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Solar%20do%20Vinho%20do%20D%C3%A3o&query_place_id=ChIJ5ySXFQA3Iw0RKWlaJIZag2Q",
       }
     ],
   },
@@ -56674,7 +56674,7 @@ export const cities: City[] = [
         name: { ko: "파티마 박물관", en: "Museum of Fátima" },
         description: { ko: "성지·발현 역사 전시입니다.", en: "Shrine and apparition history." },
         image: "/highlights/fatima-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Museu%20de%20F%C3%A1tima",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Museu%20do%20Santu%C3%A1rio%20de%20F%C3%A1tima&query_place_id=ChIJV04xQMadGA0RvEqg3sKku-U",
       },
       {
         id: "fatima-h7",
@@ -56688,7 +56688,7 @@ export const cities: City[] = [
         name: { ko: "바탈랴 수도원", en: "Batalha Monastery" },
         description: { ko: "포르투갈 독립 전쟁 승리를 기념해 지은 고딕 수도원으로 지붕 없는 미완성 예배당이 압권인 세계유산입니다.", en: "A Gothic monastery built to mark Portugal’s victory for independence, a World Heritage site crowned by its roofless Unfinished Chapels." },
         image: "/highlights/fatima-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mosteiro%20da%20Batalha",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mosteiro%20da%20Batalha&query_place_id=ChIJubepyEV1Ig0R6R09p38NEVY",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -56725,7 +56725,7 @@ export const cities: City[] = [
         name: { ko: "공화국 광장과 구시가", en: "Praça da República and old town" },
         description: { ko: "시청과 성당이 마주한 광장에서 나바옹강까지 바둑판 골목이 이어집니다.", en: "A grid of lanes runs from the town-hall square down to the Nabão river." },
         image: "/highlights/tomar-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a%20da%20Rep%C3%BAblica%20Tomar",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=C%C3%A2mara%20Municipal%20de%20Tomar&query_place_id=ChIJsy0yFCNlGA0RQb25B8WaCZU",
       },
       {
         id: "tomar-h4",
@@ -56796,7 +56796,7 @@ export const cities: City[] = [
         name: { ko: "카르투샤 와이너리", en: "Adega Cartuxa" },
         description: { ko: "에보라 외곽의 알렌테주 와이너리로, 옛 수도회 땅에서 와인과 올리브유를 만듭니다.", en: "An Alentejo winery just outside Évora on former monastic land, making wine and olive oil." },
         image: "/highlights/evora-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Adega%20Cartuxa%20%C3%89vora",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Quinta%20de%20Valbom%20Cartuxa&query_place_id=ChIJE38N8QLlGQ0R07B6D34Fj6I",
       },
       {
         id: "evora-h7",
@@ -56879,7 +56879,7 @@ export const cities: City[] = [
         name: { ko: "아모레이라 수도교", en: "Amoreira Aqueduct" },
         description: { ko: "17세기에 완성된 길이 약 7km의 수도교로, 시내 입구에 높은 아치가 섭니다.", en: "The aqueduct of about 7 km completed in the 17th century, its tall arches striding into town." },
         image: "/highlights/elvas-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Aqueduto%20da%20Amoreira%20Elvas",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Aqueduto%20da%20Amoreira%20Elvas&query_place_id=ChIJ42uGaXEcFw0RDj0moSFUyWQ",
       },
       {
         id: "elvas-h2",
@@ -56893,7 +56893,7 @@ export const cities: City[] = [
         name: { ko: "공화국 광장과 옛 대성당", en: "Praça da República & old cathedral" },
         description: { ko: "흑백 무늬 돌바닥 광장과 마누엘 양식 옛 대성당입니다.", en: "The square of black-and-white patterned paving and the Manueline former cathedral." },
         image: "/highlights/elvas-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pra%C3%A7a%20da%20Rep%C3%BAblica%20Elvas",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Igreja%20de%20Nossa%20Senhora%20da%20Assun%C3%A7%C3%A3o%20Elvas&query_place_id=ChIJozdtPG8cFw0RCzNCtiVN7yg",
       },
       {
         id: "elvas-h4",
@@ -57026,7 +57026,7 @@ export const cities: City[] = [
         name: { ko: "디레이타 거리", en: "Rua Direita" },
         description: { ko: "하얀 집과 꽃이 이어지는 중심 거리로, 초콜릿 잔에 따라 주는 체리주 진지냐를 맛봅니다.", en: "The main street of white houses and flowers—try ginjinha cherry liqueur served in a chocolate cup." },
         image: "/highlights/obidos-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rua%20Direita%20%C3%93bidos",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Igreja%20de%20S%C3%A3o%20Pedro%20%C3%93bidos&query_place_id=ChIJkYE9LJC0GA0R36L52XtT-0M",
       },
       {
         id: "obidos-h3",
@@ -57047,7 +57047,7 @@ export const cities: City[] = [
         name: { ko: "성벽 산책", en: "Town walls walk" },
         description: { ko: "마을을 한 바퀴 두르는 성벽 위 길로, 난간이 없으니 조심해서 걷습니다.", en: "The walk around the village on its walls—there are no railings, so take care." },
         image: "/highlights/obidos-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muralhas%20de%20%C3%93bidos",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muralha%20de%20%C3%93bidos&query_place_id=ChIJvxp2JQC1GA0RKoXRtvtnwA4",
       },
       {
         id: "obidos-h6",
@@ -57083,7 +57083,7 @@ export const cities: City[] = [
         name: { ko: "바탈랴 수도원", en: "Batalha Monastery" },
         description: { ko: "1385년 전투 승리를 기념한 고딕 수도원으로, 지붕 없는 미완성 예배당이 압권입니다.", en: "The Gothic monastery built for the victory of 1385, crowned by the roofless Unfinished Chapels." },
         image: "/highlights/alcobaca-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mosteiro%20da%20Batalha",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mosteiro%20da%20Batalha&query_place_id=ChIJubepyEV1Ig0R6R09p38NEVY",
       },
       {
         id: "alcobaca-h3",
@@ -57127,7 +57127,7 @@ export const cities: City[] = [
         name: { ko: "브라가 대성당", en: "Braga Cathedral" },
         description: { ko: "포르투갈이 나라가 되기 전인 11세기에 짓기 시작한 대성당으로, 바로크 파이프오르간 두 대가 마주 보고 있습니다.", en: "The cathedral begun in the 11th century, before Portugal existed, with two Baroque organs facing each other." },
         image: "/highlights/braga-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=S%C3%A9%20de%20Braga",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=S%C3%A9%20de%20Braga&query_place_id=ChIJZ1XqlOf-JA0RUa1uLZVORog",
       },
       {
         id: "braga-h7",
@@ -57200,7 +57200,7 @@ export const cities: City[] = [
         name: { ko: "산타 루지아 성당", en: "Santa Luzia Basilica" },
         description: { ko: "언덕 꼭대기의 20세기 성당으로, 푸니쿨라로 올라 돔 위에서 강 어귀와 바다를 봅니다.", en: "The 20th-century hilltop basilica, reached by funicular—climb the dome for views of the estuary and sea." },
         image: "/highlights/viana-do-castelo-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Santu%C3%A1rio%20de%20Santa%20Luzia%20Viana%20do%20Castelo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Santu%C3%A1rio%20de%20Santa%20Luzia%20Viana%20do%20Castelo&query_place_id=ChIJvRWamNW3JQ0RCKD4L2EQCwk",
       },
       {
         id: "viana-do-castelo-h2",
@@ -57257,7 +57257,7 @@ export const cities: City[] = [
         name: { ko: "구시가와 카몽이스 광장", en: "Old town & Largo de Camões" },
         description: { ko: "분수가 있는 강가 광장과 화강암 저택들이 이어진 구시가입니다.", en: "The riverside square with its fountain and the granite mansions of the old town." },
         image: "/highlights/ponte-de-lima-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Largo%20de%20Cam%C3%B5es%20Ponte%20de%20Lima",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Chafariz%20do%20Largo%20de%20Cam%C3%B5es&query_place_id=ChIJt-7ilO-lJQ0RrDEevKwFELw",
       },
       {
         id: "ponte-de-lima-h3",
@@ -57315,7 +57315,7 @@ export const cities: City[] = [
         name: { ko: "미뉴강 에코피스타", en: "Ecopista do Rio Minho" },
         description: { ko: "없어진 몬상선 철길을 따라 미뉴강 가로 발렌사와 몬상 사이 약 15km를 잇는 산책·자전거 길로, 2004년 첫 구간이 열렸습니다.", en: "A walking and cycling path of about 15 km between Valença and Monção along the river Minho, on the old Monção railway line; the first stretch opened in 2004." },
         image: "/highlights/valenca-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ecopista%20do%20Rio%20Minho%20Valen%C3%A7a",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ecopista%20do%20Rio%20Minho%20Valen%C3%A7a&query_place_id=ChIJry9slX6aJQ0RDEoyMvHZEkE",
       }
     ],
   },
@@ -57389,14 +57389,14 @@ export const cities: City[] = [
         name: { ko: "나자레 푸니쿨라", en: "Nazaré funicular" },
         description: { ko: "1889년부터 해변과 절벽 위 시티우를 잇는 푸니쿨라입니다.", en: "The funicular linking the beach with clifftop Sítio since 1889." },
         image: "/highlights/nazare-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Elevador%20da%20Nazar%C3%A9",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ascensor%20da%20Nazar%C3%A9&query_place_id=ChIJq8aEMrmpGA0R0_N67MNXuZg",
       },
       {
         id: "nazare-h2",
         name: { ko: "시티우 전망대", en: "Sítio viewpoint" },
         description: { ko: "해변 위 절벽 마을 시티우의 전망대로, 해변과 시내가 내려다보입니다.", en: "The lookout in Sítio, the clifftop quarter above the beach and town." },
         image: "/highlights/nazare-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=S%C3%ADtio%20Nazar%C3%A9%20miradouro",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Miradouro%20do%20Suberco%20Nazar%C3%A9&query_place_id=ChIJnTdmN8ipGA0RWxtb20WqnX0",
       },
       {
         id: "nazare-h3",
@@ -57554,7 +57554,7 @@ export const cities: City[] = [
         name: { ko: "피냥", en: "Pinhão" },
         description: { ko: "아줄레주로 포도 수확 장면을 그린 기차역이 있는 강변 와인 마을입니다.", en: "A riverside wine village whose station is tiled with scenes of the grape harvest." },
         image: "/highlights/peso-da-regua-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o%20de%20Pinh%C3%A3o",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Esta%C3%A7%C3%A3o%20de%20Pinh%C3%A3o&query_place_id=ChIJKSGiP0pbOw0RbfgYKyGkun0",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -57664,7 +57664,7 @@ export const cities: City[] = [
         name: { ko: "마테우스 궁전", en: "Mateus Palace" },
         description: { ko: "연못에 비치는 바로크 궁전과 정원으로, 마테우스 로제 와인 병의 그림으로 유명합니다.", en: "A Baroque palace mirrored in its pool, with gardens, famous from the Mateus Rosé label." },
         image: "/highlights/vila-real-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Casa%20de%20Mateus",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Funda%C3%A7%C3%A3o%20da%20Casa%20de%20Mateus&query_place_id=ChIJMbiziZrkOg0RfhD_Sp7eJ6M",
       },
       {
         id: "vila-real-h2",
