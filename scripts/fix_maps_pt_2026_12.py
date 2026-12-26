@@ -4,7 +4,8 @@ hall, Elvas old cathedral, São Pedro church by Óbidos' Rua Direita, the Largo 
 Felgueiras lighthouse, Sado dolphin trips to the Fontainhas dock. Kept: '임시 휴업'.
 Removed: 4 shops Google marks '폐업함'. Casa Piriquita's address is now the original shop's.
 Still open: lisbon-bakery-3 (no Rua Garrett 23 shop on Google), faro-fine_dining-1 (B-Heaven at the same address).
-Part 2: the other 145 shops (from braga on). Re-running is safe.
+Part 2 (2026-12-26): the other 145 shops: 5 links fixed, Café Inglês in Silves removed (closed 3 Dec 2026, Portugal
+Resident). Re-running is safe.
 Run from the repo root: PYTHONPATH=scripts python3 scripts/fix_maps_pt_2026_12.py"""
 import re
 
@@ -69,9 +70,15 @@ PL = {
     'funchal-bakery-1': ('Padaria Pastelaria Mariazinha', '0xc606017eb8003cb:0xa5c969fc253f890c'),
     'cascais-fine_dining-1': ('Restaurante Fortaleza do Guincho', '0xd1ec3002c4a38fd:0x8abc8382cf52ebf'),
     'braga-cafe-2': ('A Brasileira Braga', '0xd24fec1fa20dba3:0x5659025c2071a3ed'),
+    # part 2 (2026-12-26)
+    'lamego-fine_dining-1': ('Cozinha do Douro', '0xd24ad7dbf37ca17:0xbd676d5ca6ea9814'),
+    'viana-do-castelo-bakery-1': ('Manuel Natário', '0xd25b6f67f559c25:0x869eb17b437214e9'),
+    'ericeira-bakery-2': ('O Pãozinho das Marias', '0xd1f270ee2fa3ce5:0x1179d2299cb2c0a6'),
+    'geres-fine_dining-1': ('Restaurante Turismo Gerês', '0xd2519702048e07f:0x8c6e7ca2741f08d4'),
+    'bucaco-cafe-1': ('Café Belo Luso', '0xd23019120cf5a81:0x7af5944e5c2447ae'),
 }
 # Google '폐업함'. Bijou: Time Out (closed end of 2024); Legs Eleven: thecoffeevine.com; the other two: no recent evidence
-GONE = ['lisbon-korean-4', 'faro-fine_dining-3', 'funchal-cafe-2', 'cascais-bakery-2']
+GONE = ['lisbon-korean-4', 'faro-fine_dining-3', 'funchal-cafe-2', 'cascais-bakery-2', 'silves-cafe-4']
 ADDR = [('Av. D. Francisco Almeida 31, 2710-562 Sintra, Portugal', 'Rua das Padarias 1, 2710-603 Sintra')]
 
 if __name__ == '__main__':

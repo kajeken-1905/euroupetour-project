@@ -359,7 +359,7 @@ export const visitCentral: Record<string, HighlightVisit> = {
   'plzen-h1': v(30, 60),
   'plzen-h2': v(50, 60, { b: 'rec', n: '안내 투어로만 들어갑니다.|Guided tours only.' }),
   'plzen-h3': v(30, 45, { n: '겨울엔 닫는 기간이 있으니 확인하세요.|It closes for part of the winter—check ahead.' }),
-  'plzen-h4': v(45, 60),
+  'plzen-h4': v(0, 0, { s: 'https://www.patton-memorial.cz/', n: '박물관은 2026년 6월 1일에 문을 닫았습니다. 2027년 중에 클라토프스카 19번지(Klatovská 19)에서 새 플젠 해방 박물관으로 문을 열 예정입니다.|The museum closed on 1 June 2026; a new museum of Plzeň’s liberation is due to open at Klatovská 19 during 2027.', k: '2026-12', z: true }),
   'plzen-h5': v(100, 120, { b: 'rec', s: 'https://www.prazdrojvisit.cz/en/', n: '투어 시간과 언어가 정해져 있어 온라인 예매를 권합니다.|Tours run at set times and in set languages—book online.' }),
   'plzen-h6': v(60, 90, { n: '플젠에서 남쪽 약 30km, 기차로 약 40분입니다. 대략 4~10월에만 열고 월요일엔 쉽니다.|About 30 km south of Plzeň, around 40 min by train; open roughly April to October, closed Mondays.' }),
   'prague-h21': v(90, 120, { n: '프라하에서 버스로 약 1시간입니다. 공장 견학은 미리 예약합니다.|About 1 hr by bus from Prague; factory tours must be booked ahead.' }),

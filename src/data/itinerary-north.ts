@@ -378,7 +378,7 @@ export const itineraryNorth: Record<string, RawItinerary> = {
       ['토호비체 성|Tochovice', 23],
     ],
   },
-  plzen: { days: [['', 1, 2, 3, 4, 5]], trips: [['슈비호프 수상성|Švihov Castle', 6]] },
+  plzen: { days: [['', 1, 2, 3, 5]], trips: [['슈비호프 수상성|Švihov Castle', 6]] },
   'kutna-hora': [1, 2, 3, 4, 5, 7, 6],
   znojmo: { days: [['', 1, 2, 3, 4, 6]], trips: [['포디이 국립공원|Podyjí National Park', 5]] },
   hrensko: { days: [['', 3, 2], ['프라브치츠카 문|Pravčická brána', 1]], trips: [['데친 성|Děčín Castle', 4], ['마리나 전망대|Mariina vyhlídka', 5, 6]] },

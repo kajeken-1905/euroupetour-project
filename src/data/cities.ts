@@ -18631,7 +18631,7 @@ export const cities: City[] = [
         name: { ko: "대통령궁", en: "Presidential Palace" },
         description: { ko: "격투하는 거인상과 근위병이 지키는 정문입니다.", en: "Main gate guarded by honor guards beneath the Fighting Giants statues." },
         image: "/highlights/prague-12.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Prague%20Castle%20main%20gate",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Matthias%20Gate%20Prague%20Castle&query_place_id=ChIJKcRHYh6VC0cRTOFSVE2IG4s",
         group: { ko: "흐라트차니 · 프라하 성 지구", en: "Hradčany · Castle district" },
       },
       {
@@ -18639,7 +18639,7 @@ export const cities: City[] = [
         name: { ko: "프라하 성 스타벅스", en: "Starbucks Prague Castle" },
         description: { ko: "프라하 성 정문 앞 흐라트차니 광장 옆 스타벅스로, 위층 테라스에서 말라스트라나의 붉은 지붕과 카를교, 구시가가 한눈에 내려다보입니다.", en: "The Starbucks by Hradčany Square at the castle gates, whose upstairs terrace looks out over the red roofs of Malá Strana, Charles Bridge and the Old Town." },
         image: "/highlights/prague-20.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Starbucks%20Ke%20Hradu%20Praha",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Starbucks%20Pra%C5%BEsk%C3%BD%20hrad&query_place_id=ChIJl71mfx6VC0cRBv5LDXiW0RU",
         group: { ko: "흐라트차니 · 프라하 성 지구", en: "Hradčany · Castle district" },
       },
       {
@@ -18735,7 +18735,7 @@ export const cities: City[] = [
         name: { ko: "레트나 공원과 메트로놈", en: "Letná Park & Metronome" },
         description: { ko: "블타바강 위 언덕 공원으로, 철거된 스탈린 동상 자리에 1991년 거대한 메트로놈이 섰습니다. 다리들과 구시가가 한눈에 보입니다.", en: "A hilltop park above the Vltava, where a giant metronome has stood since 1991 on the plinth of the demolished Stalin monument; views over the bridges and the Old Town." },
         image: "/highlights/prague-25.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Prague%20Metronome",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Metronom%20Letn%C3%A1%20Praha&query_place_id=ChIJ1XcuBd2UC0cRmArvNbWmjws",
         group: { ko: "요제포프 · 유대인 지구", en: "Josefov · Jewish Quarter" },
       },
       {
@@ -18751,7 +18751,7 @@ export const cities: City[] = [
         name: { ko: "국립 박물관", en: "National Museum" },
         description: { ko: "바츨라프 광장 꼭대기의 1891년 신르네상스 건물로, 2018년 보수를 마치고 다시 열었습니다. 자연사·역사 전시와 중앙 홀의 돔이 볼거리입니다.", en: "The 1891 Neo-Renaissance building at the top of Wenceslas Square, reopened in 2018 after renovation, with natural-history and history galleries and a domed pantheon." },
         image: "/highlights/prague-24.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=National%20Museum%20Prague",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=N%C3%A1rodn%C3%AD%20muzeum%20Praha&query_place_id=ChIJua9Ogo2UC0cRpkk9dANajkI",
         group: { ko: "신시가", en: "New Town" },
       },
       {
@@ -18759,7 +18759,7 @@ export const cities: City[] = [
         name: { ko: "춤추는 건물", en: "Dancing House" },
         description: { ko: "프랭크 게리가 설계한 파격적인 곡선형 건물입니다.", en: "Frank Gehry's deconstructivist building with a swirling glass facade." },
         image: "/highlights/prague-11.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dancing%20House%20Prague",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tan%C4%8D%C3%ADc%C3%AD%20d%C5%AFm%20Praha&query_place_id=ChIJFz83wvaUC0cRRDMLBTdlAZM",
         group: { ko: "신시가", en: "New Town" },
       },
       {
@@ -18916,7 +18916,7 @@ export const cities: City[] = [
         name: { ko: "이탈리아 궁정", en: "Italian Court" },
         description: { ko: "왕실 조폐소였던 곳으로, 은화 ‘프라하 그로셴’을 찍던 역사를 안내 투어로 봅니다.", en: "The former royal mint where the silver Prague groschen was struck, seen on guided tours." },
         image: "/highlights/kutna-hora-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vla%C5%A1sk%C3%BD%20dv%C5%AFr%20Kutn%C3%A1%20Hora",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vla%C5%A1sk%C3%BD%20dv%C5%AFr%20Kutn%C3%A1%20Hora&query_place_id=ChIJPcwyegBBDEcRHjxYyo8ZdWM",
       },
       {
         id: "kutna-hora-h7",
@@ -18930,7 +18930,7 @@ export const cities: City[] = [
         name: { ko: "체코 은 박물관과 중세 은광", en: "Czech Museum of Silver & medieval mine" },
         description: { ko: "흐라데크 저택의 은 박물관에서 광부 옷을 입고 좁은 중세 갱도로 내려가는 투어가 있습니다.", en: "The silver museum in the Hrádek house, with a tour down a narrow medieval mine in miners’ gear." },
         image: "/highlights/kutna-hora-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C4%8Cesk%C3%A9%20muzeum%20st%C5%99%C3%ADbra%20Hr%C3%A1dek",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C4%8Cesk%C3%A9%20muzeum%20st%C5%99%C3%ADbra%20Kutn%C3%A1%20Hora&query_place_id=ChIJF09tWqZBDEcRqlZkTALr-C8",
       },
     ],
   },
@@ -18959,7 +18959,7 @@ export const cities: City[] = [
         name: { ko: "두 강의 합류 전망", en: "Confluence viewpoint" },
         description: { ko: "성 옆 테라스에서 블타바강과 엘베강이 만나는 곳이 내려다보입니다.", en: "From the terrace beside the castle you look down on the meeting of the Vltava and the Elbe." },
         image: "/highlights/melnik-cz-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vyhl%C3%ADdka%20na%20soutok%20M%C4%9Bln%C3%ADk",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Soutok%20Labe%20a%20Vltavy%20M%C4%9Bln%C3%ADk&query_place_id=ChIJQ6hnePndC0cRupaa8-_kbf8",
       },
       {
         id: "melnik-cz-h3",
@@ -19002,7 +19002,7 @@ export const cities: City[] = [
         name: { ko: "장미 정원과 성 공원", en: "Rose garden & castle park" },
         description: { ko: "성 아래 장미 정원과 호수가 있는 넓은 공원입니다.", en: "The rose garden below the castle and a large park with a lake." },
         image: "/highlights/konopiste-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=R%C5%AF%C5%BEov%C3%A1%20zahrada%20Konopi%C5%A1t%C4%9B",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=R%C5%AF%C5%BEov%C3%A1%20zahrada%20Konopi%C5%A1t%C4%9B&query_place_id=ChIJq6rqc49_DEcRlYnMCdq-A3w",
       },
       {
         id: "konopiste-h3",
@@ -19231,7 +19231,7 @@ export const cities: City[] = [
         name: { ko: "산톤 언덕", en: "Santon Hill" },
         description: { ko: "프랑스군 진지가 있던 언덕으로, 작은 예배당과 전장 전망이 있습니다.", en: "The hill held by the French, with a small chapel and battlefield views." },
         image: "/highlights/slavkov-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Santon%20Tvaro%C5%BEn%C3%A1",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Santon%20Tvaro%C5%BEn%C3%A1&query_place_id=ChIJqb4TYevrEkcRWdcsRPLbNDI",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -19305,7 +19305,7 @@ export const cities: City[] = [
         name: { ko: "성 야고보 성당", en: "St James’s Church" },
         description: { ko: "탑에 올라 광장과 연못을 내려다봅니다.", en: "Climb the tower for a view over the square and ponds." },
         image: "/highlights/telc-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kostel%20svat%C3%A9ho%20Jakuba%20Tel%C4%8D",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=V%C4%9B%C5%BE%20kostela%20svat%C3%A9ho%20Jakuba%20Tel%C4%8D&query_place_id=ChIJYYeNd8YlDUcRiEqY3e-PLq0",
       },
       {
         id: "telc-h4",
@@ -19493,7 +19493,7 @@ export const cities: City[] = [
         name: { ko: "발티체 성", en: "Valtice Château" },
         description: { ko: "1945년까지 리히텐슈타인 가문의 거처였던 바로크 성으로, 1995년 국가 문화재가 됐습니다.", en: "The Baroque château that was the seat of the princes of Liechtenstein until 1945, a national cultural monument since 1995." },
         image: "/highlights/lednice-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Z%C3%A1mek%20Valtice",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Z%C3%A1mek%20Valtice&query_place_id=ChIJXel8-YcrbUcRLe8wmO7EXmg",
       },
       {
         id: "lednice-h4",
@@ -19545,7 +19545,7 @@ export const cities: City[] = [
         name: { ko: "성 카타리나 로툰다", en: "Rotunda of St Catherine" },
         description: { ko: "1134년 무렵의 프레스코로 프르셰미슬 왕조를 그린 로마네스크 원형 예배당입니다.", en: "A Romanesque round chapel with frescoes from around 1134 depicting the Přemyslid rulers." },
         image: "/highlights/znojmo-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rotunda%20svat%C3%A9%20Kate%C5%99iny%20Znojmo",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rotunda%20Znojmo&query_place_id=ChIJywaSqwlVbUcRvf9DP6JoVNk",
       },
       {
         id: "znojmo-h4",
@@ -19589,7 +19589,7 @@ export const cities: City[] = [
         name: { ko: "구시가", en: "Old Town" },
         description: { ko: "강변 골목과 광장입니다.", en: "Riverside lanes and squares." },
         image: "/highlights/cesky-krumlov-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C4%8Cesk%C3%BD%20Krumlov%20old%20town",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=n%C3%A1m%C4%9Bst%C3%AD%20Svornosti%20%C4%8Cesk%C3%BD%20Krumlov&query_place_id=ChIJrWpvKnZdc0cRlLCU_HexSEk",
       },
       {
         id: "cesky-krumlov-h3",
@@ -19638,7 +19638,7 @@ export const cities: City[] = [
         name: { ko: "블타바 강 래프팅", en: "Vltava rafting" },
         description: { ko: "성 아래를 지나는 강 래프팅입니다.", en: "Rafting past the castle bends." },
         image: "/highlights/cesky-krumlov-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C4%8Cesk%C3%BD%20Krumlov",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Malecek%20Rafting%20%C4%8Cesk%C3%BD%20Krumlov&query_place_id=ChIJ0aNj93Zdc0cRAnQEvsZD_RY",
       },
     ],
   },
@@ -19747,7 +19747,7 @@ export const cities: City[] = [
         name: { ko: "모제르 유리 박물관과 공장", en: "Moser Glass Museum & Factory" },
         description: { ko: "1857년부터 이어 온 크리스털 유리 브랜드 모제르의 박물관과 공장 견학입니다.", en: "The museum and factory tour of Moser, the crystal-glass maker since 1857." },
         image: "/highlights/karlovy-vary-8.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Moser%20Glass%20Museum%20Karlovy%20Vary",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Moser%20Skl%C3%A1%C5%99sk%C3%A9%20muzeum%20Karlovy%20Vary&query_place_id=ChIJx81N0XiZoEcR7b_QhEhMtFg",
       },
       {
         id: "karlovy-vary-h3",
@@ -19784,7 +19784,7 @@ export const cities: City[] = [
         name: { ko: "온천 회랑과 노래하는 분수", en: "Colonnade & Singing Fountain" },
         description: { ko: "1889년 주철 회랑과, 음악에 맞춰 물을 뿜는 분수입니다.", en: "The cast-iron colonnade of 1889 and the fountain that dances to music." },
         image: "/highlights/marianske-lazne-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kolon%C3%A1da%20Mari%C3%A1nsk%C3%A9%20L%C3%A1zn%C4%9B",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kolon%C3%A1da%20Maxima%20Gork%C3%A9ho&query_place_id=ChIJtzluCc19oEcRVu9IIGj48vo",
       },
       {
         id: "marianske-lazne-h2",
@@ -19828,7 +19828,7 @@ export const cities: City[] = [
         name: { ko: "시장 광장과 슈팔리체크", en: "Market Square & Špalíček" },
         description: { ko: "광장 한가운데 붙어 선 중세 목조 가옥 묶음입니다.", en: "A cluster of medieval half-timbered houses in the middle of the square." },
         image: "/highlights/cheb-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C5%A0pal%C3%AD%C4%8Dek%20Cheb",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C5%A0pal%C3%AD%C4%8Dek%20Cheb&query_place_id=ChIJw3Y-9Qz3oEcRdt83lUP-dA4",
       },
       {
         id: "cheb-h2",
@@ -19842,7 +19842,7 @@ export const cities: City[] = [
         name: { ko: "성 니콜라스 성당", en: "Church of St Nicholas" },
         description: { ko: "두 탑이 선 구시가의 큰 성당입니다.", en: "The big twin-towered church of the old town." },
         image: "/highlights/cheb-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kostel%20sv.%20Mikul%C3%A1%C5%A1e%20Cheb",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kostel%20sv.%20Mikul%C3%A1%C5%A1e%20a%20sv.%20Al%C5%BEb%C4%9Bty%20Cheb&query_place_id=ChIJI3oIIAD3oEcRAKEH3Es7DMc",
       },
       {
         id: "cheb-h4",
@@ -19872,7 +19872,7 @@ export const cities: City[] = [
         name: { ko: "프라브치츠카 문", en: "Pravčická brána" },
         description: { ko: "높이 16m, 폭 26m의 유럽 최대 천연 사암 아치로, 숲길을 따라 약 1시간 오릅니다.", en: "Europe’s largest natural sandstone arch, 16 m high and 26 m wide, reached by about an hour’s forest walk." },
         image: "/highlights/hrensko-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Prav%C4%8Dick%C3%A1%20br%C3%A1na",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Prav%C4%8Dick%C3%A1%20br%C3%A1na&query_place_id=ChIJbek7bUWgCUcROqeYeMZK90g",
       },
       {
         id: "hrensko-h2",
@@ -19937,7 +19937,7 @@ export const cities: City[] = [
         name: { ko: "게토 박물관", en: "Ghetto Museum" },
         description: { ko: "테레진 게토의 삶과 수용된 아이들의 그림을 전시합니다.", en: "Life in the Terezín ghetto, including drawings by the children held there." },
         image: "/highlights/terezin-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muzeum%20ghetta%20Terez%C3%ADn",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muzeum%20ghetta%20Terez%C3%ADn&query_place_id=ChIJ26s9MbN_CUcR5CiPNh4QrSE",
       },
       {
         id: "terezin-h3",
@@ -20074,14 +20074,14 @@ export const cities: City[] = [
         name: { ko: "동보헤미아 박물관", en: "Museum of East Bohemia" },
         description: { ko: "얀 코테라가 설계한 모더니즘 건물의 박물관입니다.", en: "A museum in a modernist building designed by Jan Kotěra." },
         image: "/highlights/hradec-kralove-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muzeum%20v%C3%BDchodn%C3%ADch%20%C4%8Cech",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muzeum%20v%C3%BDchodn%C3%ADch%20%C4%8Cech&query_place_id=ChIJKzzSZy4rDEcRmume3SbnyXY",
       },
       {
         id: "hradec-kralove-h4",
         name: { ko: "고차르 건축 산책", en: "Gočár’s modernist city" },
         description: { ko: "요제프 고차르가 설계한 학교·광장·다리 등 1920~30년대 건물들을 둘러봅니다.", en: "A walk past the schools, squares and bridges designed by Josef Gočár in the 1920s–30s." },
         image: "/highlights/hradec-kralove-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Masarykovo%20n%C3%A1m%C4%9Bst%C3%AD%20Hradec%20Kr%C3%A1lov%C3%A9",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gymn%C3%A1zium%20J.%20K.%20Tyla%20Hradec%20Kr%C3%A1lov%C3%A9&query_place_id=ChIJx917yDErDEcRZQTrgltNzTM",
       }
     ],
   },
@@ -20103,7 +20103,7 @@ export const cities: City[] = [
         name: { ko: "쿠크스 병원", en: "Kuks Hospital" },
         description: { ko: "18세기 스포르크 백작이 세운 바로크 병원과 성당입니다.", en: "The Baroque hospital and church founded by Count Sporck in the 18th century." },
         image: "/highlights/kuks-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hospital%20Kuks",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hospital%20Kuks&query_place_id=ChIJ1Zp_YLSHDkcROe1ZCYtPIJE",
       },
       {
         id: "kuks-h2",
@@ -20161,7 +20161,7 @@ export const cities: City[] = [
         name: { ko: "테플리체 바위", en: "Teplice Rocks" },
         description: { ko: "옆 마을의 또 다른 바위 도시로, 사람이 적고 전망대가 있습니다.", en: "The neighbouring rock town, quieter, with lookouts." },
         image: "/highlights/adrspach-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Teplick%C3%A9%20sk%C3%A1ly",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Teplick%C3%A9%20sk%C3%A1ly&query_place_id=ChIJjUBgvl5eDkcRV8DNzQJCyNs",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -20200,7 +20200,7 @@ export const cities: City[] = [
         name: { ko: "엘베강 발원지", en: "Source of the Elbe" },
         description: { ko: "산 능선 위 습지에서 엘베강이 시작되는 곳까지 걷습니다.", en: "A walk to the spot on the mountain moors where the Elbe begins." },
         image: "/highlights/krkonose-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pramen%20Labe",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pramen%20Labe&query_place_id=ChIJiZxEOY_EDkcRAWd0NsHhxUw",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -20266,7 +20266,7 @@ export const cities: City[] = [
         name: { ko: "부드바르 양조장", en: "Budweiser Budvar Brewery" },
         description: { ko: "맥주 투어로 유명한 양조장입니다.", en: "Brewery famous for tours." },
         image: "/highlights/ceske-budejovice-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Budweiser%20Budvar%20Brewery",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Budweiser%20Budvar%20Visitor%20Center&query_place_id=ChIJnS0QgyVOc0cRuk5HiUmXAyE",
       },
       {
         id: "ceske-budejovice-h6",
@@ -20369,7 +20369,7 @@ export const cities: City[] = [
         name: { ko: "레겐트 양조장", en: "Regent Brewery" },
         description: { ko: "1379년부터 이어 온다는 양조장으로, 투어와 맥주 홀이 있습니다.", en: "A brewery tracing its history to 1379, with tours and a beer hall." },
         image: "/highlights/trebon-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pivovar%20Regent%20T%C5%99ebo%C5%88",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bohemia%20Regent%20T%C5%99ebo%C5%88&query_place_id=ChIJpdux6Dk0c0cR9qOT4qUsTj0",
       }
     ],
   },
@@ -20398,21 +20398,21 @@ export const cities: City[] = [
         name: { ko: "바이가르 연못", en: "Vajgar Pond" },
         description: { ko: "성을 비추는 구시가 옆 연못으로, 둘레를 걷습니다.", en: "The pond beside the old town that reflects the castle; walk around it." },
         image: "/highlights/jindrichuv-hradec-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vajgar%20Jind%C5%99ich%C5%AFv%20Hradec",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=rybn%C3%ADk%20Vajgar&query_place_id=ChIJp-fZod7RDEcRth6JbA2ypn4",
       },
       {
         id: "jindrichuv-hradec-h3",
         name: { ko: "크리자 기계 구유", en: "Krýza Mechanical Nativity" },
         description: { ko: "지역 박물관에 있는 대형 기계식 성탄 구유입니다.", en: "A huge mechanical nativity scene in the town museum." },
         image: "/highlights/jindrichuv-hradec-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muzeum%20Jind%C5%99ichohradecka",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muzeum%20Jind%C5%99ichohradecka&query_place_id=ChIJWSkNoyDODEcR_YR6wEZPxVY",
       },
       {
         id: "jindrichuv-hradec-h4",
         name: { ko: "좁은 궤도 열차", en: "Narrow-gauge railway" },
         description: { ko: "노바 비스트르지체까지 숲과 마을을 지나는 좁은 궤도 열차로, 여름엔 증기 기관차가 달립니다.", en: "A narrow-gauge line through woods and villages to Nová Bystřice, with steam trains in summer." },
         image: "/highlights/jindrichuv-hradec-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Jind%C5%99ichohradeck%C3%A9%20m%C3%ADstn%C3%AD%20dr%C3%A1hy",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C3%9Azkokolejka%20Jind%C5%99ich%C5%AFv%20Hradec&query_place_id=ChIJWVSyFinODEcRcVnwXUyCM_M",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -20449,7 +20449,7 @@ export const cities: City[] = [
         name: { ko: "성모 승천 성당 탑", en: "Church of the Assumption tower" },
         description: { ko: "광장 옆 성당 탑에 올라 마을 지붕들을 내려다봅니다.", en: "Climb the church tower beside the square for views over the roofs." },
         image: "/highlights/slavonice-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kostel%20Nanebevzet%C3%AD%20Panny%20Marie%20Slavonice",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=M%C4%9Bstsk%C3%A1%20v%C4%9B%C5%BE%20Slavonice&query_place_id=ChIJpZ57m7MtDUcRUkLAnzWZl6M",
       }
     ],
   },
@@ -20648,7 +20648,7 @@ export const cities: City[] = [
         name: { ko: "토마시 바타 기념관", en: "Tomáš Baťa Memorial" },
         description: { ko: "창업자를 기리는 유리 건물로, 바타 회사의 역사를 전시합니다.", en: "A glass pavilion honouring the founder, with the history of the Baťa company." },
         image: "/highlights/zlin-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pam%C3%A1tn%C3%ADk%20Tom%C3%A1%C5%A1e%20Bati",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pam%C3%A1tn%C3%ADk%20Tom%C3%A1%C5%A1e%20Bati&query_place_id=ChIJqZQqE09zE0cRtsxY73H3RlE",
       },
       {
         id: "zlin-h4",
@@ -20678,14 +20678,14 @@ export const cities: City[] = [
         name: { ko: "돌니 비트코비체", en: "Dolní Vítkovice" },
         description: { ko: "옛 용광로와 가스 탱크를 고친 단지로, 용광로 꼭대기 볼트 타워 전망대와 과학관이 있습니다.", en: "Former blast furnaces and a gasholder turned into a cultural quarter, with the Bolt Tower lookout atop a furnace and a science centre." },
         image: "/highlights/ostrava-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Doln%C3%AD%20oblast%20V%C3%ADtkovice",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Doln%C3%AD%20oblast%20V%C3%ADtkovice&query_place_id=ChIJY0px37TkE0cR4gbGE3K7HfY",
       },
       {
         id: "ostrava-h2",
         name: { ko: "신시청사 전망탑", en: "New Town Hall tower" },
         description: { ko: "1930년대 시청사의 높은 탑 전망대입니다.", en: "The lookout on the tall tower of the 1930s town hall." },
         image: "/highlights/ostrava-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Nov%C3%A1%20radnice%20Ostrava",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vyhl%C3%ADdkov%C3%A1%20v%C4%9B%C5%BE%20Nov%C3%A9%20radnice%20Ostrava&query_place_id=ChIJV-N66WnjE0cRqvZ8b1cQJIs",
       },
       {
         id: "ostrava-h3",
@@ -20699,7 +20699,7 @@ export const cities: City[] = [
         name: { ko: "란데크 공원 광산 박물관", en: "Landek Park Mining Museum" },
         description: { ko: "지하 갱도를 걷는 광산 박물관입니다.", en: "A mining museum where you go down into a gallery." },
         image: "/highlights/ostrava-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Landek%20Park",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Landek%20Park%20Ostrava&query_place_id=ChIJ45u_fFTjE0cR0T4ze0YJu1U",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -20729,21 +20729,21 @@ export const cities: City[] = [
         name: { ko: "목조 가옥 마을", en: "Timber village" },
         description: { ko: "언덕 비탈에 발라키아식 목조 가옥들이 모인 마을입니다.", en: "Wallachian timber houses clustered on the hillside." },
         image: "/highlights/stramberk-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=49.59145,18.11762",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=N%C3%A1m%C4%9Bst%C3%AD%20%C5%A0tramberk&query_place_id=ChIJeaWIB0btE0cRp0Kc-MC-3k4",
       },
       {
         id: "stramberk-h3",
         name: { ko: "시프카 동굴", en: "Šipka Cave" },
         description: { ko: "네안데르탈인 아이의 턱뼈가 발견된 석회 동굴입니다.", en: "A limestone cave where a Neanderthal child’s jaw was found." },
         image: "/highlights/stramberk-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Jeskyn%C4%9B%20%C5%A0ipka",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Jeskyn%C4%9B%20%C5%A0ipka&query_place_id=ChIJnzZ5NfvtE0cRHXxuOqhHqpA",
       },
       {
         id: "stramberk-h4",
         name: { ko: "타트라 기술 박물관 (코프르지브니체)", en: "Tatra Technical Museum (Kopřivnice)" },
         description: { ko: "트럭과 자동차를 만든 타트라의 박물관입니다.", en: "The museum of Tatra, maker of trucks and cars." },
         image: "/highlights/stramberk-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Technick%C3%A9%20muzeum%20Tatra%20Kop%C5%99ivnice",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Technick%C3%A9%20muzeum%20Tatra%20Kop%C5%99ivnice&query_place_id=ChIJ6Vq1SWDtE0cRVRmLVobfdjw",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -20810,7 +20810,7 @@ export const cities: City[] = [
         name: { ko: "온천 회랑과 빈첸트카 샘", en: "Spa colonnade & Vincentka spring" },
         description: { ko: "광천수를 마시는 회랑으로, 빈첸트카 샘이 유명합니다.", en: "The colonnade where people drink the mineral water, best known for the Vincentka spring." },
         image: "/highlights/luhacovice-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vincentka%20Luha%C4%8Dovice",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pramen%20Vincentka%20Luha%C4%8Dovice&query_place_id=ChIJ8VxoCCNvE0cRDpwcDOY_9SA",
       },
       {
         id: "luhacovice-h3",
@@ -20883,7 +20883,7 @@ export const cities: City[] = [
         name: { ko: "발라키아 야외 박물관", en: "Wallachian Open-Air Museum" },
         description: { ko: "목조 마을·물방앗간 골짜기·발라키아 마을 세 구역으로 된 야외 민속 박물관입니다.", en: "An open-air folk museum in three parts: the Wooden Town, the Mill Valley and the Wallachian Village." },
         image: "/highlights/roznov-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vala%C5%A1sk%C3%A9%20muzeum%20v%20p%C5%99%C3%ADrod%C4%9B",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Vala%C5%A1sk%C3%A9%20muzeum%20v%20p%C5%99%C3%ADrod%C4%9B&query_place_id=ChIJXbh8m8KOE0cRvPS-KDHH-v8",
       },
       {
         id: "roznov-h2",

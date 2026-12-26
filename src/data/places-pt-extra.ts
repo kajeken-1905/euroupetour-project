@@ -152,7 +152,7 @@ export const placesPTExtra: Place[] = [
   place('peso-da-regua-cafe-1', 'peso-da-regua', 'cafe', 'Galripo Brunch & Coffee', 'Avenida João Franco, Peso da Régua, Portugal', '강변의 브런치 카페.', 'Riverside brunch café.'),
 
   // —— lamego: restaurants, bakeries and cafés (2026-11-08) ——
-  place('lamego-fine_dining-1', 'lamego', 'fine_dining', 'Cozinha do Douro', 'Quinta Vale de Abraão, Samodães, 5100-758 Lamego, Portugal', '도루강 위 호텔의 현대 요리 레스토랑. 미쉐린 가이드 선정.', 'Contemporary cuisine in a hotel above the Douro. In the MICHELIN Guide.'),
+  place('lamego-fine_dining-1', 'lamego', 'fine_dining', 'Cozinha do Douro', 'Quinta Vale de Abraão, Samodães, 5100-758 Lamego, Portugal', '도루강 위 호텔의 현대 요리 레스토랑. 미쉐린 가이드 선정.', 'Contemporary cuisine in a hotel above the Douro. In the MICHELIN Guide.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Cozinha%20do%20Douro&query_place_id=ChIJF8o3v32tJA0RFJjqplxtZ70' }),
   place('lamego-bakery-1', 'lamego', 'bakery', 'Pastelaria da Sé', 'Rua Virgílio Correia 16, Lamego, Portugal', '대성당 옆 제과점.', 'Pastry shop by the cathedral.'),
   place('lamego-bakery-2', 'lamego', 'bakery', 'Pastelaria Scala', 'Avenida Visconde Guedes Teixeira 31, Lamego, Portugal', '시내 중심 제과점.', 'Pastry shop in the centre.'),
 
@@ -163,7 +163,7 @@ export const placesPTExtra: Place[] = [
 
   // —— viana-do-castelo: restaurants, bakeries and cafés (2026-11-08) ——
   place('viana-do-castelo-fine_dining-1', 'viana-do-castelo', 'fine_dining', 'Tasquinha da Linda', 'Rua dos Mareantes A-10, 4900-351 Viana do Castelo, Portugal', '항구 앞 해산물 식당. 미쉐린 가이드 선정.', 'Seafood restaurant by the harbour. In the MICHELIN Guide.'),
-  place('viana-do-castelo-bakery-1', 'viana-do-castelo', 'bakery', 'Pastelaria Natário', 'Rua Manuel Espregueira 37, Viana do Castelo, Portugal', '따뜻한 크림 과자 ‘볼라 드 베를림’으로 유명한 제과점.', 'Pastry shop famous for its warm cream-filled bolas de Berlim.'),
+  place('viana-do-castelo-bakery-1', 'viana-do-castelo', 'bakery', 'Pastelaria Natário', 'Rua Manuel Espregueira 37, Viana do Castelo, Portugal', '따뜻한 크림 과자 ‘볼라 드 베를림’으로 유명한 제과점.', 'Pastry shop famous for its warm cream-filled bolas de Berlim.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Manuel%20Nat%C3%A1rio&query_place_id=ChIJJZxVf_a2JQ0R6RRyQ3uxnoY' }),
   place('viana-do-castelo-bakery-2', 'viana-do-castelo', 'bakery', 'Confeitaria A Brasileira', 'Rua Sacadura Cabral 23, Viana do Castelo, Portugal', '구시가의 오래된 제과점.', 'Long-standing old-town confectioner.'),
   place('viana-do-castelo-cafe-1', 'viana-do-castelo', 'cafe', 'Peloton Café & Cycling', 'Rua do Poço 10, Viana do Castelo, Portugal', '자전거 테마 카페.', 'Cycling-themed café.'),
 
@@ -183,7 +183,7 @@ export const placesPTExtra: Place[] = [
   place('ericeira-fine_dining-1', 'ericeira', 'fine_dining', 'Mar d\'Areia', 'Rua da Fonte do Cabo 49, Ericeira, Portugal', '생선 요리 식당. 구글 지도 평점 4.6.', 'Fish restaurant. Rated 4.6 on Google Maps.'),
   place('ericeira-fine_dining-2', 'ericeira', 'fine_dining', 'Ribas Marisqueira', 'Rua Mendes Leal 32, Ericeira, Portugal', '해산물 식당. 구글 지도 평점 4.5.', 'Seafood restaurant. Rated 4.5 on Google Maps.'),
   place('ericeira-bakery-1', 'ericeira', 'bakery', 'Pastelaria Saloia', 'Rua Paroquial 9B, Ericeira, Portugal', '동네 제과점.', 'Neighbourhood pastry shop.'),
-  place('ericeira-bakery-2', 'ericeira', 'bakery', 'O Pãozinho das Marias', 'Rua Florêncio Granate 10, Ericeira, Portugal', '빵집 겸 카페.', 'Bakery-café.'),
+  place('ericeira-bakery-2', 'ericeira', 'bakery', 'O Pãozinho das Marias', 'Rua Florêncio Granate 10, Ericeira, Portugal', '빵집 겸 카페.', 'Bakery-café.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=O%20P%C3%A3ozinho%20das%20Marias&query_place_id=ChIJ5Tz64g4nHw0RpsCynCnSeRE' }),
   place('ericeira-cafe-1', 'ericeira', 'cafe', 'Tiger & Chick', 'Rua do Caldeira 37A, Ericeira, Portugal', '커피와 디저트 카페.', 'Coffee and treats café.'),
   place('ericeira-cafe-2', 'ericeira', 'cafe', 'Dear Rose Café', 'Rua de Santo António 12A, Ericeira, Portugal', '구시가 커피 가게.', 'Old-village coffee shop.'),
 
@@ -231,7 +231,7 @@ export const placesPTExtra: Place[] = [
   place('ponte-de-lima-bakery-2', 'ponte-de-lima', 'bakery', 'Pastelaria Confeitaria Bijou', 'Rua Inácio Perestrelo 32, Ponte de Lima, Portugal', '과자점. 구글 지도 평점 4.4(리뷰 159개).', 'Pastry shop. Rated 4.4 on Google Maps (159 reviews).'),
 
   // —— geres: restaurants, bakeries and cafés (2026-11-25) ——
-  place('geres-fine_dining-1', 'geres', 'fine_dining', 'Turismo', 'Rua Santa Marinha 294, Gerês, Portugal', '레스토랑. 구글 지도 평점 4.6(리뷰 829개).', 'Restaurant. Rated 4.6 on Google Maps (829 reviews).'),
+  place('geres-fine_dining-1', 'geres', 'fine_dining', 'Turismo', 'Rua Santa Marinha 294, Gerês, Portugal', '레스토랑. 구글 지도 평점 4.6(리뷰 829개).', 'Restaurant. Rated 4.6 on Google Maps (829 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Restaurante%20Turismo%20Ger%C3%AAs&query_place_id=ChIJf-BIIHAZJQ0R1AgfdKJ8bow' }),
   place('geres-fine_dining-2', 'geres', 'fine_dining', 'Petiscos da Bó Gusta', 'Rua Augusto Sérgio Almeida Maia 1, Gerês, Portugal', '레스토랑. 구글 지도 평점 4.3(리뷰 1221개).', 'Restaurant. Rated 4.3 on Google Maps (1221 reviews).'),
   place('geres-cafe-1', 'geres', 'cafe', 'Coffee Bridge', 'Avenida das Pontes 35, Gerês, Portugal', '카페. 구글 지도 평점 4.4(리뷰 1694개).', 'Café. Rated 4.4 on Google Maps (1694 reviews).'),
 
@@ -275,7 +275,7 @@ export const placesPTExtra: Place[] = [
   place('bucaco-fine_dining-1', 'bucaco', 'fine_dining', 'Restaurante Rei dos Leitões', 'EN1, Avenida da Restauração 17, 3050-382 Mealhada, Portugal', '메알랴다에 있는 새끼 돼지 통구이(레이탕) 레스토랑. 미쉐린 가이드 소개. 구글 지도 평점 4.3(리뷰 4714개).', 'Suckling-pig (leitão) restaurant in Mealhada. Listed in the MICHELIN Guide. Rated 4.3 on Google Maps (4714 reviews).'),
   place('bucaco-fine_dining-2', 'bucaco', 'fine_dining', 'Dona Sardinha', 'Rua Igreja 85, Luso, Portugal', '레스토랑. 구글 지도 평점 4.8(리뷰 541개).', 'Restaurant. Rated 4.8 on Google Maps (541 reviews).'),
   place('bucaco-fine_dining-3', 'bucaco', 'fine_dining', 'Pedra de Sal', 'Rua Dr. Francisco António Diniz 33, Luso, Portugal', '레스토랑. 구글 지도 평점 4.6(리뷰 1693개).', 'Restaurant. Rated 4.6 on Google Maps (1693 reviews).'),
-  place('bucaco-cafe-1', 'bucaco', 'cafe', 'Café Belo', 'Rua Principal 25, Luso, Portugal', '카페. 구글 지도 평점 4.7(리뷰 702개).', 'Café. Rated 4.7 on Google Maps (702 reviews).'),
+  place('bucaco-cafe-1', 'bucaco', 'cafe', 'Café Belo', 'Rua Principal 25, Luso, Portugal', '카페. 구글 지도 평점 4.7(리뷰 702개).', 'Café. Rated 4.7 on Google Maps (702 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Belo%20Luso&query_place_id=ChIJgVrPIJEBIw0RrkckXE6U9Xo' }),
 
   // —— almeida: restaurants, bakeries and cafés (2026-11-25) ——
   place('almeida-fine_dining-1', 'almeida', 'fine_dining', 'Paiol Bar', 'Rua da Cruz 5, Almeida, Portugal', '레스토랑. 구글 지도 평점 4.6(리뷰 103개).', 'Restaurant. Rated 4.6 on Google Maps (103 reviews).'),
@@ -311,7 +311,6 @@ export const placesPTExtra: Place[] = [
   place('silves-cafe-1', 'silves', 'cafe', 'd\'Brezel Coffee', 'Rua Francisco Pablos 1B, Silves, Portugal', '브런치 카페. 구글 지도 평점 4.9(리뷰 230개).', 'Brunch café. Rated 4.9 on Google Maps (230 reviews).'),
   place('silves-cafe-2', 'silves', 'cafe', 'Café & Companhia', 'Rua Elias Garcia 47, Silves, Portugal', '카페. 구글 지도 평점 4.7(리뷰 2170개).', 'Café. Rated 4.7 on Google Maps (2170 reviews).'),
   place('silves-cafe-3', 'silves', 'cafe', 'Café da Sé', 'Largo Jerónimo Osório 10A, Silves, Portugal', '카페. 구글 지도 평점 4.6(리뷰 430개).', 'Café. Rated 4.6 on Google Maps (430 reviews).'),
-  place('silves-cafe-4', 'silves', 'cafe', 'Café Inglês', 'Rua do Castelo 11, Silves, Portugal', '카페. 구글 지도 평점 4.5(리뷰 1949개).', 'Café. Rated 4.5 on Google Maps (1949 reviews).'),
 
   // —— albufeira: restaurants, bakeries and cafés (2026-11-25) ——
   place('albufeira-fine_dining-1', 'albufeira', 'fine_dining', 'Vila Joya', 'Estrada da Galé, 8200-416 Albufeira, Portugal', '현대 요리 레스토랑. 미쉐린 2스타.', 'Modern cuisine restaurant. Two MICHELIN stars.', { michelin: 'star2' }),
