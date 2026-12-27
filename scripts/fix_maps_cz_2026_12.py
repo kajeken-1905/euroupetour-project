@@ -3,9 +3,11 @@ place; Český Krumlov's old town goes to náměstí Svornosti, its rafting to a
 grammar school, Štramberk's houses to the square (was a coordinate). Kept: winter '임시 휴업'.
 plzen-h4: Google marks Patton Memorial '폐업함'; it closed on 1 June 2026 and reopens in 2027 at Klatovská 19
 (patton-memorial.cz, visitplzen.eu), so it is marked z: true in visit-central.ts and left out of the itinerary.
-Part 2: the 360 shops. Re-running is safe.
+Part 2 (2026-12-27): the 360 shops. Kept: 11 '임시 휴업'. Tusculum was listed under Mariánské Lázně but stands at
+Sadová 31 in Karlovy Vary (Google, visitczechia.com), so it moved there with a new id. Re-running is safe.
 Run from the repo root: PYTHONPATH=scripts python3 scripts/fix_maps_cz_2026_12.py"""
 import re
+from urllib.parse import quote
 
 from fix_maps_it_b1_2026_12 import url
 
@@ -52,6 +54,17 @@ S = {
     'luhacovice-h2': ('Pramen Vincentka Luhačovice', '0x47136f2308685cf1:0x20f53fe60c1c9c0e'),
     'roznov-h1': ('Valašské muzeum v přírodě', '0x47138ec29b7cb85d:0xfffac73128bef4bc'),
 }
+PL = {
+    'brno-bakery-3': ('William Thomas Artisan Bakery Josefská Brno', '0x4712955773769a7f:0x63af75cdeddb6e49'),
+    'olomouc-fine_dining-2': ('Long Story Short Eatery & Bakery Olomouc', '0x47124f5a17af69af:0xc6c6865b1819b5e'),
+    'litomysl-bakery-1': ('Pekařství a cukrářství Sázava Litomyšl', '0x470ded2447914bdd:0x90c177868411b6a3'),
+    'slavonice-cafe-3': ('Kafe hrnky Slavonice',),
+    'sumava-fine_dining-2': ('MOLO Restaurant Lipno', '0x47737b3ff9f21ab3:0xac698703b6306fee'),
+    'liberec-cafe-4': ('Fofr Kafe Liberec', '0x4709369f5a0ce385:0xc3bd21144681aab4'),
+    'roznov-bakery-2': ('Darina Bakery Rožnov pod Radhoštěm', '0x47138f1ee8baaecd:0xebe2617ff73b74f6'),
+}
+# Google '폐업함'. Baroque and Albert Malek: also inactive on firmy.cz; Café bar K2: no recent evidence
+GONE = ['kuks-fine_dining-2', 'adrspach-cafe-2', 'roznov-fine_dining-4']
 
 if __name__ == '__main__':
     F = 'src/data/cities.ts'
@@ -60,4 +73,25 @@ if __name__ == '__main__':
         t, c = re.subn(r'(id: "%s",\n(?:(?!\n      \},).)*?mapsUrl: ")([^"]*)"' % re.escape(k), lambda m: m[1] + url(*q) + '"', t, count=1, flags=re.S)
         assert c == 1, k
     open(F, 'w', encoding='utf-8').write(t)
-    print(len(S), 'sights')
+    F = 'src/data/places-cz-extra.ts'
+    t = open(F, encoding='utf-8').read()
+    for k, q in PL.items():
+        u = url(*q) if len(q) == 2 else 'https://www.google.com/maps/search/?api=1&query=' + quote(q[0])
+        line = re.search(r"  place\('%s',[^\n]*\n" % re.escape(k), t)[0].rstrip('\n')
+        if 'mapsUrl:' in line:
+            new = re.sub(r"mapsUrl: '[^']*'", lambda m: "mapsUrl: '%s'" % u, line)
+        elif line.rstrip(',').endswith('})'):
+            new = line.rstrip(',')[:-2].rstrip() + ", mapsUrl: '%s' })," % u
+        else:
+            new = line.rstrip(',')[:-1] + ", { mapsUrl: '%s' })," % u
+        t = t.replace(line, new)
+    for k in GONE:
+        t = re.sub(r"  place\('%s',[^\n]*\n" % re.escape(k), '', t)
+    m = re.search(r"  place\('marianske-lazne-fine_dining-1',[^\n]*\n", t)
+    if m:
+        t = t.replace(m[0], '')
+        new = m[0].replace("'marianske-lazne-fine_dining-1', 'marianske-lazne'", "'karlovy-vary-fine_dining-4', 'karlovy-vary'")
+        new = new.replace('Sadová 31, Mariánské Lázně, Czechia', 'Sadová 31, 360 01 Karlovy Vary, Czechia')
+        t = re.sub(r"(  place\('karlovy-vary-fine_dining-3',[^\n]*\n)", lambda x: x[1] + new, t)
+    open(F, 'w', encoding='utf-8').write(t)
+    print(len(S), 'sights,', len(PL), 'shop links,', len(GONE), 'removed')

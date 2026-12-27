@@ -20,7 +20,7 @@ export const placesCZExtra: Place[] = [
   place('brno-fine_dining-2', 'brno', 'fine_dining', 'Borgo Agnese', 'Kopečná 980/43, 602 00 Brno', '2008년 문을 연 지중해 요리 레스토랑. 13세기 교회 유적이 남은 건물에 있습니다. 예약을 권합니다.', 'Mediterranean restaurant opened in 2008 in a building that incorporates remains of a 13th-century church; booking advised.'),
   place('brno-fine_dining-3', 'brno', 'fine_dining', 'Vittorio Restaurant', 'Pekařská 398/4, 602 00 Brno', '시내 중심의 지중해풍 레스토랑. 테이스팅 메뉴가 있고 일요일은 쉽니다.', 'Mediterranean-inspired restaurant in central Brno with a tasting menu; closed Sundays.'),
   place('brno-bakery-1', 'brno', 'bakery', 'Matějovo pekařství', 'Zelný trh, 602 00 Brno', '젤니 트르흐 광장의 체코 빵집 체인 매장.', 'Zelný trh branch of a Czech bakery chain.'),
-  place('brno-bakery-3', 'brno', 'bakery', 'William Thomas Artisan Bakery', 'Josefská 492/2, 602 00 Brno', '2016년 차고에서 시작한 브르노 수제 빵집. 버터 크루아상이 알려져 있고 2층에 셀프 좌석이 있습니다.', 'Brno craft bakery that started in a garage in 2016, known for its butter croissant, with self-service seating upstairs.'),
+  place('brno-bakery-3', 'brno', 'bakery', 'William Thomas Artisan Bakery', 'Josefská 492/2, 602 00 Brno', '2016년 차고에서 시작한 브르노 수제 빵집. 버터 크루아상이 알려져 있고 2층에 셀프 좌석이 있습니다.', 'Brno craft bakery that started in a garage in 2016, known for its butter croissant, with self-service seating upstairs.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=William%20Thomas%20Artisan%20Bakery%20Josefsk%C3%A1%20Brno&query_place_id=ChIJf5p2c1eVEkcRSW7b7c11r2M' }),
   place('brno-cafe-1', 'brno', 'cafe', 'SKØG Urban Hub', 'Dominikánské náměstí 187/5, 602 00 Brno', '카페·바·로스터리·문화 공간을 겸한 곳. 커피와 팬케이크·버거가 있고 저녁엔 칵테일을 냅니다.', 'Café, bar, roastery and culture space with coffee, pancakes and burgers, and cocktails in the evening.', { image: '/places/brno-cafe-1.jpg' }),
   place('brno-cafe-2', 'brno', 'cafe', 'Monogram Espresso Bar', 'Kapucínské náměstí 310/12, 602 00 Brno', '체코 바리스타 챔피언이 운영하는 아주 작은 에스프레소 바.', 'Tiny espresso bar run by a Czech barista champion.'),
   place('brno-cafe-3', 'brno', 'cafe', 'Caffé del Saggio', 'Helceletova 232/4, 602 00 Brno', '1920년대풍으로 꾸민 작은 카페. 직접 볶은 원두를 팝니다.', 'Small 1920s-style café selling its own roasted coffee.'),
@@ -38,6 +38,7 @@ export const placesCZExtra: Place[] = [
   place('karlovy-vary-fine_dining-1', 'karlovy-vary', 'fine_dining', 'Promenáda', 'Tržiště 31, 360 01 Karlovy Vary, Czechia', '트르주니 콜로나다 옆 프로메나다 호텔의 레스토랑. 현대적인 체코 요리를 냅니다.', 'Restaurant of the Promenáda hotel next to the Market Colonnade, serving modern Czech cooking.'),
   place('karlovy-vary-fine_dining-2', 'karlovy-vary', 'fine_dining', 'Staroslovanská kuchyně Karlovy Vary', 'Moskevská 1010/18, 360 01 Karlovy Vary', '옛 슬라브풍 식당. 보르시·샤슬릭·펠메니와 직접 빚은 맥주를 냅니다.', 'Old-Slavic-themed restaurant serving borscht, shashlik, pelmeni and house-brewed beer.'),
   place('karlovy-vary-fine_dining-3', 'karlovy-vary', 'fine_dining', 'Restaurace La Hospoda Karlovy Vary', 'nábř. J. Palacha 1024/26, 360 01 Karlovy Vary', '체코 전통 요리를 현대적으로 내는 필스너 맥주 식당.', 'Pilsner beer restaurant serving traditional Czech dishes in a modern style.'),
+  place('karlovy-vary-fine_dining-4', 'karlovy-vary', 'fine_dining', 'Restaurace Tusculum', 'Sadová 31, 360 01 Karlovy Vary, Czechia', '현대 요리 레스토랑. 구글 지도 평점 4.8(리뷰 1262개).', 'Modern cuisine restaurant. Rated 4.8 on Google Maps (1262 reviews).'),
   place('karlovy-vary-bakery-1', 'karlovy-vary', 'bakery', 'Just Cake', 'Dr. Engla 1065/4, 360 01 Karlovy Vary', '자매가 운영하는 케이크 가게. 지역 재료로 파블로바 등 디저트를 만듭니다.', 'Cake shop run by two sisters, making pavlova and other desserts with mostly local ingredients.'),
   place('karlovy-vary-bakery-2', 'karlovy-vary', 'bakery', 'Parisienne - sweet desserts & café', 'Moskevská 20, 360 01 Karlovy Vary', '주인이 매일 케이크와 과자를 만드는 디저트 카페. 아침 메뉴와 커피도 있습니다.', 'Dessert café where the owner bakes cakes and pastries daily, also serving breakfast and coffee.'),
   place('karlovy-vary-cafe-1', 'karlovy-vary', 'cafe', 'Café Pupp', 'Mírové náměstí 2, 360 01 Karlovy Vary, Czech Republic', '그랜드호텔 푸프의 카페. 창업자 레시피로 만든 푸프 케이크를 냅니다.', 'Café of the Grandhotel Pupp, serving Pupp cake made to the founder’s recipe.', { image: '/places/karlovy-vary-cafe-1.jpg' }),
@@ -56,7 +57,7 @@ export const placesCZExtra: Place[] = [
 
   // —— olomouc ——
   place('olomouc-fine_dining-1', 'olomouc', 'fine_dining', 'Entrée', 'Ostravská 1, 779 00 Olomouc', '모던 요리를 내는 올로모우츠의 미쉐린 1스타 레스토랑.', 'Olomouc’s One-Michelin-star restaurant of modern cooking.', { michelin: 'star1' }),
-  place('olomouc-fine_dining-2', 'olomouc', 'fine_dining', 'Long Story Short Eatery & Bakery', 'Koželužská 945/31, 779 00 Olomouc', '직접 구운 빵과 모던 요리를 내는 식당 겸 빵집. 미쉐린 빕 구르망.', 'Eatery and bakery with its own bread and modern dishes. Michelin Bib Gourmand.', { michelin: 'bib' }),
+  place('olomouc-fine_dining-2', 'olomouc', 'fine_dining', 'Long Story Short Eatery & Bakery', 'Koželužská 945/31, 779 00 Olomouc', '직접 구운 빵과 모던 요리를 내는 식당 겸 빵집. 미쉐린 빕 구르망.', 'Eatery and bakery with its own bread and modern dishes. Michelin Bib Gourmand.', { michelin: 'bib', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Long%20Story%20Short%20Eatery%20%26%20Bakery%20Olomouc&query_place_id=ChIJr2mvF1pPEkcRXpuBsWVobAw' }),
   place('olomouc-fine_dining-3', 'olomouc', 'fine_dining', 'STeaK Restaurant', 'Lipenská 11/7, 779 00 Olomouc', '그릴 스테이크 레스토랑. 미쉐린 가이드 선정.', 'Grill and steak restaurant. In the MICHELIN Guide.'),
   place('olomouc-bakery-1', 'olomouc', 'bakery', 'Pekařství Sázava', 'Ostružnická 343, 779 00 Olomouc', '구시가 오스트루주니츠카 거리의 빵집.', 'Bakery on Ostružnická street in the old town.'),
   place('olomouc-cafe-1', 'olomouc', 'cafe', 'Pikola espresso bar', 'Ostružnická 337/30, 779 00 Olomouc', '구시가 오스트루주니츠카 거리의 에스프레소 바.', 'Espresso bar on Ostružnická street in the old town.'),
@@ -126,7 +127,7 @@ export const placesCZExtra: Place[] = [
   place('litomysl-fine_dining-1', 'litomysl', 'fine_dining', 'Bohém', 'Šantovo náměstí 181, 570 01 Litomyšl', '리토미슬의 향토 요리 식당으로 미쉐린 가이드에 실려 있습니다. 구글 지도 평점 4.6.', 'Regional-cuisine restaurant in Litomyšl, listed in the MICHELIN Guide. Rated 4.6 on Google Maps.'),
   place('litomysl-fine_dining-2', 'litomysl', 'fine_dining', 'Restaurace U Kolji', 'Mařákova 365, 570 01 Litomyšl', '리토미슬의 우크라이나 요리 식당. 구글 지도 평점 4.6.', 'Ukrainian restaurant in Litomyšl. Rated 4.6 on Google Maps.'),
   place('litomysl-fine_dining-3', 'litomysl', 'fine_dining', 'Restaurace a café U medvěda', 'Na Lánech 764, 570 01 Litomyšl', '리토미슬의 체코 식당 겸 카페. 구글 지도 평점 4.4.', 'Czech restaurant and café in Litomyšl. Rated 4.4 on Google Maps.'),
-  place('litomysl-bakery-1', 'litomysl', 'bakery', 'Pekařství a cukrářství Sázava', 'Smetanovo náměstí 108, 570 01 Litomyšl', '광장의 빵집 겸 제과점. 구글 지도 평점 4.7.', 'Bakery and patisserie on the main square. Rated 4.7 on Google Maps.'),
+  place('litomysl-bakery-1', 'litomysl', 'bakery', 'Pekařství a cukrářství Sázava', 'Smetanovo náměstí 108, 570 01 Litomyšl', '광장의 빵집 겸 제과점. 구글 지도 평점 4.7.', 'Bakery and patisserie on the main square. Rated 4.7 on Google Maps.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Peka%C5%99stv%C3%AD%20a%20cukr%C3%A1%C5%99stv%C3%AD%20S%C3%A1zava%20Litomy%C5%A1l&query_place_id=ChIJ3UuRRyTtDUcRo7YRhIZ3wZA' }),
   place('litomysl-bakery-2', 'litomysl', 'bakery', 'Makronky Diana Mauerová', 'Smetanovo náměstí 139, 570 01 Litomyšl', '광장의 마카롱 가게. 구글 지도 평점 4.9.', 'Macaron shop on the main square. Rated 4.9 on Google Maps.'),
   place('litomysl-cafe-1', 'litomysl', 'cafe', 'Kafemysl', 'Smetanovo náměstí 100, 570 01 Litomyšl', '광장의 카페. 구글 지도 평점 4.8.', 'Café on the main square. Rated 4.8 on Google Maps.'),
   place('litomysl-cafe-2', 'litomysl', 'cafe', 'Dvorek Litomyšl', 'Smetanovo náměstí 129, 570 01 Litomyšl', '광장 안뜰의 카페. 구글 지도 평점 4.8.', 'Courtyard café on the main square. Rated 4.8 on Google Maps.'),
@@ -222,16 +223,15 @@ export const placesCZExtra: Place[] = [
   place('slavonice-bakery-1', 'slavonice', 'bakery', 'Pekařství Peros', 'Úvoz 121, Slavonice, Czechia', '빵집. 구글 지도 평점 4.8(리뷰 106개).', 'Bakery. Rated 4.8 on Google Maps (106 reviews).'),
   place('slavonice-cafe-1', 'slavonice', 'cafe', 'Kavárna U nás doma', 'Horní nám. 526, Slavonice, Czechia', '카페. 구글 지도 평점 4.5(리뷰 304개).', 'Café. Rated 4.5 on Google Maps (304 reviews).'),
   place('slavonice-cafe-2', 'slavonice', 'cafe', 'Atomika Kavárna & Bar', 'Horní nám. 532, Slavonice, Czechia', '카페. 구글 지도 평점 4.5(리뷰 105개).', 'Café. Rated 4.5 on Google Maps (105 reviews).'),
-  place('slavonice-cafe-3', 'slavonice', 'cafe', 'Kafe hrnky', 'nám. Míru 465, Slavonice, Czechia', '카페. 구글 지도 평점 4.4(리뷰 140개).', 'Café. Rated 4.4 on Google Maps (140 reviews).'),
+  place('slavonice-cafe-3', 'slavonice', 'cafe', 'Kafe hrnky', 'nám. Míru 465, Slavonice, Czechia', '카페. 구글 지도 평점 4.4(리뷰 140개).', 'Café. Rated 4.4 on Google Maps (140 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Kafe%20hrnky%20Slavonice' }),
 
   // —— sumava: restaurants, bakeries and cafés (2026-11-27) ——
   place('sumava-fine_dining-1', 'sumava', 'fine_dining', 'Restaurace Star Lipno', 'Kobylnice 49, Kobylnice, Lipno nad Vltavou, Czechia', '코빌니체에 있는 체코 요리 레스토랑. 구글 지도 평점 4.7(리뷰 392개).', 'Czech restaurant in Kobylnice. Rated 4.7 on Google Maps (392 reviews).'),
-  place('sumava-fine_dining-2', 'sumava', 'fine_dining', 'MOLO Restaurant', 'Lipno nad Vltavou 517, Czechia', '현대 요리 레스토랑. 구글 지도 평점 4.5(리뷰 450개).', 'Modern cuisine restaurant. Rated 4.5 on Google Maps (450 reviews).'),
+  place('sumava-fine_dining-2', 'sumava', 'fine_dining', 'MOLO Restaurant', 'Lipno nad Vltavou 517, Czechia', '현대 요리 레스토랑. 구글 지도 평점 4.5(리뷰 450개).', 'Modern cuisine restaurant. Rated 4.5 on Google Maps (450 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=MOLO%20Restaurant%20Lipno&query_place_id=ChIJsxry-T97c0cR7m8wtgOHaaw' }),
   place('sumava-fine_dining-3', 'sumava', 'fine_dining', 'Admirál - Restaurace', 'Lipno nad Vltavou 92, Czechia', '체코 요리 레스토랑. 구글 지도 평점 4.3(리뷰 1182개).', 'Czech restaurant. Rated 4.3 on Google Maps (1182 reviews).'),
   place('sumava-bakery-1', 'sumava', 'bakery', 'Cukrárna U Kostela Frymburk', 'Frymburk 37, Frymburk, Lipno nad Vltavou, Czechia', '프림부르크에 있는 케이크 가게. 구글 지도 평점 4.6(리뷰 355개).', 'Cake shop in Frymburk. Rated 4.6 on Google Maps (355 reviews).'),
 
   // —— marianske-lazne: restaurants, bakeries and cafés (2026-11-27) ——
-  place('marianske-lazne-fine_dining-1', 'marianske-lazne', 'fine_dining', 'Restaurace Tusculum', 'Sadová 31, Mariánské Lázně, Czechia', '현대 요리 레스토랑. 구글 지도 평점 4.8(리뷰 1262개).', 'Modern cuisine restaurant. Rated 4.8 on Google Maps (1262 reviews).'),
   place('marianske-lazne-fine_dining-2', 'marianske-lazne', 'fine_dining', 'Restaurace U Opata', 'Ibsenova 92/2, Mariánské Lázně, Czechia', '현대 요리 레스토랑. 구글 지도 평점 4.7(리뷰 344개).', 'Modern cuisine restaurant. Rated 4.7 on Google Maps (344 reviews).'),
   place('marianske-lazne-fine_dining-3', 'marianske-lazne', 'fine_dining', 'Česká hospůdka', 'Klíčová 179/10, Mariánské Lázně, Czechia', '체코 요리 레스토랑. 구글 지도 평점 4.7(리뷰 4833개).', 'Czech restaurant. Rated 4.7 on Google Maps (4833 reviews).'),
   place('marianske-lazne-fine_dining-4', 'marianske-lazne', 'fine_dining', 'Restaurant Kamenný dvůr', 'Hlavní tř. 396, Mariánské Lázně, Czechia', '체코 요리 레스토랑. 구글 지도 평점 4.6(리뷰 1181개).', 'Czech restaurant. Rated 4.6 on Google Maps (1181 reviews).'),
@@ -278,7 +278,7 @@ export const placesCZExtra: Place[] = [
   place('liberec-cafe-1', 'liberec', 'cafe', 'VITA Café Bistro', 'Zhořelecká 414/19, Liberec, Czechia', '카페. 구글 지도 평점 4.8(리뷰 679개).', 'Café. Rated 4.8 on Google Maps (679 reviews).'),
   place('liberec-cafe-2', 'liberec', 'cafe', 'Jedno Kafe', 'Frýdlantská 1321, Liberec, Czechia', '카페. 구글 지도 평점 4.8(리뷰 457개).', 'Café. Rated 4.8 on Google Maps (457 reviews).'),
   place('liberec-cafe-3', 'liberec', 'cafe', 'Kavárna Bez konceptu', 'Husova 1094, Liberec, Czechia', '카페. 구글 지도 평점 4.7(리뷰 1735개).', 'Café. Rated 4.7 on Google Maps (1735 reviews).'),
-  place('liberec-cafe-4', 'liberec', 'cafe', 'Fofr Kafe', 'nám. Dr. E. Beneše 13/16, Liberec, Czechia', '카페. 구글 지도 평점 4.7(리뷰 693개).', 'Café. Rated 4.7 on Google Maps (693 reviews).'),
+  place('liberec-cafe-4', 'liberec', 'cafe', 'Fofr Kafe', 'nám. Dr. E. Beneše 13/16, Liberec, Czechia', '카페. 구글 지도 평점 4.7(리뷰 693개).', 'Café. Rated 4.7 on Google Maps (693 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Fofr%20Kafe%20Liberec&query_place_id=ChIJheMMWp82CUcRtKqBRhQhvcM' }),
   place('liberec-cafe-5', 'liberec', 'cafe', 'Wink Café', 'nám. Tržní 876/11, Liberec, Czechia', '카페. 구글 지도 평점 4.7(리뷰 427개).', 'Café. Rated 4.7 on Google Maps (427 reviews).'),
 
   // —— hradec-kralove: restaurants, bakeries and cafés (2026-11-27) ——
@@ -295,7 +295,6 @@ export const placesCZExtra: Place[] = [
 
   // —— kuks: restaurants, bakeries and cafés (2026-11-27) ——
   place('kuks-fine_dining-1', 'kuks', 'fine_dining', 'Lavender Kuks', 'Kuks 80, Czechia', '레스토랑. 구글 지도 평점 4.6(리뷰 172개).', 'Restaurant. Rated 4.6 on Google Maps (172 reviews).'),
-  place('kuks-fine_dining-2', 'kuks', 'fine_dining', 'Restaurant Baroque', 'Kuks 57, Czechia', '레스토랑. 구글 지도 평점 4.4(리뷰 913개).', 'Restaurant. Rated 4.4 on Google Maps (913 reviews).'),
   place('kuks-cafe-1', 'kuks', 'cafe', 'LoriCafé Kuks', 'Kuks 90, Czechia', '카페. 구글 지도 평점 4.8(리뷰 985개).', 'Café. Rated 4.8 on Google Maps (985 reviews).'),
 
   // —— adrspach: restaurants, bakeries and cafés (2026-11-27) ——
@@ -304,7 +303,6 @@ export const placesCZExtra: Place[] = [
   place('adrspach-fine_dining-3', 'adrspach', 'fine_dining', 'Hostinec U Tošováka', 'Dolní Adršpach 68, Czechia', '레스토랑. 구글 지도 평점 4.4(리뷰 1856개).', 'Restaurant. Rated 4.4 on Google Maps (1856 reviews).'),
   place('adrspach-fine_dining-4', 'adrspach', 'fine_dining', 'Skalní Mlýn Adršpach', 'Adršpach, Czechia', '레스토랑. 구글 지도 평점 4.3(리뷰 1478개).', 'Restaurant. Rated 4.3 on Google Maps (1478 reviews).'),
   place('adrspach-cafe-1', 'adrspach', 'cafe', 'Café & Bistro Na kus řeči', 'Zámecká 22, Adršpach, Czechia', '카페. 구글 지도 평점 4.8(리뷰 642개).', 'Café. Rated 4.8 on Google Maps (642 reviews).'),
-  place('adrspach-cafe-2', 'adrspach', 'cafe', 'Café bar K2', 'Dolní Adršpach 128, Czechia', '카페. 구글 지도 평점 4.5(리뷰 707개).', 'Café. Rated 4.5 on Google Maps (707 reviews).'),
 
   // —— krkonose: restaurants, bakeries and cafés (2026-11-27) ——
   place('krkonose-fine_dining-1', 'krkonose', 'fine_dining', 'Soyka', 'Bedřichov 52, 543 51 Špindlerův Mlýn, Czechia', '레스토랑. 미쉐린 가이드 소개. 구글 지도 평점 4.6(리뷰 348개).', 'Restaurant. Listed in the MICHELIN Guide. Rated 4.6 on Google Maps (348 reviews).'),
@@ -416,10 +414,9 @@ export const placesCZExtra: Place[] = [
   place('roznov-fine_dining-1', 'roznov', 'fine_dining', 'TAT Bistro', 'Meziříčská 730, Rožnov pod Radhoštěm, Czechia', '비스트로. 구글 지도 평점 4.8(리뷰 203개).', 'Bistro. Rated 4.8 on Google Maps (203 reviews).'),
   place('roznov-fine_dining-2', 'roznov', 'fine_dining', 'Koliba na Pasekách', 'Rožnov pod Radhoštěm 2675, Czechia', '레스토랑. 구글 지도 평점 4.6(리뷰 285개).', 'Restaurant. Rated 4.6 on Google Maps (285 reviews).'),
   place('roznov-fine_dining-3', 'roznov', 'fine_dining', 'Pivnice Harcovna', 'Tylovice 1884, Rožnov pod Radhoštěm, Czechia', '직접 맥주를 빚는 양조장 식당. 구글 지도 평점 4.6(리뷰 878개).', 'Brewpub restaurant. Rated 4.6 on Google Maps (878 reviews).'),
-  place('roznov-fine_dining-4', 'roznov', 'fine_dining', 'Albert Malek Restaurant', 'Pivovarská 6, Rožnov pod Radhoštěm, Czechia', '레스토랑. 구글 지도 평점 4.5(리뷰 241개).', 'Restaurant. Rated 4.5 on Google Maps (241 reviews).'),
   place('roznov-fine_dining-5', 'roznov', 'fine_dining', 'Rožnovský pivovar', 'Pivovarská 6, Rožnov pod Radhoštěm, Czechia', '직접 맥주를 빚는 양조장 식당. 구글 지도 평점 4.4(리뷰 3448개).', 'Brewpub restaurant. Rated 4.4 on Google Maps (3448 reviews).'),
   place('roznov-bakery-1', 'roznov', 'bakery', 'Arete Bakery', 'Masarykovo nám. 130, Rožnov pod Radhoštěm, Czechia', '빵집. 구글 지도 평점 4.7(리뷰 171개).', 'Bakery. Rated 4.7 on Google Maps (171 reviews).'),
-  place('roznov-bakery-2', 'roznov', 'bakery', 'Darina Bakery Bistro & Café', 'Nádražní 624, Rožnov pod Radhoštěm, Czechia', '빵집. 구글 지도 평점 4.6(리뷰 86개).', 'Bakery. Rated 4.6 on Google Maps (86 reviews).'),
+  place('roznov-bakery-2', 'roznov', 'bakery', 'Darina Bakery Bistro & Café', 'Nádražní 624, Rožnov pod Radhoštěm, Czechia', '빵집. 구글 지도 평점 4.6(리뷰 86개).', 'Bakery. Rated 4.6 on Google Maps (86 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Darina%20Bakery%20Ro%C5%BEnov%20pod%20Radho%C5%A1t%C4%9Bm&query_place_id=ChIJza666B6PE0cR9nQ7939h4us' }),
   place('roznov-cafe-1', 'roznov', 'cafe', 'Janniecs Coffee Shop', 'Bezručova 211, Rožnov pod Radhoštěm, Czechia', '카페. 구글 지도 평점 4.7(리뷰 350개).', 'Café. Rated 4.7 on Google Maps (350 reviews).'),
   place('roznov-cafe-2', 'roznov', 'cafe', 'Kaféčko', 'Pivovarská 2187, Rožnov pod Radhoštěm, Czechia', '카페. 구글 지도 평점 4.6(리뷰 639개).', 'Café. Rated 4.6 on Google Maps (639 reviews).'),
 
