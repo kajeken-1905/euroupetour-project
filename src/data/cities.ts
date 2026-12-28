@@ -59118,7 +59118,7 @@ export const cities: City[] = [
         name: { ko: "신시가와 바르바칸", en: "New Town & Barbican" },
         description: { ko: "구시가 북쪽 성벽의 바르바칸을 지나 이어지는 신시가로, 마리 퀴리 생가 박물관이 있습니다.", en: "The New Town beyond the Barbican in the Old Town’s northern walls, home to the Marie Curie birthplace museum." },
         image: "/highlights/warsaw-10.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Barbakan%20Warszawa",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Barbakan%20Warszawa&query_place_id=ChIJ1_09oG_MHkcRRLW3mlq52Ng",
         group: { ko: "구시가와 신시가", en: "Old Town & New Town" },
       },
       {
@@ -59142,7 +59142,7 @@ export const cities: City[] = [
         name: { ko: "크라쿠프스키에 프셰드미에시치에 거리", en: "Krakowskie Przedmieście" },
         description: { ko: "구시가에서 남쪽으로 뻗은 ‘왕의 길’의 첫 구간으로, 대통령궁·바르샤바 대학·성 십자가 성당(쇼팽의 심장)이 늘어섭니다.", en: "The first stretch of the Royal Route south from the Old Town, lined with the Presidential Palace, the University and Holy Cross Church, where Chopin’s heart lies." },
         image: "/highlights/warsaw-9.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Krakowskie%20Przedmie%C5%9Bcie%20Warszawa",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pa%C5%82ac%20Prezydencki%20Warszawa&query_place_id=ChIJP2sURGfMHkcR9sYNrY7d1Ck",
         group: { ko: "왕의 길", en: "Royal Route" },
       },
       {
@@ -59230,7 +59230,7 @@ export const cities: City[] = [
         name: { ko: "빌라누프 궁전", en: "Wilanów Palace" },
         description: { ko: "얀 3세 소비에스키 왕의 여름 궁전으로, 바로크 정원과 함께 ‘폴란드의 베르사유’라 불립니다.", en: "The summer palace of King John III Sobieski, called Poland’s Versailles for its Baroque gardens." },
         image: "/highlights/warsaw-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Wilan%C3%B3w%20Palace",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muzeum%20Pa%C5%82acu%20Kr%C3%B3la%20Jana%20III%20w%20Wilanowie&query_place_id=ChIJ6xic6UAtGUcRIVWoCEyUf1A",
         group: { ko: "와지엔키와 빌라누프", en: "Łazienki & Wilanów" },
       },
     ],
@@ -59253,7 +59253,7 @@ export const cities: City[] = [
         name: { ko: "플워츠 대성당", en: "Płock Cathedral" },
         description: { ko: "비스와강 언덕 위의 대성당으로, 브와디스와프 헤르만과 볼레스와프 3세 왕이 묻혀 있습니다.", en: "The cathedral on the Vistula bluff, burial place of Władysław Herman and Bolesław III." },
         image: "/highlights/plock-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bazylika%20katedralna%20P%C5%82ock",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Katedra%20P%C5%82ock&query_place_id=ChIJo1Zdsgp6HEcR14ZLXRGkYtc",
       },
       {
         id: "plock-h2",
@@ -59274,7 +59274,7 @@ export const cities: City[] = [
         name: { ko: "툼스카 거리", en: "Tumska Street" },
         description: { ko: "구시가와 신시가를 잇는 보행자 거리입니다.", en: "The pedestrian street linking the old and new town." },
         image: "/highlights/plock-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tumska%20P%C5%82ock",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muzeum%20Mazowieckie%20P%C5%82ock&query_place_id=ChIJVwsLtJ9wHEcRIusdg7Hl68k",
       }
     ],
   },
@@ -59296,7 +59296,7 @@ export const cities: City[] = [
         name: { ko: "표트르코프스카 거리", en: "Piotrkowska Street" },
         description: { ko: "유럽에서 손꼽히게 긴 보행자 거리로, 공장주들의 저택과 카페, 거리 조형물이 이어집니다.", en: "One of Europe’s longest pedestrian streets, lined with factory owners’ mansions, cafés and street sculptures." },
         image: "/highlights/lodz-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Piotrkowska%20%C5%81%C3%B3d%C5%BA",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Piotrkowska%20Promenade%20%C5%81%C3%B3d%C5%BA&query_place_id=ChIJgZZzutY0GkcRu5Xw6vWPoZs",
       },
       {
         id: "lodz-h2",
@@ -59331,7 +59331,7 @@ export const cities: City[] = [
         name: { ko: "EC1 우치", en: "EC1 Łódź" },
         description: { ko: "옛 화력 발전소를 바꾼 과학·기술 센터와 천체 투영관입니다.", en: "A former power station turned science and technology centre with a planetarium." },
         image: "/highlights/lodz-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=EC1%20%C5%81%C3%B3d%C5%BA",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=EC1%20%C5%81%C3%B3d%C5%BA%20City%20of%20Culture&query_place_id=ChIJt6cxESzLG0cR2BgqHho5Y-4",
       },
     ],
   },
@@ -59411,7 +59411,7 @@ export const cities: City[] = [
         name: { ko: "팔미아르니아", en: "Palm House" },
         description: { ko: "포도밭 언덕 위의 온실로, 열대 식물과 식당이 있습니다.", en: "A glasshouse on the vineyard hill, with tropical plants and a restaurant." },
         image: "/highlights/zielona-gora-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Palmiarnia%20Zielona%20G%C3%B3ra",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Palmiarnia%20Zielona%20G%C3%B3ra&query_place_id=ChIJC2gzfwATBkcRXklJCW51Kjw",
       },
       {
         id: "zielona-gora-h4",
@@ -59462,7 +59462,7 @@ export const cities: City[] = [
         name: { ko: "아르카디아 공원", en: "Arkadia Park" },
         description: { ko: "18세기 말 헬레나 라지비우가 만든 낭만주의 정원으로, 신전과 인공 폐허가 흩어져 있습니다.", en: "A Romantic garden created in the late 18th century by Helena Radziwiłł, scattered with temples and follies." },
         image: "/highlights/lowicz-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Park%20w%20Arkadii",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Park%20Romantyczny%20w%20Arkadii&query_place_id=ChIJWaFFgcjmG0cRgxvFojJhfR8",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -59549,7 +59549,7 @@ export const cities: City[] = [
         name: { ko: "포드구지와 게토 영웅 광장", en: "Podgórze & Ghetto Heroes Square" },
         description: { ko: "비스와강 건너편 옛 유대인 게토 자리로, 빈 의자 조형물이 늘어선 광장과 ‘독수리 약국’ 박물관이 있습니다.", en: "The former Jewish ghetto across the Vistula, with the square of empty chairs and the Eagle Pharmacy museum." },
         image: "/highlights/krakow-12.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plac%20Bohater%C3%B3w%20Getta%20Krak%C3%B3w",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Apteka%20pod%20Or%C5%82em%20Krak%C3%B3w&query_place_id=ChIJ34YvSURbFkcRRrFRmfKUu-s",
         group: { ko: "포드구지", en: "Podgórze" },
       },
       {
@@ -59573,7 +59573,7 @@ export const cities: City[] = [
         name: { ko: "노바 후타", en: "Nowa Huta" },
         description: { ko: "크라쿠프 가장 동쪽 지구로, 세계에서 손꼽히게 큰 사회주의 리얼리즘 계획 도시입니다. 넓은 대로와 광장, 당시 건축이 그대로 남아 있습니다.", en: "Kraków’s easternmost district and one of the largest planned socialist-realist towns ever built, with its broad avenues, squares and period architecture intact." },
         image: "/highlights/krakow-14.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plac%20Centralny%20Nowa%20Huta",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muzeum%20Nowej%20Huty&query_place_id=ChIJP2oY_w9FFkcRXANAjJucpG0",
         group: { ko: "노바 후타", en: "Nowa Huta" },
       },
       {
@@ -59581,7 +59581,7 @@ export const cities: City[] = [
         name: { ko: "아우슈비츠-비르케나우 박물관", en: "Auschwitz-Birkenau Memorial and Museum" },
         description: { ko: "나치 독일이 세운 최대의 강제·절멸 수용소 터. 크라쿠프에서 서쪽으로 약 65km 떨어진 오시비엥침에 있는 유네스코 세계유산입니다.", en: "Site of the largest Nazi German concentration and extermination camp, a UNESCO World Heritage Site at Oświęcim, about 65 km west of Kraków." },
         image: "/highlights/krakow-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Auschwitz-Birkenau%20Memorial%20and%20Museum",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Memorial%20and%20Museum%20Auschwitz-Birkenau&query_place_id=ChIJof9NATK-FkcRxVMagtZz4eg",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -59712,14 +59712,14 @@ export const cities: City[] = [
         name: { ko: "루보미르스키 성", en: "Lubomirski Castle" },
         description: { ko: "루보미르스키 가문의 성으로, 지금은 법원 건물이라 바깥만 봅니다.", en: "The Lubomirski family’s castle, now a courthouse, seen from outside." },
         image: "/highlights/rzeszow-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zamek%20Lubomirskich%20Rzesz%C3%B3w",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zamek%20Lubomirskich%20w%20Rzeszowie&query_place_id=ChIJOfUmJwD7PEcRpRxf2RN9uAw",
       },
       {
         id: "rzeszow-h4",
         name: { ko: "원추트 성", en: "Łańcut Castle" },
         description: { ko: "루보미르스키·포토츠키 가문이 살던 궁전 같은 성으로, 마차 박물관과 넓은 공원이 있습니다.", en: "A palatial castle of the Lubomirski and Potocki families, with a carriage museum and large park." },
         image: "/highlights/rzeszow-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zamek%20w%20%C5%81a%C5%84cucie",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zamek%20w%20%C5%81a%C5%84cucie&query_place_id=ChIJyWsAZ3_uPEcR65JA6nzT87I",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -59792,7 +59792,7 @@ export const cities: City[] = [
         name: { ko: "성모 마리아 대로", en: "Holy Mary Avenue" },
         description: { ko: "역 쪽 시내에서 야스나 구라까지 곧게 이어지는 가로수 길로, 순례자들이 걸어 오르는 길입니다.", en: "The tree-lined avenue running straight from the town centre up to Jasna Góra, walked by pilgrims." },
         image: "/highlights/czestochowa-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Aleja%20Naj%C5%9Bwi%C4%99tszej%20Maryi%20Panny%20Cz%C4%99stochowa",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muzeum%20Cz%C4%99stochowskie%20Ratusz%20Miejski&query_place_id=ChIJy0m2Dtq1EEcRKCaeqcqGnx0",
       },
       {
         id: "czestochowa-h3",
@@ -59880,7 +59880,7 @@ export const cities: City[] = [
         name: { ko: "들린기 거리", en: "Długi Targ" },
         description: { ko: "황금빛 구시가 시장 거리입니다.", en: "Golden old-town market street." },
         image: "/highlights/gdansk-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=D%C5%82ugi%20Targ",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=D%C5%82ugi%20Targ%20Gda%C5%84sk&query_place_id=ChIJc6lfy6Fz_UYRr1BwQbkrbls",
         group: { ko: "중앙 구시가", en: "Main Town" },
       },
       {
@@ -59888,7 +59888,7 @@ export const cities: City[] = [
         name: { ko: "중앙 구시청사", en: "Main Town Hall" },
         description: { ko: "드우가 거리와 드우기 광장 모퉁이에 선 고딕·르네상스 시청사로, 1561년부터 탑 꼭대기에 지그문트 2세 아우구스트 왕의 금빛 조각상이 서 있습니다. 1945년에 불탄 뒤 다시 지었고, 베네치아풍 붉은 방이 있는 그단스크 박물관이 들어 있습니다.", en: "The Gothic–Renaissance town hall on the corner of Długa and Długi Targ, its spire topped since 1561 by a gilded statue of King Sigismund II Augustus; burnt in 1945 and rebuilt, it now holds the Museum of Gdańsk with the Venetian-style Red Hall." },
         image: "/highlights/gdansk-12.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ratusz%20G%C5%82%C3%B3wnego%20Miasta%20Gda%C5%84sk",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Museum%20of%20Gda%C5%84sk%20Main%20Town%20Hall&query_place_id=ChIJ46IKgJ9z_UYRXd0p8mRGEeU",
         group: { ko: "중앙 구시가", en: "Main Town" },
       },
       {
@@ -59928,7 +59928,7 @@ export const cities: City[] = [
         name: { ko: "쥬라브 크레인", en: "Żuraw Crane" },
         description: { ko: "중세 항구 기중기입니다.", en: "Medieval harbour crane." },
         image: "/highlights/gdansk-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C5%BBuraw%20Gda%C5%84sk",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C5%BBuraw%20Gda%C5%84sk&query_place_id=ChIJV2nWGqdz_UYRwS-frZqF0J0",
         group: { ko: "중앙 구시가", en: "Main Town" },
       },
       {
@@ -59960,7 +59960,7 @@ export const cities: City[] = [
         name: { ko: "베스테르플라테", en: "Westerplatte" },
         description: { ko: "1939년 9월 1일 제2차 세계 대전의 첫 포성이 울린 반도로, 폐허가 된 초소와 기념비가 있습니다.", en: "The peninsula where the first shots of World War II were fired on 1 September 1939, with ruined guardhouses and a monument." },
         image: "/highlights/gdansk-8.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Westerplatte",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Westerplatte&query_place_id=ChIJ1yazczN1_UYRorW0dRJlp2k",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -59990,7 +59990,7 @@ export const cities: City[] = [
         name: { ko: "몬테카시노 거리", en: "Monte Cassino Street" },
         description: { ko: "역 근처에서 바닷가 광장까지 이어지는 소폿의 중심 보행자 거리로, 식당과 카페가 늘어서 있습니다.", en: "Sopot’s main pedestrian street, running from near the station to the seafront square, lined with restaurants and cafés." },
         image: "/highlights/sopot-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bohater%C3%B3w%20Monte%20Cassino%20Sopot",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Plac%20Przyjaci%C3%B3%C5%82%20Sopotu&query_place_id=ChIJAZBoBY4K_UYR6PeCg6STLUk",
       },
       {
         id: "sopot-h3",
@@ -60183,7 +60183,7 @@ export const cities: City[] = [
         name: { ko: "대성당 섬", en: "Ostrów Tumski" },
         description: { ko: "고딕 성당이 있는 섬입니다.", en: "Island of Gothic churches." },
         image: "/highlights/wroclaw-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ostr%C3%B3w%20Tumski",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ostr%C3%B3w%20Tumski%20Wroc%C5%82aw&query_place_id=ChIJPR-KVNfpD0cRzPpSxg5jHzU",
       },
       {
         id: "wroclaw-h3",
@@ -60334,7 +60334,7 @@ export const cities: City[] = [
         name: { ko: "성 요한 다리", en: "St John’s Bridge" },
         description: { ko: "성인 조각이 줄지어 선 고딕 돌다리입니다.", en: "A Gothic stone bridge lined with statues of saints." },
         image: "/highlights/klodzko-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Most%20%C5%9Bw.%20Jana%20K%C5%82odzko",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Most%20%C5%9Bw.%20Jana%20K%C5%82odzko&query_place_id=ChIJ7VSHA8kXDkcRs5bP1odr0vc",
       },
       {
         id: "klodzko-h4",
@@ -60384,7 +60384,7 @@ export const cities: City[] = [
         name: { ko: "워므니차 궁전", en: "Łomnica Palace" },
         description: { ko: "궁전과 정원 계곡에 있는 바로크 궁전으로, 궁전과 농장 건물이 함께 남아 있습니다.", en: "A Baroque palace in the Valley of Palaces and Gardens, with its estate buildings." },
         image: "/highlights/jelenia-gora-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pa%C5%82ac%20%C5%81omnica",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pa%C5%82ac%20%C5%81omnica&query_place_id=ChIJV0s2ciPhDkcR_ZIdv56ph5Y",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -60428,7 +60428,7 @@ export const cities: City[] = [
         name: { ko: "말리 스타프 호수", en: "Mały Staw" },
         description: { ko: "빙하가 만든 산속 호수로, 호숫가에 오래된 산장 사모트니아가 있습니다.", en: "A glacial mountain lake with the old Samotnia hut on its shore." },
         image: "/highlights/karpacz-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ma%C5%82y%20Staw%20Karkonosze",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ma%C5%82y%20Staw%20Karpacz&query_place_id=ChIJ_13V7EzoDkcRCZNI8Tuw8f4",
       }
     ],
   },
@@ -60450,7 +60450,7 @@ export const cities: City[] = [
         name: { ko: "황제성", en: "Imperial Castle" },
         description: { ko: "카이저 시대 성곽입니다.", en: "Kaiser-era castle." },
         image: "/highlights/poznan-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Imperial%20Castle%20Pozna%C5%84",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Imperial%20Castle%20in%20Pozna%C5%84&query_place_id=ChIJmaTVXzZbBEcRYlhvvUeU4bM",
       },
       {
         id: "poznan-h8",
@@ -60572,7 +60572,7 @@ export const cities: City[] = [
         name: { ko: "흐로브리 테라스", en: "Chrobry Embankment" },
         description: { ko: "1902~1921년에 오드라강 위 언덕에 만든 500m 길이의 전망 테라스로, 국립 박물관 건물이 함께 서 있습니다.", en: "A 500 m terrace laid out above the Oder in 1902–1921, with the National Museum building standing on it." },
         image: "/highlights/szczecin-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Wa%C5%82y%20Chrobrego%20Szczecin",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Wa%C5%82y%20Chrobrego&query_place_id=ChIJteNHRwsJqkcR69EPNpoNsSA",
       },
       {
         id: "szczecin-h3",
@@ -60608,14 +60608,14 @@ export const cities: City[] = [
         name: { ko: "시비노우이시치에 등대", en: "Świnoujście Lighthouse" },
         description: { ko: "폴란드에서 가장 높은 등대로, 계단을 올라 바다와 항구를 내려다봅니다.", en: "Poland’s tallest lighthouse; climb the stairs for views over sea and harbour." },
         image: "/highlights/swinoujscie-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Latarnia%20Morska%20%C5%9Awinouj%C5%9Bcie",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Latarnia%20Morska%20w%20%C5%9Awinouj%C5%9Bciu&query_place_id=ChIJ1bdpBWpfqkcR_prnAlwYr_U",
       },
       {
         id: "swinoujscie-h2",
         name: { ko: "해변과 산책로", en: "Beach & promenade" },
         description: { ko: "온천 지구 앞의 넓은 모래 해변과 산책로로, 독일 쪽 해변 마을까지 걸어서 이어집니다.", en: "The wide sandy beach and promenade in front of the spa quarter, continuing on foot to the German resorts." },
         image: "/highlights/swinoujscie-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Promenada%20%C5%9Awinouj%C5%9Bcie",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pla%C5%BCa%20%C5%9Awinouj%C5%9Bcie&query_place_id=ChIJizARqTRfqkcRCKenlFaUUn0",
       },
       {
         id: "swinoujscie-h3",
@@ -60715,7 +60715,7 @@ export const cities: City[] = [
         name: { ko: "올슈틴 천문관", en: "Olsztyn Planetarium" },
         description: { ko: "코페르니쿠스의 도시답게 문을 연 천문관으로, 근처에 천문대도 있습니다.", en: "A planetarium fitting for Copernicus’s town, with an observatory nearby." },
         image: "/highlights/olsztyn-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Olszty%C5%84skie%20Planetarium%20i%20Obserwatorium%20Astronomiczne",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Olsztyn%20Planetarium&query_place_id=ChIJn7wZcCx54kYRkAdSJ0R9xgs",
       }
     ],
   },
@@ -60737,7 +60737,7 @@ export const cities: City[] = [
         name: { ko: "대성당 언덕", en: "Cathedral Hill" },
         description: { ko: "성벽에 둘러싸인 언덕 위의 고딕 대성당으로, 코페르니쿠스가 묻혀 있습니다.", en: "The walled hilltop with its Gothic cathedral, where Copernicus is buried." },
         image: "/highlights/frombork-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Wzg%C3%B3rze%20Katedralne%20Frombork",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Archikatedra%20Frombork&query_place_id=ChIJXxO5u-TM4kYR1S_mS6Fxxs0",
       },
       {
         id: "frombork-h2",
@@ -60801,7 +60801,7 @@ export const cities: City[] = [
         name: { ko: "시비엥타 리프카 성당", en: "Święta Lipka Basilica" },
         description: { ko: "숲속의 바로크 순례 성당으로, 인형이 움직이는 파이프 오르간이 유명합니다.", en: "A Baroque pilgrimage church in the woods, famous for its organ with moving figures." },
         image: "/highlights/mikolajki-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sanktuarium%20%C5%9Awi%C4%99ta%20Lipka",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C5%9Awi%C4%99ta%20Lipka%20Bazylika&query_place_id=ChIJM92IksI-4kYRtzd4onwhaOA",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -60868,14 +60868,14 @@ export const cities: City[] = [
         name: { ko: "카스프로비 비에르흐", en: "Kasprowy Wierch" },
         description: { ko: "고산 케이블카입니다.", en: "High-mountain cable car." },
         image: "/highlights/zakopane-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kasprowy%20Wierch",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kasprowy%20Wierch&query_place_id=ChIJ06eDtZKMFUcRHW_360GZdUk",
       },
       {
         id: "zakopane-h6",
         name: { ko: "비엘카 크로키에프 스키 점프대", en: "Wielka Krokiew" },
         description: { ko: "월드컵 스키 점프 대회가 열리는 점프대로, 의자 리프트를 타고 꼭대기 전망대에 오릅니다.", en: "The ski-jump hill that hosts World Cup competitions; a chairlift runs up to the viewpoint at the top." },
         image: "/highlights/zakopane-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Wielka%20Krokiew",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Wielka%20Krokiew%20Zakopane&query_place_id=ChIJna4xYnzyFUcRJWKwWICtzHM",
       },
       {
         id: "zakopane-h8",
@@ -60896,7 +60896,7 @@ export const cities: City[] = [
         name: { ko: "구발루프카", en: "Gubałówka" },
         description: { ko: "케이블카 전망 언덕입니다.", en: "Cable-car viewpoint hill." },
         image: "/highlights/zakopane-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=49.30779%2C19.93593",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Guba%C5%82%C3%B3wka%20Zakopane&query_place_id=ChIJLQEM0pztFUcRctConjdBHCM",
       },
       {
         id: "zakopane-h4",
@@ -60910,7 +60910,7 @@ export const cities: City[] = [
         name: { ko: "빌라누프카", en: "Villa / wooden architecture" },
         description: { ko: "자코파네 양식 목조 건축입니다.", en: "Zakopane-style wooden houses." },
         image: "/highlights/zakopane-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Willa%20Koliba%20Zakopane",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Willa%20Koliba%20Zakopane&query_place_id=ChIJJy6cj4vzFUcRUGJsB2fOQ-g",
       },
       {
         id: "zakopane-h7",
@@ -60997,7 +60997,7 @@ export const cities: City[] = [
         name: { ko: "카지엘니아", en: "Kadzielnia" },
         description: { ko: "옛 석회암 채석장 자리의 자연 보호구로, 절벽과 동굴, 야외 원형 극장이 있습니다.", en: "A nature reserve in a former limestone quarry, with cliffs, caves and an open-air amphitheatre." },
         image: "/highlights/kielce-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kadzielnia%20Kielce",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kadzielnia%20Kielce&query_place_id=ChIJM2W8CfUnGEcRYlGzIjPh2a0",
       },
       {
         id: "kielce-h4",
@@ -61027,7 +61027,7 @@ export const cities: City[] = [
         name: { ko: "비스와 강변", en: "Vistula bulwarks" },
         description: { ko: "성벽·강변 산책입니다.", en: "Walls and riverside walks." },
         image: "/highlights/torun-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Toru%C5%84%20bulwarks",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Brama%20Mostowa%20Toru%C5%84&query_place_id=ChIJkZoVWh41A0cR-_WiBo7VKBA",
       },
       {
         id: "torun-h7",
@@ -61041,7 +61041,7 @@ export const cities: City[] = [
         name: { ko: "튜턴 기사단 성터", en: "Teutonic Castle ruins" },
         description: { ko: "1454년 시민들이 허문 튜턴 기사단 성의 폐허로, 남은 탑 ‘단스커’ 화장실 탑이 볼거리입니다.", en: "The ruins of the Teutonic Knights’ castle pulled down by the townspeople in 1454; the surviving dansker latrine tower is the highlight." },
         image: "/highlights/torun-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zamek%20Krzy%C5%BCacki%20Toru%C5%84",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zamek%20Krzy%C5%BCacki%20Toru%C5%84&query_place_id=ChIJ5zO1yh81A0cRxZVNvxV2c3A",
       },
       {
         id: "torun-h1",
@@ -61062,7 +61062,7 @@ export const cities: City[] = [
         name: { ko: "코페르니쿠스 생가", en: "Copernicus House" },
         description: { ko: "천문학자 기념 박물관입니다.", en: "Astronomer’s house museum." },
         image: "/highlights/torun-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Copernicus%20House%20Toru%C5%84",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=House%20of%20Nicolaus%20Copernicus%20Toru%C5%84&query_place_id=ChIJB-xHtB01A0cRMCYmlZJDySc",
       },
       {
         id: "torun-h8",
@@ -61076,7 +61076,7 @@ export const cities: City[] = [
         name: { ko: "생강빵 박물관", en: "Living Museum of Gingerbread" },
         description: { ko: "토룬 생강빵 체험입니다.", en: "Gingerbread-making experience." },
         image: "/highlights/torun-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gingerbread%20Museum%20Toru%C5%84",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C5%BBywe%20Muzeum%20Piernika%20Toru%C5%84&query_place_id=ChIJ32lwMhw1A0cRJfOmVfLbBcI",
       },
     ],
   },
@@ -61177,14 +61177,14 @@ export const cities: City[] = [
         name: { ko: "궁전 공원", en: "Palace Park" },
         description: { ko: "옛 러시아 황제 사냥 궁전 자리의 공원으로, 산책길이 있습니다.", en: "A park on the site of the Russian tsars’ hunting palace, with walking paths." },
         image: "/highlights/bialowieza-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Park%20Pa%C5%82acowy%20Bia%C5%82owie%C5%BCa",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Brama%20Pa%C5%82acowa%20Bia%C5%82owie%C5%BCa&query_place_id=ChIJP8U6Ht1dIEcR33mEM7re_Z8",
       },
       {
         id: "bialowieza-h4",
         name: { ko: "자연·숲 박물관", en: "Nature and Forest Museum" },
         description: { ko: "국립공원 교육 센터의 박물관으로, 숲의 생태를 보여 줍니다.", en: "The national park centre’s museum on the forest’s ecology." },
         image: "/highlights/bialowieza-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=O%C5%9Brodek%20Edukacyjno-Muzealny%20BPN",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Natural-Forest%20Museum%20Bia%C5%82owie%C5%BCa&query_place_id=ChIJSXUlEPdnIEcROQrmH-qSqgg",
       }
     ],
   },
@@ -61256,7 +61256,7 @@ export const cities: City[] = [
         name: { ko: "차르니에츠키 광장", en: "Czarniecki Square" },
         description: { ko: "마을 광장으로, 가운데에 스테판 차르니에츠키 동상이 서 있습니다.", en: "The town square with a statue of Stefan Czarniecki in the middle." },
         image: "/highlights/tykocin-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=plac%20Czarnieckiego%20Tykocin",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pomnik%20Stefana%20Czarnieckiego%20Tykocin&query_place_id=ChIJh7-sFA_eH0cR1HfCkBjOWaM",
       },
       {
         id: "tykocin-h3",
@@ -61299,7 +61299,7 @@ export const cities: City[] = [
         name: { ko: "아르메니아 집들", en: "Armenian houses" },
         description: { ko: "광장 북쪽의 화려한 장식 집들로, 아르메니아 상인들이 살았습니다. 지금은 자모시치 박물관입니다.", en: "The richly decorated houses on the north side of the square, where Armenian merchants lived; now the Zamość Museum." },
         image: "/highlights/zamosc-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muzeum%20Zamojskie",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muzeum%20Zamojskie&query_place_id=ChIJ7dVBEbBnI0cRKjMe6El2HXs",
       },
       {
         id: "zamosc-h3",
@@ -61342,7 +61342,7 @@ export const cities: City[] = [
         name: { ko: "성터와 탑", en: "Castle ruins & tower" },
         description: { ko: "마을 위 언덕의 성터와 망루로, 비스와강이 내려다보입니다.", en: "Castle ruins and a watchtower on the hill above the village, looking over the Vistula." },
         image: "/highlights/kazimierz-dolny-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zamek%20Kazimierz%20Dolny",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zamek%20Kazimierz%20Dolny&query_place_id=ChIJWarRGJR9IkcR2x1TUNklqoY",
       },
       {
         id: "kazimierz-dolny-h3",

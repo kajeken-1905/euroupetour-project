@@ -29,14 +29,13 @@ export const placesPLExtra: Place[] = [
   place('gdansk-fine_dining-2', 'gdansk', 'fine_dining', 'Restauracja Bazar', 'Szafarnia 6, 80-755 Gdańsk', '폴란드 가정식을 새롭게 낸 레스토랑. 오리 피에로기가 인기입니다.', 'Restaurant giving Polish comfort food a twist; the duck dumplings are popular.'),
   place('gdansk-fine_dining-5', 'gdansk', 'fine_dining', 'Pierogarnia Mandu Gdańsk Śródmieście', 'Elżbietańska 4/8, 80-849 Gdańsk', '주문 즉시 빚는 피에로기 전문점. 글루텐 프리·채식 피에로기도 있습니다.', 'Pierogi house making dumplings to order, including gluten-free and vegetarian versions.'),
 
-  place('gdansk-bakery-1', 'gdansk', 'bakery', 'Cukiernia W-Z', 'Słodowników 1, 80-823 Gdańsk, Poland', '그단스크에서 오래된 제과점 중 하나. 체리 퐁치키와 사과 샤를로트카가 인기입니다.', 'One of Gdańsk\'s oldest pastry shops; the cherry pączki and apple szarlotka are favourites.'),
+  place('gdansk-bakery-1', 'gdansk', 'bakery', 'Cukiernia W-Z', 'Słodowników 1, 80-823 Gdańsk, Poland', '그단스크에서 오래된 제과점 중 하나. 체리 퐁치키와 사과 샤를로트카가 인기입니다.', 'One of Gdańsk\'s oldest pastry shops; the cherry pączki and apple szarlotka are favourites.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Cukiernia%20W-Z%20Gda%C5%84sk&query_place_id=ChIJJeo-YJ9z_UYR0_ZYYPbXs-A' }),
   place('gdansk-bakery-4', 'gdansk', 'bakery', 'OMNI KAISER Patisserie', 'Długie Pobrzeże 13, 80-888 Gdańsk', '모트와바 강변의 현대식 제과점. 케이크와 디저트가 대표입니다.', 'Modern patisserie on the Motława waterfront, focused on cakes and desserts.'),
-  place('gdansk-bakery-5', 'gdansk', 'bakery', 'Piekarnia Gdańsk', 'Rajska 8, 80-850 Gdańsk', '구시가 라이스카 거리의 빵집. 아침·점심 메뉴도 있습니다.', 'Bakery on Rajska street near the Old Town, also serving breakfast and lunch.'),
 
   place('gdansk-cafe-2', 'gdansk', 'cafe', 'Kawiarnia Drukarnia', 'Mariacka 36, 80-833 Gdańsk', '전후 첫 인쇄소 자리였던 마리아츠카 거리의 스페셜티 커피 카페. 브런치와 케이크가 인기입니다.', 'Specialty coffee café on Mariacka in a former printing house, popular for brunch and cakes.'),
   place('gdansk-cafe-3', 'gdansk', 'cafe', 'Leń', 'Ul. Piwna 52/53, 80-831 Gdańsk', '피브나 거리의 아늑한 카페. 브루잉 커피와 차, 직접 만든 치즈케이크를 냅니다.', 'Cosy café on Piwna with brewed coffee, many teas and homemade cheesecake.'),
   place('gdansk-cafe-4', 'gdansk', 'cafe', 'Kaffe Perro Negro', 'Świętego Ducha 37/39, 80-834 Gdańsk', '관광객 붐비는 곳에서 살짝 비켜난 아담한 카페. 에스프레소 토닉과 사과 파이가 인기입니다.', 'Intimate café a step away from the tourist crowds; espresso tonic and apple pie are favourites.'),
-  place('gdansk-cafe-5', 'gdansk', 'cafe', 'Kawiarnia Retro', 'Ul. Piwna 5/6, 80-831 Gdańsk', '재봉틀 테이블로 꾸민 레트로 카페. 메밀 초콜릿 케이크가 유명합니다.', 'Retro café with sewing-machine tables, famous for its buckwheat chocolate cake.'),
+  place('gdansk-cafe-5', 'gdansk', 'cafe', 'Kawiarnia Retro', 'Ul. Piwna 5/6, 80-831 Gdańsk', '재봉틀 테이블로 꾸민 레트로 카페. 메밀 초콜릿 케이크가 유명합니다.', 'Retro café with sewing-machine tables, famous for its buckwheat chocolate cake.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Kawiarnia%20Retro%20Gda%C5%84sk&query_place_id=ChIJT7C1t59z_UYRhcZnbfUUK48' }),
 
   // —— wroclaw ——
   place('wroclaw-fine_dining-1', 'wroclaw', 'fine_dining', 'Lwia Brama', 'Katedralna 9, 50-328 Wrocław', '오스트루프 툼스키 유일의 레스토랑. 붉은 벽돌 아치 천장의 중세 저택에서 전통 요리를 내고 미쉐린 가이드에 실려 있습니다.', 'The only restaurant on Ostrów Tumski, serving traditional dishes under red-brick vaults; listed in the MICHELIN Guide.'),
@@ -88,12 +87,12 @@ export const placesPLExtra: Place[] = [
   place('torun-bakery-4', 'torun', 'bakery', 'Kawiarnia i Cukiernia Lenkiewicz', 'Wielkie Garbary 14, 87-100 Toruń', '1945년부터 이어온 카페 겸 제과점. 퐁치키가 토룬 최고로 뽑힌 적이 있고 진저브레드 아이스크림이 있습니다.', 'Café and pastry shop since 1945, whose pączki were voted Toruń\'s best; try the gingerbread ice cream.'),
   place('torun-bakery-5', 'torun', 'bakery', 'Dobra Pączkarnia Toruń', 'Szeroka 23, 87-100 Toruń', '구시가의 퐁치키 가게. 피스타치오·초콜릿·장미 퐁치키가 있습니다.', 'Old Town pączki shop with pistachio, chocolate and rose fillings.'),
 
-  place('torun-cafe-1', 'torun', 'cafe', 'Grand Coffee', 'Rynek Staromiejski 12, 87-100 Toruń, Poland', '토룬에서 가장 오래된 카페의 구시가 광장 지점. 차이와 커피가 인기입니다.', 'Old Town Square branch of Toruń\'s oldest café; chai and coffee are popular.'),
+  place('torun-cafe-1', 'torun', 'cafe', 'Grande Coffee', 'Rynek Staromiejski 12, 87-100 Toruń, Poland', '토룬에서 가장 오래된 카페의 구시가 광장 지점. 차이와 커피가 인기입니다.', 'Old Town Square branch of Toruń\'s oldest café; chai and coffee are popular.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Grande%20Coffee%20Toru%C5%84&query_place_id=ChIJk1c5pR01A0cRnidIbFcAHjo' }),
   place('torun-cafe-2', 'torun', 'cafe', 'Projekt Nano', 'Podmurna 14, 87-100 Toruń', '구시가 성벽 안 골목의 카페. 드립 커피와 치즈케이크가 호평을 받습니다.', 'Café on a lane inside the old walls, praised for drip coffee and cheesecake.'),
   place('torun-cafe-3', 'torun', 'cafe', 'Torunianka Cafe', 'Franciszkańska 16/1, 87-100 Toruń', '피아노 라이브가 있는 구시가 카페. 사과 파이와 아이스크림이 유명합니다.', 'Old Town café with live piano, famous for apple pie with ice cream.'),
 
   // —— lublin: restaurants, bakeries and cafés (2026-11-04) ——
-  place('lublin-fine_dining-1', 'lublin', 'fine_dining', '2PiEr', 'Artura Grottgera 2, 20-029 Lublin', '5층에 자리한 폴란드 전통 요리 레스토랑. 미쉐린 빕 구르망.', 'Traditional Polish restaurant on the 5th floor. MICHELIN Bib Gourmand.', { michelin: 'bib' }),
+  place('lublin-fine_dining-1', 'lublin', 'fine_dining', '2PiEr', 'Artura Grottgera 2, 20-029 Lublin', '5층에 자리한 폴란드 전통 요리 레스토랑. 미쉐린 빕 구르망.', 'Traditional Polish restaurant on the 5th floor. MICHELIN Bib Gourmand.', { michelin: 'bib', mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Restauracja%202PIER%20Lublin&query_place_id=ChIJHWpRmGZXIkcR-ZPjynCrTa4' }),
   place('lublin-fine_dining-2', 'lublin', 'fine_dining', 'Kuchnia Otwarta', 'Nałęczowska 18, 20-701 Lublin', '모던 요리 레스토랑. 미쉐린 가이드 선정.', 'Modern cooking. In the MICHELIN Guide.'),
   place('lublin-fine_dining-3', 'lublin', 'fine_dining', 'Perłowa Pijalnia Piwa', 'Bernardyńska 15A, 20-950 Lublin', '옛 펄 양조장의 맥주홀 겸 폴란드 요리 식당. 미쉐린 가이드 선정.', 'Beer hall and Polish restaurant at the old Perła brewery. In the MICHELIN Guide.'),
   place('lublin-fine_dining-4', 'lublin', 'fine_dining', 'Raj Utracony', 'Stanisława Leszczyńskiego 25, 20-068 Lublin', '중동 요리 레스토랑. 미쉐린 가이드 선정.', 'Middle Eastern restaurant. In the MICHELIN Guide.'),
@@ -108,20 +107,20 @@ export const placesPLExtra: Place[] = [
   place('lodz-fine_dining-3', 'lodz', 'fine_dining', 'Ogień i Sól', 'Piotrkowska 295A, 93-004 Łódź', '그릴·고기 요리 레스토랑. 미쉐린 가이드 선정.', 'Grill and meat restaurant. In the MICHELIN Guide.'),
   place('lodz-bakery-1', 'lodz', 'bakery', 'Słodko czy Wytrawnie', 'Piotrkowska 101, 90-425 Łódź', '표트르코프스카 거리의 빵·디저트 카페.', 'Bakery and dessert café on Piotrkowska.'),
   place('lodz-bakery-2', 'lodz', 'bakery', 'Montag Bakery', 'Piotrkowska 111, 90-425 Łódź', '표트르코프스카 거리의 빵집.', 'Bakery on Piotrkowska.'),
-  place('lodz-cafe-1', 'lodz', 'cafe', 'The Brick Coffee Factory', 'Piotrkowska 136, 90-063 Łódź', '표트르코프스카 거리의 커피숍.', 'Coffee shop on Piotrkowska.'),
+  place('lodz-cafe-1', 'lodz', 'cafe', 'The Brick Coffee Factory', 'Piotrkowska 136, 90-063 Łódź', '표트르코프스카 거리의 커피숍.', 'Coffee shop on Piotrkowska.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=The%20Brick%20Coffee%20Factory%20%C5%81%C3%B3d%C5%BA&query_place_id=ChIJJ6-vU9Q0GkcRBemxUIOWEQo' }),
   place('lodz-cafe-2', 'lodz', 'cafe', 'Cafe Verte', 'Piotrkowska 113, 90-430 Łódź', '표트르코프스카 거리의 카페.', 'Café on Piotrkowska.'),
 
   // —— czestochowa: restaurants, bakeries and cafés (2026-11-04) ——
   place('czestochowa-fine_dining-1', 'czestochowa', 'fine_dining', 'Dobry Rok', 'Aleja Najświętszej Maryi Panny 79, 42-200 Częstochowa', '성모 마리아 대로의 식당 겸 카페.', 'Restaurant and café on Holy Mary Avenue.'),
   place('czestochowa-fine_dining-2', 'czestochowa', 'fine_dining', 'Pireus', 'Wieluńska 12, 42-200 Częstochowa', '그리스 요리 식당.', 'Greek restaurant.'),
-  place('czestochowa-bakery-1', 'czestochowa', 'bakery', 'Piekarnia Jędryka', 'Świętego Rocha 56, 42-200 Częstochowa', '1948년부터 이어온 빵집.', 'Bakery going since 1948.'),
+  place('czestochowa-bakery-1', 'czestochowa', 'bakery', 'Piekarnia Jędryka', 'Świętego Rocha 56, 42-200 Częstochowa', '1948년부터 이어온 빵집.', 'Bakery going since 1948.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Piekarnia%20J%C4%99dryka%20Cz%C4%99stochowa&query_place_id=ChIJZygpA2W2EEcRLdYcsv-HOIY' }),
   place('czestochowa-bakery-2', 'czestochowa', 'bakery', 'Sacre Bread', 'Mikołaja Kopernika 21, 42-217 Częstochowa', '시내의 빵집.', 'Bakery in the town.'),
   place('czestochowa-cafe-1', 'czestochowa', 'cafe', 'Sweet Home Cafe', '7 Kamienic 11, 42-200 Częstochowa', '시내의 카페.', 'Café in the town.'),
   place('czestochowa-cafe-2', 'czestochowa', 'cafe', 'Strzykawa', 'Śląska 12, 42-202 Częstochowa', '커피 로스터리 카페.', 'Coffee roaster’s café.'),
 
   // —— malbork: restaurants, bakeries and cafés (2026-11-04) ——
   place('malbork-fine_dining-1', 'malbork', 'fine_dining', 'Momo Restauracja', 'Piastowska 3, 82-200 Malbork', '성 근처의 레스토랑.', 'Restaurant near the castle.'),
-  place('malbork-fine_dining-2', 'malbork', 'fine_dining', 'Kamienica', 'Tadeusza Kościuszki 25, 82-200 Malbork', '코시치우슈코 거리의 식당.', 'Restaurant on Kościuszki street.'),
+  place('malbork-fine_dining-2', 'malbork', 'fine_dining', 'Kamienica', 'Tadeusza Kościuszki 25, 82-200 Malbork', '코시치우슈코 거리의 식당.', 'Restaurant on Kościuszki street.', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Kamienica%20Malbork&query_place_id=ChIJ-cJs8eZZ_UYRbJ6gJYAfnZI' }),
   place('malbork-bakery-1', 'malbork', 'bakery', 'Cukiernia Niucka', 'Tadeusza Kościuszki 5, 82-200 Malbork', '시내의 제과점 겸 카페.', 'Pastry shop and café in town.'),
   place('malbork-cafe-1', 'malbork', 'cafe', 'Retro', 'Tadeusza Kościuszki 25, 82-200 Malbork', '코시치우슈코 거리의 카페.', 'Café on Kościuszki street.'),
 
@@ -203,12 +202,12 @@ export const placesPLExtra: Place[] = [
   place('szczecin-fine_dining-5', 'szczecin', 'fine_dining', 'Karczma Polska', 'plac Lotników 3, Szczecin, Poland', '폴란드 요리 레스토랑. 구글 지도 평점 4.5(리뷰 7000개).', 'Polish restaurant. Rated 4.5 on Google Maps (7000 reviews).'),
   place('szczecin-bakery-1', 'szczecin', 'bakery', 'Nad Piekarnią Cafe & Bistrot', 'Krzywoustego 15/U3, Szczecin, Poland', '빵집. 구글 지도 평점 4.7(리뷰 1020개).', 'Bakery. Rated 4.7 on Google Maps (1020 reviews).'),
   place('szczecin-bakery-2', 'szczecin', 'bakery', 'Crazy Croissant', 'Bolesława Krzywoustego 20, Szczecin, Poland', '빵집. 구글 지도 평점 4.6(리뷰 285개).', 'Bakery. Rated 4.6 on Google Maps (285 reviews).'),
-  place('szczecin-bakery-3', 'szczecin', 'bakery', 'LADY BAKER', 'Reymonta 3/lokal 95, Szczecin, Poland', '글루텐 없는 빵집. 구글 지도 평점 4.7(리뷰 179개).', 'Gluten-free bakery. Rated 4.7 on Google Maps (179 reviews).'),
+  place('szczecin-bakery-3', 'szczecin', 'bakery', 'LADY BAKER', 'Reymonta 3/lokal 95, Szczecin, Poland', '글루텐 없는 빵집. 구글 지도 평점 4.7(리뷰 179개).', 'Gluten-free bakery. Rated 4.7 on Google Maps (179 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=LADY%20BAKER%20Szczecin&query_place_id=ChIJM_2_pHYJqkcRA-qGViLZsrQ' }),
   place('szczecin-bakery-4', 'szczecin', 'bakery', 'DEJLI by Dutkiewicz', 'Jagiellońska 14/U4, Szczecin, Poland', '빵집. 구글 지도 평점 4.3(리뷰 110개).', 'Bakery. Rated 4.3 on Google Maps (110 reviews).'),
   place('szczecin-cafe-1', 'szczecin', 'cafe', 'Café 22', 'Plac Rodła 8, Szczecin, Poland', '카페. 구글 지도 평점 4.5(리뷰 6490개).', 'Café. Rated 4.5 on Google Maps (6490 reviews).'),
   place('szczecin-cafe-2', 'szczecin', 'cafe', 'Kawiarnia Zaciszna Specialty Coffee', 'Pl. Teatralny 1, Szczecin, Poland', '스페셜티 커피 바. 구글 지도 평점 4.9(리뷰 258개).', 'Specialty coffee bar. Rated 4.9 on Google Maps (258 reviews).'),
   place('szczecin-cafe-3', 'szczecin', 'cafe', 'Orsola Coffee', 'plac Żołnierza Polskiego 3/1, Szczecin, Poland', '카페. 구글 지도 평점 4.6(리뷰 1355개).', 'Café. Rated 4.6 on Google Maps (1355 reviews).'),
-  place('szczecin-cafe-4', 'szczecin', 'cafe', 'Przystań - Kawa i Wino', 'Generała Ludomiła Rayskiego 19, Szczecin, Poland', '카페. 구글 지도 평점 4.8(리뷰 499개).', 'Café. Rated 4.8 on Google Maps (499 reviews).'),
+  place('szczecin-cafe-4', 'szczecin', 'cafe', 'Przystań - Kawa i Wino', 'Generała Ludomiła Rayskiego 19, Szczecin, Poland', '카페. 구글 지도 평점 4.8(리뷰 499개).', 'Café. Rated 4.8 on Google Maps (499 reviews).', { mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Przysta%C5%84%20Kawa%20i%20Wino%20Szczecin&query_place_id=ChIJ074vTB0JqkcRu8hj9YFaqzs' }),
   place('szczecin-cafe-5', 'szczecin', 'cafe', 'MIEJSCE Speciality Coffee & Matcha', 'al. Wojska Polskiego 61, Szczecin, Poland', '스페셜티 커피 바. 구글 지도 평점 4.7(리뷰 338개).', 'Specialty coffee bar. Rated 4.7 on Google Maps (338 reviews).'),
 
   // —— olsztyn: restaurants, bakeries and cafés (2026-11-29) ——
