@@ -3,7 +3,8 @@ olsztyn-fine_dining-5). Links that opened a list or "찾을 수 없음" now open
 find go to a building on them: Krakowskie Przedmieście -> Presidential Palace, Tumska in Płock -> Muzeum Mazowieckie
 (no. 8), Nowa Huta -> Muzeum Nowej Huty, Częstochowa's avenue -> the town hall museum, Monte Cassino in Sopot -> plac
 Przyjaciół Sopotu, Toruń's riverside -> Brama Mostowa, Białowieża's palace park -> Brama Pałacowa.
-Kept: '임시 휴업'. Part 2: the other 315 shops. Re-running is safe.
+Kept: '임시 휴업'. Part 2 (2026-12-29): the other 315 shops. Chill Burger in Kłodzko: the
+Nad Kanałem 6 shop is '폐업함', so the entry moved to its open one at Zawiszy Czarnego 1c. Re-running is safe.
 Run from the repo root: PYTHONPATH=scripts python3 scripts/fix_maps_pl_2026_12.py"""
 import re
 
@@ -66,9 +67,29 @@ PL = {
     'malbork-fine_dining-2': ('Kamienica Malbork', '0x46fd59e6f16cc2f9:0x929d1f8025a09e6c'),
     'szczecin-bakery-3': ('LADY BAKER Szczecin', '0x47aa0976a4bffd33:0xb4b2d9225686ea03'),
     'szczecin-cafe-4': ('Przystań Kawa i Wino Szczecin', '0x47aa091d4c2fbed3:0x3bab5a81f563c8bb'),
+    # part 2
+    'rzeszow-fine_dining-2': ('Restauracja MURO Rzeszów', '0x473cfb3080b68915:0xb54f151c6148643b'),
+    'walbrzych-fine_dining-3': ('Redpoint Wałbrzych', '0x470e575eb331cbad:0x61f6b548eab20b6b'),
+    'gniezno-bakery-3': ('Dzieńkowscy Cukiernia Gniezno', '0x4704910042db4b4f:0x6538ff6e5bb7eed7'),
+    'kazimierz-dolny-bakery-1': ('Piekarnia Sarzyński Kazimierz Dolny', '0x47227d913d94d66b:0x45440232627dcb67'),
+    'bialowieza-fine_dining-1': ('Restauracja Carska Białowieża', '0x47205d7a48f1f6c9:0xa162176070b9b47d'),
+    'bialowieza-fine_dining-5': ('Zajazd nad Stawami Białowieża', '0x47205dfbf5891117:0xe3a042d6c8ce05d0'),
+    'leba-fine_dining-2': ('Restauracja i Pracownia HonoTu Łeba', '0x46fe7832e4a8b775:0xbb674c4df3127f40'),
+    'kolobrzeg-cafe-2': ('Kurort Café Kołobrzeg', '0x4700158e6d48e961:0xe032f0ccd8c60aa1'),
+    'mikolajki-fine_dining-1': ('Restauracja w Zatoce Mikołajki', '0x46e1f6744d5ca853:0x1d34d05d1088749b'),
+    'bialystok-fine_dining-3': ('Sztuka Mięsa Białystok', '0x471ffc0e50d868a5:0x62e82a1a9ea3f560'),
+    'bialystok-fine_dining-4': ('Restauracja Regiment Białystok', '0x471ffdd1ab935313:0xc1a26a9f5f77bb13'),
+    'bialystok-fine_dining-5': ('Skórka Bistro Wino Białystok', '0x471ffd9846c1992b:0x30e3ef4f8556ebe4'),
+    'klodzko-fine_dining-3': ('Chill Burger Kłodzko', '0x470e17b6cbf78e6f:0x7eab0728a09784b5'),
+    'zielona-gora-bakery-2': ('Pączkarnia Manufaktura Zielona Góra', '0x4706130030320573:0x1f59cee0965d0cec'),
 }
-# Google '폐업함'. Piekarnia Gdańsk: also "Działalność zakończona" on trojmiasto.pl
-GONE = ['gdansk-bakery-5']
+TEXT = [
+    ("'Grand Coffee', 'Rynek Staromiejski 12", "'Grande Coffee', 'Rynek Staromiejski 12"),
+    ("'Restauracja Chill Burger', 'Nad Kanałem 6,", "'Chill Burger', 'Zawiszy Czarnego 1c,"),
+    ("'햄버거 식당. 구글 지도 평점 4.6(리뷰 531개).', 'Burger restaurant. Rated 4.6 on Google Maps (531 reviews).'", "'햄버거 식당.', 'Burger restaurant.'"),
+]
+# Google '폐업함'. Piekarnia Gdańsk: also "Działalność zakończona" on trojmiasto.pl; Caffe Lampart: no dated sign of trading
+GONE = ['gdansk-bakery-5', 'walbrzych-cafe-1']
 
 if __name__ == '__main__':
     u = lambda q: url(*q)
@@ -80,7 +101,8 @@ if __name__ == '__main__':
     open(F, 'w', encoding='utf-8').write(t)
     F = 'src/data/places-pl-extra.ts'
     t = open(F, encoding='utf-8').read()
-    t = t.replace("'Grand Coffee', 'Rynek Staromiejski 12", "'Grande Coffee', 'Rynek Staromiejski 12")
+    for a, b in TEXT:
+        t = t.replace(a, b)
     for k, q in PL.items():
         line = re.search(r"  place\('%s',[^\n]*\n" % re.escape(k), t)[0].rstrip('\n')
         if 'mapsUrl:' in line:

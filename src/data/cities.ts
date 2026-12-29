@@ -36633,7 +36633,7 @@ export const cities: City[] = [
         name: { ko: "볼로스 해안 산책로", en: "Volos waterfront" },
         description: { ko: "치푸라데스(치푸로 안줏집)가 늘어선 해안 산책로입니다.", en: "The seafront promenade lined with tsipouradika (tsipouro bars)." },
         image: "/highlights/volos-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Argonafton%20Volos",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Volos%20Seaside&query_place_id=ChIJr19q2bttpxQRiL0QUAqDapA",
       },
       {
         id: "volos-h2",
@@ -36699,7 +36699,7 @@ export const cities: City[] = [
         name: { ko: "카스트로와 에방겔리스트리아 수도원", en: "Kastro & Evangelistria Monastery" },
         description: { ko: "해적을 피해 절벽 위에 지었던 옛 마을 유적과, 숲속 18세기 수도원입니다.", en: "The ruined clifftop old town built against pirates, and the 18th-century monastery in the woods." },
         image: "/highlights/skiathos-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kastro%20Skiathos",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Byzantine%20Castle%20of%20Skiathos&query_place_id=ChIJP0ZzmiThphQR3ZLR1MEVI6c",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -36729,7 +36729,7 @@ export const cities: City[] = [
         name: { ko: "아이오스 이오아니스 카스트리 교회", en: "Agios Ioannis Kastri" },
         description: { ko: "바다 위 바위 꼭대기의 작은 교회로, 영화 ‘맘마 미아!’에 나왔습니다.", en: "The tiny chapel on a sea rock, seen in Mamma Mia!" },
         image: "/highlights/skopelos-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Agios%20Ioannis%20Kastri",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Chapel%20of%20St.%20John%20Skopelos&query_place_id=ChIJ9_zeuW7pphQRZCg-V6gWJcI",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -36745,7 +36745,7 @@ export const cities: City[] = [
         name: { ko: "스코펠로스 해변", en: "Skopelos beaches" },
         description: { ko: "소나무 숲 아래의 파노르모스·카스타니 등 해변들입니다.", en: "Pine-backed beaches such as Panormos and Kastani." },
         image: "/highlights/skopelos-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Panormos%20Beach%20Skopelos",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Panormos%20Beach%20Skopelos&query_place_id=ChIJZcBZFyXDphQReAJ7p5aZUtM",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -36788,7 +36788,7 @@ export const cities: City[] = [
         name: { ko: "아테나 프로나이아 성역", en: "Tholos of Athena Pronaia" },
         description: { ko: "아폴론 성역 아래 올리브 숲 속의 아테나 성역으로, 기둥 세 개가 선 원형 신전 톨로스가 유명합니다.", en: "Athena’s sanctuary in the olive groves below Apollo’s, famous for the round Tholos with three standing columns." },
         image: "/highlights/delphi-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tholos%20of%20Delphi",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sanctuary%20of%20Athena%20Pronaia%20Delphi&query_place_id=ChIJzSE5llt5XxMRSWXx93CjNsY",
       },
       {
         id: "delphi-h5",
@@ -36824,14 +36824,14 @@ export const cities: City[] = [
         name: { ko: "아테네 리비에라", en: "Athens Riviera" },
         description: { ko: "아테네 남쪽 해변 마을들을 지나 수니온까지 이어진 해안 도로로, 해변과 바닷가 카페가 줄지어 있습니다.", en: "The coast road from Athens past beach towns to Sounion, lined with beaches and seaside cafés." },
         image: "/highlights/sounion-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Athens%20Riviera",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Paralia%20Varkiza&query_place_id=ChIJg16GGiqVoRQR0ZqzaqQsTx8",
       },
       {
         id: "sounion-h3",
         name: { ko: "불리아그메니 호수", en: "Lake Vouliagmeni" },
         description: { ko: "석회암 절벽 아래 바닷물과 샘물이 섞인 호수로, 일 년 내내 따뜻해 수영을 즐깁니다(유료).", en: "A lake of mixed sea and spring water beneath limestone cliffs, warm enough to swim in all year (paid entry)." },
         image: "/highlights/sounion-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lake%20Vouliagmeni",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lake%20Vouliagmeni&query_place_id=ChIJBeZ567jqoRQRf-wOKeuPvW4",
       },
       {
         id: "sounion-h5",
@@ -36968,7 +36968,7 @@ export const cities: City[] = [
         name: { ko: "항구와 어시장", en: "Harbour and fish market" },
         description: { ko: "하얀 예배당이 선 항구를 따라 어시장과 피스타치오 가게가 이어집니다.", en: "Along the harbour with its white chapel, a fish market and pistachio shops." },
         image: "/highlights/aegina-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Aegina%20Port",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Aegina%20Port&query_place_id=ChIJO-u8nXnNoRQRtlTU6V5otkw",
       },
       {
         id: "aegina-h5",
@@ -36989,7 +36989,7 @@ export const cities: City[] = [
         name: { ko: "성 넥타리오스 수도원", en: "Monastery of St Nektarios" },
         description: { ko: "그리스 정교회 순례지인 수도원과 큰 비잔틴풍 성당입니다.", en: "A major Orthodox pilgrimage monastery with a large Byzantine-style church." },
         image: "/highlights/aegina-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Monastery%20of%20Saint%20Nektarios%20Aegina",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Monastery%20of%20Saint%20Nektarios%20Aegina&query_place_id=ChIJe-Mkd3TOoRQROw8k4q-Am5k",
       },
       {
         id: "aegina-h4",
@@ -37017,7 +37017,7 @@ export const cities: City[] = [
         name: { ko: "자킨토스 타운", en: "Zakynthos Town" },
         description: { ko: "1953년 지진 뒤 다시 지은 섬의 항구 도시로, 솔로모스 광장과 성 디오니시오스 성당이 있습니다.", en: "The island’s port town, rebuilt after the 1953 earthquake, with Solomos Square and the church of St Dionysios." },
         image: "/highlights/zakynthos-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Solomos%20Square%20Zakynthos",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Solomos%20Square%20Zakynthos&query_place_id=ChIJ0Rv6stVHZxMRF_zbQoDx0P8",
       },
       {
         id: "zakynthos-h1",
@@ -37040,7 +37040,7 @@ export const cities: City[] = [
         name: { ko: "마라토니시", en: "Marathonisi (Turtle Island)" },
         description: { ko: "라가나스만의 작은 섬으로, 붉은바다거북이 알을 낳는 보호구역입니다.", en: "The islet in Laganas Bay, a protected nesting site for loggerhead turtles." },
         image: "/highlights/zakynthos-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Marathonisi%20Zakynthos",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%CE%9C%CE%B1%CF%81%CE%B1%CE%B8%CE%BF%CE%BD%CE%AE%CF%83%CE%B9%20%CE%96%CE%AC%CE%BA%CF%85%CE%BD%CE%B8%CE%BF%CF%82&query_place_id=ChIJ928ntpE5ZxMR7KbwUij_f_E",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -37048,7 +37048,7 @@ export const cities: City[] = [
         name: { ko: "케리 절벽", en: "Keri cliffs" },
         description: { ko: "섬 남서쪽 끝의 높은 석회암 절벽과 등대로, 해 질 녘 전망이 유명합니다.", en: "The tall limestone cliffs and lighthouse at the island’s south-western tip, famous for sunset views." },
         image: "/highlights/zakynthos-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Keri%20Lighthouse%20Zakynthos",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%CE%A6%CE%AC%CF%81%CE%BF%CF%82%20%CE%9A%CE%B5%CF%81%CE%B9%CE%BF%CF%8D&query_place_id=ChIJ64SVawA7ZxMRzJZUClkX4RY",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -37328,7 +37328,7 @@ export const cities: City[] = [
         name: { ko: "아랫마을", en: "Lower Town" },
         description: { ko: "성문 하나로만 들어가는 성벽 안 마을로, 돌길 중심 거리를 따라 숙소와 식당, 작은 성당이 이어집니다.", en: "The walled town entered through a single gate, its stone main street lined with guesthouses, tavernas and little churches." },
         image: "/highlights/monemvasia-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Monemvasia%20Castle%20Town",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Fortress%20Town%20of%20Monemvasia&query_place_id=ChIJn864dQBBnhQR-0OY_L_vsDI",
       },
       {
         id: "monemvasia-h2",
