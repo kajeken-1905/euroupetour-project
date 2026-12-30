@@ -37477,7 +37477,7 @@ export const cities: City[] = [
         name: { ko: "피르카스 요새와 해양 박물관", en: "Firkas Fortress & Maritime Museum" },
         description: { ko: "항구 입구의 베네치아 요새로, 안에 크레타 해양 박물관이 있습니다.", en: "The Venetian fort at the harbour mouth, housing the Maritime Museum of Crete." },
         image: "/highlights/chania-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Maritime%20Museum%20of%20Crete",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Maritime%20Museum%20of%20Crete&query_place_id=ChIJz3lBSrx9nBQRG6rybC4-oQ0",
       },
       {
         id: "chania-h2",
@@ -37632,7 +37632,7 @@ export const cities: City[] = [
         name: { ko: "낙소스 구시가", en: "Chora & Kastro" },
         description: { ko: "베네치아 성채가 있는 미로 같은 구시가입니다.", en: "Maze-like old town with a Venetian castle." },
         image: "/highlights/naxos-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Naxos%20Kastro",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Venetian%20Castle%20of%20Naxos&query_place_id=ChIJo3fKoTgLmBQRBkELaW18rCc",
       },
       {
         id: "naxos-h3",
@@ -37691,7 +37691,7 @@ export const cities: City[] = [
         name: { ko: "파리키아 구시가와 프랑크 성", en: "Parikia old town & Frankish castle" },
         description: { ko: "항구 뒤 하얀 골목을 따라가면 고대 신전 대리석을 끼워 쌓은 13세기 성벽이 나옵니다.", en: "White lanes behind the harbour lead to a 13th-century castle wall built from ancient temple marble." },
         image: "/highlights/paros-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Frankish%20Castle%20Parikia",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Frankish%20Castle%20of%20Parikia&query_place_id=ChIJuTxsrAZxmBQR68AXYe-o-n4",
       },
       {
         id: "paros-h3",
@@ -57709,7 +57709,7 @@ export const cities: City[] = [
         name: { ko: "아크로폴리스", en: "Acropolis" },
         description: { ko: "파르테논 신전과 에레크테이온, 아테나 니케 신전이 선 언덕으로, 기원전 5세기 아테네 황금기의 상징이자 세계유산입니다.", en: "The rock crowned by the Parthenon, the Erechtheion and the Temple of Athena Nike—the symbol of 5th-century-BC Athens and a World Heritage site." },
         image: "/highlights/athens-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Acropolis%20Athens",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Acropolis%20of%20Athens&query_place_id=ChIJ86z1Nxi9oRQR9g3r9ULAl1w",
         group: { ko: "아크로폴리스 일대", en: "The Acropolis area" },
       },
       {
@@ -57717,7 +57717,7 @@ export const cities: City[] = [
         name: { ko: "아크로폴리스 박물관", en: "Acropolis Museum" },
         description: { ko: "아크로폴리스 기슭의 유리 건물 박물관으로, 파르테논 조각과 에레크테이온의 카리아티드 원작을 전시합니다. 꼭대기 층에서 파르테논이 보입니다.", en: "The glass museum at the foot of the Acropolis, with the Parthenon sculptures and the original Caryatids; its top floor looks straight at the Parthenon." },
         image: "/highlights/athens-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Acropolis%20Museum",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Acropolis%20Museum&query_place_id=ChIJ4eRGPxe9oRQRPAoBLGq0D7A",
         group: { ko: "아크로폴리스 일대", en: "The Acropolis area" },
       },
       {
@@ -57733,7 +57733,7 @@ export const cities: City[] = [
         name: { ko: "필로파포스 언덕", en: "Philopappos Hill" },
         description: { ko: "아크로폴리스 맞은편의 소나무 언덕으로, 파르테논을 정면에서 보는 전망 산책길입니다.", en: "The pine-covered hill facing the Acropolis, with walking paths and a head-on view of the Parthenon." },
         image: "/highlights/athens-15.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Philopappos%20Hill",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Philopappos%20Monument%20Athens&query_place_id=ChIJ4SmdgRy9oRQRDAYZuS8vvi0",
         group: { ko: "아크로폴리스 일대", en: "The Acropolis area" },
       },
       {
@@ -57821,7 +57821,7 @@ export const cities: City[] = [
         name: { ko: "베나키 박물관", en: "Benaki Museum" },
         description: { ko: "선사 시대부터 근대까지 그리스 미술과 생활 유물을 모은 저택 박물관으로, 옥상 카페가 있습니다.", en: "A mansion museum of Greek art and daily life from prehistory to modern times, with a rooftop café." },
         image: "/highlights/athens-13.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Benaki%20Museum",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Benaki%20Museum&query_place_id=ChIJdV48s0C9oRQRcDJK4TBpks8",
         group: { ko: "신타그마·콜로나키", en: "Syntagma & Kolonaki" },
       },
       {
@@ -57963,7 +57963,7 @@ export const cities: City[] = [
         name: { ko: "사라키니코", en: "Sarakiniko" },
         description: { ko: "파도와 바람이 깎은 하얀 화산암이 달 표면처럼 펼쳐진 바닷가입니다.", en: "A shore of wind- and wave-carved white volcanic rock that looks like the surface of the moon." },
         image: "/highlights/milos-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sarakiniko%20Beach",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sarakiniko%20Beach%20Milos&query_place_id=ChIJ0WiZqZngmBQRGpyewQ9Be10",
       },
       {
         id: "milos-h2",
@@ -57977,7 +57977,7 @@ export const cities: City[] = [
         name: { ko: "클리마", en: "Klima" },
         description: { ko: "물가에 1층 보트 창고 위로 알록달록한 문을 단 집들이 줄지은 어부 마을입니다.", en: "A fishing village of houses with brightly painted doors over boat garages at the water’s edge." },
         image: "/highlights/milos-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Klima%20Milos",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Klima%20Milos&query_place_id=ChIJo_Uwy7fYmBQRhW7cdlYN7ag",
       },
       {
         id: "milos-h4",
@@ -58169,7 +58169,7 @@ export const cities: City[] = [
         name: { ko: "에길리와 산길", en: "Aegiali & hiking trails" },
         description: { ko: "북쪽 항구 마을 에길리에서 랑가다·톨라리아 산마을로 이어지는 산길입니다.", en: "Trails from the northern port of Aegiali up to the villages of Langada and Tholaria." },
         image: "/highlights/amorgos-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Aegiali%20Amorgos",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Aegiali%20Port%20Amorgos&query_place_id=ChIJt6pZ2u3mlxQRTqyhRn2wZdU",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -58213,7 +58213,7 @@ export const cities: City[] = [
         name: { ko: "1866 거리 시장", en: "1866 Street market" },
         description: { ko: "올리브유·치즈·허브·라키 가게가 늘어선 시장 거리입니다.", en: "The market street of olive oil, cheese, herbs and raki shops." },
         image: "/highlights/heraklion-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=1866%20Street%20Heraklion",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Heraklion%20Central%20Market%20Odos%201866&query_place_id=ChIJrxOYYwJbmhQRvGPXT1maOjk",
       },
       {
         id: "heraklion-h3",
@@ -58249,7 +58249,7 @@ export const cities: City[] = [
         name: { ko: "파이스토스 궁전 유적", en: "Palace of Phaistos" },
         description: { ko: "메사라 평야를 내려다보는 미노아 궁전 유적으로, 파이스토스 원반이 발견된 곳입니다.", en: "Minoan palace ruins above the Mesara plain, where the Phaistos Disc was found." },
         image: "/highlights/heraklion-9.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Phaistos%20Palace",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Phaistos%20Archaeological%20Site&query_place_id=ChIJVZHS_MkemxQRIzRX6xkuB88",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -58272,7 +58272,7 @@ export const cities: City[] = [
         name: { ko: "미코노스 타운", en: "Mykonos Town" },
         description: { ko: "하얀 집과 파란 문이 미로처럼 얽힌 항구 마을(호라)로, 골목에 부티크와 식당이 이어집니다.", en: "The harbour town (Chora), a maze of white houses and blue doors with boutiques and restaurants." },
         image: "/highlights/mykonos-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Chora%20Mykonos",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%CE%A7%CF%8E%CF%81%CE%B1%20%CE%9C%CF%85%CE%BA%CF%8C%CE%BD%CE%BF%CF%85&query_place_id=ChIJpeD2JAC_ohQRgyhEbXiMKMI",
       },
       {
         id: "mykonos-h6",
@@ -58300,14 +58300,14 @@ export const cities: City[] = [
         name: { ko: "파라다이스 비치", en: "Paradise Beach" },
         description: { ko: "비치 클럽과 파티로 유명한 남쪽 해변입니다.", en: "The south-coast beach famous for its beach clubs and parties." },
         image: "/highlights/mykonos-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Paradise%20Beach%20Mykonos",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Paralia%20Paradise%20Mykonos&query_place_id=ChIJ2QthQ76-ohQRI5Mh9-ad7KY",
       },
       {
         id: "mykonos-h5",
         name: { ko: "델로스", en: "Delos" },
         description: { ko: "아폴론이 태어났다는 섬 전체가 고대 성역 유적인 세계유산으로, 사자상 테라스가 유명합니다. 미코노스에서 배로 약 30분입니다.", en: "The island where Apollo was born, entirely an ancient sanctuary and a World Heritage site, famous for its Terrace of the Lions; about 30 min by boat from Mykonos." },
         image: "/highlights/mykonos-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=37.39089%2C25.27174",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Archaeological%20Site%20of%20Delos&query_place_id=ChIJZTTStBCWohQRpVS_WE3fLHA",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -58337,7 +58337,7 @@ export const cities: City[] = [
         name: { ko: "로도스 구시가", en: "Rhodes Old Town" },
         description: { ko: "성 요한 기사단이 쌓은 성벽으로 둘러싸인 중세 구시가로, 세계유산입니다.", en: "The medieval old town ringed by the walls of the Knights of St John—a World Heritage site." },
         image: "/highlights/rhodes-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Rhodes%20Old%20Town",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Medieval%20City%20of%20Rhodes&query_place_id=ChIJEWPxPsJhlRQR_bpd3aiKclU",
       },
       {
         id: "rhodes-h6",
@@ -58417,7 +58417,7 @@ export const cities: City[] = [
         name: { ko: "호리오와 칼리 스트라타", en: "Chorio & Kali Strata" },
         description: { ko: "항구에서 500개 넘는 돌계단 칼리 스트라타를 올라 닿는 윗마을로, 풍차와 성 터에서 항구가 내려다보입니다.", en: "The upper village reached by the 500-plus stone steps of the Kali Strata, with windmills and castle ruins overlooking the harbour." },
         image: "/highlights/symi-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kali%20Strata%20Symi",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ano%20Symi&query_place_id=ChIJAdVMyt0rvhQRCqEdS212JDw",
       },
       {
         id: "symi-h3",
@@ -58461,7 +58461,7 @@ export const cities: City[] = [
         name: { ko: "고대 아고라", en: "Ancient Agora" },
         description: { ko: "시내 한가운데 펼쳐진 고대 시장과 신전 유적으로, 무료로 둘러봅니다.", en: "The ancient market and temple ruins spread across the town centre, free to wander." },
         image: "/highlights/kos-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ancient%20Agora%20of%20Kos",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ancient%20Agora%20of%20Kos&query_place_id=ChIJ2yX_ejoPvhQRCvHqcbaME-4",
       },
       {
         id: "kos-h4",
@@ -58540,7 +58540,7 @@ export const cities: City[] = [
         name: { ko: "아리스토텔레스 광장", en: "Aristotelous Square" },
         description: { ko: "바다를 향해 열린 큰 광장으로, 주변에 카페와 아케이드가 모여 있습니다.", en: "The great square opening onto the sea, ringed by cafés and arcades." },
         image: "/highlights/thessaloniki-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Aristotelous%20Square%20Thessaloniki",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Aristotelous%20Square&query_place_id=ChIJvZyphQg5qBQRq2CB7Bg9nuM",
         group: { ko: "해안과 시내 중심", en: "Seafront & centre" },
       },
       {
@@ -58725,7 +58725,7 @@ export const cities: City[] = [
         name: { ko: "프레스파 호수", en: "Prespa Lakes" },
         description: { ko: "아요스 아힐리오스섬의 비잔틴 성당 유적까지 물 위 다리를 걸어 건넙니다.", en: "Walk the floating bridge to Agios Achilleios island and its ruined Byzantine basilica." },
         image: "/highlights/kastoria-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Agios%20Achilleios%20Prespa",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Basilica%20of%20Agios%20Achillios%20Prespa&query_place_id=ChIJW4ymQTqzUBMR_KOGdObDT5s",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -58776,7 +58776,7 @@ export const cities: City[] = [
         name: { ko: "필리피 유적", en: "Philippi" },
         description: { ko: "알렉산드로스 대왕의 아버지 필리포스 2세가 세운 고대 도시로, 극장과 바실리카, 포룸이 남은 유네스코 세계유산입니다.", en: "The ancient city founded by Philip II of Macedon, with its theatre, basilicas and forum; a UNESCO World Heritage Site." },
         image: "/highlights/kavala-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Archaeological%20Site%20of%20Philippi",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Philippi%20archaeological%20site%20Krinides&query_place_id=ChIJXefczsqvrhQRUA6PWCO6v-A",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -58807,7 +58807,7 @@ export const cities: City[] = [
         name: { ko: "이츠 칼레 성채", en: "Its Kale citadel" },
         description: { ko: "호숫가 성벽 도시 안쪽 성채로, 알리 파샤의 무덤과 페티예 모스크, 비잔틴 박물관이 있습니다.", en: "The inner citadel of the walled lakeside town, with Ali Pasha’s tomb, the Fethiye Mosque and the Byzantine Museum." },
         image: "/highlights/ioannina-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Its%20Kale%20Ioannina",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Byzantine%20Museum%20of%20Ioannina%20Its%20Kale&query_place_id=ChIJuSPo9jHoWxMRyMX1hTSaUXk",
       },
       {
         id: "ioannina-h2",
@@ -58843,7 +58843,7 @@ export const cities: City[] = [
         name: { ko: "도도나 유적", en: "Ancient Dodona" },
         description: { ko: "제우스 신탁소가 있던 곳으로, 기원전 3세기의 큰 원형 극장이 남아 있습니다.", en: "The site of the oracle of Zeus, with a large 3rd-century BC theatre." },
         image: "/highlights/ioannina-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ancient%20Theatre%20of%20Dodona",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Archaeological%20Site%20of%20Dodoni&query_place_id=ChIJr-HbCPLtWxMR0-JlatYzfOA",
       },
     ],
   },
@@ -58872,14 +58872,14 @@ export const cities: City[] = [
         name: { ko: "발토스 해변", en: "Valtos Beach" },
         description: { ko: "성 너머의 긴 해변으로, 걸어가거나 배로 갑니다.", en: "The long beach beyond the castle, reached on foot or by boat." },
         image: "/highlights/parga-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Valtos%20Beach%20Parga",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Paralia%20Valtos&query_place_id=ChIJeR7Q1jFjXBMRfibBngmoabs",
       },
       {
         id: "parga-h3",
         name: { ko: "아케론강 샘", en: "Springs of the Acheron" },
         description: { ko: "신화 속 저승의 강으로, 글리키에서 차가운 강물을 따라 협곡을 걷습니다.", en: "The mythical river of the underworld; wade up the cold river into the gorge from Glyki." },
         image: "/highlights/parga-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Acheron%20Springs%20Glyki",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Acheron%20Springs&query_place_id=ChIJ9xdapf9zXBMRrJ1dkBCgJEs",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -58917,7 +58917,7 @@ export const cities: City[] = [
         name: { ko: "리스톤", en: "Liston" },
         description: { ko: "프랑스 지배 때 파리 리볼리 거리를 본떠 지은 아치 회랑으로, 카페가 늘어서 있습니다.", en: "The arcade built under French rule after Paris’s Rue de Rivoli, lined with cafés." },
         image: "/highlights/corfu-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=39.62396%2C19.92363",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Liston%20Corfu&query_place_id=ChIJgXBKSIZdWxMR52hzs3K2ZKo",
       },
       {
         id: "corfu-h6",
@@ -58967,7 +58967,7 @@ export const cities: City[] = [
         name: { ko: "아킬레이온", en: "Achilleion" },
         description: { ko: "오스트리아의 엘리자베트 황후(시시)가 지은 별궁으로, 아킬레우스 조각이 선 정원에서 바다가 보입니다.", en: "The palace built by Empress Elisabeth (Sisi) of Austria, its gardens of Achilles statues overlooking the sea." },
         image: "/highlights/corfu-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Achilleion",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Achilleion&query_place_id=ChIJmw5o8qBfWxMRm4buTPgPS_k",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -59057,14 +59057,14 @@ export const cities: City[] = [
         name: { ko: "아르바니티아 해변", en: "Arvanitia Beach" },
         description: { ko: "구시가에서 걸어갈 수 있는 자갈 해변으로, 절벽 아래 바닷가 산책길로 이어집니다.", en: "The pebble beach within walking distance of the old town, linked to a cliffside seaside path." },
         image: "/highlights/nafplio-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Arvanitia%20Beach",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Paralia%20Arvanitias%20Nafplio&query_place_id=ChIJsygMr6L6nxQRraPyD42QEqQ",
       },
       {
         id: "nafplio-h2",
         name: { ko: "부르치", en: "Bourtzi" },
         description: { ko: "항구 앞 작은 섬 위의 15세기 베네치아 요새로, 해 질 녘 모습이 아름답습니다.", en: "The 15th-century Venetian castle on an islet off the harbour, lovely at sunset." },
         image: "/highlights/nafplio-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bourtzi%20Nafplio",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bourtzi%20Castle%20Nafplio&query_place_id=ChIJvxlz1sH6nxQR_Mm6-PrKOUU",
       },
       {
         id: "nafplio-h9",
@@ -59087,7 +59087,7 @@ export const cities: City[] = [
         name: { ko: "에피다우로스 고대 극장", en: "Theatre of Epidaurus" },
         description: { ko: "음향이 완벽하기로 유명한 기원전 4세기 극장입니다(차로 약 40분).", en: "4th-century BC theater famed for its perfect acoustics (~40 min drive)." },
         image: "/highlights/nafplio-7.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ancient%20Theatre%20of%20Epidaurus",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ancient%20Theatre%20of%20Epidaurus&query_place_id=ChIJZ_iy58WLnxQRC8RePi51ukc",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
