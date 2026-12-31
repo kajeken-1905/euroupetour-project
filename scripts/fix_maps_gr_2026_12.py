@@ -1,5 +1,6 @@
 """Greek Google Maps check (2026-12-29~). Part 1: the first 85 of 259 sights (to chios-h3); part 2 (2026-12-30): the other
-174 sights and 220 of 373 shops (to parga-fine_dining-4). Links that opened a list, "찾을 수 없음" or a wrong place now open
+174 sights and 220 of 373 shops (to parga-fine_dining-4);
+part 3 (2026-12-31): the last 153 shops. Links that opened a list, "찾을 수 없음" or a wrong place now open
 one place. Stand-ins: the Athens Riviera road -> Varkiza beach, the Keri cliffs -> Keri lighthouse, Zakynthos town ->
 Solomos Square, Philopappos Hill -> the monument on top, Its Kale -> the Byzantine Museum inside it, Prespa Lakes -> the
 basilica on Agios Achillios, the Aegiali trails -> Aegiali port. Kept: '임시 휴업', and Alexis 4 Seasons (Rhodes): Google
@@ -73,6 +74,29 @@ PL = {
     'agios-nikolaos-bakery-1': ('Μήλο Ζαχαροπλαστείο ΚΤΕΛ Άγιος Νικόλαος', '0x14908177893d4ed5:0x2fe3de50c381923c'),
     'symi-fine_dining-1': ('Agora Symi', '0x14be2b8e9491ff09:0x2fa37031464c5131'),
     'kos-bakery-1': ('Γιαννιώτικο Αρτοζαχαροπλαστείο Κως', '0x14be0fe3d3dead41:0x3b624215554add25'),
+    # part 3
+    'parga-bakery-4': ('Axni Parga', '0x135c63005e4e0013:0x99db94ea38fc6e19'),
+    'parga-cafe-3': ('5th Street Cafe Parga', '0x135c637b79486773:0x102d2bf95f2c45f5'),
+    'volos-bakery-3': ('Farine cafe-boulangerie Iolkou 314 Volos', '0x14a76da3bb2c2bed:0xd1fcb1c6e16f5dd0'),
+    'skiathos-fine_dining-1': ('Agnadio Skiathos', '0x14a6e73925a24257:0xb048f2b024ca8ea3'),
+    'skiathos-bakery-3': ('Ariston Skiathos patisserie', '0x14a6e74067b72953:0x20f8aeae8e581e07'),
+    'skiathos-cafe-1': ('Gusto Skiathos', '0x14a6e733fb067b2d:0x8956da5d5d92c0fa'),
+    'lefkada-bakery-4': ('Argiros Bakery Lefkada', '0x135c4a0172aa5f89:0x64a6733798187805'),
+    'patras-fine_dining-3': ('Salumeria Patras', '0x135e49dc4163b057:0x6cc5da81b0a09a60'),
+    'patras-bakery-3': ('Kooky & Co Patras', '0x135e4954d122282d:0xcf985b568c9c8e8a'),
+    'spetses-fine_dining-3': ('Agios Spetses', '0x14a1a4aaceb4d2cf:0x2fcef2d0aab36a32'),
+    'spetses-bakery-2': ('Karagiannis Bakery Spetses', '0x149fbce2fddc0025:0x7a48057a22e71a2c'),
+    'pylos-fine_dining-1': ('Sto Steno Pylos', '0x1361736ca731537b:0x611e6aaef03b0c32'),
+    'pylos-fine_dining-3': ('Γωνιά της Γεύσης Πύλος', '0x136172f1994850b1:0x3cb7af473eb4a648'),
+    'pylos-fine_dining-4': ('Ο Αετός Πύλος', '0x136172f218b16057:0x4e6c712b5151cafb'),
+    'lesbos-fine_dining-2': ('Το Καντάρι Μυτιλήνη', '0x14ba672ec58af167:0x5c37b383a8cf616e'),
+    'syros-bakery-2': ('Ntanos Ermoupoli', '0x14a28979eb534bd7:0x4c258d98597be139'),
+    'syros-bakery-3': ('Artisti Προζύμι Ermoupoli', '0x14a289a127acd257:0x4d19d6d17f195681'),
+    'syros-cafe-3': ('Happen Ermoupoli', '0x14a2897d34f0aeaf:0x7f331584577d9c3c'),
+    'tinos-fine_dining-2': ('Travixti Tinos', '0x14a2edbb8e2aadad:0x58ca9916e1c83023'),
+    'tinos-bakery-2': ('To Spitiko Tinos', '0x14a2ecbffd0b7097:0x570f1b57cb55238'),
+    'tinos-bakery-3': ('Ο Τριανταρίτης Τήνος', '0x14a2ec95473041c1:0xf622072efbd33ddb'),
+    'amorgos-fine_dining-3': ('Mythos Katapola Amorgos', '0x1497ee2fdd5e31eb:0xfa40da2c49f9c2e'),
 }
 # Google '폐업함', no recent sign of trading (Tripadvisor also labels Argo closed)
 GONE = ['santorini-fine_dining-2', 'corfu-bakery-3']

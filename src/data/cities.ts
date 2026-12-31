@@ -68213,7 +68213,7 @@ export const cities: City[] = [
         name: { ko: "블루 모스크", en: "Blue Mosque" },
         description: { ko: "1616년 완공한 술탄아흐메트 모스크로, 여섯 개의 첨탑과 안을 덮은 푸른 이즈니크 타일 때문에 블루 모스크라 불립니다.", en: "The Sultan Ahmed Mosque, finished in 1616, called the Blue Mosque for its six minarets and the blue İznik tiles lining the interior." },
         image: "/highlights/istanbul-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Blue%20Mosque%20Istanbul",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Blue%20Mosque%20Istanbul&query_place_id=ChIJ4fRwZb25yhQRpHwVijb3LeU",
         group: { ko: "술탄아흐메트", en: "Sultanahmet" },
       },
       {
@@ -68285,7 +68285,7 @@ export const cities: City[] = [
         name: { ko: "이집트 시장 (향신료 시장)", en: "Spice Bazaar" },
         description: { ko: "1660년대 지은 에미뇌뉘의 지붕 덮인 시장으로, 향신료와 로쿰, 말린 과일 가게가 늘어섭니다.", en: "The covered market at Eminönü built in the 1660s, lined with stalls of spices, Turkish delight and dried fruit." },
         image: "/highlights/istanbul-12.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Spice%20Bazaar%20Istanbul",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=M%C4%B1s%C4%B1r%20%C3%87ar%C5%9F%C4%B1s%C4%B1%20Istanbul&query_place_id=ChIJn9t8b-u5yhQRXVCwl43vu0Q",
         group: { ko: "바자르·쉴레이마니예", en: "Bazaars & Süleymaniye" },
       },
       {
@@ -68349,7 +68349,7 @@ export const cities: City[] = [
         name: { ko: "이스티클랄 거리와 탁심", en: "İstiklal Avenue & Taksim" },
         description: { ko: "탁심 광장에서 갈라타까지 1.4km 이어지는 보행자 거리로, 빨간 노면전차가 다니고 19세기 건물에 가게와 극장이 들어서 있습니다.", en: "The 1.4 km pedestrian street from Taksim Square towards Galata, with a red heritage tram and shops and cinemas in 19th-century buildings." },
         image: "/highlights/istanbul-18.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Istiklal%20Avenue",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Taksim%20Meydan%C4%B1%20Istanbul&query_place_id=ChIJY71WBmW3yhQRw7YgjLJYoIw",
         group: { ko: "갈라타·베이올루", en: "Galata & Beyoğlu" },
       },
       {
@@ -68365,7 +68365,7 @@ export const cities: City[] = [
         name: { ko: "보스포루스 유람선", en: "Bosphorus cruise" },
         description: { ko: "흑해와 마르마라해를 잇는 해협을 배로 오르내리며, 양쪽 기슭의 궁전과 요새, 목조 저택을 봅니다.", en: "A boat trip up and down the strait linking the Black Sea and the Sea of Marmara, past palaces, fortresses and wooden mansions on both shores." },
         image: "/highlights/istanbul-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Emin%C3%B6n%C3%BC%20Ferry%20Terminal",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C5%9Eehir%20Hatlar%C4%B1%20Bosphorus%20Cruises%20Emin%C3%B6n%C3%BC&query_place_id=ChIJLwTxy-u5yhQROCY-Lbmgnsw",
         group: { ko: "보스포루스 해안", en: "Bosphorus shore" },
       },
       {
@@ -68405,7 +68405,7 @@ export const cities: City[] = [
         name: { ko: "카드쾨이 시장과 모다", en: "Kadıköy market & Moda" },
         description: { ko: "아시아 쪽 페리 선착장 앞의 먹자골목 시장과, 바닷가 산책로가 있는 모다 동네를 걷습니다.", en: "Walk the food-market lanes by the ferry pier on the Asian side and on to the seaside promenade of Moda." },
         image: "/highlights/istanbul-25.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kad%C4%B1k%C3%B6y%20%C3%87ar%C5%9F%C4%B1",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kad%C4%B1k%C3%B6y%20%C3%87ar%C5%9F%C4%B1&query_place_id=ChIJGboMYwC5yhQRQMgExP-G0tc",
         group: { ko: "아시아 쪽 (위스퀴다르·카드쾨이)", en: "Asian side (Üsküdar, Kadıköy)" },
       },
       {
@@ -68451,7 +68451,7 @@ export const cities: City[] = [
         name: { ko: "옛 모스크 (에스키 자미)", en: "Old Mosque (Eski Cami)" },
         description: { ko: "1414년 완공한 아홉 돔 모스크로, 벽마다 커다란 서예가 쓰여 있습니다.", en: "A nine-domed mosque finished in 1414, its walls covered in giant calligraphy." },
         image: "/highlights/edirne-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Eski%20Cami%20Edirne",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Eski%20Cami%20Edirne&query_place_id=ChIJ__8_lHcvsxQRGOSjpa1Wb0Y",
       },
       {
         id: "edirne-h3",
@@ -68501,7 +68501,7 @@ export const cities: City[] = [
         name: { ko: "하마뫼뉘", en: "Hamamönü" },
         description: { ko: "오스만 시대 목조 가옥을 고친 골목 지구로, 찻집과 공예품 가게가 많습니다.", en: "A quarter of restored Ottoman wooden houses with tea houses and craft shops." },
         image: "/highlights/ankara-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hamam%C3%B6n%C3%BC%20Ankara",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hamam%C3%B6n%C3%BC%20Historical%20Ankara%20Houses&query_place_id=ChIJSxhUe0NO0xQRXwTCW64axC8",
       },
       {
         id: "ankara-h3",
@@ -68543,7 +68543,7 @@ export const cities: City[] = [
         name: { ko: "아느트카비르", en: "Anıtkabir" },
         description: { ko: "튀르키예 공화국을 세운 아타튀르크의 영묘로, 언덕 위 기념 광장과 독립 전쟁 박물관이 있고 근위병 교대식을 봅니다.", en: "The mausoleum of Atatürk, founder of the Turkish Republic, with a ceremonial square on a hill, a War of Independence museum and the changing of the guard." },
         image: "/highlights/ankara-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=An%C4%B1tkabir",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=An%C4%B1tkabir&query_place_id=ChIJj-qcChlP0xQRoAiNJKguhtM",
       },
       {
         id: "ankara-h4",
@@ -68608,14 +68608,14 @@ export const cities: City[] = [
         name: { ko: "카디페칼레", en: "Kadifekale" },
         description: { ko: "파고스산 꼭대기의 옛 성채로, 이즈미르만과 시내가 한눈에 보입니다.", en: "The old fortress on top of Mount Pagos, with views over the city and the Gulf of İzmir." },
         image: "/highlights/izmir-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kadifekale",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kadifekale%20%C4%B0zmir&query_place_id=ChIJi_TAZ-zYuxQROuQgPtIfN0A",
       },
       {
         id: "izmir-h1",
         name: { ko: "코르돈 산책로", en: "Kordon" },
         description: { ko: "바닷가를 따라 몇 km 이어지는 산책로로, 해 질 녘 잔디밭과 카페에 사람들이 모입니다.", en: "A seafront promenade running for several kilometres, where people gather on its lawns and cafés at sunset." },
         image: "/highlights/izmir-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kordon%20%C4%B0zmir",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kordon%20%C4%B0zmir&query_place_id=ChIJ_d_A86HZuxQRtFlc_E5OuSk",
       },
       {
         id: "izmir-h5",
@@ -68684,7 +68684,7 @@ export const cities: City[] = [
         name: { ko: "을르자 해변", en: "Ilıca Beach" },
         description: { ko: "얕고 맑은 모래 해변으로, 근처에 온천이 있습니다.", en: "A shallow, clear sandy beach with thermal springs nearby." },
         image: "/highlights/cesme-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Il%C4%B1ca%20Plaj%C4%B1%20%C3%87e%C5%9Fme",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Il%C4%B1ca%20Beach%20%C3%87e%C5%9Fme&query_place_id=ChIJBdDoFah5uxQRI_zaDgSaInE",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -68692,7 +68692,7 @@ export const cities: City[] = [
         name: { ko: "에리트라이 유적 (일드르)", en: "Erythrai (Ildırı)" },
         description: { ko: "어촌 일드르 위 언덕의 고대 이오니아 도시로, 극장 터에서 만이 내려다보입니다.", en: "An ancient Ionian city on the hill above the fishing village of Ildırı, its theatre overlooking the bay." },
         image: "/highlights/cesme-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Erythrai%20Antik%20Kenti",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Erythrae%20Antik%20Kenti&query_place_id=ChIJmc7gmlmduxQRJTuPidnh9Ok",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -68758,7 +68758,7 @@ export const cities: City[] = [
         name: { ko: "아이발르크 구시가", en: "Ayvalık old town" },
         description: { ko: "옛 그리스인 돌집과 교회 사이 골목으로, 목요일엔 큰 장이 섭니다.", en: "Lanes between old Greek stone houses and churches, with a big market on Thursdays." },
         image: "/highlights/ayvalik-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ayval%C4%B1k%20%C3%87ar%C5%9F%C4%B1",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ayval%C4%B1k%20Antikac%C4%B1lar%20%C3%87ar%C5%9F%C4%B1s%C4%B1&query_place_id=ChIJUZyzT312uhQRPGZLO0_mNv4",
       },
       {
         id: "ayvalik-h2",
@@ -68824,14 +68824,14 @@ export const cities: City[] = [
         name: { ko: "에페소스 박물관", en: "Ephesus Museum" },
         description: { ko: "에페소스에서 나온 아르테미스 상과 조각, 생활 유물을 전시하는 셀추크 시내 박물관입니다.", en: "The museum in Selçuk town showing statues of Artemis, sculpture and everyday finds from Ephesus." },
         image: "/highlights/selcuk-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ephesus%20Archaeological%20Museum%20Sel%C3%A7uk",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ephesus%20Museum%20Sel%C3%A7uk&query_place_id=ChIJrZqwqkmtvhQRAnnGbORgiQY",
       },
       {
         id: "selcuk-h4",
         name: { ko: "성 요한 성당과 아야술루크 성", en: "Basilica of St John & Ayasuluk Castle" },
         description: { ko: "사도 요한의 무덤 위에 유스티니아누스가 세운 성당 유적으로, 위쪽 언덕에 성채가 섭니다.", en: "The ruins of the basilica Justinian built over the tomb of St John the Apostle, with a fortress on the hill above." },
         image: "/highlights/selcuk-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Basilica%20of%20St.%20John%20Sel%C3%A7uk",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Basilica%20of%20Saint%20John%20Sel%C3%A7uk&query_place_id=ChIJ7fJ3TVdNuRQRLPDGRqxvBRE",
       },
       {
         id: "selcuk-h5",
@@ -68891,7 +68891,7 @@ export const cities: City[] = [
         name: { ko: "외퀴즈 메흐메트 파샤 대상 숙소", en: "Öküz Mehmet Paşa Caravanserai" },
         description: { ko: "항구 앞의 17세기 대상 숙소로, 지금은 호텔과 안뜰 카페로 씁니다.", en: "A 17th-century caravanserai by the harbour, now a hotel with a courtyard café." },
         image: "/highlights/kusadasi-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C3%96k%C3%BCz%20Mehmet%20Pa%C5%9Fa%20Kervansaray%C4%B1",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C3%96k%C3%BCz%20Mehmed%20Pasha%20Caravanserai&query_place_id=ChIJAQDwkC-pvhQRaMbxlb_eD4Q",
       },
       {
         id: "kusadasi-h3",
@@ -68905,7 +68905,7 @@ export const cities: City[] = [
         name: { ko: "딜레크반도 국립공원", en: "Dilek Peninsula National Park" },
         description: { ko: "숲과 맑은 만의 해변이 이어지는 국립공원입니다.", en: "A national park of forest and clear-water coves." },
         image: "/highlights/kusadasi-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dilek%20Yar%C4%B1madas%C4%B1%20Milli%20Park%C4%B1",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dilek%20Peninsula%20National%20Park&query_place_id=ChIJ4WvzNy6pvhQRNSN9Cfup0QY",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -68928,14 +68928,14 @@ export const cities: City[] = [
         name: { ko: "보드룸 성과 수중고고학 박물관", en: "Bodrum Castle & Museum of Underwater Archaeology" },
         description: { ko: "15세기 성 요한 기사단이 쌓은 바다 위 성으로, 안에 고대 난파선과 화물을 전시하는 수중고고학 박물관이 있습니다.", en: "The 15th-century castle of the Knights of St John on the water, home to a museum of ancient shipwrecks and their cargoes." },
         image: "/highlights/bodrum-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bodrum%20Castle",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bodrum%20Castle&query_place_id=ChIJYw5gNEJsvhQRcRzUhvXx1Cs",
       },
       {
         id: "bodrum-h2",
         name: { ko: "보드룸 마리나와 시장", en: "Bodrum marina & bazaar" },
         description: { ko: "요트가 늘어선 항구와 뒤쪽 시장 골목으로, 저녁이면 식당과 바가 붐빕니다.", en: "The yacht-lined harbour and the bazaar lanes behind it, busy with restaurants and bars in the evening." },
         image: "/highlights/bodrum-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bodrum%20Marina",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Milta%20Bodrum%20Marina&query_place_id=ChIJHexKKERsvhQRCfysEWSpShM",
       },
       {
         id: "bodrum-h3",
@@ -68986,7 +68986,7 @@ export const cities: City[] = [
         name: { ko: "다트차 항구", en: "Datça harbour" },
         description: { ko: "작은 항구를 따라 카페와 생선 식당이 늘어선 마을 중심입니다.", en: "The town centre along the small harbour, lined with cafés and fish restaurants." },
         image: "/highlights/datca-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dat%C3%A7a%20Liman%C4%B1",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dat%C3%A7a%20Liman%C4%B1&query_place_id=ChIJhZjctDYlvhQRXrMaXif3v1U",
       },
       {
         id: "datca-h2",
@@ -69046,7 +69046,7 @@ export const cities: City[] = [
         name: { ko: "이즈투주 해변", en: "İztuzu Beach" },
         description: { ko: "붉은바다거북이 알을 낳는 긴 모래 해변으로, 산란철엔 밤에 출입이 막힙니다.", en: "A long sandy beach where loggerhead turtles nest; closed at night in the nesting season." },
         image: "/highlights/dalyan-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C4%B0ztuzu%20Plaj%C4%B1",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C4%B0ztuzu%20Beach&query_place_id=ChIJPacI2uCIvxQR_IY3XLyRIgk",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -69091,7 +69091,7 @@ export const cities: City[] = [
         name: { ko: "칼레이치", en: "Kaleiçi" },
         description: { ko: "로마 성벽 안의 옛 항구 마을로, 오스만 시대 목조 가옥 골목에 숙소와 식당이 모여 있고 아래쪽 항구에서 유람선이 뜹니다.", en: "The old harbour quarter inside the Roman walls, with Ottoman wooden houses turned into guesthouses and restaurants, and boat trips from the harbour below." },
         image: "/highlights/antalya-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Karanlik%20Sokak%2018%2C%2007030%20Antalya",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Antalya%20Saat%20Kulesi%20Kalei%C3%A7i&query_place_id=ChIJ6RWJzzeRwxQR-6WQDZyH9jg",
       },
       {
         id: "antalya-h3",
@@ -69105,7 +69105,7 @@ export const cities: City[] = [
         name: { ko: "콘얄트 해변", en: "Konyaaltı Beach" },
         description: { ko: "시 서쪽으로 길게 이어지는 자갈 해변으로, 뒤로 산이 병풍처럼 섭니다.", en: "A long pebble beach west of the city, backed by a wall of mountains." },
         image: "/highlights/antalya-8.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Konyaalt%C4%B1%20Beach",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Konyaalt%C4%B1%20Beach&query_place_id=ChIJsXsZCa-RwxQRGFs9Br8r5rw",
       },
       {
         id: "antalya-h2",
@@ -69180,7 +69180,7 @@ export const cities: City[] = [
         name: { ko: "시데 고대 극장", en: "Side Ancient Theatre" },
         description: { ko: "2세기에 지은 큰 원형 극장으로, 마을 입구에 있습니다.", en: "A large 2nd-century theatre at the entrance to the village." },
         image: "/highlights/side-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Side%20Antik%20Tiyatrosu",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Side%20Antik%20Tiyatro&query_place_id=ChIJ2w5QvyNbwxQRjNh45saMMZI",
       },
       {
         id: "side-h3",
@@ -69217,7 +69217,7 @@ export const cities: City[] = [
         name: { ko: "페티예 항구와 파스파투르 시장", en: "Fethiye harbour & Paspatur bazaar" },
         description: { ko: "요트 항구와 옛 시장 골목으로, 생선 시장에서 고른 생선을 옆 식당에서 구워 줍니다.", en: "The yacht harbour and old bazaar lanes; at the fish market, pick a fish and a neighbouring restaurant grills it." },
         image: "/highlights/fethiye-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Paspatur%20Fethiye",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Paspatur%20%C3%87ar%C5%9F%C4%B1s%C4%B1%20Fethiye&query_place_id=ChIJ7ZDPvmNBwBQRQ4qZodbeG30",
       },
       {
         id: "fethiye-h2",
@@ -69254,7 +69254,7 @@ export const cities: City[] = [
         name: { ko: "사클르켄트 협곡", en: "Saklıkent Gorge" },
         description: { ko: "높이 300m 절벽 사이 좁은 협곡으로, 차가운 물속을 걸어 들어갑니다.", en: "A narrow gorge between 300 m cliffs, where you wade up through icy water." },
         image: "/highlights/fethiye-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sakl%C4%B1kent%20Gorge",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sakl%C4%B1kent%20National%20Park&query_place_id=ChIJX4240qhKwBQRnYEHFRZezXM",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -69285,7 +69285,7 @@ export const cities: City[] = [
         name: { ko: "카쉬 구시가와 사자 무덤", en: "Kaş old town & Lion Tomb" },
         description: { ko: "부겐빌레아가 덮인 골목 위쪽에 사자 머리를 새긴 기원전 4세기 리키아 석관이 섭니다.", en: "Bougainvillea-covered lanes leading up to a 4th-century BC Lycian sarcophagus carved with lions’ heads." },
         image: "/highlights/kas-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lion%20Tomb%20Ka%C5%9F",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lion%20Tomb%20Ka%C5%9F&query_place_id=ChIJ7bpGNVfawRQR9jwBWALhcSM",
       },
       {
         id: "kas-h2",
@@ -69299,7 +69299,7 @@ export const cities: City[] = [
         name: { ko: "케코바 보트 투어", en: "Kekova boat trip" },
         description: { ko: "지진으로 바다에 잠긴 고대 도시 위를 배로 지나고, 성이 있는 마을 칼레쾨이(시메나)에 들릅니다.", en: "Sail over an ancient city sunk by earthquakes and stop at the castle village of Kaleköy (Simena)." },
         image: "/highlights/kas-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kekova%20Sunken%20City",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Simena%20Castle&query_place_id=ChIJC-7lBaPowRQRrD8WzucemRE",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -69354,7 +69354,7 @@ export const cities: City[] = [
         name: { ko: "칼칸 구시가와 항구", en: "Kalkan old town & harbour" },
         description: { ko: "부겐빌레아 덮인 골목이 작은 항구로 내려가는 마을입니다.", en: "Bougainvillea-draped lanes running down to the little harbour." },
         image: "/highlights/kalkan-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kalkan%20Liman%C4%B1",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kalkan%20Yat%20Liman%C4%B1&query_place_id=ChIJnRJOtNUswBQRk3wVWqAGV3U",
       },
       {
         id: "kalkan-h2",
@@ -69377,7 +69377,7 @@ export const cities: City[] = [
         name: { ko: "파타라", en: "Patara" },
         description: { ko: "18km 모래 해변과 리키아 연맹 의회 건물이 남은 고대 도시입니다.", en: "An 18 km sandy beach and an ancient city with the Lycian League assembly hall." },
         image: "/highlights/kalkan-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Patara%20Antik%20Kenti",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Patara%20Ancient%20City&query_place_id=ChIJzafpnyktwBQR4YsQf-mOSRU",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -69421,7 +69421,7 @@ export const cities: City[] = [
         name: { ko: "파셀리스", en: "Phaselis" },
         description: { ko: "세 개의 항구를 가진 고대 도시로, 소나무 숲 사이 대리석 거리와 수도교, 작은 만이 있습니다.", en: "An ancient city with three harbours, its marble street, aqueduct and little coves among pine woods." },
         image: "/highlights/olympos-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Phaselis%20Ancient%20City",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Phaselis%20%C3%96renyeri&query_place_id=ChIJdxGBP8C1wxQR15xEVYuzZWs",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -69502,7 +69502,7 @@ export const cities: City[] = [
         name: { ko: "열기구", en: "Hot-air balloons" },
         description: { ko: "해 뜰 무렵 수십 개의 열기구가 요정 굴뚝 계곡 위로 함께 떠오릅니다. 바람에 따라 당일 취소되기도 합니다.", en: "At sunrise dozens of balloons rise together over the valleys of fairy chimneys; flights can be cancelled on the day because of wind." },
         image: "/highlights/goreme-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sunset%20Point%20G%C3%B6reme",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sunset%20and%20Sunrise%20Balloon%20Viewpoint%20G%C3%B6reme&query_place_id=ChIJtTh5HOtnKhURvig-OLBLFWA",
       },
       {
         id: "goreme-h11",
@@ -69523,7 +69523,7 @@ export const cities: City[] = [
         name: { ko: "파샤바으(수도승 계곡)", en: "Paşabağ / Monks Valley" },
         description: { ko: "머리가 여럿 달린 버섯 모양 요정 굴뚝이 모인 계곡으로, 은수자가 살던 바위 방이 있습니다.", en: "A valley of mushroom-shaped fairy chimneys with several caps, with rock cells where hermits lived." },
         image: "/highlights/goreme-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=38.67701%2C34.85491",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Pa%C5%9Faba%C4%9F%20Monks%20Valley&query_place_id=ChIJhVL9QnlnKhURwKAgI9NTUlU",
       },
       {
         id: "goreme-h8",
@@ -69558,7 +69558,7 @@ export const cities: City[] = [
         name: { ko: "연인 계곡", en: "Love Valley" },
         description: { ko: "높은 바위 기둥이 줄지어 선 계곡으로, 괴레메에서 걸어서 들어갑니다.", en: "A valley of tall rock pillars, reached on foot from Göreme." },
         image: "/highlights/goreme-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Love%20Valley%20Cappadocia",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Love%20Valley%20Cappadocia&query_place_id=ChIJ0wqxYwBnKhURHU_ADjkNAKI",
       },
       {
         id: "goreme-h7",
@@ -69623,7 +69623,7 @@ export const cities: City[] = [
         name: { ko: "메블라나 문화센터 세마", en: "Sema at the Mevlana Cultural Centre" },
         description: { ko: "메블레비 교단의 회전 춤 세마 의식을 보는 곳으로, 12월 메블라나 기념 주간엔 매일 열립니다.", en: "Where the Mevlevi whirling ceremony (sema) is performed, nightly during the Mevlana commemoration week in December." },
         image: "/highlights/konya-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mevlana%20K%C3%BClt%C3%BCr%20Merkezi",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Mevlana%20Cultural%20Center%20Konya&query_place_id=ChIJNyZUuD2F0BQRhnxfiE1x4ps",
       },
       {
         id: "konya-h6",
@@ -69682,7 +69682,7 @@ export const cities: City[] = [
         name: { ko: "에르지예스산", en: "Mount Erciyes" },
         description: { ko: "해발 3,917m의 화산으로, 겨울엔 큰 스키장이 열립니다.", en: "A 3,917 m volcano with a large ski resort in winter." },
         image: "/highlights/kayseri-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Erciyes%20Kayak%20Merkezi",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Erciyes%20Ski%20Resort&query_place_id=ChIJmeYpNmWgKxURdkimKNEBUho",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -69705,7 +69705,7 @@ export const cities: City[] = [
         name: { ko: "오둔파자르", en: "Odunpazarı" },
         description: { ko: "알록달록한 오스만 목조 가옥이 언덕 골목에 늘어선 옛 동네입니다.", en: "The old quarter of colourful Ottoman timber houses on hillside lanes." },
         image: "/highlights/eskisehir-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Odunpazar%C4%B1%20Evleri",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Eski%C5%9Fehir%20Odunpazar%C4%B1%20Evleri&query_place_id=ChIJjY0VEB0WzBQRp_zJi325BmU",
       },
       {
         id: "eskisehir-h2",
@@ -69726,7 +69726,7 @@ export const cities: City[] = [
         name: { ko: "포르수크 강변", en: "Porsuk riverside" },
         description: { ko: "다리와 카페가 이어지는 강변으로, 곤돌라 배를 탑니다.", en: "The riverside of bridges and cafés, with gondola boat rides." },
         image: "/highlights/eskisehir-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Porsuk%20%C3%87ay%C4%B1%20Eski%C5%9Fehir",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gondola%20Point%20of%20Embarkation%20Eski%C5%9Fehir&query_place_id=ChIJh2k79QcWzBQR-eTFh4ssW6A",
       }
     ],
   },
@@ -69762,7 +69762,7 @@ export const cities: City[] = [
         name: { ko: "코자 한과 시장", en: "Koza Han & bazaars" },
         description: { ko: "1491년 지은 비단 상인의 숙소로, 안뜰 찻집 주변에 비단 가게가 있고 둘레로 지붕 덮인 시장이 이어집니다.", en: "A silk traders’ inn of 1491, with silk shops around a courtyard tea garden and covered bazaars all around." },
         image: "/highlights/bursa-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Koza%20Han%20Bursa",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Koza%20Han%20Bursa&query_place_id=ChIJSw0QgOE9yhQRzQN7LU1DH8M",
       },
       {
         id: "bursa-h8",
@@ -69783,7 +69783,7 @@ export const cities: City[] = [
         name: { ko: "무라디예 단지", en: "Muradiye Complex" },
         description: { ko: "15세기 무라트 2세의 모스크와 정원 속 왕족 영묘들로, 영묘마다 타일과 그림 장식이 다릅니다.", en: "The 15th-century mosque of Murad II and royal tombs set in a garden, each tomb decorated with its own tiles and paintings." },
         image: "/highlights/bursa-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muradiye%20Complex%20Bursa",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muradiye%20Complex%20Bursa&query_place_id=ChIJG4meHgAWyhQRk8hSEmB43XU",
       },
       {
         id: "bursa-h4",
@@ -69828,21 +69828,21 @@ export const cities: City[] = [
         name: { ko: "녹색 모스크", en: "Green Mosque" },
         description: { ko: "1378~1391년에 지은 모스크로, 초록·청록 타일로 덮인 첨탑이 이름의 유래입니다.", en: "A mosque of 1378–91, named for its minaret clad in green and turquoise tiles." },
         image: "/highlights/iznik-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ye%C5%9Fil%20Camii%20%C4%B0znik",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ye%C5%9Fil%20Camii%20%C4%B0znik&query_place_id=ChIJa2GmQ7wLyxQRzDxB_rmw5XE",
       },
       {
         id: "iznik-h3",
         name: { ko: "성벽과 이스탄불 문", en: "City walls & Istanbul Gate" },
         description: { ko: "시내를 둘러싼 로마·비잔틴 성벽으로, 이스탄불 문과 레프케 문이 남아 있습니다.", en: "The Roman-Byzantine walls ringing the town, with the Istanbul and Lefke gates still standing." },
         image: "/highlights/iznik-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Istanbul%20Gate%20%C4%B0znik",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C4%B0stanbul%20Kap%C4%B1%20%C4%B0znik&query_place_id=ChIJJxfONpULyxQRhUJXWafTs-o",
       },
       {
         id: "iznik-h4",
         name: { ko: "이즈니크 호숫가", en: "Lake İznik shore" },
         description: { ko: "노을이 좋은 호숫가 산책로로, 2014년 물속에서 옛 바실리카 유적이 발견됐습니다.", en: "A lakeside promenade good at sunset; the remains of a submerged basilica were found offshore in 2014." },
         image: "/highlights/iznik-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C4%B0znik%20G%C3%B6l%C3%BC%20sahil",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=%C4%B0znik%20G%C3%B6l%C3%BC&query_place_id=ChIJKTTFNFsHyxQRyKMJka9hLW0",
       }
     ],
   },
@@ -69997,7 +69997,7 @@ export const cities: City[] = [
         name: { ko: "우준괼", en: "Uzungöl" },
         description: { ko: "산 속 호숫가 마을로, 나무 집과 숲이 어우러진 풍경을 보러 갑니다.", en: "A lakeside mountain village, visited for its wooden houses and forested scenery." },
         image: "/highlights/trabzon-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Uzung%C3%B6l",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Uzung%C3%B6l&query_place_id=ChIJ57Ka5F2UZUARrUgKC8tak04",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -70073,7 +70073,7 @@ export const cities: City[] = [
         name: { ko: "열두 사도 교회 (퀌베트 모스크)", en: "Church of the Holy Apostles (Kümbet Mosque)" },
         description: { ko: "10세기 아르메니아 교회로, 원뿔 지붕 아래 벽에 열두 사도 부조가 있고 지금은 모스크입니다.", en: "A 10th-century Armenian church with reliefs of the twelve apostles beneath its conical roof, now a mosque." },
         image: "/highlights/kars-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=K%C3%BCmbet%20Camii%20Kars",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=K%C3%BCmbet%20Camii%20Kars&query_place_id=ChIJy5OufOiOaUARMoxjaCWg0AY",
       },
       {
         id: "kars-h3",
@@ -70133,14 +70133,14 @@ export const cities: City[] = [
         name: { ko: "반 아침 거리", en: "Van Breakfast Street" },
         description: { ko: "치즈·꿀·크림 등 수십 가지가 차려지는 반식 아침을 먹는 식당 거리입니다.", en: "A street of restaurants serving the Van breakfast of dozens of cheeses, honey, cream and more." },
         image: "/highlights/van-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Van%20Kahvalt%C4%B1%20Soka%C4%9F%C4%B1",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Van%20Kahvalt%C4%B1c%C4%B1lar%20Soka%C4%9F%C4%B1&query_place_id=ChIJdwQTeGhxEkAREWUz8bPbUR8",
       },
       {
         id: "van-h4",
         name: { ko: "호샤프 성", en: "Hoşap Castle" },
         description: { ko: "1643년 쿠르드 영주가 바위 언덕에 지은 성입니다.", en: "The castle a Kurdish lord built on a rocky hill in 1643." },
         image: "/highlights/van-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ho%C5%9Fap%20Kalesi",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ho%C5%9Fap%20Kalesi%20G%C3%BCzelsu&query_place_id=ChIJ07olj_wDEkARm60rM1s6xhc",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -70163,7 +70163,7 @@ export const cities: City[] = [
         name: { ko: "제우그마 모자이크 박물관", en: "Zeugma Mosaic Museum" },
         description: { ko: "유프라테스강가 로마 도시 제우그마에서 옮겨 온 모자이크를 모은 세계 최대급 모자이크 박물관으로, ‘집시 소녀’가 대표작입니다.", en: "One of the world’s largest mosaic museums, with floors moved from the Roman city of Zeugma on the Euphrates; its star is the “Gypsy Girl”." },
         image: "/highlights/gaziantep-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zeugma%20Mosaic%20Museum",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zeugma%20Mosaic%20Museum%20Gaziantep&query_place_id=ChIJyaU5d6rmMRURVotkWaeUJ7E",
       },
       {
         id: "gaziantep-h2",
@@ -70234,14 +70234,14 @@ export const cities: City[] = [
         name: { ko: "하레플리바흐체 모자이크 박물관", en: "Haleplibahçe Mosaic Museum" },
         description: { ko: "로마 시대 저택 바닥 모자이크를 제자리에서 덮개 아래 보여 주는 박물관으로, 아마존 여왕 모자이크가 유명합니다.", en: "Roman villa floor mosaics shown in place under a cover, famous for the Amazon queens." },
         image: "/highlights/sanliurfa-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Haleplibah%C3%A7e%20Mozaik%20M%C3%BCzesi",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Haleplibah%C3%A7e%20Mosaic%20Museum&query_place_id=ChIJgfr9IJxxNBUR2iL1A5kQ9Zo",
       },
       {
         id: "sanliurfa-h5",
         name: { ko: "괴베클리 테페", en: "Göbekli Tepe" },
         description: { ko: "기원전 9600년 무렵 수렵채집민이 세운 T자 돌기둥 원형 신전 유적으로, 세계유산입니다.", en: "Circular enclosures of T-shaped stone pillars raised by hunter-gatherers around 9600 BC, a World Heritage Site." },
         image: "/highlights/sanliurfa-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=G%C3%B6bekli%20Tepe",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=G%C3%B6bekli%20Tepe&query_place_id=ChIJXzpuX7ZmNBURcU15VQJRZxY",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -70249,7 +70249,7 @@ export const cities: City[] = [
         name: { ko: "하란", en: "Harran" },
         description: { ko: "벌집 모양 흙벽돌 집과 세계에서 손꼽히게 오래된 이슬람 대학 유적이 있는 평원 마을입니다.", en: "A plain-side village of beehive mud-brick houses and the ruins of one of the oldest Islamic universities." },
         image: "/highlights/sanliurfa-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Harran%20Beehive%20Houses",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Harran%20Historical%20Cupola%20Houses&query_place_id=ChIJI1Bvi3g9NBURYv6Kc8G-wH0",
         group: { ko: "근교 당일치기", en: "Day trip" },
       }
     ],
@@ -70272,14 +70272,14 @@ export const cities: City[] = [
         name: { ko: "넴루트산 정상", en: "Mount Nemrut summit" },
         description: { ko: "봉분 동·서쪽 테라스에 신과 왕의 거대한 석상 머리들이 놓여 있습니다. 일출과 일몰이 유명합니다.", en: "Giant stone heads of gods and the king on the east and west terraces of the tumulus, famous at sunrise and sunset." },
         image: "/highlights/nemrut-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Nemrut%20Da%C4%9F%C4%B1",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Nemrut%20Da%C4%9F%C4%B1&query_place_id=ChIJ2UwjMBj_dUARI6DQF7yPkfA",
       },
       {
         id: "nemrut-h2",
         name: { ko: "아르사메이아", en: "Arsameia" },
         description: { ko: "콤마게네 왕과 헤라클레스가 악수하는 부조가 남은 옛 왕국의 여름 수도입니다.", en: "The kingdom’s summer capital, with a relief of the king shaking hands with Heracles." },
         image: "/highlights/nemrut-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Arsameia%20%C3%96ren%20Yeri",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Arsameia&query_place_id=ChIJ-2F7mHmqNBURKcdq5ai317E",
       },
       {
         id: "nemrut-h3",
@@ -70322,7 +70322,7 @@ export const cities: City[] = [
         name: { ko: "진지리예 신학교", en: "Zinciriye Madrasa" },
         description: { ko: "14세기 신학교로, 안뜰과 지붕 테라스에서 평원이 내려다보입니다.", en: "A 14th-century madrasa whose courtyard and roof terrace overlook the plain." },
         image: "/highlights/mardin-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zinciriye%20Medresesi",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zinciriye%20Madrasa%20Mardin&query_place_id=ChIJvav4acCICkARgEok6EKMxP0",
       },
       {
         id: "mardin-h3",
@@ -70343,7 +70343,7 @@ export const cities: City[] = [
         name: { ko: "데이룰자파란 수도원", en: "Deyrulzafaran Monastery" },
         description: { ko: "5세기부터 이어진 시리아 정교회 수도원으로, 오랫동안 총대주교좌였습니다.", en: "A Syriac Orthodox monastery dating back to the 5th century, for centuries the seat of the patriarch." },
         image: "/highlights/mardin-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Deyrulzafaran%20Monastery",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Deyrulzafaran%20Monastery&query_place_id=ChIJVVVVVb6ICkARTNudwSsz6Z0",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -70351,7 +70351,7 @@ export const cities: City[] = [
         name: { ko: "다라 고대 도시", en: "Dara ancient city" },
         description: { ko: "비잔틴 시대 국경 요새 도시로, 바위를 판 묘지와 거대한 지하 저수조가 남아 있습니다.", en: "A Byzantine frontier fortress city with rock-cut tombs and huge underground cisterns." },
         image: "/highlights/mardin-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dara%20Antik%20Kenti",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dara%20Ancient%20City&query_place_id=ChIJVVVVVcqICkARO24LIgli-74",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -70389,21 +70389,21 @@ export const cities: City[] = [
         name: { ko: "진지 한", en: "Cinci Han" },
         description: { ko: "1640년대 지은 대상 숙소로, 지금은 호텔이며 지붕에 올라 마을을 내려다볼 수 있습니다.", en: "A caravanserai of the 1640s, now a hotel, whose roof looks out over the town." },
         image: "/highlights/safranbolu-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Cinci%20Han",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Cinci%20Han%20Safranbolu&query_place_id=ChIJ76PyVilVg0ARR_j74X8aiOY",
       },
       {
         id: "safranbolu-h3",
         name: { ko: "카이마캄라르 저택 박물관", en: "Kaymakamlar House Museum" },
         description: { ko: "19세기 오스만 저택을 그대로 둔 박물관으로, 방과 부엌, 손님방을 밀랍 인형으로 재현했습니다.", en: "A 19th-century Ottoman mansion kept as a museum, with rooms, kitchen and guest hall recreated with figures." },
         image: "/highlights/safranbolu-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kaymakamlar%20Gezi%20Evi",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kaymakamlar%20Gezi%20Evi%20Safranbolu&query_place_id=ChIJ39VEFSlVg0AR1UwBDOvECew",
       },
       {
         id: "safranbolu-h4",
         name: { ko: "흐드를르크 언덕", en: "Hıdırlık Hill" },
         description: { ko: "구시가 위 언덕 공원으로, 지붕들이 골짜기를 채운 풍경이 한눈에 보입니다.", en: "A hilltop park above the old town, looking over the rooftops filling the valley." },
         image: "/highlights/safranbolu-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=H%C4%B1d%C4%B1rl%C4%B1k%20Tepesi",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=H%C4%B1d%C4%B1rl%C4%B1k%20Tepesi%20Safranbolu&query_place_id=ChIJeQ9OAQpVg0ARcEMEeSh_MAk",
       },
       {
         id: "safranbolu-h5",
@@ -70491,7 +70491,7 @@ export const cities: City[] = [
         name: { ko: "시노프 역사 감옥", en: "Sinop Historical Prison" },
         description: { ko: "성벽 안의 옛 감옥으로, 지금은 박물관으로 공개합니다.", en: "The old prison inside the citadel walls, now open as a museum." },
         image: "/highlights/sinop-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Tarihi%20Sinop%20Cezaevi",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sinop%20Historic%20Prison&query_place_id=ChIJzd4Go8MSj0ART0mfqGkdPeU",
       },
       {
         id: "sinop-h2",
@@ -70557,7 +70557,7 @@ export const cities: City[] = [
         name: { ko: "술탄 바예지트 2세 모스크", en: "Sultan Bayezid II Mosque" },
         description: { ko: "1486년에 지은 강가의 오스만 모스크 단지입니다.", en: "A riverside Ottoman mosque complex of 1486." },
         image: "/highlights/amasya-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sultan%20II.%20Bayezid%20Camii%20Amasya",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Bayezid%20II%20Mosque%20Amasya&query_place_id=ChIJRd0Ed1Juh0ARkKw-5h4I-iQ",
       }
     ],
   },
@@ -70586,7 +70586,7 @@ export const cities: City[] = [
         name: { ko: "히에라폴리스", en: "Hierapolis" },
         description: { ko: "석회 테라스 위의 고대 온천 도시로, 대규모 공동묘지와 성문, 대로가 남아 있습니다.", en: "The ancient spa city above the terraces, with a vast necropolis, city gates and a main street." },
         image: "/highlights/pamukkale-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hierapolis",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hierapolis&query_place_id=ChIJiTEUeDASxxQRMllVQmKXAZQ",
       },
       {
         id: "pamukkale-h3",
@@ -70614,14 +70614,14 @@ export const cities: City[] = [
         name: { ko: "카라하이트 붉은 온천", en: "Karahayıt red springs" },
         description: { ko: "철분 때문에 붉은빛을 띠는 온천수가 흘러내리는 옆 마을로, 온천 호텔이 모여 있습니다.", en: "The neighbouring village where iron-rich hot water flows down in red-tinged streams, surrounded by spa hotels." },
         image: "/highlights/pamukkale-8.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Karahay%C4%B1t%20Red%20Water",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Karahay%C4%B1t%20K%C4%B1rm%C4%B1z%C4%B1%20Su&query_place_id=ChIJJ10kf4gNxxQRUzHQGABlLdM",
       },
       {
         id: "pamukkale-h6",
         name: { ko: "라오디케아", en: "Laodicea" },
         description: { ko: "요한계시록의 일곱 교회 가운데 하나가 있던 고대 도시로, 발굴과 복원이 활발해 기둥 거리와 극장이 되살아나고 있습니다.", en: "An ancient city home to one of the Seven Churches of Revelation, where ongoing digs have restored colonnaded streets and theatres." },
         image: "/highlights/pamukkale-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Laodicea%20on%20the%20Lycus",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Laodikeia%20Antik%20Kenti&query_place_id=ChIJiVIn5rMVxxQRn-8p-18uftA",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
