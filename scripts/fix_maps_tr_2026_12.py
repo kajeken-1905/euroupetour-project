@@ -74,6 +74,68 @@ S = {
     'pamukkale-h8': ('Karahayıt Kırmızı Su', '0x14c70d887f245d27:0xd32d650018d03153'),
 }
 
+# shops (2027-01-01), each matched to the address in the app
+PL = {
+    'istanbul-cafe-2': ('Mandabatmaz Beyoğlu', '0x14cab76450c22f7b:0xf389f934f1b967f1'),
+    'ankara-bakery-1': ('Hatun Pastanesi Ankara', '0x14d34dc9204df70b:0x98d5ffa3f42efa17'),
+    'ankara-bakery-2': ('Cafe des Cafes Ankara', '0x14d34fa5a1d84213:0x7eb11633bef481d6'),
+    'izmir-fine_dining-1': ('Etçiahmet Bostanlı İzmir', '0x14bbd99485be5e1f:0xaa43645e0627a69f'),
+    'izmir-bakery-1': ('Çelebi Unlu Mamuller Alsancak', '0x14bbd844822a478b:0xfd552c10e4336b8f'),
+    'bursa-fine_dining-2': ('İskender Tarihi Ahşap Dükkan Bursa', '0x14ca3d616c618225:0xde9c0387c71c4010'),
+    'selcuk-cafe-2': ('Stairs Coffee Selçuk', '0x14b94daf7b360d87:0x1415a58ab94e420f'),
+    'kas-cafe-1': ('Bla Bla Cafe Kaş', '0x14c1dbbcacc9be27:0x75b5add917feed57'),
+    'kas-cafe-3': ('Blue Soul Coffee & More Kaş', '0x14c1db1ccd84846d:0xf2d05b130b1b5da'),
+    'canakkale-fine_dining-1': ('Köfteci Yaşar Usta Çanakkale', '0x14b1a9f5f2af0389:0xf7d0edf4b33b678e'),
+    'konya-fine_dining-4': ('Ali Baba Fırın Kebap Konya', '0x14d0850f0e056381:0x8ccb708f9459db6d'),
+    'konya-bakery-1': ('Makara Tatlı Evi Konya', '0x14d085003f108b2d:0x228bfcca1f0edc51'),
+    'safranbolu-fine_dining-1': ('Taş Bahçe Safranbolu', '0x4083554a133e6b6b:0x281e79094c35ed5f'),
+    'safranbolu-fine_dining-3': ('Atiş Butik Restaurant Safranbolu', '0x408355295ab482bd:0xc58ac9bfd2e17937'),
+    'safranbolu-fine_dining-4': ('Filinta Konak Restaurant Safranbolu', '0x4083554945fe2d3f:0x24f64f4ac7a39388'),
+    'amasra-cafe-2': ('Marina Cafe Amasra', '0x409b0be5b7e4855d:0x7bc921ee6ae0e205'),
+    'amasra-cafe-3': ('Star Cafe & Bistro Amasra', '0x409b0be6154a0c5b:0x5b7798ccffa1c786'),
+    'edirne-bakery-1': ('Konak Patisserie Edirne', '0x14b325583bc0f445:0xe4bb37694023b6e0'),
+    'kars-fine_dining-1': ('1855 Gazi Restaurant Kars', '0x40698fab7e239ffb:0x4b9e1f59260abd36'),
+    'kars-fine_dining-2': ('Kale Cafe & Restaurant Kars', '0x40698f7c363614ab:0xd742cdb184dd0251'),
+    'kars-cafe-2': ('David People Coffee Kars', '0x40698f16d2b50a21:0x979bd392134666fa'),
+    'gaziantep-fine_dining-1': ('Kelebek Restoran Gaziantep', '0x1531e199170410bf:0x879d0fe54f570cc9'),
+    'mardin-fine_dining-1': ('Daar Restaurant Dara Mardin', '0x400a71be5d9724af:0xdfab1f64a9cdc792'),
+    'mardin-fine_dining-2': ('Lummi Restaurant Mardin', '0x400a898ac9e3cfb5:0xfa7191cad0a42563'),
+    'mardin-cafe-1': ('Tarihi Mardin Kahvecisi', '0x400a89b00af4669f:0x3a5a3f8f298227ac'),
+    'iznik-fine_dining-1': ('İznik Rıhtım', '0x14cb0bcdfc1319d1:0xce7929cea2f05dcc'),
+    'iznik-bakery-2': ('İznik Ballı Dondurma ve Tatlı', '0x14cb0b4a2173a031:0xc2905d62386b91e7'),
+    'iznik-cafe-1': ('Ada Kahve İznik', '0x14cb0beda4689827:0x99008551d4def095'),
+    'assos-bakery-1': ('Assos Dondurmacısı Ali Usta', '0x14b07ff149467fed:0xd505e65d93eb3f4e'),
+    'cesme-cafe-3': ('Unda Alaçatı', '0x14bb79c88d3c4e13:0xfde137fa729b3ad7'),
+    'bergama-fine_dining-2': ('Bergama Arasta Lokantası', '0x14b9f900067ea735:0xdf408125ff0018e3'),
+    'bergama-cafe-2': ('Vikont Coffee & Roastery Bergama', '0x14b9f9aebb276257:0xe47e524ead592352'),
+    'kusadasi-fine_dining-3': ('Mezgit Restaurant Kuşadası', '0x14bea9357866167d:0x5766857eb1face5d'),
+    'kusadasi-bakery-2': ('İstanköy Marina Kuşadası', '0x14bea9ad1c5e7d8d:0x53c018ce7057fde4'),
+    'kusadasi-cafe-5': ('Deja Vu Cafe & Bar Kuşadası', '0x14bea92fb800233f:0x9b6d654fe7dc8064'),
+    'kalkan-fine_dining-1': ('Blue Terrace Restaurant Kalkan', '0x14c02d83af308ef7:0xd282f851c59620a8'),
+    'kalkan-fine_dining-2': ('Sade Terrace Restaurant Kalkan', '0x14c02cd572125553:0x50c3a39b31d319e0'),
+    'rize-fine_dining-2': ('Etli Keyf Rize', '0x40667bc17f004c8b:0x6419ec903f0dcb74'),
+    'sinop-cafe-3': ('Bouche Coffee Sinop', '0x408f13c1eef5a25b:0x328ab8ff2192796d'),
+    'amasya-fine_dining-5': ('Amasya Kocabey Restaurant', '0x40876f19eecd1d91:0xc7a61e5bcbf53e7a'),
+    'amasya-bakery-1': ('Amasya Çörekçisi', '0x40876f85471b824b:0xfff27e0790751142'),
+    'amasya-bakery-2': ('Pasta Sanatı Mycakeshop Amasya', '0x40876e3653a0a25b:0xfbe3b3c6ae74b274'),
+    'amasya-cafe-2': ('Rafine Coffee Amasya', '0x40876f6b92284699:0x45ba3e6630d0fea8'),
+    'kayseri-fine_dining-2': ('Chef Remzi Restaurant Kayseri', '0x152a5df2e3c8df1f:0xf77109fa61d51c69'),
+    'kayseri-cafe-2': ('LUX Lounge Talas Kayseri', '0x152b0d92aa066463:0x681f74eed2325a69'),
+    'eskisehir-fine_dining-1': ('Köşk Balaban Eskişehir', '0x14cc17919f2a2abf:0x92a8f976e5bf0d2d'),
+    'eskisehir-cafe-4': ('Aura Cafe & Patisserie Eskişehir', '0x14cc17c62d533715:0x3cf85689e225e0c3'),
+    'eskisehir-cafe-5': ('Monk Coffee & Books Eskişehir', '0x14cc1608bb670413:0xdbda3c7758f3c1e7'),
+    'van-bakery-1': ('Özpulatlar Unlu Mamülleri Van', '0x4012706941c0ad21:0x76ada083ecad6ee4'),
+    'nemrut-fine_dining-2': ('Kahta Ustam Çiğköfte Çarşı', '0x1533594ef505dea7:0x209e9cafd353375e'),
+    'nemrut-fine_dining-4': ('Kahta Mangal', '0x15335f7c53198abf:0x17ab9e066faab253'),
+}
+# addresses changed to the one on Google (Daar is in Dara village, 23 km from Mardin; Etli Keyf is listed only here)
+ADDR = [
+    ("'Küme Evleri No:53, Mardin'", "'Dara, Küme Evleri No:53, Artuklu/Mardin'"),
+    ("'Şht. Ömer Halisdemir Cd. No:8A, Rize, Türkiye'", "'Zihni Derin Cd. No:17, Rize, Türkiye'"),
+]
+# Google '폐업함', no dated sign of trading found
+GONE = ['izmir-cafe-2', 'ayvalik-cafe-2', 'mardin-cafe-2']
+
 if __name__ == '__main__':
     u = lambda q: url(*q)
     F = 'src/data/cities.ts'
@@ -82,4 +144,20 @@ if __name__ == '__main__':
         t, c = re.subn(r'(id: "%s",\n(?:(?!\n      \},).)*?mapsUrl: ")([^"]*)"' % re.escape(k), lambda m: m[1] + u(q) + '"', t, count=1, flags=re.S)
         assert c == 1, k
     open(F, 'w', encoding='utf-8').write(t)
-    print(len(S), 'sights')
+    F = 'src/data/places-tr-extra.ts'
+    t = open(F, encoding='utf-8').read()
+    for k, q in PL.items():
+        line = re.search(r"  place\('%s',[^\n]*\n" % re.escape(k), t)[0].rstrip('\n')
+        if 'mapsUrl:' in line:
+            new = re.sub(r"mapsUrl: '[^']*'", lambda m: "mapsUrl: '%s'" % u(q), line)
+        elif line.rstrip(',').endswith('})'):
+            new = line.rstrip(',')[:-2].rstrip() + ", mapsUrl: '%s' })" % u(q) + ','
+        else:
+            new = line.rstrip(',')[:-1] + ", { mapsUrl: '%s' })" % u(q) + ','
+        t = t.replace(line, new)
+    for a, b in ADDR:
+        t = t.replace(a, b)
+    for k in GONE:
+        t = re.sub(r"  place\('%s',[^\n]*\n" % re.escape(k), '', t)
+    open(F, 'w', encoding='utf-8').write(t)
+    print(len(S), 'sights,', len(PL), 'shop links,', len(GONE), 'removed')
