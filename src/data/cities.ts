@@ -64067,7 +64067,7 @@ export const cities: City[] = [
         name: { ko: "세인트 스티븐스 그린과 그래프턴 스트리트", en: "St Stephen’s Green & Grafton Street" },
         description: { ko: "조지 시대 광장 공원과, 거리 공연이 이어지는 보행자 쇼핑 거리입니다.", en: "The Georgian square park and the pedestrian shopping street of buskers." },
         image: "/highlights/dublin-14.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=St%20Stephen%E2%80%99s%20Green",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=St%20Stephen%27s%20Green%20Dublin&query_place_id=ChIJo5EyLpkOZ0gRfIOtBfARzQU",
         group: { ko: "트리니티와 조지 시대 더블린", en: "Trinity & Georgian Dublin" },
       },
       {
@@ -64179,7 +64179,7 @@ export const cities: City[] = [
         name: { ko: "글렌달록", en: "Glendalough" },
         description: { ko: "위클로 산지 호숫가에 6세기 성 케빈의 수도원 터와 원탑이 남은 계곡입니다.", en: "A Wicklow Mountains valley of lakes and St Kevin’s 6th-century monastic site with its round tower." },
         image: "/highlights/dublin-19.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Glendalough",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Glendalough%20Visitor%20Centre&query_place_id=ChIJb52WasyXZ0gRgAUcJAGSDek",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -64195,7 +64195,7 @@ export const cities: City[] = [
         name: { ko: "서부 해안 당일 투어", en: "Day trips from Dublin" },
         description: { ko: "서부 절벽 투어 출발점입니다.", en: "Base for west-coast cliff tours." },
         image: "/highlights/dublin-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dublin%20tourist%20office",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dublin%20Tourist%20Information%20Centre%20Barnardo%20Square&query_place_id=ChIJCT8vZZsOZ0gRE8nHHzek8-0",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
     ],
@@ -64225,7 +64225,7 @@ export const cities: City[] = [
         name: { ko: "세인트 피터 성당", en: "St Peter’s Church" },
         description: { ko: "성 올리버 플렁킷의 머리 유해를 모신 성당입니다.", en: "The church that keeps the head relic of St Oliver Plunkett." },
         image: "/highlights/drogheda-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=St%20Peter%E2%80%99s%20Church%20Drogheda",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=St.%20Peter%27s%20Church%20Drogheda&query_place_id=ChIJrfPJtCA6Z0gRGNNCt4J9hLA",
       },
       {
         id: "drogheda-h3",
@@ -64285,7 +64285,7 @@ export const cities: City[] = [
         name: { ko: "파워스코트 저택과 정원", en: "Powerscourt House & Gardens" },
         description: { ko: "에니스케리의 대저택과 이탈리아식 정원, 근처 폭포입니다.", en: "The great house and Italian gardens at Enniskerry, with a waterfall nearby." },
         image: "/highlights/wicklow-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Powerscourt%20Estate",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Powerscourt%20House%20%26%20Gardens&query_place_id=ChIJp-IbAv2mZ0gRvIV9f0y-uz0",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -64344,7 +64344,7 @@ export const cities: City[] = [
         name: { ko: "골웨이만", en: "Galway Bay" },
         description: { ko: "해안 산책과 일몰입니다.", en: "Bay walks and sunsets." },
         image: "/highlights/galway-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Galway%20Bay",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Salthill%20Promenade%20Galway&query_place_id=ChIJOao4PsSXW0gRo_yoj3xxZ3M",
       },
       {
         id: "galway-h4",
@@ -64591,7 +64591,7 @@ export const cities: City[] = [
         name: { ko: "대학 단지", en: "UCC campus" },
         description: { ko: "대학 정원과 건축입니다.", en: "University gardens and architecture." },
         image: "/highlights/cork-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=University%20College%20Cork",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=University%20College%20Cork&query_place_id=ChIJI8O7gCOQREgRkVJeg_BLik0",
       },
       {
         id: "cork-h7",
@@ -64664,7 +64664,7 @@ export const cities: City[] = [
         name: { ko: "스파이크섬", en: "Spike Island" },
         description: { ko: "배로 가는 별 모양 요새 감옥 섬입니다.", en: "A star-shaped fortress and prison island reached by ferry." },
         image: "/highlights/cobh-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Spike%20Island",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Spike%20Island%20Cobh&query_place_id=ChIJrZqMxseDREgRBf3B8_CveHQ",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -64694,14 +64694,14 @@ export const cities: City[] = [
         name: { ko: "실리 워크", en: "Scilly Walk" },
         description: { ko: "시내에서 서머코브를 지나 찰스 요새까지 항구를 따라 걷는 약 3km 산책로입니다.", en: "A harbourside path of about 3 km from town through Summercove to Charles Fort." },
         image: "/highlights/kinsale-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Scilly%20Walk%20Kinsale",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Scilly%20Kinsale&query_place_id=ChIJax8V1fthREgRVySzaAJLjoo",
       },
       {
         id: "kinsale-h3",
         name: { ko: "킨세일 시내와 항구", en: "Kinsale town & harbour" },
         description: { ko: "색색의 집과 갤러리, 식당이 모인 좁은 골목과 요트가 정박한 항구입니다.", en: "Narrow lanes of painted houses, galleries and restaurants around the yacht harbour." },
         image: "/highlights/kinsale-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kinsale%20Harbour",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kinsale&query_place_id=ChIJKwHSmPthREgRcO8xl6nHAAo",
       },
       {
         id: "kinsale-h4",
@@ -64803,7 +64803,7 @@ export const cities: City[] = [
         name: { ko: "케어 성", en: "Cahir Castle" },
         description: { ko: "강 위 바위섬에 선 중세 성입니다.", en: "A medieval castle on a rocky island in the river." },
         image: "/highlights/cashel-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Cahir%20Castle",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Cahir%20Castle&query_place_id=ChIJyyAmmIo1Q0gR84N09SlFDrU",
         group: { ko: "근교", en: "Nearby" },
       }
     ],
@@ -64833,7 +64833,7 @@ export const cities: City[] = [
         name: { ko: "머크로스 하우스", en: "Muckross House" },
         description: { ko: "빅토리아 저택과 정원입니다.", en: "Victorian house and gardens." },
         image: "/highlights/killarney-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muckross%20House",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Muckross%20House&query_place_id=ChIJQ1dkftM9RUgRp-MTG7w_tZc",
       },
       {
         id: "killarney-h5",
@@ -64854,7 +64854,7 @@ export const cities: City[] = [
         name: { ko: "링 오브 케리", en: "Ring of Kerry" },
         description: { ko: "반도 순환 드라이브입니다.", en: "Peninsula scenic drive." },
         image: "/highlights/killarney-4.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ring%20of%20Kerry",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Ring%20of%20Kerry&query_place_id=ChIJtV7rr94_RUgR9URTj-xR038",
       },
       {
         id: "killarney-h6",
@@ -64936,7 +64936,7 @@ export const cities: City[] = [
         name: { ko: "딩글 항구와 시내", en: "Dingle Harbour & town" },
         description: { ko: "고깃배가 드나드는 항구와 펍, 수공예 가게가 늘어선 언덕길이 마을의 중심입니다. 저녁엔 펍마다 전통 음악이 연주됩니다.", en: "The fishing harbour and the hilly streets of pubs and craft shops form the heart of town, with traditional music in the pubs at night." },
         image: "/highlights/dingle-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dingle%20Harbour",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Dingle%20Harbour&query_place_id=ChIJPb0N37H7T0gR3ZKZVeEol6M",
       },
       {
         id: "dingle-h3",
@@ -64957,14 +64957,14 @@ export const cities: City[] = [
         name: { ko: "갈라러스 기도소", en: "Gallarus Oratory" },
         description: { ko: "모르타르 없이 돌만 쌓아 뒤집힌 배 모양으로 지은 초기 기독교 기도소입니다.", en: "An early Christian oratory built of dry stone without mortar, shaped like an upturned boat." },
         image: "/highlights/dingle-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gallarus%20Oratory",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Gallarus%20Oratory&query_place_id=ChIJV1PD4Ij9T0gRdy2zFrSGBDI",
       },
       {
         id: "dingle-h6",
         name: { ko: "코너 패스", en: "Conor Pass" },
         description: { ko: "딩글에서 반도 북쪽으로 넘어가는 아일랜드에서 가장 높은 산길 도로로, 꼭대기 전망대에서 호수와 두 바다가 내려다보입니다.", en: "Ireland’s highest mountain road, crossing from Dingle to the north of the peninsula, with lakes and both bays below the summit viewpoint." },
         image: "/highlights/dingle-6.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Conor%20Pass",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Conor%20Pass&query_place_id=ChIJx_W5iBNTRUgRJ1duGLa9CQ0",
       }
     ],
   },
@@ -65059,7 +65059,7 @@ export const cities: City[] = [
         name: { ko: "후크 등대", en: "Hook Lighthouse" },
         description: { ko: "800여 년 동안 불을 밝혀 온 세계에서 손꼽히게 오래된 등대입니다.", en: "One of the world’s oldest working lighthouses, lit for some 800 years." },
         image: "/highlights/wexford-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hook%20Lighthouse",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Hook%20Lighthouse&query_place_id=ChIJJ2eKKgeVQkgRw92vUGBpFQc",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -65067,7 +65067,7 @@ export const cities: City[] = [
         name: { ko: "존스타운 성과 농업 박물관", en: "Johnstown Castle & Agricultural Museum" },
         description: { ko: "호수와 정원이 있는 고딕 저택과 아일랜드 농업 박물관입니다.", en: "A Gothic Revival castle with lakes, gardens and the Irish Agricultural Museum." },
         image: "/highlights/wexford-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Johnstown%20Castle",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Johnstown%20Castle%20Estate%20Museum%20%26%20Gardens&query_place_id=ChIJSXjsDl0daEgR6nUlDWSHPWc",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -65098,7 +65098,7 @@ export const cities: City[] = [
         name: { ko: "애슬론 성", en: "Athlone Castle" },
         description: { ko: "섀넌강 다리를 지키는 13세기 성으로, 전시관이 있습니다.", en: "The 13th-century castle guarding the Shannon bridge, with a visitor centre." },
         image: "/highlights/athlone-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Athlone%20Castle",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Athlone%20Castle%20Visitor%20Centre&query_place_id=ChIJGbmdJsJJXEgR9kuyRMsXrhs",
       },
       {
         id: "athlone-h2",
@@ -65112,7 +65112,7 @@ export const cities: City[] = [
         name: { ko: "클론맥노이즈", en: "Clonmacnoise" },
         description: { ko: "섀넌강 가의 6세기 수도원 터로, 켈트 십자가와 원탑이 남아 있습니다.", en: "A 6th-century monastic site on the Shannon, with high crosses and round towers." },
         image: "/highlights/athlone-3.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Clonmacnoise",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Clonmacnoise&query_place_id=ChIJD9WqQmFFXEgRQdy6GajHACY",
         group: { ko: "근교 당일치기", en: "Day trip" },
       },
       {
@@ -65184,7 +65184,7 @@ export const cities: City[] = [
         name: { ko: "섀넌 강변", en: "Shannon walks" },
         description: { ko: "강변 산책로입니다.", en: "Riverside walking paths." },
         image: "/highlights/limerick-5.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Shannon%20Limerick",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Shannon%20Bridge%20Limerick&query_place_id=ChIJYeBuhWFcW0gRJzEe1f12cls",
       },
       {
         id: "limerick-h8",
@@ -65281,7 +65281,7 @@ export const cities: City[] = [
         name: { ko: "드럼클리프 교회 묘지 (예이츠의 무덤)", en: "Drumcliffe churchyard (Yeats’s grave)" },
         description: { ko: "벤불벤 아래 예이츠가 묻힌 교회 묘지로, 켈트 십자가가 있습니다.", en: "The churchyard below Benbulben where Yeats is buried, with a high cross." },
         image: "/highlights/sligo-2.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Drumcliffe%20Church",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Drumcliffe%20Church%20%26%20W.%20B%20Yeats%27%20Grave&query_place_id=ChIJV-LrSH7oXkgRTRFbbmMJujc",
         group: { ko: "근교", en: "Nearby" },
       },
       {
@@ -65401,7 +65401,7 @@ export const cities: City[] = [
         name: { ko: "슬리브 리그 절벽", en: "Slieve League cliffs" },
         description: { ko: "유럽에서 손꼽히게 높은 바다 절벽으로, 번글래스 전망대에서 봅니다.", en: "Among Europe’s highest sea cliffs, seen from the Bunglass viewpoint." },
         image: "/highlights/killybegs-1.jpg",
-        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sliabh%20Liag%20Cliffs",
+        mapsUrl: "https://www.google.com/maps/search/?api=1&query=Sliabh%20Liag%20Viewing%20Platform&query_place_id=ChIJA1XBehgjX0gRcLaUQTA9lPU",
         group: { ko: "근교", en: "Nearby" },
       },
       {

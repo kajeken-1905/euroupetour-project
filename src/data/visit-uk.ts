@@ -540,7 +540,7 @@ export const visitUk: Record<string, HighlightVisit> = {
   'waterford-h2': v(90, 120),
   'waterford-h3': v(60, 90),
   'waterford-h4': v(180, 300, { b: 'no', n: '무료입니다.|Free.' }),
-  'athlone-h1': v(60, 90),
+  'athlone-h1': v(0, 0, { s: 'https://www.athlonecastle.ie/', n: '2025년 10월 19일부터 새 단장 공사로 휴관 중입니다. 2027년 관광철 재개관이 목표이며 날짜는 아직 발표되지 않았습니다.|Closed for redevelopment since 19 October 2025; it aims to reopen for the 2027 tourist season, with no date announced yet.', k: '2027-01', z: true }),
   'athlone-h2': v(45, 60, { b: 'no' }),
   'athlone-h3': v(90, 120),
   'athlone-h4': v(90, 120, { n: '여름철 위주로 운항합니다.|Runs mainly in summer.' }),
@@ -604,7 +604,7 @@ export const visitUk: Record<string, HighlightVisit> = {
   'kinsale-h2': v(45, 60),
   'kinsale-h3': v(45, 60),
   'kinsale-h4': v(15, 20),
-  'kinsale-h5': v(30, 45, { s: 'https://heritageireland.ie/places-to-visit/desmond-castle/', n: '여름철에만 여니 공식 사이트에서 날짜를 확인하세요.|Open in summer only; check dates on the official site.' }),
+  'kinsale-h5': v(0, 0, { s: 'https://heritageireland.ie/places-to-visit/desmond-castle/', n: '안전 문제로 오랫동안 휴관 중이라 밖에서만 볼 수 있습니다. 재개관 일정은 나오지 않았습니다.|Long closed over safety concerns, so it can only be seen from outside; no reopening date has been given.', k: '2027-01', z: true }),
   'kinsale-h6': v(60, 90, { n: '곶 끝은 골프장이라 일반인은 들어갈 수 없고, 입구의 신호탑까지 갑니다. 시내에서 차로 약 20분입니다.|The tip is a private golf course closed to the public, so visits end at the signal tower; about 20 min by car from town.' }),
   // Killarney
   'killarney-h1': v(180, 300),
