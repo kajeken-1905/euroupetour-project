@@ -9131,3 +9131,5 @@ highlights/zaandam-5.jpg | https://commons.wikimedia.org/wiki/File:Zaandam_Stadh
 highlights/zaandam-6.jpg | https://commons.wikimedia.org/wiki/File:Edouard_Manet.-_Monet_peignant_sur_son_atelier-b%C3%A2teau.jpg | Public domain | Pierre André Leclercq
 highlights/zaandam-7.jpg | https://commons.wikimedia.org/wiki/File:Hembrugterrein_Middenweg.jpg | CC BY-SA 4.0 | Rosemoon
 highlights/vevey-1.jpg | https://commons.wikimedia.org/wiki/File:Statue_of_Charlie_Chaplin_in_Vevey-aaa.jpg | CC BY-SA 4.0 | Yair Haklai
+highlights/amalfi-1.jpg | https://www.flickr.com/photos/39415781@N06/7679631812 | BY 2.0 | ell brown
+highlights/amalfi-3.jpg | https://commons.wikimedia.org/wiki/File:Museo_della_Carta_Amalfi_(3).jpg | CC BY-SA 4.0 | Derbrauni
